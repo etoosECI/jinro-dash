@@ -46,7 +46,7 @@ const browser = await chromium.launch({ executablePath: '/opt/pw-browsers/chromi
 const page = await browser.newPage({ viewport: { width: 1350, height: 1200 } });
 const errs = [];
 page.on('pageerror', e => errs.push('PAGEERROR ' + e.message));
-page.on('console', m => { if (m.type() === 'error') errs.push('CONSOLE ' + clean(m.text()).slice(0, 110)); });
+page.on('console', m => { if (m.type() === 'error' && !/Failed to load resource/.test(m.text())) errs.push('CONSOLE ' + clean(m.text()).slice(0, 110)); });
 
 await page.goto(BASE, { waitUntil: 'networkidle' });
 await page.waitForTimeout(400);

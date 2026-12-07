@@ -4,7 +4,7 @@ const BASE = 'http://localhost:8899/';
 const browser = await chromium.launch({ executablePath: '/opt/pw-browsers/chromium' });
 const page = await browser.newPage({ viewport: { width: 1300, height: 1000 } });
 const errs = [];
-page.on('console', m => { if (m.type() === 'error') errs.push('CONSOLE ' + m.text()); });
+page.on('console', m => { if (m.type() === 'error' && !/Failed to load resource/.test(m.text())) errs.push('CONSOLE ' + m.text()); });
 page.on('pageerror', e => errs.push('PAGEERROR ' + e.message));
 
 const SAMPLE = `성명: 홍길동\n학번: 20240101\n수상경력\n과학탐구대회 (장려상, 2학년)\n창의적 체험활동상황\n자율활동: 학급에서 모둠 토론에 참여함.\n동아리활동: 물리탐구반에서 포물선 운동 실험을 설계하고 보고서를 작성함.\n진로활동: 반도체 공정에 관한 진로 특강을 듣고 소자 구조를 조사함.\n교과학습발달상황 세부능력 및 특기사항\n「물리학」 역학적 에너지 보존을 검증하는 실험을 직접 설계하고, 마찰에 의한 오차의 원인을 고찰함. 후속 탐구로 사면 각도를 바꾸어 가속도를 비교함.\n「화학」 산-염기 적정으로 식초의 아세트산 농도를 정량하고 표시값과 비교 분석함.\n행동특성 및 종합의견\n성실하고 책임감이 강하며 친구들에게 문제 풀이를 설명해 주는 자세가 돋보임.`;

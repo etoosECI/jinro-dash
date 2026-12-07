@@ -38,12 +38,14 @@
       grades: null,              // { source, at, rows:[...] } 생기부에서 읽은 교과 성적
       schoolId: null, schoolName: null, schoolPath: null,
       trackId: null,
+      curriculum: '',            // 적용 교육과정 '2022' | '2015' — 학교생활기록부 해석 기준
       entryGrade: null,          // 2 = 2학년 진입, 3 = 3학년 진입
       majorId: null,
       takenSubjects: [],         // 3학년 진입 시 2학년 이수과목 (고정)
       takenLocked: false,
       chosenSubjects: [],        // 이번에 설계한 선택 과목
       manualSubjects: [],        // 공동교육과정·전문교과 등 직접 추가한 과목
+      recordSubjects: [],        // 학생부에서 확인된 이수 과목 (학교 편제에 없던 것)
       programId: null,           // 세부 학과 (선택)
       topicIdx: {},              // 과목별 탐구 주제 로테이션 위치
       record: null,              // { consent, guardianConsent, rawStored, sections, summary, diagnosis, at }

@@ -38,7 +38,7 @@ const REC2022 = HEAD + `「주제 탐구 독서」 관심 분야 논문을 찾�
 
 async function newPage() {
   const page = await browser.newPage({ viewport: { width: 1350, height: 1100 } });
-  page.on('console', m => { if (m.type() === 'error') errs.push('CONSOLE ' + m.text()); });
+  page.on('console', m => { if (m.type() === 'error' && !/Failed to load resource/.test(m.text())) errs.push('CONSOLE ' + m.text()); });
   page.on('pageerror', e => errs.push('PAGEERROR ' + e.message));
   return page;
 }

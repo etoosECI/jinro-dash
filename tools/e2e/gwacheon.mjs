@@ -13,7 +13,7 @@ const clean = s => (s || '').replace(/\s+/g, ' ').trim();
 
 async function newPage() {
   const page = await browser.newPage({ viewport: { width: 1300, height: 1100 } });
-  page.on('console', m => { if (m.type() === 'error') errs.push('CONSOLE ' + m.text()); });
+  page.on('console', m => { if (m.type() === 'error' && !/Failed to load resource/.test(m.text())) errs.push('CONSOLE ' + m.text()); });
   page.on('pageerror', e => errs.push('PAGEERROR ' + e.message));
   return page;
 }

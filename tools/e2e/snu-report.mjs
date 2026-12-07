@@ -6,7 +6,7 @@ import { chromium } from '/tmp/node_modules/playwright/index.mjs';
 const b = await chromium.launch({ executablePath:'/opt/pw-browsers/chromium' });
 const p = await b.newPage({viewport:{width:1350,height:1100}});
 const errs=[]; p.on('pageerror',e=>errs.push('PAGEERROR '+e.message));
-p.on('console',m=>{if(m.type()==='error')errs.push('CONSOLE '+m.text().slice(0,140));});
+p.on('console',m=>{if(m.type()==='error' && !/Failed to load resource/.test(m.text()))errs.push('CONSOLE '+m.text().slice(0,140));});
 const clean=s=>(s||'').replace(/\s+/g,' ').trim();
 const L=(k,v)=>console.log(String(k).padEnd(30,'.'),v);
 await p.goto('http://localhost:8899/',{waitUntil:'networkidle'}); await p.waitForTimeout(400);

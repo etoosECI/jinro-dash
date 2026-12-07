@@ -35,11 +35,6 @@
   const STEP_ORDER = ['start', 'school', 'record', 'major', 'design', 'report', 'snu'];
 
   /* ---------------- 테마 ---------------- */
-  function setTheme(t) {
-    document.body.className = t === 'dark' ? '' : t;
-    $$('#themeSeg button').forEach(b => b.classList.toggle('on', b.dataset.t === t));
-    Store.theme.set(t);
-  }
 
   /* ---------------- 스텝 이동 ---------------- */
   function reachable(step) {
@@ -2372,28 +2367,48 @@
     else {
       const il = rg.groups.find(g => g.schoolType === '일반고') || rg.groups[0];
       const ja = rg.groups.find(g => g.schoolType === '자사고') || rg.groups[rg.groups.length - 1];
+      /* 숫자만 늘어놓으면 '얼마나' 차이 나는지가 안 보인다 — 차이를 부호와 함께 같이 적는다 */
+      const num = v => (v == null ? null : Number(v));
+      const f1 = v => (v == null ? '—' : (Math.round(v * 10) / 10).toFixed(1));
+      const diffCell = (mine, base) => {
+        const a = num(mine), b = num(base);
+        const td = el('td', { class: 'num' });
+        if (a == null || b == null) { td.textContent = '—'; return td; }
+        const d = Math.round((a - b) * 10) / 10;
+        td.className = 'num ' + (d > 0 ? 'up' : d < 0 ? 'down' : 'flat');
+        td.textContent = (d > 0 ? '+' : '') + d.toFixed(1);
+        return td;
+      };
+      const verdict = (mine, base, tol) => {
+        const a = num(mine), b = num(base);
+        const td = el('td', { class: 'num' });
+        if (a == null || b == null) { td.textContent = '—'; return td; }
+        const d = a - b, t = tol == null ? 1 : tol;
+        const cls = Math.abs(d) <= t ? 'same' : (d > 0 ? 'good' : 'bad');
+        td.innerHTML = `<span class="vb ${cls}">${cls === 'same' ? '비슷' : cls === 'good' ? '유리' : '불리'}</span>`;
+        return td;
+      };
       const t = el('table');
-      t.innerHTML = '<thead><tr><th>교과</th><th>내 학교</th><th>일반고 평균</th><th>자사고 평균</th><th>일반고 대비</th></tr></thead>';
+      t.innerHTML = '<thead><tr><th>교과</th><th class="num">내 학교</th><th class="num">일반고 평균</th>'
+        + '<th class="num">일반고 대비</th><th class="num">자사고 평균</th><th class="num">자사고 대비</th>'
+        + '<th class="num">판정<br><span style="font-weight:400;font-size:10px">(일반고 기준)</span></th></tr></thead>';
       const tb = el('tbody');
+      const addRow = (label, mine, ilv, jav, cls, tol) => {
+        const tr = el('tr'); if (cls) tr.className = cls;
+        tr.appendChild(el('th', { text: label }));
+        [mine, ilv].forEach(v => tr.appendChild(el('td', { class: 'num', text: v == null ? '—' : f1(v) })));
+        tr.appendChild(diffCell(mine, ilv));
+        tr.appendChild(el('td', { class: 'num', text: jav == null ? '—' : f1(jav) }));
+        tr.appendChild(diffCell(mine, jav));
+        tr.appendChild(verdict(mine, ilv, tol));
+        tb.appendChild(tr);
+      };
       (rg.coreAreas || []).forEach(k => {
         const my = (mt.byArea || {})[k] || {}, i = (il.byArea || {})[k] || {}, j = (ja.byArea || {})[k] || {};
-        const tr = el('tr');
-        tr.appendChild(el('td', { text: k }));
-        [my.avg, i.avg, j.avg].forEach(v => tr.appendChild(el('td', { text: v == null ? '—' : String(v) })));
-        const d1 = (my.avg != null && i.avg != null) ? (Math.abs(my.avg - i.avg) <= 1 ? '비슷' : (my.avg > i.avg ? '유리' : '불리')) : '—';
-        tr.appendChild(el('td', { text: d1 }));
-        tb.appendChild(tr);
+        addRow(k, my.avg, i.avg, j.avg, null, 1);
       });
-      const trc = el('tr');
-      trc.appendChild(el('td', { text: '핵심 5교과 종합' }));
-      [mt.coreAvg, il.coreAvg, ja.coreAvg].forEach(v => trc.appendChild(el('td', { text: v == null ? '—' : String(v) })));
-      trc.appendChild(el('td', { text: (mt.coreAvg != null && il.coreAvg != null) ? (mt.coreAvg > il.coreAvg ? '유리' : '불리') : '—' }));
-      tb.appendChild(trc);
-      const tre = el('tr');
-      tre.appendChild(el('td', { text: '2·3학년 선택과목 편성' }));
-      [mt.elective23, il.elective23, ja.elective23].forEach(v => tre.appendChild(el('td', { text: v == null ? '—' : String(v) })));
-      tre.appendChild(el('td', { text: (mt.elective23 != null && il.elective23 != null) ? (mt.elective23 > il.elective23 ? '유리' : '불리') : '—' }));
-      tb.appendChild(tre);
+      addRow('핵심 5교과 종합', mt.coreAvg, il.coreAvg, ja.coreAvg, 'sum', 1);
+      addRow('2·3학년 선택과목 편성', mt.elective23, il.elective23, ja.elective23, 'year', 3);
       t.appendChild(tb); r.appendChild(t);
       r.appendChild(el('p', { class: 'note', html:
         `일반고 참조군: ${esc(il.members.join(', '))} · 자사고 참조군: ${esc(ja.members.join(', '))}<br>` +
@@ -2421,46 +2436,144 @@
     /* 3. 내 과목 설계 */
     r.appendChild(el('h2', { text: '4. 내 과목 설계' }));
 
-    /* ---------- 4-1. 이미 이수(수료)한 과목 ----------
-       학교생활기록부에서 읽은 교과 성적이 있으면 학년·학기로 나눠 성적까지 함께 싣는다.
-       표준편차는 2015 개정 성적표에만 있다(2025학년도 고1부터 삭제). */
+    /* ---------- 4-1. 이수한 과목의 성적 — 교과별·학기별로 모아서 ----------
+       과목을 한 줄씩 늘어놓으면 표가 길기만 하고 읽히지 않는다.
+       학기 × 교과로 모아 평균 등급과 평균 원점수를 내고, 성취도 분포를 따로 적는다.
+       모든 평균은 이수단위 가중이고, 값이 없는 과목은 분모에서도 빠진다. */
     const gradeRows = (S.grades && S.grades.rows) || [];
-    const show2015 = is2015();
-    r.appendChild(el('h3', { text: '이수 완료 과목 (학교생활기록부 기준)' }));
-    if (gradeRows.length) {
-      const byTerm = {};
-      gradeRows.forEach(x => {
-        const g = String(Number(x.grade) || 1), sem = String(Number(x.semester) === 2 ? 2 : 1);
-        (byTerm[`${g}-${sem}`] = byTerm[`${g}-${sem}`] || []).push(x);
+    r.appendChild(el('h3', { text: '이수한 과목의 성적 (학교생활기록부 기준)' }));
+    if (!gradeRows.length) {
+      if (S.taken.size) {
+        r.appendChild(el('p', { text: [...S.taken].join(', ') }));
+        r.appendChild(el('p', { class: 'note', text: '※ 교과 성적을 읽지 못해 과목 이름만 싣습니다. STEP 3에서 성적을 넣으면 교과별·학기별 표가 여기에 들어갑니다.' }));
+      } else {
+        r.appendChild(el('p', { class: 'note', text: '이수한 과목으로 확인된 것이 없습니다. STEP 3에서 학교생활기록부를 넣으면 여기에 들어갑니다.' }));
+      }
+    } else {
+      const AREA_ORDER = ['국어', '영어', '수학', '사회', '과학', '기술가정', '정보', '제2외국어', '한문', '체육', '예술', '교양'];
+      const CORE5 = ['국어', '영어', '수학', '사회', '과학'];
+      const areaOfRow = x => {
+        const a = String(x.area || '').replace(/[·\s]/g, '');
+        if (a === '한국사' || a === '역사') return '사회';
+        if (a === '기술가정' || a === '기술' || a === '가정') return '기술가정';
+        if (a.startsWith('제2외')) return '제2외국어';
+        return a || '기타';
+      };
+      const rows = gradeRows.map(x => Object.assign({}, x, {
+        _a: areaOfRow(x),
+        _g: String(Number(x.grade) || 1),
+        _s: String(Number(x.semester) === 2 ? 2 : 1),
+        _c: Number(x.credits) || 1,
+      }));
+      const areas = AREA_ORDER.filter(a => rows.some(x => x._a === a))
+        .concat([...new Set(rows.map(x => x._a))].filter(a => !AREA_ORDER.includes(a)));
+      const wavg = (list, pick) => {
+        let sum = 0, cr = 0;
+        list.forEach(x => { const v = Number(pick(x)); if (!isFinite(v) || pick(x) == null || pick(x) === '') return; sum += v * x._c; cr += x._c; });
+        return cr ? Math.round((sum / cr) * 100) / 100 : null;
+      };
+      const f2 = v => (v == null ? '–' : v.toFixed(2));
+      const f1 = v => (v == null ? '–' : (Math.round(v * 10) / 10).toFixed(1));
+
+      /* 세로축: 학기 → 그 학년 전체 → 전체 */
+      const grades = [...new Set(rows.map(x => x._g))].sort();
+      const lines = [];
+      grades.forEach(g => {
+        const sems = [...new Set(rows.filter(x => x._g === g).map(x => x._s))].sort();
+        sems.forEach(sm => lines.push({ label: `${g}학년 ${sm}학기`, cls: '', pick: x => x._g === g && x._s === sm }));
+        if (sems.length > 1) lines.push({ label: `${g}학년 전체`, cls: 'year', pick: x => x._g === g });
       });
-      const n1 = v => (v == null || v === '' ? '—' : String(v));
-      Object.keys(byTerm).sort().forEach(term => {
-        const [g, sem] = term.split('-');
-        r.appendChild(el('p', { class: 'axlabel', html: `<b>${g}학년 ${sem}학기</b> · ${byTerm[term].length}과목` }));
+      lines.push({ label: '전체', cls: 'sum', pick: () => true });
+
+      const matrix = (title, pick, fmt, note) => {
+        r.appendChild(el('p', { class: 'axlabel', html: `<b>${esc(title)}</b>` }));
         const t = el('table');
-        const head = ['교과', '과목', '이수단위', '원점수', '과목평균']
-          .concat(show2015 ? ['표준편차'] : [])
-          .concat(['석차등급', '성취도', '수강자수']);
-        t.innerHTML = '<thead><tr>' + head.map(h => `<th>${h}</th>`).join('') + '</tr></thead>';
+        t.innerHTML = '<thead><tr><th>구분</th>' + areas.map(a => `<th class="num">${esc(a)}</th>`).join('')
+          + '<th class="num">전 교과</th><th class="num">주요 교과<br><span style="font-weight:400;font-size:10px">국·영·수·사·과</span></th></tr></thead>';
         const tb = el('tbody');
-        byTerm[term].forEach(x => {
-          const tr = el('tr');
-          const cells = [x.area || '—', x.subject, n1(x.credits), n1(x.rawScore), n1(x.mean)]
-            .concat(show2015 ? [n1(x.stdev)] : [])
-            .concat([n1(x.rank), n1(x.achievement), n1(x.takers)]);
-          cells.forEach(v => tr.appendChild(el('td', { text: String(v) })));
+        lines.forEach(ln => {
+          const sub = rows.filter(ln.pick);
+          const tr = el('tr'); if (ln.cls) tr.className = ln.cls;
+          tr.appendChild(el('th', { text: ln.label }));
+          areas.forEach(a => {
+            const v = wavg(sub.filter(x => x._a === a), pick);
+            tr.appendChild(el('td', { class: 'num', text: v == null ? '–' : fmt(v) }));
+          });
+          const all = wavg(sub, pick);
+          const core = wavg(sub.filter(x => CORE5.includes(x._a)), pick);
+          tr.appendChild(el('td', { class: 'num hi', text: all == null ? '–' : fmt(all) }));
+          tr.appendChild(el('td', { class: 'num hi', text: core == null ? '–' : fmt(core) }));
           tb.appendChild(tr);
         });
         t.appendChild(tb); r.appendChild(t);
+        if (note) r.appendChild(el('p', { class: 'note', text: note }));
+      };
+
+      matrix('교과별·학기별 평균 등급', x => x.rank, f2,
+        '이수단위로 가중한 평균입니다. 숫자가 작을수록 좋은 등급입니다.');
+      if (rows.some(x => x.rawScore != null && x.rawScore !== ''))
+        matrix('교과별·학기별 평균 원점수', x => x.rawScore, f1,
+          '같은 등급이어도 원점수 폭은 다릅니다. 과목 난도를 함께 보세요.');
+
+      /* 성취도 분포 — 과목 수 기준 */
+      const ach = {};
+      rows.forEach(x => {
+        const g = String(x.achievement || '').toUpperCase();
+        if (!/^[A-E]$/.test(g)) return;
+        (ach[x._a] = ach[x._a] || { A: 0, B: 0, C: 0, D: 0, E: 0, n: 0, cr: 0 });
+        ach[x._a][g] += 1; ach[x._a].n += 1; ach[x._a].cr += x._c;
       });
-      if (!show2015) r.appendChild(el('p', { class: 'note',
-        text: '※ 2022 개정 교육과정은 2025학년도 고1부터 성적표에서 표준편차가 빠져 표시하지 않습니다. 2015 개정이면 STEP 2에서 교육과정을 바꾸세요.' }));
-      r.appendChild(el('p', { class: 'note', text: '※ 학교생활기록부에서 읽은 값 그대로입니다. 값이 없으면 "—"로 두고 채워 넣지 않습니다.' }));
-    } else if (S.taken.size) {
-      r.appendChild(el('p', { text: [...S.taken].join(', ') }));
-      r.appendChild(el('p', { class: 'note', text: '※ 교과 성적을 읽지 못해 과목 이름만 싣습니다. STEP 3에서 성적을 넣으면 학년·학기별 성적표가 여기에 들어갑니다.' }));
-    } else {
-      r.appendChild(el('p', { class: 'note', text: '이수 완료로 확인된 과목이 없습니다. STEP 3에서 학교생활기록부를 넣으면 여기에 들어갑니다.' }));
+      const achAreas = areas.filter(a => ach[a]);
+      if (achAreas.length) {
+        r.appendChild(el('p', { class: 'axlabel', html: '<b>교과별 성취도와 이수단위</b>' }));
+        const t = el('table');
+        t.innerHTML = '<thead><tr><th>교과</th><th class="num">이수 과목</th><th class="num">이수단위</th>'
+          + ['A', 'B', 'C', 'D', 'E'].map(g => `<th class="num">${g}</th>`).join('')
+          + '<th class="num">A 비율</th></tr></thead>';
+        const tb = el('tbody');
+        let tot = { A: 0, B: 0, C: 0, D: 0, E: 0, n: 0, cr: 0 };
+        achAreas.forEach(a => {
+          const v = ach[a];
+          const tr = el('tr');
+          tr.appendChild(el('th', { text: a }));
+          tr.appendChild(el('td', { class: 'num', text: v.n + '과목' }));
+          tr.appendChild(el('td', { class: 'num', text: String(v.cr) }));
+          ['A', 'B', 'C', 'D', 'E'].forEach(g => { tr.appendChild(el('td', { class: 'num', text: v[g] || '–' })); tot[g] += v[g]; });
+          tr.appendChild(el('td', { class: 'num hi', text: Math.round((v.A / v.n) * 100) + '%' }));
+          tot.n += v.n; tot.cr += v.cr;
+          tb.appendChild(tr);
+        });
+        const trs = el('tr', { class: 'sum' });
+        trs.appendChild(el('th', { text: '전체' }));
+        trs.appendChild(el('td', { class: 'num', text: tot.n + '과목' }));
+        trs.appendChild(el('td', { class: 'num', text: String(tot.cr) }));
+        ['A', 'B', 'C', 'D', 'E'].forEach(g => trs.appendChild(el('td', { class: 'num', text: tot[g] || '–' })));
+        trs.appendChild(el('td', { class: 'num', text: tot.n ? Math.round((tot.A / tot.n) * 100) + '%' : '–' }));
+        tb.appendChild(trs);
+        t.appendChild(tb); r.appendChild(t);
+        r.appendChild(el('p', { class: 'note', text: '성취도는 과목 수 기준입니다. 2022 개정은 성취도 비율이 전 과목으로 확대되어, 등급과 함께 읽어야 합니다.' }));
+      }
+
+      /* 과목 하나하나도 확인할 수 있게 — 학년·학기 순 */
+      r.appendChild(el('p', { class: 'axlabel', html: '<b>과목별 이수 내역</b>' }));
+      const t3 = el('table');
+      t3.innerHTML = '<thead><tr><th class="num">학년</th><th class="num">학기</th><th>교과</th><th>과목</th>'
+        + '<th class="num">이수단위</th><th class="num">원점수</th><th class="num">과목평균</th>'
+        + '<th class="num">성취도</th><th class="num">석차등급</th></tr></thead>';
+      const tb3 = el('tbody');
+      const n1 = v => (v == null || v === '' ? '–' : String(v));
+      rows.slice().sort((a, b) => a._g.localeCompare(b._g) || a._s.localeCompare(b._s)
+        || areas.indexOf(a._a) - areas.indexOf(b._a)).forEach(x => {
+        const tr = el('tr');
+        [x._g, x._s].forEach(v => tr.appendChild(el('td', { class: 'num', text: v })));
+        tr.appendChild(el('td', { text: x.area || x._a }));
+        tr.appendChild(el('th', { text: x.subject }));
+        [x.credits, x.rawScore, x.mean, x.achievement, x.rank].forEach(v =>
+          tr.appendChild(el('td', { class: 'num', text: n1(v) })));
+        tb3.appendChild(tr);
+      });
+      t3.appendChild(tb3); r.appendChild(t3);
+      r.appendChild(el('p', { class: 'note', text: '학교생활기록부에서 읽은 값 그대로입니다. 값이 없으면 “–”로 두고 채워 넣지 않습니다.' }));
     }
 
     /* ---------- 4-2. 앞으로 이수할 과목 ---------- */
@@ -2658,8 +2771,6 @@
   }
 
   async function boot() {
-    setTheme(Store.theme.get());
-    $$('#themeSeg button').forEach(b => b.onclick = () => setTheme(b.dataset.t));
     $$('#steps button').forEach(b => b.onclick = () => go(b.dataset.step));
     $('#mClose').onclick = closeModal;
     $('#modal').onclick = e => { if (e.target.id === 'modal') closeModal(); };
@@ -2676,6 +2787,18 @@
     $('#resetBtn').onclick = () => { S.selected.clear(); S.topicIdx = {}; $('#designOut').innerHTML = ''; renderBuilder(); persist('선택 초기화'); };
     $('#toRecord').onclick = () => go('record');
     $('#printBtn').onclick = () => window.print();
+    /* PDF 저장 — 브라우저 인쇄 창의 '대상'을 PDF로 바꾸면 그대로 A4 파일이 된다.
+       외부 라이브러리를 쓰지 않는 이유: 생기부가 담긴 화면이라 바깥으로 내보내지 않는다. */
+    $('#pdfBtn').onclick = () => {
+      const name = (S.profile && (S.profile.studentName || S.profile.studentKey)) || '학생';
+      const was = document.title;
+      document.title = `진로설계리포트_${name}_${todayKST()}`;   // 저장 창의 기본 파일 이름이 된다
+      banner('info', 'PDF로 저장하는 법',
+        '인쇄 창이 열리면 [대상]/[프린터]를 「PDF로 저장」으로 바꾸고 저장을 누르세요. '
+        + '용지는 A4, 여백은 「기본」, 「배경 그래픽」을 켜면 표 색이 그대로 나옵니다.',
+        { replaceKey: 'pdf' });
+      setTimeout(() => { window.print(); document.title = was; }, 350);
+    };
     $('#saveBtn').onclick = () => { persist('저장', '수동 저장'); banner('info', '저장했습니다.', '이 브라우저에만 저장됩니다.'); };
     $('#exportBtn').onclick = exportJSON;
     $('#wipeBtn').onclick = () => {

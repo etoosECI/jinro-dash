@@ -1,21 +1,36 @@
-/* ===== 고교 진로설계 대시보드 v4 — 공통 스타일 =====
-   여기는 디자인 파일입니다. 학교/과목 데이터는 data/ 폴더의 JSON에 있습니다. */
+/* ===== 고교 진로설계 대시보드 — 공통 스타일 =====
+   여기는 디자인 파일입니다. 학교/과목 데이터는 data/ 폴더의 JSON에 있습니다.
+   화면은 '라이트' 한 가지입니다(다크·그레이는 v7.1에서 걷어냈습니다).
+   글꼴은 설치되어 있는 것부터 차례로 씁니다 — 나눔스퀘어 네오 → 프리텐다드 → 맑은 고딕. */
 
 :root{
-  --bg:#0f1729; --panel:#16213a; --panel2:#1d2b48;
-  --line:#2a3a5c; --txt:#e8eefc; --sub:#9fb0d0; --accent:#4f8cff;
-  --eng:#ff6b6b; --nat:#34d399; --soc:#fbbf24; --hum:#a78bfa;
-  --chip:#22324f; --ok:#34d399; --warn:#fbbf24; --bad:#ff6b6b;
-  --page:linear-gradient(160deg,#0b1120,#101a30);
+  /* 화면 */
+  --page:linear-gradient(160deg,#fbfbfa,#f1f0ec);
+  --panel:#ffffff; --panel2:#f7f6f3;
+  --line:#e4e0d8; --txt:#23201c; --sub:#6b6358; --accent:#2f6bd6;
+  --eng:#b0514a; --nat:#3f6b52; --soc:#b8893b; --hum:#7a5c8f;
+  --chip:#efece6; --ok:#3f6b52; --warn:#a9762a; --bad:#a4463c;
+
+  /* 리포트 — 짙은 브라운과 금색을 축으로, 은은한 파스텔을 받침으로 */
+  --r-brown:#4a352a;        /* 표 구분 머리칸 */
+  --r-brown2:#6b5243;       /* 보조 머리칸 */
+  --r-gold:#b4873a;         /* 강조 · 중요 수치 */
+  --r-gold-soft:#f3ead9;    /* 금색 바탕 */
+  --r-cream:#faf7f1;        /* 바탕 */
+  --r-sage:#eaefe8;         /* 유리 */
+  --r-blush:#f7ece7;        /* 불리 */
+  --r-mist:#eef1f6;         /* 비슷·중립 */
+  --r-ink:#231f1b;          /* 본문 글씨 */
+  --r-ink2:#5d554b;         /* 보조 글씨 */
+  --r-rule:#ded6c8;         /* 가는 선 */
+
+  --font-sans:'NanumSquare Neo','NanumSquareNeo-Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',system-ui,-apple-system,sans-serif;
+  --font-report:'NanumSquare Neo','Pretendard','Apple SD Gothic Neo','Malgun Gothic',system-ui,sans-serif;
 }
-body.gray{ --page:linear-gradient(160deg,#5a6068,#43484f); --panel:#4d535b; --panel2:#565d66;
-  --line:#6b727c; --txt:#f1f3f6; --sub:#c8ced6; --chip:#5b636d; --accent:#7eb0ff; }
-body.light{ --page:linear-gradient(160deg,#fafbfc,#eef1f6); --panel:#ffffff; --panel2:#f5f7fa;
-  --line:#e2e7ef; --txt:#1c2530; --sub:#5d6877; --chip:#eaeef4; --accent:#2f6bd6;
-  --ok:#1f9d6b; --warn:#b3820a; --bad:#d64545; }
 *{box-sizing:border-box;margin:0;padding:0}
-body{font-family:'Pretendard','Malgun Gothic',-apple-system,system-ui,sans-serif;
-  background:var(--page);color:var(--txt);line-height:1.55;padding:24px;min-height:100vh;transition:background .25s,color .25s}
+body{font-family:var(--font-sans);
+  background:var(--page);color:var(--txt);line-height:1.6;padding:24px;min-height:100vh;
+  -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
 .wrap{max-width:1180px;margin:0 auto}
 header{text-align:center;margin-bottom:8px}
 h1{font-size:26px;font-weight:800;letter-spacing:-.5px}
@@ -45,9 +60,6 @@ h1{font-size:26px;font-weight:800;letter-spacing:-.5px}
 .term h4{font-size:13px;color:var(--accent);margin-bottom:8px;border-bottom:1px solid var(--line);padding-bottom:6px}
 .pill{display:inline-block;background:var(--chip);border:1px solid var(--line);border-radius:8px;padding:4px 8px;font-size:11.5px;margin:3px 3px 0 0}
 .pill.rec{border-color:var(--accent);color:var(--accent)}
-.theme-seg{display:inline-flex;align-items:center;gap:6px;margin-top:12px;font-size:12px;color:var(--sub);background:var(--chip);padding:5px 8px;border-radius:10px}
-.theme-seg button{background:transparent;border:1px solid transparent;color:var(--sub);padding:5px 12px;border-radius:7px;font-size:12.5px;font-weight:600;cursor:pointer;transition:.15s}
-.theme-seg button.on{background:var(--accent);color:#fff}
 .school-select{background:var(--panel2);color:var(--txt);border:1.5px solid var(--accent);border-radius:10px;padding:10px 14px;font-size:15px;font-weight:700;font-family:inherit;cursor:pointer;min-width:230px}
 .school-select optgroup{color:var(--sub)}
 .notready{margin-top:14px;background:var(--chip);border:1px dashed var(--warn);border-radius:12px;padding:16px;font-size:13.5px;line-height:1.7}
@@ -208,15 +220,46 @@ textarea{width:100%;min-height:160px;line-height:1.6;resize:vertical}
 .kv span{background:var(--chip);border:1px solid var(--line);border-radius:8px;padding:3px 9px;font-size:11.5px}
 
 /* 리포트 */
-.report{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:26px}
-.report h2{font-size:19px;margin:22px 0 8px;padding-bottom:6px;border-bottom:2px solid var(--accent)}
-.report h2:first-of-type{margin-top:8px}
-.report h3{font-size:15px;margin:14px 0 6px;color:var(--accent)}
-.report p,.report li{font-size:13.5px;line-height:1.75}
-.report ul{margin-left:18px}
-.report table{width:100%;border-collapse:collapse;font-size:12.5px;margin:8px 0}
-.report th,.report td{border:1px solid var(--line);padding:7px 9px;text-align:left;vertical-align:top}
-.report th{background:var(--chip);color:var(--sub);font-size:11.5px}
+/* ===== 상담 리포트 — 짙은 브라운과 금색 ===== */
+.report{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:30px 32px;
+  font-family:var(--font-report);color:var(--r-ink)}
+.report h2{font-size:17.5px;font-weight:800;letter-spacing:-.3px;margin:30px 0 12px;padding:0 0 8px;
+  color:var(--r-brown);border-bottom:2px solid var(--r-gold)}
+.report h2:first-of-type{margin-top:6px}
+.report h3{font-size:14.5px;font-weight:700;margin:20px 0 8px;color:var(--r-brown2);
+  padding-left:10px;border-left:3px solid var(--r-gold)}
+.report p,.report li{font-size:13px;line-height:1.85;color:var(--r-ink)}
+.report ul{margin:6px 0 6px 20px}
+.report li{margin:3px 0}
+.report .note{color:var(--r-ink2);font-size:11.8px;line-height:1.8}
+
+.report table{width:100%;border-collapse:collapse;font-size:12.2px;margin:12px 0 16px;
+  font-variant-numeric:tabular-nums}
+.report th,.report td{border:1px solid var(--r-rule);padding:9px 11px;text-align:left;vertical-align:middle}
+/* 표를 가르는 머리칸 — 짙은 브라운 */
+.report thead th{background:var(--r-brown);color:#fdfbf7;font-size:11.8px;font-weight:700;
+  letter-spacing:.2px;border-color:var(--r-brown);white-space:nowrap}
+/* 머리칸에 줄바꿈이 필요한 두 줄짜리(예: 주요 교과 / 국·영·수·사·과)는 예외 */
+.report thead th .sub{display:block;white-space:nowrap;font-size:.84em;font-weight:600;opacity:.85;margin-top:2px}
+.report tbody th{background:var(--r-cream);color:var(--r-brown);font-weight:700;white-space:nowrap}
+.report tbody tr:nth-child(even) td{background:#fdfcfa}
+/* 눈에 띄어야 하는 칸 */
+.report .hi{background:var(--r-gold-soft)!important;color:var(--r-brown);font-weight:800}
+.report .sum th,.report .sum td{background:var(--r-gold-soft);color:var(--r-brown);font-weight:800;
+  border-top:2px solid var(--r-gold)}
+.report .year th,.report .year td{background:#f4f1ea;font-weight:700}
+.report td.num,.report th.num{text-align:center}
+.report .up{color:#3f6b52;font-weight:700}
+.report .down{color:#a4463c;font-weight:700}
+.report .flat{color:var(--r-ink2)}
+.report .vb{display:inline-block;min-width:44px;text-align:center;border-radius:11px;padding:2px 9px;
+  font-size:11px;font-weight:700}
+.report .vb.good{background:var(--r-sage);color:#2f5440}
+.report .vb.bad{background:var(--r-blush);color:#8d3a2e}
+.report .vb.same{background:var(--r-mist);color:#49596e}
+.report .axlabel{margin:12px 0 4px;font-size:13px;color:var(--r-brown2)}
+.report .disclaimer{margin-top:26px;padding-top:14px;border-top:1px solid var(--r-rule);
+  font-size:11.3px;line-height:1.85;color:var(--r-ink2)}
 .cover{text-align:center;padding:18px 0 8px;border-bottom:1px solid var(--line)}
 .cover h1{font-size:24px}
 .cover .meta{color:var(--sub);font-size:13px;margin-top:8px}
@@ -239,28 +282,53 @@ textarea{width:100%;min-height:160px;line-height:1.6;resize:vertical}
 .ac-list .rg{color:var(--sub);font-size:11.5px;margin-left:6px}
 
 /* 인쇄 */
+@page{ size:A4; margin:14mm 13mm 16mm; }
+
 @media print{
-  body{background:#fff!important;color:#111!important;padding:0}
-  .noprint,header .theme-seg,.steps,#banners,footer .noprint,header h1,header .lead,header .cur-school{display:none!important}
-  .note,.legend,.disc,footer{color:#444!important}
-  .hl{color:#111!important}
-  .report .badge{color:#444!important;border-color:#999!important}
-  .idchip{background:#eee!important;border-color:#999!important;color:#111!important}
-  .cover{border-bottom:1px solid #999}
-  .cover .meta{color:#444!important}
-  .inq,.scard,.semSide,.planbox,.subchip,.gapbanner{background:#fff!important;border-color:#999!important;color:#111!important}
-  .inq .fld2 b,.kyoh,.semh{color:#333!important}
-  .cmp th,.cmp td{border:1px solid #999}
-  .bar{background:#ddd!important} .bar i{background:#666!important}
-  .report{border:0;padding:0;background:#fff!important;color:#111!important}
-  .report h2{border-bottom:2px solid #333;color:#111}
-  .report h3{color:#333}
-  .report th{background:#eee;color:#333}
-  .report th,.report td{border:1px solid #999}
-  .evd{background:#f4f4f4;border-left:3px solid #666;color:#111}
-  .disclaimer{color:#444}
-  a{color:#111;text-decoration:none}
-  .page-break{page-break-before:always}
+  /* A4 한 장에 넉넉히 — 촘촘하지 않게, 표가 잘리지 않게 */
+  html,body{background:#fff!important;color:var(--r-ink)!important;padding:0;margin:0}
+  body{font-size:10.5pt;line-height:1.75;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .wrap{max-width:none;margin:0}
+  .noprint,.steps,#banners,footer .noprint,header h1,header .lead,header .cur-school,
+  #recEdit,#gradeBox,.ec-bridge{display:none!important}
+  .card{border:0;padding:0;margin:0;background:#fff!important}
+
+  .report{border:0;border-radius:0;padding:0;background:#fff!important}
+  .report h2{font-size:14pt;margin:16pt 0 7pt;padding-bottom:5pt;
+    color:var(--r-brown)!important;border-bottom:1.6pt solid var(--r-gold)!important;
+    break-after:avoid;page-break-after:avoid}
+  .report h3{font-size:11.5pt;margin:11pt 0 5pt;color:var(--r-brown2)!important;
+    border-left:2.5pt solid var(--r-gold)!important;break-after:avoid;page-break-after:avoid}
+  .report p,.report li{font-size:10pt;line-height:1.8}
+  .report .note{font-size:8.8pt}
+
+  .report table{font-size:9pt;margin:7pt 0 11pt;break-inside:auto;page-break-inside:auto}
+  .report thead{display:table-header-group}            /* 표가 넘어가면 머리칸을 다시 찍는다 */
+  .report tr{break-inside:avoid;page-break-inside:avoid}
+  .report th,.report td{border:.6pt solid var(--r-rule)!important;padding:5.5pt 7pt}
+  .report thead th{background:var(--r-brown)!important;color:#fff!important;border-color:var(--r-brown)!important}
+  .report tbody th{background:var(--r-cream)!important;color:var(--r-brown)!important}
+  .report tbody tr:nth-child(even) td{background:#fdfcfa!important}
+  .report .sum th,.report .sum td{background:var(--r-gold-soft)!important;color:var(--r-brown)!important}
+  .report .year th,.report .year td{background:#f4f1ea!important}
+  .report .hi{background:var(--r-gold-soft)!important}
+  .report .vb{border:.5pt solid var(--r-rule)}
+  .report .vb.good{background:var(--r-sage)!important;color:#2f5440!important}
+  .report .vb.bad{background:var(--r-blush)!important;color:#8d3a2e!important}
+  .report .vb.same{background:var(--r-mist)!important;color:#49596e!important}
+
+  .cover{border-bottom:1.2pt solid var(--r-gold);padding-bottom:10pt;margin-bottom:6pt}
+  .cover .meta{color:var(--r-ink2)!important}
+  .idchip{background:var(--r-gold-soft)!important;border:.5pt solid var(--r-gold)!important;color:var(--r-brown)!important}
+  .inq,.scard,.semSide,.planbox,.subchip,.gapbanner,.evd{background:#fff!important;
+    border-color:var(--r-rule)!important;color:var(--r-ink)!important;break-inside:avoid;page-break-inside:avoid}
+  .evd{background:var(--r-cream)!important;border-left:2.5pt solid var(--r-gold)!important}
+  .inq{margin:7pt 0}
+  .cmp th,.cmp td{border:.6pt solid var(--r-rule)}
+  .bar{background:#e8e3d9!important} .bar i{background:var(--r-gold)!important}
+  .report .disclaimer{color:var(--r-ink2);border-top:.6pt solid var(--r-rule)}
+  a{color:var(--r-ink);text-decoration:none}
+  .page-break{break-before:page;page-break-before:always}
 }
 
 /* ===== v4.1 추가: 참조 바스켓 · 과목 성취 · 학과 · 보완점 · 탐구카드 ===== */
@@ -363,8 +431,8 @@ header{position:relative}
 @media (max-width:720px){.ec-report .ec-cols{grid-template-columns:1fr}.ec-link{position:static;display:inline-block;margin-top:8px}}
 
 /* ===== ⑦ 서울대 배출 격차 분석 (snu.js) ===== */
-:root{ --snu-ja:#4f8cff; --snu-il:#c97a0c; }
-body.light{ --snu-ja:#2f6bd6; --snu-il:#c2760a; }
+:root{ --snu-ja:#2f6bd6; --snu-il:#b4873a; }
+
 .snu-find{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:12px}
 .snu-fcard{background:var(--panel2);border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:12px;padding:14px}
 .snu-fcard h4{font-size:14.5px;margin-bottom:6px}

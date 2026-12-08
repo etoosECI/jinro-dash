@@ -556,7 +556,8 @@
   async function reportSection(S) {
     if (!S.school || !(await ensure())) return null;
     V.S = S;
-    const sec = el('div', { class: 'snu-report' });
+    /* 이 절은 길어서 늘 새 쪽에서 시작한다 (인쇄·PDF 공통) */
+    const sec = el('div', { class: 'snu-report page-break' });
     sec.appendChild(el('h2', { text: '서울대 기준 · 내 학교 불리 요인과 보강 방안' }));
     sec.appendChild(diagNode(S, true));
     return sec;

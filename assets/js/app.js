@@ -567,7 +567,7 @@
         `상대 위치를 볼 때는 <b>다른 유형 참조군</b>(${esc(selfIn.some(g => g.schoolType === '자사고') ? '일반고' : '자사고')} 평균) 열을 기준으로 보세요.</div>` }));
     }
 
-    host.appendChild(el('div', { class: 'cmp-note', html: cmpComment(m, ilban, jasa, pro) }));
+    host.appendChild(el('div', { class: 'cmp-note', html: cmpComment(m, ilban, jasa, pro).join('<br><br>') }));
   }
 
   /* 입학사정관 관점 한 줄 해석 — 불리해도 보완 전략을 함께 제시한다 */
@@ -588,7 +588,14 @@
     if (!pro.length)
       out.push(`<b>전문교과</b> — 고급·실험·과제연구 과목 개설이 확인되지 않습니다. 미개설은 감점 요인이 아니지만, 이공·의약 계열이라면 개인 심화탐구나 R&E로 대체 근거를 만드는 편이 유리합니다.`);
     out.push(`※ 위 수치는 <b>학교 평균</b>입니다. 개인 성적이 아니며, 특정 대학의 합격 가능성을 뜻하지 않습니다.`);
-    return out.join('<br><br>');
+    return out;
+  }
+  /* 축 해설을 한 덩어리로 묶는다 — <br><br> 로 띄우면 쪽을 넘길 때 통째로 밀린다 */
+  function cmpCommentBox(m, ilban, jasa, pro) {
+    const box = el('div', { class: 'axisnote' });
+    cmpComment(m, ilban, jasa, pro).forEach((h, i, a) =>
+      box.appendChild(el('p', { class: i === a.length - 1 ? 'tail' : '', html: h })));
+    return box;
   }
 
   /* ---------- 과목 단위 학업성취 (학교알리미 공시 · 프로토타입에서 가져온 장점) ----------
@@ -2417,11 +2424,11 @@
       if (selfGroups.length) r.appendChild(el('p', { html:
         `<b>참고 —</b> ${esc(school.name)}은(는) ${esc(selfGroups.map(g => g.label).join('·'))}의 구성 학교입니다. ` +
         `해당 열의 평균에는 내 학교 값이 포함되어 있으므로, 상대 위치는 다른 유형 참조군 열을 기준으로 읽어 주세요.` }));
-      r.appendChild(el('p', { html: cmpComment(mt, il, ja, school.professionalSubjects || []) }));
+      r.appendChild(cmpCommentBox(mt, il, ja, school.professionalSubjects || []));
     }
 
     /* 3. 계열 방향 */
-    r.appendChild(el('h2', { text: '3. 희망 계열·학과와 이수 방향' }));
+    r.appendChild(el('h2', { class: 'page-break', text: '3. 희망 계열·학과와 이수 방향' }));
     if (S.program) r.appendChild(el('p', { html: `<b>세부 학과</b> ${esc(S.program.name)} — ${esc(S.program.entryNote || '')}` }));
     if (!major) r.appendChild(el('p', { text: '계열이 선택되지 않았습니다.' }));
     else {
@@ -2608,7 +2615,7 @@
     }
 
     /* 4. 생기부 진단 */
-    r.appendChild(el('h2', { text: '5. 학교생활기록부 진단' }));
+    r.appendChild(el('h2', { class: 'page-break', text: '5. 학교생활기록부 진단' }));
     if (!d) r.appendChild(el('p', { text: '생기부 진단을 수행하지 않았습니다. (STEP 3에서 진행할 수 있습니다)' }));
     else {
       /* 축마다 강점과 보완점을 나눠 적는다. 보완점이 없으면 그 칸은 쓰지 않는다. */

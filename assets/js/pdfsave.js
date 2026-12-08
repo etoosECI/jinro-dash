@@ -63,8 +63,10 @@
   function makePage(stage) {
     const pg = document.createElement('div');
     pg.className = 'report pdfpage';
+    /* overflow 를 숨기지 않는다 — 혹시 더 넓은 것이 있으면 잘라내는 대신
+       그 쪽만 조금 줄여서 넣는다(글자가 사라지는 것보다 낫다). */
     pg.style.cssText = 'width:' + BODY_W_PX + 'px;background:#fff;'
-      + 'padding:0;border:0;border-radius:0;overflow:hidden';
+      + 'padding:0;border:0;border-radius:0';
     stage.appendChild(pg);
     return pg;
   }
@@ -85,7 +87,7 @@
       part.appendChild(tb);
       probe.innerHTML = '';
       probe.appendChild(part);
-      headH = part.offsetHeight;
+      headH = probe.offsetHeight;      /* 바깥 여백까지 — 쪽에 얹었을 때와 같은 잣대 */
       return tb;
     };
 
@@ -94,7 +96,7 @@
     rows.forEach(tr => {
       const clone = tr.cloneNode(true);
       tb.appendChild(clone);
-      const h = part.offsetHeight;
+      const h = probe.offsetHeight;    /* 같은 잣대로 잰다 */
       if (h > room && tb.children.length > 1) {
         tb.removeChild(clone);
         parts.push(part);
@@ -118,6 +120,9 @@
     return typeof c === 'string' && /\b(axlabel|sec-title|subhead)\b/.test(c);
   }
 
+  /* 리포트가 '여기서부터 새 쪽' 이라고 표시해 둔 덩어리 (인쇄 CSS의 .page-break 와 같다) */
+  const wantsBreak = el => !!(el && el.classList && el.classList.contains('page-break'));
+
   /* ---------- 쪽 나누기 ---------- */
   function paginate(report, stage) {
     const probe = makePage(stage);          // 높이를 재 보는 자리
@@ -138,54 +143,59 @@
       moving.forEach(h => page.appendChild(h));
       return page;
     };
+    /* 쪽에 바로 얹는다 — 들어가지 않으면 새 쪽부터 */
+    const put = node => {
+      probe.innerHTML = ''; probe.appendChild(node);
+      const h = probe.offsetHeight; probe.innerHTML = '';
+      if (h > room() && page.children.length) newPage();
+      page.appendChild(node);
+      return h;
+    };
 
-    Array.from(report.children).forEach(node => {
+    /* 한 덩어리를 쪽에 담는다. 너무 크면 안으로 파고들어 나눈다. */
+    function place(node, depth) {
       if (node.classList && node.classList.contains('noprint')) return;
-      const clone = node.cloneNode(true);
 
-      /* 얼마나 큰지 먼저 재 본다 */
-      probe.innerHTML = '';
-      probe.appendChild(clone);
-      const h = probe.offsetHeight;
-      probe.innerHTML = '';
-
-      if (h <= room()) { page.appendChild(clone); return; }
-
-      /* 한 쪽보다 작은 덩어리면 다음 쪽으로 통째로 넘긴다 */
-      if (h <= BODY_H_PX) {
-        if (page.children.length) newPage();
-        page.appendChild(clone);
-        return;
+      if (wantsBreak(node) && page.children.length) {
+        /* 표시가 붙은 덩어리는 늘 새 쪽에서 시작한다.
+           제목에 붙은 경우라면 끌어오기(고아 제목 처리)가 일어나지 않도록 그대로 연다. */
+        page = makePage(stage); pages.push(page);
       }
 
-      /* 한 쪽보다 큰 표 — 줄 단위로 쪼갠다 */
-      const table = clone.tagName === 'TABLE' ? clone : clone.querySelector('table');
-      if (table && table === clone) {
-        splitTable(clone, room(), BODY_H_PX, probe).forEach((part, i) => {
-          if (i > 0 || part.offsetHeight > room()) { if (page.children.length) newPage(); }
-          page.appendChild(part);
-        });
-        return;
-      }
+      probe.innerHTML = ''; probe.appendChild(node);
+      const h = probe.offsetHeight; probe.innerHTML = '';
 
-      /* 표가 아닌 아주 긴 덩어리 — 자식 단위로라도 나눈다 */
-      const kids = Array.from(clone.children);
-      if (!kids.length) { if (page.children.length) newPage(); page.appendChild(clone); return; }
-      const shell = clone.cloneNode(false);
-      if (page.children.length) newPage();
-      let box = shell.cloneNode(false);
-      page.appendChild(box);
-      kids.forEach(k => {
-        box.appendChild(k);
-        if (page.offsetHeight > BODY_H_PX && box.children.length > 1) {
-          box.removeChild(k);
-          newPage();
-          box = shell.cloneNode(false);
-          page.appendChild(box);
-          box.appendChild(k);
+      if (h <= room()) { page.appendChild(node); return; }
+
+      /* 표 — 줄 단위로 쪼개고 머리칸을 다시 얹는다.
+         다만 쪽 끝에 조금 남았을 뿐이라면 통째로 다음 쪽에 넘긴다 (두 줄만 남기지 않기).
+         반대로 쪽이 많이 비어 있는데 표를 통째로 넘기면 큰 여백이 생기므로, 그때는 쪼갠다. */
+      if (node.tagName === 'TABLE') {
+        const rows = node.querySelectorAll('tbody > tr').length;
+        const worthSplitting = rows >= 4 && (h > BODY_H_PX || room() >= BODY_H_PX * 0.35);
+        if (worthSplitting) {
+          if (room() < BODY_H_PX * 0.3 && page.children.length) newPage();
+          splitTable(node, room(), BODY_H_PX, probe).forEach((part, i) => {
+            if (i > 0 && page.children.length) newPage();
+            put(part);
+          });
+          return;
         }
-      });
-    });
+        if (page.children.length) newPage();
+        page.appendChild(node);
+        return;
+      }
+
+      if (h <= BODY_H_PX) { if (page.children.length) newPage(); page.appendChild(node); return; }
+
+      /* 표가 아닌 아주 긴 덩어리 — 껍데기는 벗기고 자식을 같은 규칙으로 다시 담는다.
+         (서울대 절처럼 제목·타일·표가 한 div 안에 통째로 들어 있는 경우) */
+      const kids = Array.from(node.children);
+      if (!kids.length || depth > 4) { if (page.children.length) newPage(); page.appendChild(node); return; }
+      kids.forEach(k => place(k, depth + 1));
+    }
+
+    Array.from(report.children).forEach(n => place(n.cloneNode(true), 0));
 
     probe.remove();
     return pages.filter(p => p.children.length);
@@ -209,14 +219,18 @@
       pdf = new jsPDF({ unit: 'mm', format: 'a4', orientation: 'portrait', compress: true });
       for (let i = 0; i < pages.length; i++) {
         if (typeof o.onProgress === 'function') o.onProgress(i + 1, pages.length);
+        const wPx = Math.max(BODY_W_PX, pages[i].scrollWidth);
         const canvas = await global.html2canvas(pages[i], {
           scale: SCALE, backgroundColor: '#ffffff', useCORS: true, logging: false,
-          windowWidth: BODY_W_PX, width: BODY_W_PX,
+          windowWidth: wPx, width: wPx,
         });
         const img = canvas.toDataURL('image/jpeg', 0.92);
-        const hMm = Math.min(BODY_H, (canvas.height / canvas.width) * BODY_W);
+        /* ★ 가로·세로를 따로 자르면 글씨가 눌린다. 비율은 그대로 두고,
+           한 쪽에 안 들어가면 통째로 조금 줄여서 넣는다. */
+        let w = BODY_W, h = (canvas.height / canvas.width) * BODY_W;
+        if (h > BODY_H) { const k = BODY_H / h; w *= k; h = BODY_H; }
         if (i > 0) pdf.addPage();
-        pdf.addImage(img, 'JPEG', PAGE.left, PAGE.top, BODY_W, hMm, undefined, 'FAST');
+        pdf.addImage(img, 'JPEG', PAGE.left + (BODY_W - w) / 2, PAGE.top, w, h, undefined, 'FAST');
       }
     } finally {
       stage.remove();

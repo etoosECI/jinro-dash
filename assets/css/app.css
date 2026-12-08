@@ -223,9 +223,9 @@ textarea{width:100%;min-height:160px;line-height:1.6;resize:vertical}
 /* ===== 상담 리포트 — 짙은 브라운과 금색 ===== */
 .report{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:30px 32px;
   font-family:var(--font-report);color:var(--r-ink)}
-.report h2{font-size:17.5px;font-weight:800;letter-spacing:-.3px;margin:30px 0 12px;padding:0 0 8px;
+.report h2{font-size:17.5px;font-weight:800;letter-spacing:-.3px;margin:26px 0 10px;padding:0 0 7px;
   color:var(--r-brown);border-bottom:2px solid var(--r-gold)}
-.report h2:first-of-type{margin-top:6px}
+.report h2:first-of-type{margin-top:2px}
 .report h3{font-size:14.5px;font-weight:700;margin:20px 0 8px;color:var(--r-brown2);
   padding-left:10px;border-left:3px solid var(--r-gold)}
 .report p,.report li{font-size:13px;line-height:1.85;color:var(--r-ink)}
@@ -233,9 +233,9 @@ textarea{width:100%;min-height:160px;line-height:1.6;resize:vertical}
 .report li{margin:3px 0}
 .report .note{color:var(--r-ink2);font-size:11.8px;line-height:1.8}
 
-.report table{width:100%;border-collapse:collapse;font-size:12.2px;margin:12px 0 16px;
+.report table{width:100%;border-collapse:collapse;font-size:12.2px;margin:10px 0 13px;
   font-variant-numeric:tabular-nums}
-.report th,.report td{border:1px solid var(--r-rule);padding:9px 11px;text-align:left;vertical-align:middle}
+.report th,.report td{border:1px solid var(--r-rule);padding:7px 11px;text-align:left;vertical-align:middle}
 /* 표를 가르는 머리칸 — 짙은 브라운 */
 .report thead th{background:var(--r-brown);color:#fdfbf7;font-size:11.8px;font-weight:700;
   letter-spacing:.2px;border-color:var(--r-brown);white-space:nowrap}
@@ -259,14 +259,30 @@ textarea{width:100%;min-height:160px;line-height:1.6;resize:vertical}
 .report .vb.bad{background:var(--r-blush);color:#8d3a2e}
 .report .vb.same{background:var(--r-mist);color:#49596e}
 .report .axlabel{margin:12px 0 4px;font-size:13px;color:var(--r-brown2)}
+/* 강점 축·보완 축 해설 — 한 덩어리로 묶어 쪽을 넘길 때 흩어지지 않게 */
+.report .axisnote{margin:10px 0 4px}
+.report .axisnote p{margin:0 0 7px;font-size:12.4px;line-height:1.72}
+.report .axisnote p.tail{margin-bottom:0;color:var(--r-ink2);font-size:12.3px}
 .report .disclaimer{margin-top:26px;padding-top:14px;border-top:1px solid var(--r-rule);
   font-size:11.3px;line-height:1.85;color:var(--r-ink2)}
 /* PDF 파일로 저장할 때 화면 밖에 A4 폭으로 다시 그리는 쪽 — 종이와 같게 보이도록 */
-.report.pdfpage{background:#fff;color:var(--r-ink);border:0;border-radius:0;padding:0;box-shadow:none}
+/* display:flow-root — 자식의 바깥 여백이 쪽 밖으로 새어 나가지 않게 한다.
+   이게 없으면 쪽 높이를 실제보다 작게 재서 쪽 나눔이 어긋난다. */
+.report.pdfpage{background:#fff;color:var(--r-ink);border:0;border-radius:0;padding:0;box-shadow:none;
+  display:flow-root}
 .report.pdfpage h2:first-child,.report.pdfpage h3:first-child{margin-top:0}
 .report.pdfpage table{break-inside:auto}
 .report.pdfpage .noprint{display:none}
-.cover{text-align:center;padding:18px 0 8px;border-bottom:1px solid var(--line)}
+/* ★ A4 폭(184mm ≈ 696px)보다 넓은 표가 있으면 통째로 줄어들어 글씨가 눌린다.
+   인쇄용 규칙과 똑같이 최소 폭을 풀어, 폭 안에서 줄바꿈하게 둔다. */
+.report.pdfpage .snu-dtbl,.report.pdfpage .snu-type,.report.pdfpage .snu-cg{min-width:0}
+.report.pdfpage .snu-dtbl td:nth-child(2){min-width:0}
+.report.pdfpage .hbar,.report.pdfpage .dbar{min-width:0}
+.report.pdfpage .snu-report{margin-top:0}
+.report.pdfpage .snu-report h2{font-size:17.5px;font-weight:800;letter-spacing:-.3px}
+.report.pdfpage table{max-width:100%}
+.report.pdfpage td,.report.pdfpage th{word-break:keep-all;overflow-wrap:anywhere}
+.cover{text-align:center;padding:12px 0 6px;border-bottom:1px solid var(--line)}
 .cover h1{font-size:24px}
 .cover .meta{color:var(--sub);font-size:13px;margin-top:8px}
 .disclaimer{margin-top:20px;font-size:11.5px;color:var(--sub);border-top:1px dashed var(--line);padding-top:12px;line-height:1.8}
@@ -300,18 +316,22 @@ textarea{width:100%;min-height:160px;line-height:1.6;resize:vertical}
   .card{border:0;padding:0;margin:0;background:#fff!important}
 
   .report{border:0;border-radius:0;padding:0;background:#fff!important}
-  .report h2{font-size:14pt;margin:16pt 0 7pt;padding-bottom:5pt;
+  .report h2{font-size:14pt;margin:14pt 0 6pt;padding-bottom:5pt;
     color:var(--r-brown)!important;border-bottom:1.6pt solid var(--r-gold)!important;
     break-after:avoid;page-break-after:avoid}
   .report h3{font-size:11.5pt;margin:11pt 0 5pt;color:var(--r-brown2)!important;
     border-left:2.5pt solid var(--r-gold)!important;break-after:avoid;page-break-after:avoid}
-  .report p,.report li{font-size:10pt;line-height:1.8}
+  .report p,.report li{font-size:10pt;line-height:1.7}
   .report .note{font-size:8.8pt}
 
-  .report table{font-size:9pt;margin:7pt 0 11pt;break-inside:auto;page-break-inside:auto}
+  .report table{font-size:9pt;margin:6pt 0 9pt;break-inside:auto;page-break-inside:auto}
   .report thead{display:table-header-group}            /* 표가 넘어가면 머리칸을 다시 찍는다 */
   .report tr{break-inside:avoid;page-break-inside:avoid}
-  .report th,.report td{border:.6pt solid var(--r-rule)!important;padding:5.5pt 7pt}
+  .report th,.report td{border:.6pt solid var(--r-rule)!important;padding:5pt 7pt}
+  /* 강점 축·보완 축 해설은 한 덩어리로 — 쪽 사이에서 쪼개지지 않게 */
+  .report .axisnote{break-inside:avoid;page-break-inside:avoid;margin:7pt 0 3pt}
+  .report .axisnote p{margin:0 0 5pt;font-size:9.2pt;line-height:1.62}
+  .report .axisnote p.tail{margin-bottom:0;font-size:8.8pt;color:var(--r-ink2)!important}
   .report thead th{background:var(--r-brown)!important;color:#fff!important;border-color:var(--r-brown)!important}
   .report tbody th{background:var(--r-cream)!important;color:var(--r-brown)!important}
   .report tbody tr:nth-child(even) td{background:#fdfcfa!important}
@@ -323,7 +343,7 @@ textarea{width:100%;min-height:160px;line-height:1.6;resize:vertical}
   .report .vb.bad{background:var(--r-blush)!important;color:#8d3a2e!important}
   .report .vb.same{background:var(--r-mist)!important;color:#49596e!important}
 
-  .cover{border-bottom:1.2pt solid var(--r-gold);padding-bottom:10pt;margin-bottom:6pt}
+  .cover{border-bottom:1.2pt solid var(--r-gold);padding-bottom:8pt;margin-bottom:5pt}
   .cover .meta{color:var(--r-ink2)!important}
   .idchip{background:var(--r-gold-soft)!important;border:.5pt solid var(--r-gold)!important;color:var(--r-brown)!important}
   .inq,.scard,.semSide,.planbox,.subchip,.gapbanner,.evd{background:#fff!important;
@@ -335,6 +355,10 @@ textarea{width:100%;min-height:160px;line-height:1.6;resize:vertical}
   .report .disclaimer{color:var(--r-ink2);border-top:.6pt solid var(--r-rule)}
   a{color:var(--r-ink);text-decoration:none}
   .page-break{break-before:page;page-break-before:always}
+  /* 폭이 넓은 진단 표 — 종이 폭 안으로 들인다 */
+  .snu-type,.snu-cg,.hbar,.dbar{min-width:0}
+  .snu-dtbl td:nth-child(2){min-width:0}
+  .snu-report h2{font-size:14pt;font-weight:800}
 }
 
 /* ===== v4.1 추가: 참조 바스켓 · 과목 성취 · 학과 · 보완점 · 탐구카드 ===== */

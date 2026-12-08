@@ -2687,7 +2687,13 @@
       r.appendChild(el('h3', { text: `${ctxName()} 자료 (${progRes.length}건)` }));
       const t = el('table'); t.innerHTML = '<thead><tr><th>구분</th><th>제목</th><th>저자</th><th>출판·수록</th><th>찾는 법</th></tr></thead>';
       const tb = el('tbody');
-      progRes.forEach(x => { const tr = el('tr'); [x.kind, x.title, x.author, x.publisher, x.find].forEach(v => tr.appendChild(el('td', { text: v || '' }))); tb.appendChild(tr); });
+      /* '도서/논문' 칸은 좁아도 세로로 쪼개지지 않게 한다 */
+      progRes.forEach(x => {
+        const tr = el('tr');
+        tr.appendChild(el('td', { class: 'kind', text: x.kind || '' }));
+        [x.title, x.author, x.publisher, x.find].forEach(v => tr.appendChild(el('td', { text: v || '' })));
+        tb.appendChild(tr);
+      });
       t.appendChild(tb); r.appendChild(t);
     }
     if (!books.length && !papers.length && !progRes.length) r.appendChild(el('p', { text: '검증된 자료가 0건입니다.' }));
@@ -2786,18 +2792,53 @@
     };
     $('#resetBtn').onclick = () => { S.selected.clear(); S.topicIdx = {}; $('#designOut').innerHTML = ''; renderBuilder(); persist('선택 초기화'); };
     $('#toRecord').onclick = () => go('record');
-    $('#printBtn').onclick = () => window.print();
-    /* PDF 저장 — 브라우저 인쇄 창의 '대상'을 PDF로 바꾸면 그대로 A4 파일이 된다.
-       외부 라이브러리를 쓰지 않는 이유: 생기부가 담긴 화면이라 바깥으로 내보내지 않는다. */
-    $('#pdfBtn').onclick = () => {
+    /* 인쇄 — 종이로 뽑거나, 인쇄 창에서 [대상 → PDF로 저장]을 고르는 길 */
+    $('#printBtn').onclick = () => {
       const name = (S.profile && (S.profile.studentName || S.profile.studentKey)) || '학생';
       const was = document.title;
       document.title = `진로설계리포트_${name}_${todayKST()}`;   // 저장 창의 기본 파일 이름이 된다
-      banner('info', 'PDF로 저장하는 법',
-        '인쇄 창이 열리면 [대상]/[프린터]를 「PDF로 저장」으로 바꾸고 저장을 누르세요. '
-        + '용지는 A4, 여백은 「기본」, 「배경 그래픽」을 켜면 표 색이 그대로 나옵니다.',
+      banner('info', '인쇄 창에서 PDF로 저장하려면',
+        '[대상]/[프린터]를 「PDF로 저장」으로 바꾸고 저장을 누르세요. '
+        + '용지는 A4, 여백은 「기본」, 「배경 그래픽」을 켜면 표 색이 그대로 나옵니다. '
+        + '파일이 바로 받아지길 원하시면 옆의 [PDF 파일로 저장]을 쓰세요.',
         { replaceKey: 'pdf' });
       setTimeout(() => { window.print(); document.title = was; }, 350);
+    };
+
+    /* PDF 파일로 저장 — 인쇄 창을 거치지 않고 파일 하나가 바로 받아진다.
+       리포트를 A4 폭으로 다시 그려 쪽을 나눈 뒤 PDF로 묶는다.
+       ★ 전부 브라우저 안에서 끝난다 — 생기부가 담긴 화면이라 바깥으로 내보내지 않는다. */
+    const pdfBtn = $('#pdfBtn');
+    pdfBtn.onclick = async () => {
+      if (pdfBtn.disabled) return;
+      if (!$('#report').children.length) {
+        banner('warn', '리포트가 아직 만들어지지 않았습니다.', '먼저 리포트를 열어 주세요.', { replaceKey: 'pdf' });
+        return;
+      }
+      const name = (S.profile && (S.profile.studentName || S.profile.studentKey)) || '학생';
+      const was = pdfBtn.textContent;
+      pdfBtn.disabled = true;
+      pdfBtn.textContent = '📄 PDF 만드는 중…';
+      banner('info', 'PDF 파일을 만들고 있습니다.',
+        '쪽수가 많으면 10~30초쯤 걸립니다. 이 화면을 닫지 마세요.', { replaceKey: 'pdf' });
+      try {
+        const file = await PdfSave.save({
+          sourceId: 'report',
+          filename: `진로설계리포트_${name}_${todayKST()}`,
+          onProgress: (i, n) => { pdfBtn.textContent = `📄 PDF 만드는 중… ${i}/${n}쪽`; },
+        });
+        banner('info', 'PDF 파일을 저장했습니다.',
+          `${file} — 브라우저의 다운로드 폴더를 확인하세요. 실명과 성적이 담긴 파일이니 보관과 공유에 주의해 주세요.`,
+          { replaceKey: 'pdf' });
+      } catch (e) {
+        banner('warn', 'PDF 파일을 만들지 못했습니다.',
+          (e && e.message ? e.message + ' — ' : '')
+          + '대신 [인쇄] 단추를 눌러 인쇄 창에서 [대상 → PDF로 저장]을 고르셔도 같은 결과가 나옵니다.',
+          { replaceKey: 'pdf' });
+      } finally {
+        pdfBtn.disabled = false;
+        pdfBtn.textContent = was;
+      }
     };
     $('#saveBtn').onclick = () => { persist('저장', '수동 저장'); banner('info', '저장했습니다.', '이 브라우저에만 저장됩니다.'); };
     $('#exportBtn').onclick = exportJSON;

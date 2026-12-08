@@ -249,6 +249,7 @@ textarea{width:100%;min-height:160px;line-height:1.6;resize:vertical}
   border-top:2px solid var(--r-gold)}
 .report .year th,.report .year td{background:#f4f1ea;font-weight:700}
 .report td.num,.report th.num{text-align:center}
+.report td.kind{white-space:nowrap;text-align:center;color:var(--r-brown2);font-weight:700}
 .report .up{color:#3f6b52;font-weight:700}
 .report .down{color:#a4463c;font-weight:700}
 .report .flat{color:var(--r-ink2)}
@@ -260,6 +261,11 @@ textarea{width:100%;min-height:160px;line-height:1.6;resize:vertical}
 .report .axlabel{margin:12px 0 4px;font-size:13px;color:var(--r-brown2)}
 .report .disclaimer{margin-top:26px;padding-top:14px;border-top:1px solid var(--r-rule);
   font-size:11.3px;line-height:1.85;color:var(--r-ink2)}
+/* PDF 파일로 저장할 때 화면 밖에 A4 폭으로 다시 그리는 쪽 — 종이와 같게 보이도록 */
+.report.pdfpage{background:#fff;color:var(--r-ink);border:0;border-radius:0;padding:0;box-shadow:none}
+.report.pdfpage h2:first-child,.report.pdfpage h3:first-child{margin-top:0}
+.report.pdfpage table{break-inside:auto}
+.report.pdfpage .noprint{display:none}
 .cover{text-align:center;padding:18px 0 8px;border-bottom:1px solid var(--line)}
 .cover h1{font-size:24px}
 .cover .meta{color:var(--sub);font-size:13px;margin-top:8px}

@@ -1,0 +1,194 @@
+{
+ "schemaVersion": "4.1",
+ "schoolId": "gyeonggi-gwangmyeong-80d97ae8",
+ "name": "충현고등학교",
+ "schoolType": "일반고",
+ "region": {
+  "sido": "경기도",
+  "sigungu": "광명시"
+ },
+ "source": "학교알리미 교육과정 편성·운영(2-가) 첨부파일 자동 정리 (2026 공시)",
+ "confidence": "자동 추출 — 원본 대조 권장",
+ "schoolinfoId": "80d97ae8-b6e2-4811-af3a-e7f7f6f94f6b",
+ "branches": [
+  "목동"
+ ],
+ "referenceGroup": null,
+ "programs": [],
+ "professionalSubjects": [],
+ "tracks": [
+  {
+   "trackId": "y2022",
+   "label": "2022 개정 (입학연도 미상)",
+   "phases": [
+    {
+     "phaseId": "g2",
+     "label": "2학년 선택 과목",
+     "grade": 2,
+     "requiredPickCount": null,
+     "totalCredits": null,
+     "options": [
+      {
+       "subject": "문학",
+       "area": "국어",
+       "category": "일반선택",
+       "credits": 4.0
+      },
+      {
+       "subject": "화법과 언어",
+       "area": "국어",
+       "category": "일반선택",
+       "credits": 4.0
+      },
+      {
+       "subject": "대수",
+       "area": "수학",
+       "category": "일반선택",
+       "credits": 4.0
+      },
+      {
+       "subject": "미적분Ⅰ",
+       "area": "수학",
+       "category": "일반선택",
+       "credits": 4.0
+      },
+      {
+       "subject": "영어Ⅰ",
+       "area": "영어",
+       "category": "일반선택",
+       "credits": 4.0
+      },
+      {
+       "subject": "영어Ⅱ",
+       "area": "영어",
+       "category": "일반선택",
+       "credits": 4.0
+      },
+      {
+       "subject": "스포츠 생활1",
+       "area": "체육",
+       "category": "융합선택",
+       "credits": 2.0
+      },
+      {
+       "subject": "스포츠 생활2",
+       "area": "체육",
+       "category": "융합선택",
+       "credits": 2.0
+      }
+     ]
+    },
+    {
+     "phaseId": "g3",
+     "label": "3학년 선택 과목",
+     "grade": 3,
+     "requiredPickCount": null,
+     "totalCredits": null,
+     "options": [
+      {
+       "subject": "스포츠 생활",
+       "area": "체육",
+       "category": "진로선택",
+       "credits": 4.0
+      }
+     ]
+    }
+   ],
+   "curriculum": "2022"
+  }
+ ],
+ "achievement": null,
+ "gradeStats": {},
+ "subjectAchievement": null,
+ "metrics": null,
+ "creditPlan": {
+  "source": "학교알리미 교육과정 편성·운영(2-가) 첨부 학점배당표 · 2022 개정 (입학연도 미상)",
+  "note": "첨부 문서에서 자동으로 읽어 정리했습니다. 학년·학기 배치와 학점은 원본과 대조해 주세요. 묶음 선택(택N)은 표시하지 않았습니다.",
+  "byGrade": {
+   "1": [
+    {
+     "subject": "미술 전공 실기",
+     "area": "예술",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "미술과 사회",
+     "area": "예술",
+     "category": "융합선택",
+     "credits": "-"
+    },
+    {
+     "subject": "문예 창작의 이해",
+     "area": "국어",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "문장론",
+     "area": "국어",
+     "category": "진로선택",
+     "credits": "-"
+    }
+   ],
+   "2": [
+    {
+     "subject": "문학",
+     "area": "국어",
+     "category": "일반선택",
+     "credits": "4"
+    },
+    {
+     "subject": "화법과 언어",
+     "area": "국어",
+     "category": "일반선택",
+     "credits": "4"
+    },
+    {
+     "subject": "대수",
+     "area": "수학",
+     "category": "일반선택",
+     "credits": "4"
+    },
+    {
+     "subject": "미적분Ⅰ",
+     "area": "수학",
+     "category": "일반선택",
+     "credits": "4"
+    },
+    {
+     "subject": "영어Ⅰ",
+     "area": "영어",
+     "category": "일반선택",
+     "credits": "4"
+    },
+    {
+     "subject": "영어Ⅱ",
+     "area": "영어",
+     "category": "일반선택",
+     "credits": "4"
+    },
+    {
+     "subject": "스포츠 생활1",
+     "area": "체육",
+     "category": "융합선택",
+     "credits": "2"
+    },
+    {
+     "subject": "스포츠 생활2",
+     "area": "체육",
+     "category": "융합선택",
+     "credits": "2"
+    }
+   ],
+   "3": [
+    {
+     "subject": "스포츠 생활",
+     "area": "체육",
+     "category": "진로선택",
+     "credits": "4"
+    }
+   ]
+  }
+ }
+}

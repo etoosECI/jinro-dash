@@ -1,0 +1,269 @@
+{
+ "schemaVersion": "4.1",
+ "schoolId": "gyeonggi-hwaseong-8d85f282",
+ "name": "화성고등학교",
+ "schoolType": "일반고",
+ "region": {
+  "sido": "경기도",
+  "sigungu": "화성시"
+ },
+ "source": "학교알리미 교육과정 편성·운영(2-가) 첨부파일 자동 정리 (2026 공시)",
+ "confidence": "자동 추출 — 원본 대조 권장",
+ "schoolinfoId": "8d85f282-2ad6-4ba6-bf7b-593bf70b4aeb",
+ "branches": [
+  "목동"
+ ],
+ "referenceGroup": null,
+ "programs": [],
+ "professionalSubjects": [],
+ "tracks": [
+  {
+   "trackId": "y2022",
+   "label": "2022 개정 (입학연도 미상)",
+   "phases": [
+    {
+     "phaseId": "g2",
+     "label": "2학년 선택 과목",
+     "grade": 2,
+     "requiredPickCount": null,
+     "totalCredits": null,
+     "options": [
+      {
+       "subject": "문학",
+       "area": "국어",
+       "category": "일반선택",
+       "credits": 4.0
+      },
+      {
+       "subject": "대수",
+       "area": "수학",
+       "category": "일반선택",
+       "credits": 4.0
+      },
+      {
+       "subject": "미적분Ⅰ",
+       "area": "수학",
+       "category": "일반선택",
+       "credits": 3.0
+      },
+      {
+       "subject": "영어Ⅰ",
+       "area": "영어",
+       "category": "일반선택",
+       "credits": 4.0
+      }
+     ]
+    },
+    {
+     "phaseId": "g3",
+     "label": "3학년 선택 과목",
+     "grade": 3,
+     "requiredPickCount": null,
+     "totalCredits": null,
+     "options": [
+      {
+       "subject": "고전 읽기",
+       "area": "국어",
+       "category": "진로선택",
+       "credits": 3.0
+      },
+      {
+       "subject": "심화 영어Ⅱ",
+       "area": "영어",
+       "category": "진로선택",
+       "credits": 5.0
+      },
+      {
+       "subject": "국제법",
+       "area": "사회",
+       "category": "진로선택",
+       "credits": 2.0
+      },
+      {
+       "subject": "스포츠 생활",
+       "area": "체육",
+       "category": "진로선택",
+       "credits": 1.0
+      },
+      {
+       "subject": "논술",
+       "area": "교양",
+       "category": "일반선택",
+       "credits": 2.0
+      }
+     ]
+    },
+    {
+     "phaseId": "gx",
+     "label": "학년 미표기 과목",
+     "grade": null,
+     "requiredPickCount": null,
+     "totalCredits": null,
+     "options": [
+      {
+       "subject": "미술",
+       "area": "예술",
+       "category": "일반선택",
+       "credits": null
+      },
+      {
+       "subject": "기술·가정",
+       "area": "기술",
+       "category": "일반선택",
+       "credits": null
+      },
+      {
+       "subject": "생태와 환경",
+       "area": "교양",
+       "category": "일반선택",
+       "credits": null
+      },
+      {
+       "subject": "중국어",
+       "area": "제2외국어",
+       "category": "일반선택",
+       "credits": null
+      },
+      {
+       "subject": "인간과 철학",
+       "area": "교양",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "진로와 직업",
+       "area": "교양",
+       "category": "일반선택",
+       "credits": null
+      }
+     ]
+    }
+   ],
+   "curriculum": "2022"
+  }
+ ],
+ "achievement": null,
+ "gradeStats": {},
+ "subjectAchievement": null,
+ "metrics": null,
+ "creditPlan": {
+  "source": "학교알리미 교육과정 편성·운영(2-가) 첨부 학점배당표 · 2022 개정 (입학연도 미상)",
+  "note": "첨부 문서에서 자동으로 읽어 정리했습니다. 학년·학기 배치와 학점은 원본과 대조해 주세요. 묶음 선택(택N)은 표시하지 않았습니다.",
+  "byGrade": {
+   "1": [
+    {
+     "subject": "독서와 작문",
+     "area": "국어",
+     "category": "일반선택",
+     "credits": "4"
+    },
+    {
+     "subject": "고전 읽기",
+     "area": "국어",
+     "category": "진로선택",
+     "credits": "3"
+    },
+    {
+     "subject": "확률과 통계",
+     "area": "수학",
+     "category": "일반선택",
+     "credits": "4"
+    },
+    {
+     "subject": "미적분Ⅱ",
+     "area": "수학",
+     "category": "진로선택",
+     "credits": "3"
+    },
+    {
+     "subject": "영어Ⅱ",
+     "area": "영어",
+     "category": "일반선택",
+     "credits": "4"
+    },
+    {
+     "subject": "국제법",
+     "area": "사회",
+     "category": "진로선택",
+     "credits": "2"
+    },
+    {
+     "subject": "스포츠 생활",
+     "area": "체육",
+     "category": "진로선택",
+     "credits": "1"
+    },
+    {
+     "subject": "음악, 음악연주와창작",
+     "area": "예술",
+     "category": "진로선택",
+     "credits": "6"
+    },
+    {
+     "subject": "논술",
+     "area": "교양",
+     "category": "일반선택",
+     "credits": "2"
+    }
+   ],
+   "2": [
+    {
+     "subject": "문학",
+     "area": "국어",
+     "category": "일반선택",
+     "credits": "4"
+    },
+    {
+     "subject": "대수",
+     "area": "수학",
+     "category": "일반선택",
+     "credits": "4"
+    },
+    {
+     "subject": "미적분Ⅰ",
+     "area": "수학",
+     "category": "일반선택",
+     "credits": "3"
+    },
+    {
+     "subject": "영어Ⅰ",
+     "area": "영어",
+     "category": "일반선택",
+     "credits": "4"
+    }
+   ],
+   "3": [
+    {
+     "subject": "고전 읽기",
+     "area": "국어",
+     "category": "진로선택",
+     "credits": "3"
+    },
+    {
+     "subject": "심화 영어Ⅱ",
+     "area": "영어",
+     "category": "진로선택",
+     "credits": "5"
+    },
+    {
+     "subject": "국제법",
+     "area": "사회",
+     "category": "진로선택",
+     "credits": "2"
+    },
+    {
+     "subject": "스포츠 생활",
+     "area": "체육",
+     "category": "진로선택",
+     "credits": "1"
+    },
+    {
+     "subject": "논술",
+     "area": "교양",
+     "category": "일반선택",
+     "credits": "2"
+    }
+   ]
+  }
+ }
+}

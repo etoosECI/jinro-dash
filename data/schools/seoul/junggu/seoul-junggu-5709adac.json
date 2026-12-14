@@ -1,0 +1,1156 @@
+{
+ "schemaVersion": "4.1",
+ "schoolId": "seoul-junggu-5709adac",
+ "name": "한양과학기술고등학교",
+ "schoolType": "특성화고",
+ "region": {
+  "sido": "서울특별시",
+  "sigungu": "중구"
+ },
+ "source": "학교알리미 교육과정 편성·운영(2-가) 첨부파일 자동 정리 (2026 공시)",
+ "confidence": "자동 추출 — 원본 대조 권장",
+ "schoolinfoId": "5709adac-3dd4-417e-b6e6-45e8aa8d93d5",
+ "branches": [
+  "서울성북"
+ ],
+ "referenceGroup": null,
+ "programs": [],
+ "professionalSubjects": [
+  {
+   "name": "측량",
+   "track": "전문교과",
+   "grade": 2
+  },
+  {
+   "name": "목공예",
+   "track": "전문교과",
+   "grade": 2
+  },
+  {
+   "name": "디자인 제도",
+   "track": "전문교과",
+   "grade": 2
+  },
+  {
+   "name": "건축 도장 시공",
+   "track": "전문교과",
+   "grade": 2
+  },
+  {
+   "name": "컴퓨터 그래픽",
+   "track": "전문교과",
+   "grade": 2
+  },
+  {
+   "name": "컴퓨터 활용 생산",
+   "track": "전문교과",
+   "grade": 2
+  },
+  {
+   "name": "선반 가공",
+   "track": "전문교과",
+   "grade": 2
+  },
+  {
+   "name": "사물 인터넷과 센서 제어",
+   "track": "전문교과",
+   "grade": 2
+  },
+  {
+   "name": "정보 통신 기기 하드웨어 개발",
+   "track": "전문교과",
+   "grade": 2
+  },
+  {
+   "name": "자동차 섀시 정비",
+   "track": "전문교과",
+   "grade": 2
+  },
+  {
+   "name": "자동차 튜닝",
+   "track": "전문교과",
+   "grade": 2
+  },
+  {
+   "name": "토목 도면 해석과 제도",
+   "track": "전문교과",
+   "grade": 2
+  },
+  {
+   "name": "전기 회로",
+   "track": "전문교과",
+   "grade": 2
+  },
+  {
+   "name": "프로그래밍",
+   "track": "전문교과",
+   "grade": 2
+  },
+  {
+   "name": "지적",
+   "track": "전문교과",
+   "grade": 2
+  },
+  {
+   "name": "건축 목공 시공",
+   "track": "전문교과",
+   "grade": 2
+  },
+  {
+   "name": "건축설계실무",
+   "track": "전문교과",
+   "grade": 2
+  },
+  {
+   "name": "전자 회로",
+   "track": "전문교과",
+   "grade": 2
+  },
+  {
+   "name": "사물인터넷",
+   "track": "전문교과",
+   "grade": 2
+  },
+  {
+   "name": "자동차 섀시",
+   "track": "전문교과",
+   "grade": 2
+  },
+  {
+   "name": "자동차 전기·전자 장치 정비",
+   "track": "전문교과",
+   "grade": 2
+  },
+  {
+   "name": "성공적인 직업 생활",
+   "track": "전문교과",
+   "grade": 3
+  },
+  {
+   "name": "건물 정보 관리 기초",
+   "track": "전문교과",
+   "grade": 3
+  },
+  {
+   "name": "토질⋅수리",
+   "track": "전문교과",
+   "grade": 3
+  },
+  {
+   "name": "색채 디자인",
+   "track": "전문교과",
+   "grade": 3
+  },
+  {
+   "name": "실내 디자인",
+   "track": "전문교과",
+   "grade": 3
+  },
+  {
+   "name": "기계 일반",
+   "track": "전문교과",
+   "grade": 3
+  },
+  {
+   "name": "기계 수동 조립",
+   "track": "전문교과",
+   "grade": 3
+  },
+  {
+   "name": "자동화 설비",
+   "track": "전문교과",
+   "grade": 3
+  },
+  {
+   "name": "컴퓨터 네트워크",
+   "track": "전문교과",
+   "grade": 3
+  },
+  {
+   "name": "IoT 프로젝트 실무",
+   "track": "전문교과",
+   "grade": 3
+  },
+  {
+   "name": "전자 제어",
+   "track": "전문교과",
+   "grade": 3
+  },
+  {
+   "name": "정보 통신 기기 소프트웨어 개발",
+   "track": "전문교과",
+   "grade": 3
+  },
+  {
+   "name": "자동차 전기·전자 제어",
+   "track": "전문교과",
+   "grade": 3
+  },
+  {
+   "name": "오토바이 정비",
+   "track": "전문교과",
+   "grade": 3
+  },
+  {
+   "name": "자율주행 자동차",
+   "track": "전문교과",
+   "grade": 3
+  },
+  {
+   "name": "기계 기초 공작",
+   "track": "전문교과",
+   "grade": 3
+  },
+  {
+   "name": "자동차 일반",
+   "track": "전문교과",
+   "grade": 3
+  },
+  {
+   "name": "토목 일반",
+   "track": "전문교과",
+   "grade": 3
+  },
+  {
+   "name": "밀링 가공",
+   "track": "전문교과",
+   "grade": 3
+  },
+  {
+   "name": "자동차 엔진 정비",
+   "track": "전문교과",
+   "grade": 3
+  }
+ ],
+ "tracks": [
+  {
+   "trackId": "y2022",
+   "label": "2022 개정 (입학연도 미상)",
+   "phases": [
+    {
+     "phaseId": "g2",
+     "label": "2학년 선택 과목",
+     "grade": 2,
+     "requiredPickCount": null,
+     "totalCredits": null,
+     "options": [
+      {
+       "subject": "문학",
+       "area": "국어",
+       "category": "일반선택",
+       "credits": 6.0
+      },
+      {
+       "subject": "화법과 언어",
+       "area": "국어",
+       "category": "일반선택",
+       "credits": 3.0
+      },
+      {
+       "subject": "대수",
+       "area": "수학",
+       "category": "일반선택",
+       "credits": 3.0
+      },
+      {
+       "subject": "미적분Ⅰ",
+       "area": "수학",
+       "category": "일반선택",
+       "credits": 3.0
+      },
+      {
+       "subject": "영어Ⅰ",
+       "area": "영어",
+       "category": "일반선택",
+       "credits": 3.0
+      },
+      {
+       "subject": "영어Ⅱ",
+       "area": "영어",
+       "category": "일반선택",
+       "credits": 3.0
+      },
+      {
+       "subject": "스포츠 문화",
+       "area": "체육",
+       "category": "진로선택",
+       "credits": 1.0
+      },
+      {
+       "subject": "운동과 건강",
+       "area": "체육",
+       "category": "진로선택",
+       "credits": 2.0
+      },
+      {
+       "subject": "데이터 과학",
+       "area": "정보",
+       "category": "진로선택",
+       "credits": 6.0
+      },
+      {
+       "subject": "일본어",
+       "area": "제2외국어",
+       "category": "일반선택",
+       "credits": 6.0
+      },
+      {
+       "subject": "소프트웨어와 생활",
+       "area": "정보",
+       "category": "융합선택",
+       "credits": 3.0
+      },
+      {
+       "subject": "체육",
+       "area": "체육",
+       "category": "일반선택",
+       "credits": 3.0
+      },
+      {
+       "subject": "미술 창작",
+       "area": "예술",
+       "category": "진로선택",
+       "credits": 2.0
+      }
+     ]
+    },
+    {
+     "phaseId": "g3",
+     "label": "3학년 선택 과목",
+     "grade": 3,
+     "requiredPickCount": null,
+     "totalCredits": null,
+     "options": [
+      {
+       "subject": "스포츠 과학",
+       "area": "체육",
+       "category": "진로선택",
+       "credits": 1.0
+      },
+      {
+       "subject": "토목 시공",
+       "area": "기타",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "자주포 운용",
+       "area": "기타",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "자주포 일반",
+       "area": "기타",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "산업용 전자 기기 하드웨어 개발",
+       "area": "기타",
+       "category": "진로선택",
+       "credits": 2.0
+      },
+      {
+       "subject": "자동 제어 기기 제작",
+       "area": "기타",
+       "category": "진로선택",
+       "credits": 2.0
+      },
+      {
+       "subject": "자동차 도장",
+       "area": "기타",
+       "category": "진로선택",
+       "credits": 2.0
+      },
+      {
+       "subject": "자동차 정비 검사",
+       "area": "기타",
+       "category": "진로선택",
+       "credits": 2.0
+      },
+      {
+       "subject": "운동과 건강",
+       "area": "체육",
+       "category": "일반선택",
+       "credits": 1.0
+      }
+     ]
+    }
+   ],
+   "curriculum": "2022"
+  }
+ ],
+ "achievement": null,
+ "gradeStats": {},
+ "subjectAchievement": null,
+ "metrics": null,
+ "creditPlan": {
+  "source": "학교알리미 교육과정 편성·운영(2-가) 첨부 학점배당표 · 2022 개정 (입학연도 미상)",
+  "note": "첨부 문서에서 자동으로 읽어 정리했습니다. 학년·학기 배치와 학점은 원본과 대조해 주세요. 묶음 선택(택N)은 표시하지 않았습니다.",
+  "byGrade": {
+   "1": [
+    {
+     "subject": "공통국어1",
+     "area": "국어",
+     "category": "공통과목",
+     "credits": "3"
+    },
+    {
+     "subject": "공통국어2",
+     "area": "국어",
+     "category": "공통과목",
+     "credits": "3"
+    },
+    {
+     "subject": "공통수학1",
+     "area": "수학",
+     "category": "공통과목",
+     "credits": "3"
+    },
+    {
+     "subject": "공통수학2",
+     "area": "수학",
+     "category": "공통과목",
+     "credits": "3"
+    },
+    {
+     "subject": "공통영어1",
+     "area": "영어",
+     "category": "공통과목",
+     "credits": "3"
+    },
+    {
+     "subject": "공통영어2",
+     "area": "영어",
+     "category": "공통과목",
+     "credits": "3"
+    },
+    {
+     "subject": "통합사회1",
+     "area": "사회",
+     "category": "공통과목",
+     "credits": "3"
+    },
+    {
+     "subject": "통합사회2",
+     "area": "사회",
+     "category": "공통과목",
+     "credits": "3"
+    },
+    {
+     "subject": "스포츠 생활1",
+     "area": "체육",
+     "category": "융합선택",
+     "credits": "2"
+    },
+    {
+     "subject": "체육2",
+     "area": "체육",
+     "category": "일반선택",
+     "credits": "2"
+    },
+    {
+     "subject": "미술",
+     "area": "예술",
+     "category": "일반선택",
+     "credits": "6"
+    },
+    {
+     "subject": "음악",
+     "area": "예술",
+     "category": "일반선택",
+     "credits": "6"
+    },
+    {
+     "subject": "정보",
+     "area": "정보",
+     "category": "일반선택",
+     "credits": "3"
+    },
+    {
+     "subject": "인공지능 기초",
+     "area": "정보",
+     "category": "진로선택",
+     "credits": "3"
+    },
+    {
+     "subject": "건설 재료",
+     "area": "기타",
+     "category": "전문교과",
+     "credits": "1"
+    },
+    {
+     "subject": "토목 일반",
+     "area": "기타",
+     "category": "전문교과",
+     "credits": "6"
+    },
+    {
+     "subject": "측량 기초",
+     "area": "기타",
+     "category": "전문교과",
+     "credits": "1"
+    },
+    {
+     "subject": "토목 도면 해석과 제도",
+     "area": "기타",
+     "category": "전문교과",
+     "credits": "1"
+    },
+    {
+     "subject": "건축 일반",
+     "area": "기타",
+     "category": "전문교과",
+     "credits": "7"
+    },
+    {
+     "subject": "기초 제도",
+     "area": "기타",
+     "category": "전문교과",
+     "credits": "1"
+    },
+    {
+     "subject": "건축 도면 해석과 제도",
+     "area": "기타",
+     "category": "전문교과",
+     "credits": "1"
+    },
+    {
+     "subject": "역학 기초",
+     "area": "과학",
+     "category": "전문교과",
+     "credits": "4"
+    },
+    {
+     "subject": "측정",
+     "area": "기타",
+     "category": "전문교과",
+     "credits": "2"
+    },
+    {
+     "subject": "밀링 가공",
+     "area": "기타",
+     "category": "전문교과",
+     "credits": "2"
+    },
+    {
+     "subject": "디지털 논리 회로",
+     "area": "기타",
+     "category": "전문교과",
+     "credits": "4"
+    },
+    {
+     "subject": "전자 회로",
+     "area": "기타",
+     "category": "전문교과",
+     "credits": "4"
+    },
+    {
+     "subject": "전기 회로",
+     "area": "기타",
+     "category": "전문교과",
+     "credits": "2"
+    },
+    {
+     "subject": "프로그래밍",
+     "area": "정보",
+     "category": "전문교과",
+     "credits": "2"
+    },
+    {
+     "subject": "자동차 기관",
+     "area": "기타",
+     "category": "전문교과",
+     "credits": "2"
+    },
+    {
+     "subject": "기계 일반",
+     "area": "기타",
+     "category": "전문교과",
+     "credits": "4"
+    },
+    {
+     "subject": "자동차 엔진 정비",
+     "area": "기타",
+     "category": "전문교과",
+     "credits": "2"
+    },
+    {
+     "subject": "자동차 섀시",
+     "area": "기타",
+     "category": "전문교과",
+     "credits": "1"
+    },
+    {
+     "subject": "체육1",
+     "area": "체육",
+     "category": "일반선택",
+     "credits": "2"
+    },
+    {
+     "subject": "기계 기초 공작",
+     "area": "기타",
+     "category": "전문교과",
+     "credits": "2"
+    },
+    {
+     "subject": "기계 제도",
+     "area": "기타",
+     "category": "전문교과",
+     "credits": "3"
+    },
+    {
+     "subject": "국어",
+     "area": "국어",
+     "category": "공통과목",
+     "credits": "4"
+    },
+    {
+     "subject": "수학",
+     "area": "수학",
+     "category": "공통과목",
+     "credits": "4"
+    },
+    {
+     "subject": "영어",
+     "area": "영어",
+     "category": "공통과목",
+     "credits": "4"
+    },
+    {
+     "subject": "한국사",
+     "area": "한국사",
+     "category": "공통과목",
+     "credits": "4"
+    },
+    {
+     "subject": "통합사회",
+     "area": "사회",
+     "category": "공통과목",
+     "credits": "6"
+    },
+    {
+     "subject": "통합과학",
+     "area": "과학",
+     "category": "공통과목",
+     "credits": "6"
+    },
+    {
+     "subject": "체육",
+     "area": "체육",
+     "category": "일반선택",
+     "credits": "4"
+    },
+    {
+     "subject": "프로그래밍(PYTHON)",
+     "area": "정보",
+     "category": "진로선택",
+     "credits": "5"
+    },
+    {
+     "subject": "데이터과학과 머신러닝",
+     "area": "정보",
+     "category": "진로선택",
+     "credits": "5"
+    },
+    {
+     "subject": "토목 기초 실습",
+     "area": "기타",
+     "category": "전문교과",
+     "credits": "2"
+    },
+    {
+     "subject": "건축설계실무",
+     "area": "기타",
+     "category": "전문교과",
+     "credits": "6"
+    },
+    {
+     "subject": "전기·전자 기초",
+     "area": "기타",
+     "category": "전문교과",
+     "credits": "1"
+    }
+   ],
+   "2": [
+    {
+     "subject": "문학",
+     "area": "국어",
+     "category": "일반선택",
+     "credits": "6"
+    },
+    {
+     "subject": "화법과 언어",
+     "area": "국어",
+     "category": "일반선택",
+     "credits": "3"
+    },
+    {
+     "subject": "대수",
+     "area": "수학",
+     "category": "일반선택",
+     "credits": "3"
+    },
+    {
+     "subject": "미적분Ⅰ",
+     "area": "수학",
+     "category": "일반선택",
+     "credits": "3"
+    },
+    {
+     "subject": "영어Ⅰ",
+     "area": "영어",
+     "category": "일반선택",
+     "credits": "3"
+    },
+    {
+     "subject": "영어Ⅱ",
+     "area": "영어",
+     "category": "일반선택",
+     "credits": "3"
+    },
+    {
+     "subject": "한국사1",
+     "area": "사회",
+     "category": "공통과목",
+     "credits": "3"
+    },
+    {
+     "subject": "한국사2",
+     "area": "사회",
+     "category": "공통과목",
+     "credits": "3"
+    },
+    {
+     "subject": "통합과학1",
+     "area": "과학",
+     "category": "공통과목",
+     "credits": "3"
+    },
+    {
+     "subject": "통합과학2",
+     "area": "과학",
+     "category": "공통과목",
+     "credits": "3"
+    },
+    {
+     "subject": "스포츠 문화",
+     "area": "체육",
+     "category": "진로선택",
+     "credits": "1"
+    },
+    {
+     "subject": "운동과 건강",
+     "area": "체육",
+     "category": "진로선택",
+     "credits": "2"
+    },
+    {
+     "subject": "데이터 과학",
+     "area": "정보",
+     "category": "진로선택",
+     "credits": "6"
+    },
+    {
+     "subject": "일본어",
+     "area": "제2외국어",
+     "category": "일반선택",
+     "credits": "6"
+    },
+    {
+     "subject": "측량",
+     "area": "기타",
+     "category": "전문교과",
+     "credits": "2"
+    },
+    {
+     "subject": "목공예",
+     "area": "기타",
+     "category": "전문교과",
+     "credits": "4"
+    },
+    {
+     "subject": "디자인 제도",
+     "area": "예술",
+     "category": "전문교과",
+     "credits": "1"
+    },
+    {
+     "subject": "건축 도장 시공",
+     "area": "기타",
+     "category": "전문교과",
+     "credits": "4"
+    },
+    {
+     "subject": "컴퓨터 그래픽",
+     "area": "정보",
+     "category": "전문교과",
+     "credits": "1"
+    },
+    {
+     "subject": "컴퓨터 활용 생산",
+     "area": "정보",
+     "category": "전문교과",
+     "credits": "4"
+    },
+    {
+     "subject": "선반 가공",
+     "area": "기타",
+     "category": "전문교과",
+     "credits": "2"
+    },
+    {
+     "subject": "사물 인터넷과 센서 제어",
+     "area": "기타",
+     "category": "전문교과",
+     "credits": "1"
+    },
+    {
+     "subject": "정보 통신 기기 하드웨어 개발",
+     "area": "정보",
+     "category": "전문교과",
+     "credits": "4"
+    },
+    {
+     "subject": "자동차 섀시 정비",
+     "area": "기타",
+     "category": "전문교과",
+     "credits": "2"
+    },
+    {
+     "subject": "자동차 튜닝",
+     "area": "기타",
+     "category": "전문교과",
+     "credits": "2"
+    },
+    {
+     "subject": "소프트웨어와 생활",
+     "area": "정보",
+     "category": "융합선택",
+     "credits": "3"
+    },
+    {
+     "subject": "토목 도면 해석과 제도",
+     "area": "기타",
+     "category": "전문교과",
+     "credits": "2"
+    },
+    {
+     "subject": "전기 회로",
+     "area": "기타",
+     "category": "전문교과",
+     "credits": "2"
+    },
+    {
+     "subject": "프로그래밍",
+     "area": "정보",
+     "category": "전문교과",
+     "credits": "1"
+    },
+    {
+     "subject": "국어",
+     "area": "국어",
+     "category": "공통과목",
+     "credits": "4"
+    },
+    {
+     "subject": "수학",
+     "area": "수학",
+     "category": "공통과목",
+     "credits": "4"
+    },
+    {
+     "subject": "영어",
+     "area": "영어",
+     "category": "공통과목",
+     "credits": "4"
+    },
+    {
+     "subject": "한국사",
+     "area": "한국사",
+     "category": "공통과목",
+     "credits": "4"
+    },
+    {
+     "subject": "물리학Ⅰ",
+     "area": "과학",
+     "category": "공통과목",
+     "credits": "6"
+    },
+    {
+     "subject": "체육",
+     "area": "체육",
+     "category": "일반선택",
+     "credits": "3"
+    },
+    {
+     "subject": "미술 창작",
+     "area": "예술",
+     "category": "진로선택",
+     "credits": "2"
+    },
+    {
+     "subject": "지적",
+     "area": "기타",
+     "category": "전문교과",
+     "credits": "4"
+    },
+    {
+     "subject": "건축 목공 시공",
+     "area": "기타",
+     "category": "전문교과",
+     "credits": "2"
+    },
+    {
+     "subject": "건축설계실무",
+     "area": "기타",
+     "category": "전문교과",
+     "credits": "2"
+    },
+    {
+     "subject": "전자 회로",
+     "area": "기타",
+     "category": "전문교과",
+     "credits": "2"
+    },
+    {
+     "subject": "사물인터넷",
+     "area": "기타",
+     "category": "전문교과",
+     "credits": "1"
+    },
+    {
+     "subject": "자동차 섀시",
+     "area": "기타",
+     "category": "전문교과",
+     "credits": "2"
+    },
+    {
+     "subject": "자동차 전기·전자 장치 정비",
+     "area": "기타",
+     "category": "전문교과",
+     "credits": "2"
+    }
+   ],
+   "3": [
+    {
+     "subject": "스포츠 과학",
+     "area": "체육",
+     "category": "진로선택",
+     "credits": "1"
+    },
+    {
+     "subject": "성공적인 직업 생활",
+     "area": "기타",
+     "category": "전문교과",
+     "credits": "4"
+    },
+    {
+     "subject": "건물 정보 관리 기초",
+     "area": "정보",
+     "category": "전문교과",
+     "credits": "2"
+    },
+    {
+     "subject": "토질⋅수리",
+     "area": "기타",
+     "category": "전문교과",
+     "credits": "1"
+    },
+    {
+     "subject": "지적",
+     "area": "기타",
+     "category": "전문교과",
+     "credits": "-"
+    },
+    {
+     "subject": "토목 시공",
+     "area": "기타",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "자주포 운용",
+     "area": "기타",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "자주포 일반",
+     "area": "기타",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "색채 디자인",
+     "area": "예술",
+     "category": "전문교과",
+     "credits": "5"
+    },
+    {
+     "subject": "건축 목공 시공",
+     "area": "기타",
+     "category": "전문교과",
+     "credits": "-"
+    },
+    {
+     "subject": "실내 디자인",
+     "area": "예술",
+     "category": "전문교과",
+     "credits": "-"
+    },
+    {
+     "subject": "기계 일반",
+     "area": "기타",
+     "category": "전문교과",
+     "credits": "2"
+    },
+    {
+     "subject": "기계 수동 조립",
+     "area": "기타",
+     "category": "전문교과",
+     "credits": "4"
+    },
+    {
+     "subject": "자동화 설비",
+     "area": "기타",
+     "category": "전문교과",
+     "credits": "2"
+    },
+    {
+     "subject": "컴퓨터 네트워크",
+     "area": "정보",
+     "category": "전문교과",
+     "credits": "2"
+    },
+    {
+     "subject": "IoT 프로젝트 실무",
+     "area": "기타",
+     "category": "전문교과",
+     "credits": "2"
+    },
+    {
+     "subject": "전자 제어",
+     "area": "기타",
+     "category": "전문교과",
+     "credits": "1"
+    },
+    {
+     "subject": "정보 통신 기기 소프트웨어 개발",
+     "area": "정보",
+     "category": "전문교과",
+     "credits": "2"
+    },
+    {
+     "subject": "산업용 전자 기기 하드웨어 개발",
+     "area": "기타",
+     "category": "진로선택",
+     "credits": "2"
+    },
+    {
+     "subject": "자동 제어 기기 제작",
+     "area": "기타",
+     "category": "진로선택",
+     "credits": "2"
+    },
+    {
+     "subject": "자동차 전기·전자 제어",
+     "area": "기타",
+     "category": "전문교과",
+     "credits": "1"
+    },
+    {
+     "subject": "자동차 전기·전자 장치 정비",
+     "area": "기타",
+     "category": "전문교과",
+     "credits": "4"
+    },
+    {
+     "subject": "오토바이 정비",
+     "area": "기타",
+     "category": "전문교과",
+     "credits": "2"
+    },
+    {
+     "subject": "자율주행 자동차",
+     "area": "기타",
+     "category": "전문교과",
+     "credits": "2"
+    },
+    {
+     "subject": "기계 기초 공작",
+     "area": "기타",
+     "category": "전문교과",
+     "credits": "-"
+    },
+    {
+     "subject": "자동차 일반",
+     "area": "기타",
+     "category": "전문교과",
+     "credits": "-"
+    },
+    {
+     "subject": "자동차 도장",
+     "area": "기타",
+     "category": "진로선택",
+     "credits": "2"
+    },
+    {
+     "subject": "자동차 정비 검사",
+     "area": "기타",
+     "category": "진로선택",
+     "credits": "2"
+    },
+    {
+     "subject": "토목 일반",
+     "area": "기타",
+     "category": "전문교과",
+     "credits": "3"
+    },
+    {
+     "subject": "선반 가공",
+     "area": "기타",
+     "category": "전문교과",
+     "credits": "2"
+    },
+    {
+     "subject": "밀링 가공",
+     "area": "기타",
+     "category": "전문교과",
+     "credits": "2"
+    },
+    {
+     "subject": "자동차 엔진 정비",
+     "area": "기타",
+     "category": "전문교과",
+     "credits": "2"
+    },
+    {
+     "subject": "운동과 건강",
+     "area": "체육",
+     "category": "일반선택",
+     "credits": "1"
+    },
+    {
+     "subject": "성공적인 직업생활",
+     "area": "기타",
+     "category": "공통과목",
+     "credits": "4"
+    },
+    {
+     "subject": "측량",
+     "area": "기타",
+     "category": "전문교과",
+     "credits": "-"
+    },
+    {
+     "subject": "건축 도장 시공",
+     "area": "기타",
+     "category": "전문교과",
+     "credits": "4"
+    }
+   ]
+  }
+ }
+}

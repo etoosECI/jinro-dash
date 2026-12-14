@@ -1,0 +1,1228 @@
+{
+ "schemaVersion": "4.1",
+ "schoolId": "incheon-michuhol-d737a7fe",
+ "name": "정석항공과학고등학교",
+ "schoolType": "특성화고",
+ "region": {
+  "sido": "인천광역시",
+  "sigungu": "미추홀구"
+ },
+ "source": "학교알리미 교육과정 편성·운영(2-가) 첨부파일 자동 정리 (2026 공시)",
+ "confidence": "자동 추출 — 원본 대조 권장",
+ "schoolinfoId": "d737a7fe-9dcb-4b33-aa08-59e49566bd00",
+ "branches": [
+  "인천송도"
+ ],
+ "referenceGroup": null,
+ "programs": [],
+ "professionalSubjects": [
+  {
+   "name": "항공기 가스 터빈 엔진 정비",
+   "track": "전문교과",
+   "grade": 2
+  },
+  {
+   "name": "항공기 왕복 엔진 정비",
+   "track": "전문교과",
+   "grade": 2
+  },
+  {
+   "name": "항공기 전기·전자 장비 정비",
+   "track": "전문교과",
+   "grade": 2
+  },
+  {
+   "name": "가전 기기 시스템 소프트웨어 개발",
+   "track": "전문교과",
+   "grade": 2
+  },
+  {
+   "name": "전자 응용 기기 하드웨어 개발",
+   "track": "전문교과",
+   "grade": 2
+  },
+  {
+   "name": "항공기 계통 정비",
+   "track": "전문교과",
+   "grade": 3
+  },
+  {
+   "name": "항공기 기체 제작",
+   "track": "전문교과",
+   "grade": 3
+  },
+  {
+   "name": "소형 무인기 정비",
+   "track": "전문교과",
+   "grade": 3
+  },
+  {
+   "name": "산업용 전자 기기 소프트웨어 개발",
+   "track": "전문교과",
+   "grade": 3
+  },
+  {
+   "name": "항공기 기체 정비",
+   "track": "전문교과",
+   "grade": 2
+  },
+  {
+   "name": "기계 일반",
+   "track": "전문교과",
+   "grade": 2
+  },
+  {
+   "name": "컴퓨터 활용 생산",
+   "track": "전문교과",
+   "grade": 2
+  },
+  {
+   "name": "전기 기기",
+   "track": "전문교과",
+   "grade": 2
+  },
+  {
+   "name": "기계 소프트웨어 개발",
+   "track": "전문교과",
+   "grade": 2
+  },
+  {
+   "name": "기계 제도",
+   "track": "전문교과",
+   "grade": 3
+  },
+  {
+   "name": "전기 회로",
+   "track": "전문교과",
+   "grade": 3
+  },
+  {
+   "name": "전자 회로",
+   "track": "전문교과",
+   "grade": 3
+  },
+  {
+   "name": "자동 제어 시스템 운영",
+   "track": "전문교과",
+   "grade": 3
+  }
+ ],
+ "tracks": [
+  {
+   "trackId": "y2022",
+   "label": "2022 개정 (2026 입학생)",
+   "phases": [
+    {
+     "phaseId": "g2",
+     "label": "2학년 선택 과목",
+     "grade": 2,
+     "requiredPickCount": null,
+     "totalCredits": null,
+     "options": [
+      {
+       "subject": "독서와 작문",
+       "area": "국어",
+       "category": "일반선택",
+       "credits": 3.0
+      },
+      {
+       "subject": "직무 의사소통",
+       "area": "기타",
+       "category": "진로선택",
+       "credits": 3.0
+      },
+      {
+       "subject": "대수",
+       "area": "수학",
+       "category": "일반선택",
+       "credits": 3.0
+      },
+      {
+       "subject": "미적분Ⅰ",
+       "area": "수학",
+       "category": "일반선택",
+       "credits": 3.0
+      },
+      {
+       "subject": "영어Ⅰ",
+       "area": "영어",
+       "category": "일반선택",
+       "credits": 3.0
+      },
+      {
+       "subject": "영어Ⅱ",
+       "area": "영어",
+       "category": "일반선택",
+       "credits": 3.0
+      },
+      {
+       "subject": "운동과 건강",
+       "area": "체육",
+       "category": "진로선택",
+       "credits": 2.0
+      },
+      {
+       "subject": "스포츠 과학",
+       "area": "체육",
+       "category": "진로선택",
+       "credits": 2.0
+      },
+      {
+       "subject": "미술 감상과 비평",
+       "area": "예술",
+       "category": "진로선택",
+       "credits": 4.0
+      },
+      {
+       "subject": "창의 공학 설계",
+       "area": "기술",
+       "category": "융합선택",
+       "credits": 3.0
+      },
+      {
+       "subject": "기계 일반",
+       "area": "기타",
+       "category": "일반선택",
+       "credits": 3.0
+      },
+      {
+       "subject": "인공지능 기초",
+       "area": "정보",
+       "category": "진로선택",
+       "credits": 3.0
+      },
+      {
+       "subject": "전기·전자 일반",
+       "area": "기타",
+       "category": "일반선택",
+       "credits": 3.0
+      },
+      {
+       "subject": "전문",
+       "area": "기타",
+       "category": "진로선택",
+       "credits": 2.0
+      }
+     ]
+    },
+    {
+     "phaseId": "g3",
+     "label": "3학년 선택 과목",
+     "grade": 3,
+     "requiredPickCount": null,
+     "totalCredits": null,
+     "options": [
+      {
+       "subject": "드론 기초",
+       "area": "기타",
+       "category": "일반선택",
+       "credits": 3.0
+      },
+      {
+       "subject": "전기 회로",
+       "area": "기타",
+       "category": "일반선택",
+       "credits": 3.0
+      },
+      {
+       "subject": "확률과 통계",
+       "area": "수학",
+       "category": "일반선택",
+       "credits": 3.0
+      },
+      {
+       "subject": "통신 일반",
+       "area": "기타",
+       "category": "일반선택",
+       "credits": 3.0
+      },
+      {
+       "subject": "영어 독해와 작문",
+       "area": "영어",
+       "category": "일반선택",
+       "credits": 3.0
+      },
+      {
+       "subject": "항공기 실무 기초",
+       "area": "기타",
+       "category": "일반선택",
+       "credits": 5.0
+      },
+      {
+       "subject": "전자 회로",
+       "area": "기타",
+       "category": "일반선택",
+       "credits": 3.0
+      },
+      {
+       "subject": "사물 인터넷과 센서 제어",
+       "area": "기타",
+       "category": "일반선택",
+       "credits": 1.0
+      },
+      {
+       "subject": "프로그래밍",
+       "area": "정보",
+       "category": "일반선택",
+       "credits": 2.0
+      },
+      {
+       "subject": "전문",
+       "area": "기타",
+       "category": "진로선택",
+       "credits": 3.0
+      }
+     ]
+    },
+    {
+     "phaseId": "gx",
+     "label": "학년 미표기 과목",
+     "grade": null,
+     "requiredPickCount": null,
+     "totalCredits": null,
+     "options": [
+      {
+       "subject": "음악 연주와 창작",
+       "area": "예술",
+       "category": "진로선택",
+       "credits": null
+      }
+     ]
+    }
+   ],
+   "curriculum": "2022"
+  },
+  {
+   "trackId": "y2015",
+   "label": "2015 개정 (2024 입학생) · 비교용",
+   "phases": [
+    {
+     "phaseId": "g2",
+     "label": "2학년 선택 과목",
+     "grade": 2,
+     "requiredPickCount": null,
+     "totalCredits": null,
+     "options": [
+      {
+       "subject": "수학Ⅰ",
+       "area": "수학",
+       "category": "일반선택",
+       "credits": 3.0
+      },
+      {
+       "subject": "영어Ⅰ",
+       "area": "영어",
+       "category": "일반선택",
+       "credits": 3.0
+      },
+      {
+       "subject": "체육",
+       "area": "체육",
+       "category": "일반선택",
+       "credits": 2.0
+      },
+      {
+       "subject": "운동과 건강",
+       "area": "체육",
+       "category": "일반선택",
+       "credits": 2.0
+      },
+      {
+       "subject": "음악 연주",
+       "area": "예술",
+       "category": "진로선택",
+       "credits": 2.0
+      },
+      {
+       "subject": "전기 회로",
+       "area": "기타",
+       "category": "일반선택",
+       "credits": 6.0
+      },
+      {
+       "subject": "항공기 실무 기초",
+       "area": "기타",
+       "category": "일반선택",
+       "credits": 2.0
+      },
+      {
+       "subject": "산업 설비",
+       "area": "기타",
+       "category": "일반선택",
+       "credits": 6.0
+      },
+      {
+       "subject": "디지털 논리 회로",
+       "area": "기타",
+       "category": "일반선택",
+       "credits": 6.0
+      },
+      {
+       "subject": "전문",
+       "area": "기타",
+       "category": "진로선택",
+       "credits": 2.0
+      }
+     ]
+    },
+    {
+     "phaseId": "g3",
+     "label": "3학년 선택 과목",
+     "grade": 3,
+     "requiredPickCount": null,
+     "totalCredits": null,
+     "options": [
+      {
+       "subject": "운동과 건강",
+       "area": "체육",
+       "category": "일반선택",
+       "credits": 2.0
+      },
+      {
+       "subject": "항공기 실무 기초",
+       "area": "기타",
+       "category": "일반선택",
+       "credits": 7.0
+      },
+      {
+       "subject": "프로그래밍",
+       "area": "정보",
+       "category": "진로선택",
+       "credits": 6.0
+      },
+      {
+       "subject": "항공기 정비 관리",
+       "area": "기타",
+       "category": "진로선택",
+       "credits": 2.0
+      },
+      {
+       "subject": "자동 제어 시스템 유지 정비",
+       "area": "기타",
+       "category": "진로선택",
+       "credits": 6.0
+      },
+      {
+       "subject": "재료 일반",
+       "area": "기타",
+       "category": "진로선택",
+       "credits": 6.0
+      },
+      {
+       "subject": "전문",
+       "area": "기타",
+       "category": "진로선택",
+       "credits": 4.0
+      }
+     ]
+    },
+    {
+     "phaseId": "gx",
+     "label": "학년 미표기 과목",
+     "grade": null,
+     "requiredPickCount": null,
+     "totalCredits": null,
+     "options": [
+      {
+       "subject": "미술 창작",
+       "area": "예술",
+       "category": "진로선택",
+       "credits": null
+      }
+     ]
+    }
+   ],
+   "curriculum": "2015"
+  }
+ ],
+ "achievement": null,
+ "gradeStats": {},
+ "subjectAchievement": null,
+ "metrics": null,
+ "creditPlan": {
+  "source": "학교알리미 교육과정 편성·운영(2-가) 첨부 학점배당표 · 2022 개정 (2026 입학생)",
+  "note": "첨부 문서에서 자동으로 읽어 정리했습니다. 학년·학기 배치와 학점은 원본과 대조해 주세요. 묶음 선택(택N)은 표시하지 않았습니다.",
+  "byGrade": {
+   "1": [
+    {
+     "subject": "공통국어1",
+     "area": "국어",
+     "category": "공통과목",
+     "credits": "3"
+    },
+    {
+     "subject": "공통국어2",
+     "area": "국어",
+     "category": "공통과목",
+     "credits": "3"
+    },
+    {
+     "subject": "공통수학1",
+     "area": "수학",
+     "category": "공통과목",
+     "credits": "3"
+    },
+    {
+     "subject": "공통수학2",
+     "area": "수학",
+     "category": "공통과목",
+     "credits": "3"
+    },
+    {
+     "subject": "공통영어1",
+     "area": "영어",
+     "category": "공통과목",
+     "credits": "3"
+    },
+    {
+     "subject": "공통영어2",
+     "area": "영어",
+     "category": "공통과목",
+     "credits": "3"
+    },
+    {
+     "subject": "통합사회1",
+     "area": "사회",
+     "category": "공통과목",
+     "credits": "3"
+    },
+    {
+     "subject": "통합사회2",
+     "area": "사회",
+     "category": "공통과목",
+     "credits": "3"
+    },
+    {
+     "subject": "통합과학1",
+     "area": "과학",
+     "category": "공통과목",
+     "credits": "4"
+    },
+    {
+     "subject": "통합과학2",
+     "area": "과학",
+     "category": "공통과목",
+     "credits": "4"
+    },
+    {
+     "subject": "체육1",
+     "area": "체육",
+     "category": "일반선택",
+     "credits": "2"
+    },
+    {
+     "subject": "체육2",
+     "area": "체육",
+     "category": "일반선택",
+     "credits": "2"
+    },
+    {
+     "subject": "미술",
+     "area": "예술",
+     "category": "일반선택",
+     "credits": "2"
+    },
+    {
+     "subject": "미술 창작",
+     "area": "예술",
+     "category": "진로선택",
+     "credits": "2"
+    },
+    {
+     "subject": "항공기 일반",
+     "area": "기타",
+     "category": "일반선택",
+     "credits": "3"
+    },
+    {
+     "subject": "인공지능 기초",
+     "area": "정보",
+     "category": "진로선택",
+     "credits": "3"
+    },
+    {
+     "subject": "항공기 기체 정비",
+     "area": "기타",
+     "category": "전문교과",
+     "credits": "2"
+    },
+    {
+     "subject": "디지털 논리 회로",
+     "area": "기타",
+     "category": "일반선택",
+     "credits": "3"
+    },
+    {
+     "subject": "항공기 전기·전자 장비 제작",
+     "area": "기타",
+     "category": "전문교과",
+     "credits": "1"
+    },
+    {
+     "subject": "가전 기기 하드웨어 개발",
+     "area": "기타",
+     "category": "전문교과",
+     "credits": "1"
+    },
+    {
+     "subject": "전문",
+     "area": "기타",
+     "category": "진로선택",
+     "credits": "3"
+    }
+   ],
+   "2": [
+    {
+     "subject": "독서와 작문",
+     "area": "국어",
+     "category": "일반선택",
+     "credits": "3"
+    },
+    {
+     "subject": "직무 의사소통",
+     "area": "기타",
+     "category": "진로선택",
+     "credits": "3"
+    },
+    {
+     "subject": "대수",
+     "area": "수학",
+     "category": "일반선택",
+     "credits": "3"
+    },
+    {
+     "subject": "미적분Ⅰ",
+     "area": "수학",
+     "category": "일반선택",
+     "credits": "3"
+    },
+    {
+     "subject": "영어Ⅰ",
+     "area": "영어",
+     "category": "일반선택",
+     "credits": "3"
+    },
+    {
+     "subject": "영어Ⅱ",
+     "area": "영어",
+     "category": "일반선택",
+     "credits": "3"
+    },
+    {
+     "subject": "한국사1",
+     "area": "사회",
+     "category": "공통과목",
+     "credits": "3"
+    },
+    {
+     "subject": "한국사2",
+     "area": "사회",
+     "category": "공통과목",
+     "credits": "3"
+    },
+    {
+     "subject": "운동과 건강",
+     "area": "체육",
+     "category": "진로선택",
+     "credits": "2"
+    },
+    {
+     "subject": "스포츠 과학",
+     "area": "체육",
+     "category": "진로선택",
+     "credits": "2"
+    },
+    {
+     "subject": "미술 감상과 비평",
+     "area": "예술",
+     "category": "진로선택",
+     "credits": "4"
+    },
+    {
+     "subject": "창의 공학 설계",
+     "area": "기술",
+     "category": "융합선택",
+     "credits": "3"
+    },
+    {
+     "subject": "기계 일반",
+     "area": "기타",
+     "category": "일반선택",
+     "credits": "3"
+    },
+    {
+     "subject": "항공기 가스 터빈 엔진 정비",
+     "area": "기타",
+     "category": "전문교과",
+     "credits": "1"
+    },
+    {
+     "subject": "항공기 왕복 엔진 정비",
+     "area": "기타",
+     "category": "전문교과",
+     "credits": "1"
+    },
+    {
+     "subject": "항공기 전기·전자 장비 정비",
+     "area": "기타",
+     "category": "전문교과",
+     "credits": "1"
+    },
+    {
+     "subject": "인공지능 기초",
+     "area": "정보",
+     "category": "진로선택",
+     "credits": "3"
+    },
+    {
+     "subject": "전기·전자 일반",
+     "area": "기타",
+     "category": "일반선택",
+     "credits": "3"
+    },
+    {
+     "subject": "가전 기기 시스템 소프트웨어 개발",
+     "area": "정보",
+     "category": "전문교과",
+     "credits": "1"
+    },
+    {
+     "subject": "전자 응용 기기 하드웨어 개발",
+     "area": "기타",
+     "category": "전문교과",
+     "credits": "2"
+    },
+    {
+     "subject": "전문",
+     "area": "기타",
+     "category": "진로선택",
+     "credits": "2"
+    }
+   ],
+   "3": [
+    {
+     "subject": "성공적인 직업 생활",
+     "area": "기타",
+     "category": "공통과목",
+     "credits": "3"
+    },
+    {
+     "subject": "드론 기초",
+     "area": "기타",
+     "category": "일반선택",
+     "credits": "3"
+    },
+    {
+     "subject": "전기 회로",
+     "area": "기타",
+     "category": "일반선택",
+     "credits": "3"
+    },
+    {
+     "subject": "확률과 통계",
+     "area": "수학",
+     "category": "일반선택",
+     "credits": "3"
+    },
+    {
+     "subject": "통신 일반",
+     "area": "기타",
+     "category": "일반선택",
+     "credits": "3"
+    },
+    {
+     "subject": "영어 독해와 작문",
+     "area": "영어",
+     "category": "일반선택",
+     "credits": "3"
+    },
+    {
+     "subject": "항공기 실무 기초",
+     "area": "기타",
+     "category": "일반선택",
+     "credits": "5"
+    },
+    {
+     "subject": "항공기 전기·전자 장비 정비",
+     "area": "기타",
+     "category": "전문교과",
+     "credits": "2"
+    },
+    {
+     "subject": "항공기 계통 정비",
+     "area": "기타",
+     "category": "전문교과",
+     "credits": "2"
+    },
+    {
+     "subject": "항공기 기체 제작",
+     "area": "기타",
+     "category": "전문교과",
+     "credits": "1"
+    },
+    {
+     "subject": "소형 무인기 정비",
+     "area": "기타",
+     "category": "전문교과",
+     "credits": "6"
+    },
+    {
+     "subject": "산업용 전자 기기 소프트웨어 개발",
+     "area": "정보",
+     "category": "전문교과",
+     "credits": "6"
+    },
+    {
+     "subject": "전자 회로",
+     "area": "기타",
+     "category": "일반선택",
+     "credits": "3"
+    },
+    {
+     "subject": "사물 인터넷과 센서 제어",
+     "area": "기타",
+     "category": "일반선택",
+     "credits": "1"
+    },
+    {
+     "subject": "프로그래밍",
+     "area": "정보",
+     "category": "일반선택",
+     "credits": "2"
+    },
+    {
+     "subject": "전문",
+     "area": "기타",
+     "category": "진로선택",
+     "credits": "3"
+    }
+   ]
+  },
+  "alt": {
+   "label": "2015 개정 (2024 입학생) · 비교용",
+   "source": "학교알리미 2-가 첨부 학점배당표",
+   "byGrade": {
+    "1": [
+     {
+      "subject": "국어",
+      "area": "국어",
+      "category": "공통과목",
+      "credits": "4"
+     },
+     {
+      "subject": "수학",
+      "area": "수학",
+      "category": "공통과목",
+      "credits": "4"
+     },
+     {
+      "subject": "영어",
+      "area": "영어",
+      "category": "공통과목",
+      "credits": "4"
+     },
+     {
+      "subject": "통합사회",
+      "area": "사회",
+      "category": "공통과목",
+      "credits": "6"
+     },
+     {
+      "subject": "통합과학",
+      "area": "과학",
+      "category": "공통과목",
+      "credits": "6"
+     },
+     {
+      "subject": "체육",
+      "area": "체육",
+      "category": "일반선택",
+      "credits": "2"
+     },
+     {
+      "subject": "미술",
+      "area": "예술",
+      "category": "일반선택",
+      "credits": "3"
+     },
+     {
+      "subject": "음악 연주",
+      "area": "예술",
+      "category": "진로선택",
+      "credits": "1"
+     },
+     {
+      "subject": "인공지능 기초",
+      "area": "정보",
+      "category": "진로선택",
+      "credits": "2"
+     },
+     {
+      "subject": "진로와 직업",
+      "area": "교양",
+      "category": "일반선택",
+      "credits": "2"
+     },
+     {
+      "subject": "항공기 일반",
+      "area": "기타",
+      "category": "일반선택",
+      "credits": "6"
+     },
+     {
+      "subject": "항공기 기체 정비",
+      "area": "기타",
+      "category": "전문교과",
+      "credits": "2"
+     },
+     {
+      "subject": "항공기 왕복 엔진 정비",
+      "area": "기타",
+      "category": "전문교과",
+      "credits": "2"
+     },
+     {
+      "subject": "항공기 전기·전자 장비 정비",
+      "area": "기타",
+      "category": "전문교과",
+      "credits": "1"
+     },
+     {
+      "subject": "기계 수동 조립",
+      "area": "기타",
+      "category": "전문교과",
+      "credits": "2"
+     },
+     {
+      "subject": "측정",
+      "area": "기타",
+      "category": "전문교과",
+      "credits": "1"
+     },
+     {
+      "subject": "선반 가공",
+      "area": "기타",
+      "category": "전문교과",
+      "credits": "1"
+     },
+     {
+      "subject": "밀링 가공",
+      "area": "기타",
+      "category": "전문교과",
+      "credits": "1"
+     },
+     {
+      "subject": "항공기 전기·전자 장비 제작",
+      "area": "기타",
+      "category": "전문교과",
+      "credits": "1"
+     },
+     {
+      "subject": "가전 기기 하드웨어 개발",
+      "area": "기타",
+      "category": "전문교과",
+      "credits": "1"
+     },
+     {
+      "subject": "전문",
+      "area": "기타",
+      "category": "진로선택",
+      "credits": "2"
+     },
+     {
+      "subject": "전기 기기 제작",
+      "area": "기타",
+      "category": "진로선택",
+      "credits": "1"
+     },
+     {
+      "subject": "기계 소프트웨어 개발",
+      "area": "정보",
+      "category": "전문교과",
+      "credits": "1"
+     }
+    ],
+    "2": [
+     {
+      "subject": "국어",
+      "area": "국어",
+      "category": "공통과목",
+      "credits": "2"
+     },
+     {
+      "subject": "수학",
+      "area": "수학",
+      "category": "공통과목",
+      "credits": "3"
+     },
+     {
+      "subject": "수학Ⅰ",
+      "area": "수학",
+      "category": "일반선택",
+      "credits": "3"
+     },
+     {
+      "subject": "영어",
+      "area": "영어",
+      "category": "공통과목",
+      "credits": "3"
+     },
+     {
+      "subject": "영어Ⅰ",
+      "area": "영어",
+      "category": "일반선택",
+      "credits": "3"
+     },
+     {
+      "subject": "한국사",
+      "area": "한국사",
+      "category": "공통과목",
+      "credits": "6"
+     },
+     {
+      "subject": "체육",
+      "area": "체육",
+      "category": "일반선택",
+      "credits": "2"
+     },
+     {
+      "subject": "운동과 건강",
+      "area": "체육",
+      "category": "일반선택",
+      "credits": "2"
+     },
+     {
+      "subject": "음악 연주",
+      "area": "예술",
+      "category": "진로선택",
+      "credits": "2"
+     },
+     {
+      "subject": "전기 회로",
+      "area": "기타",
+      "category": "일반선택",
+      "credits": "6"
+     },
+     {
+      "subject": "항공기 실무 기초",
+      "area": "기타",
+      "category": "일반선택",
+      "credits": "2"
+     },
+     {
+      "subject": "항공기 기체 정비",
+      "area": "기타",
+      "category": "전문교과",
+      "credits": "1"
+     },
+     {
+      "subject": "항공기 왕복 엔진 정비",
+      "area": "기타",
+      "category": "전문교과",
+      "credits": "1"
+     },
+     {
+      "subject": "항공기 전기·전자 장비 정비",
+      "area": "기타",
+      "category": "전문교과",
+      "credits": "2"
+     },
+     {
+      "subject": "항공기 가스 터빈 엔진 정비",
+      "area": "기타",
+      "category": "전문교과",
+      "credits": "1"
+     },
+     {
+      "subject": "항공기 계통 정비",
+      "area": "기타",
+      "category": "전문교과",
+      "credits": "1"
+     },
+     {
+      "subject": "산업 설비",
+      "area": "기타",
+      "category": "일반선택",
+      "credits": "6"
+     },
+     {
+      "subject": "기계 일반",
+      "area": "기타",
+      "category": "전문교과",
+      "credits": "2"
+     },
+     {
+      "subject": "컴퓨터 활용 생산",
+      "area": "정보",
+      "category": "전문교과",
+      "credits": "2"
+     },
+     {
+      "subject": "디지털 논리 회로",
+      "area": "기타",
+      "category": "일반선택",
+      "credits": "6"
+     },
+     {
+      "subject": "가전 기기 시스템 소프트웨어 개발",
+      "area": "정보",
+      "category": "전문교과",
+      "credits": "1"
+     },
+     {
+      "subject": "전자 응용 기기 하드웨어 개발",
+      "area": "기타",
+      "category": "전문교과",
+      "credits": "1"
+     },
+     {
+      "subject": "전문",
+      "area": "기타",
+      "category": "진로선택",
+      "credits": "2"
+     },
+     {
+      "subject": "전기 기기",
+      "area": "기타",
+      "category": "전문교과",
+      "credits": "2"
+     },
+     {
+      "subject": "기계 소프트웨어 개발",
+      "area": "정보",
+      "category": "전문교과",
+      "credits": "2"
+     }
+    ],
+    "3": [
+     {
+      "subject": "운동과 건강",
+      "area": "체육",
+      "category": "일반선택",
+      "credits": "2"
+     },
+     {
+      "subject": "성공적인 직업생활",
+      "area": "기타",
+      "category": "공통과목",
+      "credits": "4"
+     },
+     {
+      "subject": "항공기 실무 기초",
+      "area": "기타",
+      "category": "일반선택",
+      "credits": "7"
+     },
+     {
+      "subject": "프로그래밍",
+      "area": "정보",
+      "category": "진로선택",
+      "credits": "6"
+     },
+     {
+      "subject": "항공기 가스 터빈 엔진 정비",
+      "area": "기타",
+      "category": "전문교과",
+      "credits": "1"
+     },
+     {
+      "subject": "항공기 전기·전자 장비 정비",
+      "area": "기타",
+      "category": "전문교과",
+      "credits": "4"
+     },
+     {
+      "subject": "소형 무인기 정비",
+      "area": "기타",
+      "category": "전문교과",
+      "credits": "7"
+     },
+     {
+      "subject": "항공기 계통 정비",
+      "area": "기타",
+      "category": "전문교과",
+      "credits": "2"
+     },
+     {
+      "subject": "항공기 정비 관리",
+      "area": "기타",
+      "category": "진로선택",
+      "credits": "2"
+     },
+     {
+      "subject": "컴퓨터 활용 생산",
+      "area": "정보",
+      "category": "전문교과",
+      "credits": "6"
+     },
+     {
+      "subject": "산업용 전자 기기 소프트웨어 개발",
+      "area": "정보",
+      "category": "전문교과",
+      "credits": "6"
+     },
+     {
+      "subject": "자동 제어 시스템 유지 정비",
+      "area": "기타",
+      "category": "진로선택",
+      "credits": "6"
+     },
+     {
+      "subject": "기계 일반",
+      "area": "기타",
+      "category": "전문교과",
+      "credits": "5"
+     },
+     {
+      "subject": "재료 일반",
+      "area": "기타",
+      "category": "진로선택",
+      "credits": "6"
+     },
+     {
+      "subject": "기계 제도",
+      "area": "기타",
+      "category": "전문교과",
+      "credits": "6"
+     },
+     {
+      "subject": "항공기 기체 정비",
+      "area": "기타",
+      "category": "전문교과",
+      "credits": "2"
+     },
+     {
+      "subject": "전기 회로",
+      "area": "기타",
+      "category": "전문교과",
+      "credits": "2"
+     },
+     {
+      "subject": "전자 회로",
+      "area": "기타",
+      "category": "전문교과",
+      "credits": "5"
+     },
+     {
+      "subject": "전문",
+      "area": "기타",
+      "category": "진로선택",
+      "credits": "4"
+     },
+     {
+      "subject": "전기 기기",
+      "area": "기타",
+      "category": "전문교과",
+      "credits": "6"
+     },
+     {
+      "subject": "자동 제어 시스템 운영",
+      "area": "기타",
+      "category": "전문교과",
+      "credits": "1"
+     }
+    ]
+   }
+  }
+ }
+}

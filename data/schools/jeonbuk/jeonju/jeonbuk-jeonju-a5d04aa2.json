@@ -1,0 +1,151 @@
+{
+ "schemaVersion": "4.1",
+ "schoolId": "jeonbuk-jeonju-a5d04aa2",
+ "name": "전주근영여자고등학교",
+ "schoolType": "일반고",
+ "region": {
+  "sido": "전북특별자치도",
+  "sigungu": "전주시"
+ },
+ "source": "학교알리미 교육과정 편성·운영(2-가) 첨부파일 자동 정리 (2026 공시)",
+ "confidence": "자동 추출 — 원본 대조 권장",
+ "schoolinfoId": "a5d04aa2-d1c0-4dd8-bd9e-153085d731a9",
+ "branches": [
+  "광주동구 1관"
+ ],
+ "referenceGroup": null,
+ "programs": [],
+ "professionalSubjects": [],
+ "tracks": [
+  {
+   "trackId": "y2022",
+   "label": "2022 개정 (입학연도 미상)",
+   "phases": [
+    {
+     "phaseId": "gx",
+     "label": "학년 미표기 과목",
+     "grade": null,
+     "requiredPickCount": null,
+     "totalCredits": null,
+     "options": [
+      {
+       "subject": "운동과 건강",
+       "area": "체육",
+       "category": "일반선택",
+       "credits": null
+      }
+     ]
+    }
+   ],
+   "curriculum": "2022"
+  }
+ ],
+ "achievement": null,
+ "gradeStats": {},
+ "subjectAchievement": null,
+ "metrics": null,
+ "creditPlan": {
+  "source": "학교알리미 교육과정 편성·운영(2-가) 첨부 학점배당표 · 2022 개정 (입학연도 미상)",
+  "note": "첨부 문서에서 자동으로 읽어 정리했습니다. 학년·학기 배치와 학점은 원본과 대조해 주세요. 묶음 선택(택N)은 표시하지 않았습니다.",
+  "byGrade": {
+   "1": [
+    {
+     "subject": "공통수학1",
+     "area": "수학",
+     "category": "공통과목",
+     "credits": "1"
+    },
+    {
+     "subject": "공통수학2",
+     "area": "수학",
+     "category": "공통과목",
+     "credits": "1"
+    },
+    {
+     "subject": "공통영어1",
+     "area": "영어",
+     "category": "공통과목",
+     "credits": "1"
+    },
+    {
+     "subject": "공통영어2",
+     "area": "영어",
+     "category": "공통과목",
+     "credits": "1"
+    },
+    {
+     "subject": "공통국어1",
+     "area": "국어",
+     "category": "공통과목",
+     "credits": "1"
+    },
+    {
+     "subject": "공통국어2",
+     "area": "국어",
+     "category": "공통과목",
+     "credits": "1"
+    },
+    {
+     "subject": "한국사1",
+     "area": "사회",
+     "category": "공통과목",
+     "credits": "1"
+    },
+    {
+     "subject": "한국사2",
+     "area": "사회",
+     "category": "공통과목",
+     "credits": "1"
+    },
+    {
+     "subject": "소방훈련(창체)",
+     "area": "기타",
+     "category": "진로선택",
+     "credits": "2"
+    },
+    {
+     "subject": "민방위훈련(창체)",
+     "area": "기타",
+     "category": "진로선택",
+     "credits": "2"
+    },
+    {
+     "subject": "대수",
+     "area": "수학",
+     "category": "일반선택",
+     "credits": "1"
+    },
+    {
+     "subject": "미적분Ⅰ",
+     "area": "수학",
+     "category": "일반선택",
+     "credits": "1"
+    },
+    {
+     "subject": "문학",
+     "area": "국어",
+     "category": "일반선택",
+     "credits": "1"
+    },
+    {
+     "subject": "화법과 언어",
+     "area": "국어",
+     "category": "일반선택",
+     "credits": "1"
+    },
+    {
+     "subject": "영어Ⅰ",
+     "area": "영어",
+     "category": "일반선택",
+     "credits": "1"
+    },
+    {
+     "subject": "영어Ⅱ",
+     "area": "영어",
+     "category": "일반선택",
+     "credits": "1"
+    }
+   ]
+  }
+ }
+}

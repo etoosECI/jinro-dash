@@ -1,0 +1,785 @@
+{
+ "schemaVersion": "4.1",
+ "schoolId": "jeonnam-gwangju-bukgu-a66523a0",
+ "name": "광주자연과학고등학교",
+ "schoolType": "특성화고",
+ "region": {
+  "sido": "전남광주통합특별시",
+  "sigungu": "북구"
+ },
+ "source": "학교알리미 교육과정 편성·운영(2-가) 첨부파일 자동 정리 (2026 공시)",
+ "confidence": "자동 추출 — 원본 대조 권장",
+ "schoolinfoId": "a66523a0-1450-4837-985d-c658f78a75ff",
+ "branches": [
+  "광주동구 1관"
+ ],
+ "referenceGroup": null,
+ "programs": [],
+ "professionalSubjects": [
+  {
+   "name": "채소 재배",
+   "track": "전문교과",
+   "grade": 2
+  },
+  {
+   "name": "성공적인 직업 생활",
+   "track": "전문교과",
+   "grade": 2
+  },
+  {
+   "name": "노동 인권과 산업 안전 보건",
+   "track": "전문교과",
+   "grade": 2
+  },
+  {
+   "name": "양식조리기초(고시외)",
+   "track": "전문교과",
+   "grade": 2
+  },
+  {
+   "name": "제과 심화(고시외)",
+   "track": "전문교과",
+   "grade": 2
+  },
+  {
+   "name": "발명과 디자인",
+   "track": "전문교과",
+   "grade": 2
+  },
+  {
+   "name": "반려동물 식품관리(고시외)",
+   "track": "전문교과",
+   "grade": 2
+  },
+  {
+   "name": "동물보건(고시외)",
+   "track": "전문교과",
+   "grade": 2
+  },
+  {
+   "name": "반려동물 행동교정(고시외)",
+   "track": "전문교과",
+   "grade": 2
+  },
+  {
+   "name": "일식 조리",
+   "track": "전문교과",
+   "grade": 2
+  },
+  {
+   "name": "제빵",
+   "track": "전문교과",
+   "grade": 2
+  },
+  {
+   "name": "노동인권(고시외)",
+   "track": "전문교과",
+   "grade": 3
+  },
+  {
+   "name": "시설 원예(고시외)",
+   "track": "전문교과",
+   "grade": 3
+  },
+  {
+   "name": "식품 위생",
+   "track": "전문교과",
+   "grade": 3
+  },
+  {
+   "name": "식품 가공 기술",
+   "track": "전문교과",
+   "grade": 3
+  },
+  {
+   "name": "바리스타",
+   "track": "전문교과",
+   "grade": 3
+  },
+  {
+   "name": "발명과 문제해결(고시외)",
+   "track": "전문교과",
+   "grade": 3
+  },
+  {
+   "name": "농업 기초 기술",
+   "track": "전문교과",
+   "grade": 3
+  },
+  {
+   "name": "한국 조리",
+   "track": "전문교과",
+   "grade": 3
+  },
+  {
+   "name": "서양 조리",
+   "track": "전문교과",
+   "grade": 3
+  },
+  {
+   "name": "조경 설계 심화(고시외)",
+   "track": "전문교과",
+   "grade": 3
+  },
+  {
+   "name": "식품 가공 기술 심화(고시외)",
+   "track": "전문교과",
+   "grade": 3
+  },
+  {
+   "name": "식품 위생 심화(고시외)",
+   "track": "전문교과",
+   "grade": 3
+  },
+  {
+   "name": "제빵 심화(고시외)",
+   "track": "전문교과",
+   "grade": 3
+  },
+  {
+   "name": "발명과 메이커",
+   "track": "전문교과",
+   "grade": 3
+  },
+  {
+   "name": "트리밍(고시외)",
+   "track": "전문교과",
+   "grade": 3
+  },
+  {
+   "name": "한식 조리 심화(고시외)",
+   "track": "전문교과",
+   "grade": 3
+  },
+  {
+   "name": "양식 조리 심화(고시외)",
+   "track": "전문교과",
+   "grade": 3
+  }
+ ],
+ "tracks": [
+  {
+   "trackId": "y2022",
+   "label": "2022 개정 (입학연도 미상)",
+   "phases": [
+    {
+     "phaseId": "g2",
+     "label": "2학년 선택 과목",
+     "grade": 2,
+     "requiredPickCount": null,
+     "totalCredits": null,
+     "options": [
+      {
+       "subject": "스포츠 문화",
+       "area": "체육",
+       "category": "진로선택",
+       "credits": 1.0
+      },
+      {
+       "subject": "스포츠 과학",
+       "area": "체육",
+       "category": "진로선택",
+       "credits": 1.0
+      },
+      {
+       "subject": "음악",
+       "area": "예술",
+       "category": "일반선택",
+       "credits": 2.0
+      },
+      {
+       "subject": "음악 감상과 비평",
+       "area": "예술",
+       "category": "진로선택",
+       "credits": 2.0
+      }
+     ]
+    },
+    {
+     "phaseId": "g3",
+     "label": "3학년 선택 과목",
+     "grade": 3,
+     "requiredPickCount": null,
+     "totalCredits": null,
+     "options": [
+      {
+       "subject": "영어 회화",
+       "area": "영어",
+       "category": "일반선택",
+       "credits": 4.0
+      },
+      {
+       "subject": "운동과 건강",
+       "area": "체육",
+       "category": "일반선택",
+       "credits": 4.0
+      },
+      {
+       "subject": "애완동물 미용",
+       "area": "기타",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "수의 보조",
+       "area": "기타",
+       "category": "진로선택",
+       "credits": 8.0
+      },
+      {
+       "subject": "펫패션(고시외)",
+       "area": "기타",
+       "category": "진로선택",
+       "credits": 4.0
+      },
+      {
+       "subject": "펫푸드(고시외)",
+       "area": "기타",
+       "category": "진로선택",
+       "credits": 4.0
+      },
+      {
+       "subject": "발명과 디자인(고시외)",
+       "area": "예술",
+       "category": "진로선택",
+       "credits": 4.0
+      },
+      {
+       "subject": "스포츠 생활1",
+       "area": "체육",
+       "category": "융합선택",
+       "credits": 2.0
+      },
+      {
+       "subject": "스포츠 생활2",
+       "area": "체육",
+       "category": "융합선택",
+       "credits": 2.0
+      }
+     ]
+    }
+   ],
+   "curriculum": "2022"
+  }
+ ],
+ "achievement": null,
+ "gradeStats": {},
+ "subjectAchievement": null,
+ "metrics": null,
+ "creditPlan": {
+  "source": "학교알리미 교육과정 편성·운영(2-가) 첨부 학점배당표 · 2022 개정 (입학연도 미상)",
+  "note": "첨부 문서에서 자동으로 읽어 정리했습니다. 학년·학기 배치와 학점은 원본과 대조해 주세요. 묶음 선택(택N)은 표시하지 않았습니다.",
+  "byGrade": {
+   "1": [
+    {
+     "subject": "공통수학1",
+     "area": "수학",
+     "category": "공통과목",
+     "credits": "4"
+    },
+    {
+     "subject": "공통수학2",
+     "area": "수학",
+     "category": "공통과목",
+     "credits": "4"
+    },
+    {
+     "subject": "통합과학1",
+     "area": "과학",
+     "category": "공통과목",
+     "credits": "3"
+    },
+    {
+     "subject": "통합과학2",
+     "area": "과학",
+     "category": "공통과목",
+     "credits": "3"
+    },
+    {
+     "subject": "체육1",
+     "area": "체육",
+     "category": "일반선택",
+     "credits": "2"
+    },
+    {
+     "subject": "체육2",
+     "area": "체육",
+     "category": "일반선택",
+     "credits": "2"
+    },
+    {
+     "subject": "미술",
+     "area": "예술",
+     "category": "일반선택",
+     "credits": "2"
+    },
+    {
+     "subject": "미술 창작",
+     "area": "예술",
+     "category": "진로선택",
+     "credits": "2"
+    },
+    {
+     "subject": "정보",
+     "area": "정보",
+     "category": "일반선택",
+     "credits": "8"
+    },
+    {
+     "subject": "진로와 직업",
+     "area": "교양",
+     "category": "일반선택",
+     "credits": "4"
+    },
+    {
+     "subject": "일본어",
+     "area": "제2외국어",
+     "category": "일반선택",
+     "credits": "8"
+    },
+    {
+     "subject": "농업 기초 기술",
+     "area": "기술",
+     "category": "전문교과",
+     "credits": "6"
+    },
+    {
+     "subject": "조경",
+     "area": "기타",
+     "category": "전문교과",
+     "credits": "6"
+    },
+    {
+     "subject": "원예",
+     "area": "기타",
+     "category": "전문교과",
+     "credits": "4"
+    },
+    {
+     "subject": "화훼 장식 기초",
+     "area": "기타",
+     "category": "전문교과",
+     "credits": "4"
+    },
+    {
+     "subject": "항공드론(고시외)",
+     "area": "기타",
+     "category": "전문교과",
+     "credits": "4"
+    },
+    {
+     "subject": "식품과 영양",
+     "area": "기타",
+     "category": "전문교과",
+     "credits": "2"
+    },
+    {
+     "subject": "식품 과학",
+     "area": "과학",
+     "category": "전문교과",
+     "credits": "2"
+    },
+    {
+     "subject": "농업 기초 기술 일반(고시외)",
+     "area": "기술",
+     "category": "전문교과",
+     "credits": "2"
+    },
+    {
+     "subject": "식품 과학 심화(고시외)",
+     "area": "과학",
+     "category": "전문교과",
+     "credits": "2"
+    },
+    {
+     "subject": "제과",
+     "area": "기타",
+     "category": "전문교과",
+     "credits": "-"
+    },
+    {
+     "subject": "지식 재산 일반",
+     "area": "기술",
+     "category": "융합선택",
+     "credits": "3"
+    },
+    {
+     "subject": "성공적인 직업 생활",
+     "area": "기타",
+     "category": "전문교과",
+     "credits": "3"
+    },
+    {
+     "subject": "노동 인권과 산업 안전 보건",
+     "area": "기타",
+     "category": "전문교과",
+     "credits": "3"
+    },
+    {
+     "subject": "동물 자원",
+     "area": "기타",
+     "category": "전문교과",
+     "credits": "6"
+    },
+    {
+     "subject": "반려동물 관리",
+     "area": "기타",
+     "category": "전문교과",
+     "credits": "6"
+    },
+    {
+     "subject": "식품 가공 기술",
+     "area": "기술",
+     "category": "전문교과",
+     "credits": "3"
+    },
+    {
+     "subject": "한식 조리",
+     "area": "기타",
+     "category": "전문교과",
+     "credits": "-"
+    },
+    {
+     "subject": "양식 조리 기초(고시외)",
+     "area": "기타",
+     "category": "전문교과",
+     "credits": "-"
+    }
+   ],
+   "2": [
+    {
+     "subject": "공통국어1",
+     "area": "국어",
+     "category": "공통과목",
+     "credits": "4"
+    },
+    {
+     "subject": "공통국어2",
+     "area": "국어",
+     "category": "공통과목",
+     "credits": "4"
+    },
+    {
+     "subject": "공통영어1",
+     "area": "영어",
+     "category": "공통과목",
+     "credits": "4"
+    },
+    {
+     "subject": "공통영어2",
+     "area": "영어",
+     "category": "공통과목",
+     "credits": "4"
+    },
+    {
+     "subject": "스포츠 문화",
+     "area": "체육",
+     "category": "진로선택",
+     "credits": "1"
+    },
+    {
+     "subject": "스포츠 과학",
+     "area": "체육",
+     "category": "진로선택",
+     "credits": "1"
+    },
+    {
+     "subject": "음악",
+     "area": "예술",
+     "category": "일반선택",
+     "credits": "2"
+    },
+    {
+     "subject": "음악 감상과 비평",
+     "area": "예술",
+     "category": "진로선택",
+     "credits": "2"
+    },
+    {
+     "subject": "채소 재배",
+     "area": "기타",
+     "category": "전문교과",
+     "credits": "-"
+    },
+    {
+     "subject": "성공적인 직업 생활",
+     "area": "기타",
+     "category": "전문교과",
+     "credits": "2"
+    },
+    {
+     "subject": "노동 인권과 산업 안전 보건",
+     "area": "기타",
+     "category": "전문교과",
+     "credits": "2"
+    },
+    {
+     "subject": "양식조리기초(고시외)",
+     "area": "기타",
+     "category": "전문교과",
+     "credits": "-"
+    },
+    {
+     "subject": "제과 심화(고시외)",
+     "area": "기타",
+     "category": "전문교과",
+     "credits": "-"
+    },
+    {
+     "subject": "발명과 디자인",
+     "area": "예술",
+     "category": "전문교과",
+     "credits": "3"
+    },
+    {
+     "subject": "반려동물 식품관리(고시외)",
+     "area": "기타",
+     "category": "전문교과",
+     "credits": "8"
+    },
+    {
+     "subject": "동물보건(고시외)",
+     "area": "기타",
+     "category": "전문교과",
+     "credits": "-"
+    },
+    {
+     "subject": "반려동물 행동교정(고시외)",
+     "area": "기타",
+     "category": "전문교과",
+     "credits": "3"
+    },
+    {
+     "subject": "일식 조리",
+     "area": "기타",
+     "category": "전문교과",
+     "credits": "-"
+    },
+    {
+     "subject": "제빵",
+     "area": "기타",
+     "category": "전문교과",
+     "credits": "-"
+    }
+   ],
+   "3": [
+    {
+     "subject": "영어 회화",
+     "area": "영어",
+     "category": "일반선택",
+     "credits": "4"
+    },
+    {
+     "subject": "한국사",
+     "area": "한국사",
+     "category": "공통과목",
+     "credits": "2"
+    },
+    {
+     "subject": "통합사회",
+     "area": "사회",
+     "category": "공통과목",
+     "credits": "4"
+    },
+    {
+     "subject": "운동과 건강",
+     "area": "체육",
+     "category": "일반선택",
+     "credits": "4"
+    },
+    {
+     "subject": "성공적인 직업 생활",
+     "area": "기타",
+     "category": "전문교과",
+     "credits": "4"
+    },
+    {
+     "subject": "노동인권(고시외)",
+     "area": "기타",
+     "category": "전문교과",
+     "credits": "4"
+    },
+    {
+     "subject": "채소 재배",
+     "area": "기타",
+     "category": "전문교과",
+     "credits": "4"
+    },
+    {
+     "subject": "시설 원예(고시외)",
+     "area": "기타",
+     "category": "전문교과",
+     "credits": "-"
+    },
+    {
+     "subject": "식품 위생",
+     "area": "기타",
+     "category": "전문교과",
+     "credits": "6"
+    },
+    {
+     "subject": "식품 가공 기술",
+     "area": "기술",
+     "category": "전문교과",
+     "credits": "-"
+    },
+    {
+     "subject": "바리스타",
+     "area": "기타",
+     "category": "전문교과",
+     "credits": "6"
+    },
+    {
+     "subject": "발명과 문제해결(고시외)",
+     "area": "기술",
+     "category": "전문교과",
+     "credits": "6"
+    },
+    {
+     "subject": "반려동물 행동교정(고시외)",
+     "area": "기타",
+     "category": "전문교과",
+     "credits": "6"
+    },
+    {
+     "subject": "애완동물 미용",
+     "area": "기타",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "수의 보조",
+     "area": "기타",
+     "category": "진로선택",
+     "credits": "8"
+    },
+    {
+     "subject": "펫패션(고시외)",
+     "area": "기타",
+     "category": "진로선택",
+     "credits": "4"
+    },
+    {
+     "subject": "펫푸드(고시외)",
+     "area": "기타",
+     "category": "진로선택",
+     "credits": "4"
+    },
+    {
+     "subject": "발명과 디자인(고시외)",
+     "area": "예술",
+     "category": "진로선택",
+     "credits": "4"
+    },
+    {
+     "subject": "농업 기초 기술",
+     "area": "기술",
+     "category": "전문교과",
+     "credits": "2"
+    },
+    {
+     "subject": "한국 조리",
+     "area": "기타",
+     "category": "전문교과",
+     "credits": "-"
+    },
+    {
+     "subject": "서양 조리",
+     "area": "기타",
+     "category": "전문교과",
+     "credits": "-"
+    },
+    {
+     "subject": "한국사1",
+     "area": "사회",
+     "category": "공통과목",
+     "credits": "3"
+    },
+    {
+     "subject": "한국사2",
+     "area": "사회",
+     "category": "공통과목",
+     "credits": "3"
+    },
+    {
+     "subject": "통합사회1",
+     "area": "사회",
+     "category": "공통과목",
+     "credits": "3"
+    },
+    {
+     "subject": "통합사회2",
+     "area": "사회",
+     "category": "공통과목",
+     "credits": "3"
+    },
+    {
+     "subject": "스포츠 생활1",
+     "area": "체육",
+     "category": "융합선택",
+     "credits": "2"
+    },
+    {
+     "subject": "스포츠 생활2",
+     "area": "체육",
+     "category": "융합선택",
+     "credits": "2"
+    },
+    {
+     "subject": "노동 인권과 산업 안전 보건",
+     "area": "기타",
+     "category": "전문교과",
+     "credits": "3"
+    },
+    {
+     "subject": "조경 설계 심화(고시외)",
+     "area": "기타",
+     "category": "전문교과",
+     "credits": "-"
+    },
+    {
+     "subject": "식품 가공 기술 심화(고시외)",
+     "area": "기술",
+     "category": "전문교과",
+     "credits": "8"
+    },
+    {
+     "subject": "식품 위생 심화(고시외)",
+     "area": "기타",
+     "category": "전문교과",
+     "credits": "2"
+    },
+    {
+     "subject": "제빵 심화(고시외)",
+     "area": "기타",
+     "category": "전문교과",
+     "credits": "4"
+    },
+    {
+     "subject": "발명과 메이커",
+     "area": "기술",
+     "category": "전문교과",
+     "credits": "3"
+    },
+    {
+     "subject": "트리밍(고시외)",
+     "area": "기타",
+     "category": "전문교과",
+     "credits": "-"
+    },
+    {
+     "subject": "한식 조리 심화(고시외)",
+     "area": "기타",
+     "category": "전문교과",
+     "credits": "-"
+    },
+    {
+     "subject": "양식 조리 심화(고시외)",
+     "area": "기타",
+     "category": "전문교과",
+     "credits": "-"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,330 @@
+{
+ "schemaVersion": "4.1",
+ "schoolId": "seoul-seongbuk-f8975288",
+ "name": "서울동구고등학교",
+ "schoolType": "특성화고",
+ "region": {
+  "sido": "서울특별시",
+  "sigungu": "성북구"
+ },
+ "source": "학교알리미 교육과정 편성·운영(2-가) 첨부파일 자동 정리 (2026 공시)",
+ "confidence": "자동 추출 — 원본 대조 권장",
+ "schoolinfoId": "f8975288-9d86-4bda-b14c-d8b907014063",
+ "branches": [
+  "서울성북"
+ ],
+ "referenceGroup": null,
+ "programs": [],
+ "professionalSubjects": [
+  {
+   "name": "성공적인 직업생활",
+   "track": "전문교과",
+   "grade": 3
+  },
+  {
+   "name": "사무 행정",
+   "track": "전문교과",
+   "grade": 3
+  },
+  {
+   "name": "회계 실무",
+   "track": "전문교과",
+   "grade": 3
+  },
+  {
+   "name": "수출입 관리",
+   "track": "전문교과",
+   "grade": 3
+  },
+  {
+   "name": "기업자원통합관리",
+   "track": "전문교과",
+   "grade": 3
+  },
+  {
+   "name": "증권 거래 업무",
+   "track": "전문교과",
+   "grade": 3
+  },
+  {
+   "name": "인공지능과 미래사회",
+   "track": "전문교과",
+   "grade": 3
+  },
+  {
+   "name": "방송 콘텐츠 제작",
+   "track": "전문교과",
+   "grade": 3
+  },
+  {
+   "name": "콘텐츠 사용자 서비스",
+   "track": "전문교과",
+   "grade": 3
+  },
+  {
+   "name": "게임 콘텐츠 제작",
+   "track": "전문교과",
+   "grade": 3
+  },
+  {
+   "name": "색채 디자인",
+   "track": "전문교과",
+   "grade": 3
+  },
+  {
+   "name": "컴퓨터 그래픽",
+   "track": "전문교과",
+   "grade": 3
+  },
+  {
+   "name": "시각 디자인",
+   "track": "전문교과",
+   "grade": 3
+  },
+  {
+   "name": "연극 제작 실습",
+   "track": "전문교과",
+   "grade": 3
+  },
+  {
+   "name": "음악 콘텐츠 제작",
+   "track": "전문교과",
+   "grade": 3
+  },
+  {
+   "name": "공연 실습",
+   "track": "전문교과",
+   "grade": 3
+  },
+  {
+   "name": "커뮤니케이션",
+   "track": "전문교과",
+   "grade": 3
+  },
+  {
+   "name": "스마트 문화 앱 콘텐츠 제작",
+   "track": "전문교과",
+   "grade": 3
+  },
+  {
+   "name": "캐릭터 제작",
+   "track": "전문교과",
+   "grade": 3
+  },
+  {
+   "name": "안무",
+   "track": "전문교과",
+   "grade": 3
+  }
+ ],
+ "tracks": [
+  {
+   "trackId": "y2015",
+   "label": "2015 개정 (2024 입학생)",
+   "phases": [
+    {
+     "phaseId": "g3",
+     "label": "3학년 선택 과목",
+     "grade": 3,
+     "requiredPickCount": null,
+     "totalCredits": null,
+     "options": [
+      {
+       "subject": "문학",
+       "area": "국어",
+       "category": "일반선택",
+       "credits": 1.0
+      },
+      {
+       "subject": "독서",
+       "area": "국어",
+       "category": "일반선택",
+       "credits": 3.0
+      },
+      {
+       "subject": "수학과제 탐구",
+       "area": "수학",
+       "category": "진로선택",
+       "credits": 3.0
+      },
+      {
+       "subject": "스포츠 생활",
+       "area": "체육",
+       "category": "진로선택",
+       "credits": 2.0
+      }
+     ]
+    }
+   ],
+   "curriculum": "2015"
+  }
+ ],
+ "achievement": null,
+ "gradeStats": {},
+ "subjectAchievement": null,
+ "metrics": null,
+ "creditPlan": {
+  "source": "학교알리미 교육과정 편성·운영(2-가) 첨부 학점배당표 · 2015 개정 (2024 입학생)",
+  "note": "첨부 문서에서 자동으로 읽어 정리했습니다. 학년·학기 배치와 학점은 원본과 대조해 주세요. 묶음 선택(택N)은 표시하지 않았습니다.",
+  "byGrade": {
+   "3": [
+    {
+     "subject": "문학",
+     "area": "국어",
+     "category": "일반선택",
+     "credits": "1"
+    },
+    {
+     "subject": "독서",
+     "area": "국어",
+     "category": "일반선택",
+     "credits": "3"
+    },
+    {
+     "subject": "수학Ⅱ",
+     "area": "수학",
+     "category": "공통과목",
+     "credits": "3"
+    },
+    {
+     "subject": "수학과제 탐구",
+     "area": "수학",
+     "category": "진로선택",
+     "credits": "3"
+    },
+    {
+     "subject": "영어Ⅱ",
+     "area": "영어",
+     "category": "공통과목",
+     "credits": "3"
+    },
+    {
+     "subject": "스포츠 생활",
+     "area": "체육",
+     "category": "진로선택",
+     "credits": "2"
+    },
+    {
+     "subject": "성공적인 직업생활",
+     "area": "기타",
+     "category": "전문교과",
+     "credits": "6"
+    },
+    {
+     "subject": "사무 행정",
+     "area": "기타",
+     "category": "전문교과",
+     "credits": "6"
+    },
+    {
+     "subject": "회계 실무",
+     "area": "기타",
+     "category": "전문교과",
+     "credits": "2"
+    },
+    {
+     "subject": "수출입 관리",
+     "area": "기타",
+     "category": "전문교과",
+     "credits": "2"
+    },
+    {
+     "subject": "기업자원통합관리",
+     "area": "기타",
+     "category": "전문교과",
+     "credits": "2"
+    },
+    {
+     "subject": "증권 거래 업무",
+     "area": "기타",
+     "category": "전문교과",
+     "credits": "7"
+    },
+    {
+     "subject": "인공지능과 미래사회",
+     "area": "정보",
+     "category": "전문교과",
+     "credits": "2"
+    },
+    {
+     "subject": "방송 콘텐츠 제작",
+     "area": "기타",
+     "category": "전문교과",
+     "credits": "2"
+    },
+    {
+     "subject": "콘텐츠 사용자 서비스",
+     "area": "기타",
+     "category": "전문교과",
+     "credits": "2"
+    },
+    {
+     "subject": "게임 콘텐츠 제작",
+     "area": "기타",
+     "category": "전문교과",
+     "credits": "6"
+    },
+    {
+     "subject": "색채 디자인",
+     "area": "예술",
+     "category": "전문교과",
+     "credits": "6"
+    },
+    {
+     "subject": "컴퓨터 그래픽",
+     "area": "정보",
+     "category": "전문교과",
+     "credits": "-"
+    },
+    {
+     "subject": "시각 디자인",
+     "area": "예술",
+     "category": "전문교과",
+     "credits": "4"
+    },
+    {
+     "subject": "연극 제작 실습",
+     "area": "예술",
+     "category": "전문교과",
+     "credits": "4"
+    },
+    {
+     "subject": "음악 콘텐츠 제작",
+     "area": "예술",
+     "category": "전문교과",
+     "credits": "2"
+    },
+    {
+     "subject": "공연 실습",
+     "area": "예술",
+     "category": "전문교과",
+     "credits": "4"
+    },
+    {
+     "subject": "커뮤니케이션",
+     "area": "기타",
+     "category": "전문교과",
+     "credits": "2"
+    },
+    {
+     "subject": "스마트 문화 앱 콘텐츠 제작",
+     "area": "사회",
+     "category": "전문교과",
+     "credits": "2"
+    },
+    {
+     "subject": "캐릭터 제작",
+     "area": "기타",
+     "category": "전문교과",
+     "credits": "2"
+    },
+    {
+     "subject": "안무",
+     "area": "예술",
+     "category": "전문교과",
+     "credits": "2"
+    }
+   ]
+  }
+ }
+}

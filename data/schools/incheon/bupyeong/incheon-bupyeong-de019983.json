@@ -1,0 +1,1451 @@
+{
+ "schemaVersion": "4.1",
+ "schoolId": "incheon-bupyeong-de019983",
+ "name": "인천진산과학고등학교",
+ "schoolType": "특목고",
+ "region": {
+  "sido": "인천광역시",
+  "sigungu": "부평구"
+ },
+ "source": "학교알리미 교육과정 편성·운영(2-가) 첨부파일 자동 정리 (2026 공시)",
+ "confidence": "자동 추출 — 원본 대조 권장",
+ "schoolinfoId": "de019983-abd7-4795-ac52-07f213e14532",
+ "branches": [
+  "목동"
+ ],
+ "referenceGroup": null,
+ "programs": [],
+ "professionalSubjects": [
+  {
+   "name": "지구시스템의 이해",
+   "track": "전문교과",
+   "grade": 2
+  },
+  {
+   "name": "지구환경과학Ⅰ",
+   "track": "전문교과",
+   "grade": 3
+  },
+  {
+   "name": "심화 수학Ⅱ",
+   "track": "전문교과",
+   "grade": 2
+  },
+  {
+   "name": "고급 물리학",
+   "track": "전문교과",
+   "grade": 2
+  },
+  {
+   "name": "고급 화학",
+   "track": "전문교과",
+   "grade": 2
+  },
+  {
+   "name": "고급 생명과학",
+   "track": "전문교과",
+   "grade": 2
+  },
+  {
+   "name": "고급 지구과학",
+   "track": "전문교과",
+   "grade": 2
+  },
+  {
+   "name": "물리학 주제 토론",
+   "track": "전문교과",
+   "grade": 2
+  },
+  {
+   "name": "융합과학 탐구",
+   "track": "전문교과",
+   "grade": 2
+  },
+  {
+   "name": "생태와 환경",
+   "track": "전문교과",
+   "grade": 2
+  },
+  {
+   "name": "화학 원리 탐구",
+   "track": "전문교과",
+   "grade": 2
+  },
+  {
+   "name": "유전학개론",
+   "track": "전문교과",
+   "grade": 2
+  },
+  {
+   "name": "고급 수학Ⅰ",
+   "track": "전문교과",
+   "grade": 2
+  },
+  {
+   "name": "응용 이산수학",
+   "track": "전문교과",
+   "grade": 2
+  },
+  {
+   "name": "AP 미적분학Ⅰ",
+   "track": "전문교과",
+   "grade": 3
+  },
+  {
+   "name": "수학과 인공지능",
+   "track": "전문교과",
+   "grade": 3
+  },
+  {
+   "name": "고급 수학Ⅱ",
+   "track": "전문교과",
+   "grade": 3
+  },
+  {
+   "name": "AP 선형대수학",
+   "track": "전문교과",
+   "grade": 3
+  },
+  {
+   "name": "물리학 실험",
+   "track": "전문교과",
+   "grade": 3
+  },
+  {
+   "name": "화학 실험",
+   "track": "전문교과",
+   "grade": 3
+  },
+  {
+   "name": "생명과학 실험",
+   "track": "전문교과",
+   "grade": 3
+  },
+  {
+   "name": "지구과학 실험",
+   "track": "전문교과",
+   "grade": 3
+  },
+  {
+   "name": "AP 일반 화학Ⅱ",
+   "track": "전문교과",
+   "grade": 3
+  },
+  {
+   "name": "AP 일반 물리Ⅱ",
+   "track": "전문교과",
+   "grade": 3
+  },
+  {
+   "name": "일반생물학(AP)",
+   "track": "전문교과",
+   "grade": 3
+  },
+  {
+   "name": "지구환경과학 Ⅱ",
+   "track": "전문교과",
+   "grade": 3
+  },
+  {
+   "name": "AP 일반 화학Ι",
+   "track": "전문교과",
+   "grade": 3
+  },
+  {
+   "name": "AP 일반 물리Ι",
+   "track": "전문교과",
+   "grade": 3
+  },
+  {
+   "name": "AP일반생물학",
+   "track": "전문교과",
+   "grade": 3
+  }
+ ],
+ "tracks": [
+  {
+   "trackId": "y2022",
+   "label": "2022 개정 (2026 입학생)",
+   "phases": [
+    {
+     "phaseId": "g2",
+     "label": "2학년 선택 과목",
+     "grade": 2,
+     "requiredPickCount": null,
+     "totalCredits": null,
+     "options": [
+      {
+       "subject": "독서와 작문",
+       "area": "국어",
+       "category": "일반선택",
+       "credits": 3.0
+      },
+      {
+       "subject": "전문 수학",
+       "area": "수학",
+       "category": "진로선택",
+       "credits": 4.0
+      },
+      {
+       "subject": "미적분Ⅱ",
+       "area": "수학",
+       "category": "진로선택",
+       "credits": 3.0
+      },
+      {
+       "subject": "영어 발표와 토론",
+       "area": "영어",
+       "category": "진로선택",
+       "credits": 3.0
+      },
+      {
+       "subject": "영어Ⅰ",
+       "area": "영어",
+       "category": "진로선택",
+       "credits": 3.0
+      },
+      {
+       "subject": "고급 물리학",
+       "area": "과학",
+       "category": "진로선택",
+       "credits": 3.0
+      },
+      {
+       "subject": "고급 화학",
+       "area": "과학",
+       "category": "진로선택",
+       "credits": 3.0
+      },
+      {
+       "subject": "고급 생명과학",
+       "area": "과학",
+       "category": "진로선택",
+       "credits": 3.0
+      },
+      {
+       "subject": "고급 지구과학",
+       "area": "과학",
+       "category": "진로선택",
+       "credits": 3.0
+      },
+      {
+       "subject": "체육2",
+       "area": "체육",
+       "category": "일반선택",
+       "credits": 2.0
+      },
+      {
+       "subject": "스포츠 문화",
+       "area": "체육",
+       "category": "진로선택",
+       "credits": 1.0
+      },
+      {
+       "subject": "정보과학융합 탐구",
+       "area": "정보",
+       "category": "진로선택",
+       "credits": 2.0
+      },
+      {
+       "subject": "인공지능 기반 정보과학 탐구(가)",
+       "area": "정보",
+       "category": "진로선택",
+       "credits": 2.0
+      },
+      {
+       "subject": "음악",
+       "area": "예술",
+       "category": "일반선택",
+       "credits": 3.0
+      },
+      {
+       "subject": "미술",
+       "area": "예술",
+       "category": "일반선택",
+       "credits": 3.0
+      },
+      {
+       "subject": "물리학 주제토론",
+       "area": "과학",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "화학 원리 탐구",
+       "area": "과학",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "유전학개론",
+       "area": "기타",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "융합과학 탐구",
+       "area": "과학",
+       "category": "융합선택",
+       "credits": null
+      },
+      {
+       "subject": "고급 대수",
+       "area": "수학",
+       "category": "진로선택",
+       "credits": 6.0
+      },
+      {
+       "subject": "이산 수학",
+       "area": "수학",
+       "category": "진로선택",
+       "credits": 6.0
+      }
+     ]
+    },
+    {
+     "phaseId": "g3",
+     "label": "3학년 선택 과목",
+     "grade": 3,
+     "requiredPickCount": null,
+     "totalCredits": null,
+     "options": [
+      {
+       "subject": "주제 탐구 독서",
+       "area": "국어",
+       "category": "진로선택",
+       "credits": 3.0
+      },
+      {
+       "subject": "사회문제 탐구",
+       "area": "사회",
+       "category": "융합선택",
+       "credits": 3.0
+      },
+      {
+       "subject": "과학과제 연구",
+       "area": "과학",
+       "category": "진로선택",
+       "credits": 2.0
+      },
+      {
+       "subject": "스포츠 생활1",
+       "area": "체육",
+       "category": "융합선택",
+       "credits": 2.0
+      },
+      {
+       "subject": "스포츠 생활2",
+       "area": "체육",
+       "category": "융합선택",
+       "credits": 2.0
+      },
+      {
+       "subject": "논술",
+       "area": "교양",
+       "category": "융합선택",
+       "credits": 2.0
+      },
+      {
+       "subject": "진로와 직업",
+       "area": "교양",
+       "category": "진로선택",
+       "credits": 3.0
+      },
+      {
+       "subject": "음악 감상과 비평",
+       "area": "예술",
+       "category": "진로선택",
+       "credits": 3.0
+      },
+      {
+       "subject": "미술 감상과 비평",
+       "area": "예술",
+       "category": "진로선택",
+       "credits": 3.0
+      },
+      {
+       "subject": "고급 미적분",
+       "area": "수학",
+       "category": "진로선택",
+       "credits": 6.0
+      },
+      {
+       "subject": "AP선형대수학",
+       "area": "수학",
+       "category": "진로선택",
+       "credits": 6.0
+      },
+      {
+       "subject": "AP미적분학",
+       "area": "수학",
+       "category": "진로선택",
+       "credits": 6.0
+      },
+      {
+       "subject": "수학세미나Ⅰ",
+       "area": "수학",
+       "category": "진로선택",
+       "credits": 6.0
+      },
+      {
+       "subject": "물리학 실험",
+       "area": "과학",
+       "category": "진로선택",
+       "credits": 6.0
+      },
+      {
+       "subject": "화학 실험",
+       "area": "과학",
+       "category": "진로선택",
+       "credits": 6.0
+      },
+      {
+       "subject": "생명과학 실험",
+       "area": "과학",
+       "category": "진로선택",
+       "credits": 6.0
+      },
+      {
+       "subject": "지구과학 실험",
+       "area": "과학",
+       "category": "진로선택",
+       "credits": 6.0
+      },
+      {
+       "subject": "AP일반물리Ⅰ",
+       "area": "과학",
+       "category": "진로선택",
+       "credits": 8.0
+      },
+      {
+       "subject": "AP일반화학Ⅰ",
+       "area": "과학",
+       "category": "진로선택",
+       "credits": 8.0
+      },
+      {
+       "subject": "AP일반생물학",
+       "area": "기타",
+       "category": "진로선택",
+       "credits": 8.0
+      },
+      {
+       "subject": "AP일반물리Ⅱ",
+       "area": "과학",
+       "category": "진로선택",
+       "credits": 8.0
+      },
+      {
+       "subject": "AP일반화학Ⅱ",
+       "area": "과학",
+       "category": "진로선택",
+       "credits": 8.0
+      },
+      {
+       "subject": "생명과학 주제 토론",
+       "area": "과학",
+       "category": "진로선택",
+       "credits": 8.0
+      },
+      {
+       "subject": "지구과학 주제 토론",
+       "area": "과학",
+       "category": "진로선택",
+       "credits": 8.0
+      }
+     ]
+    }
+   ],
+   "curriculum": "2022"
+  },
+  {
+   "trackId": "y2015",
+   "label": "2015 개정 (2024 입학생) · 비교용",
+   "phases": [
+    {
+     "phaseId": "g2",
+     "label": "2학년 선택 과목",
+     "grade": 2,
+     "requiredPickCount": null,
+     "totalCredits": null,
+     "options": [
+      {
+       "subject": "고전 읽기",
+       "area": "국어",
+       "category": "진로선택",
+       "credits": 3.0
+      },
+      {
+       "subject": "영어Ⅰ",
+       "area": "영어",
+       "category": "일반선택",
+       "credits": 4.0
+      },
+      {
+       "subject": "과학과제 연구",
+       "area": "과학",
+       "category": "진로선택",
+       "credits": 1.0
+      },
+      {
+       "subject": "운동과 건강",
+       "area": "체육",
+       "category": "일반선택",
+       "credits": 3.0
+      },
+      {
+       "subject": "논술",
+       "area": "교양",
+       "category": "일반선택",
+       "credits": 2.0
+      },
+      {
+       "subject": "음악 연주",
+       "area": "예술",
+       "category": "진로선택",
+       "credits": 3.0
+      },
+      {
+       "subject": "미술 창작",
+       "area": "예술",
+       "category": "진로선택",
+       "credits": 3.0
+      }
+     ]
+    },
+    {
+     "phaseId": "g3",
+     "label": "3학년 선택 과목",
+     "grade": 3,
+     "requiredPickCount": null,
+     "totalCredits": null,
+     "options": [
+      {
+       "subject": "독서",
+       "area": "국어",
+       "category": "일반선택",
+       "credits": 4.0
+      },
+      {
+       "subject": "영어Ⅱ",
+       "area": "영어",
+       "category": "일반선택",
+       "credits": 4.0
+      },
+      {
+       "subject": "스포츠 생활",
+       "area": "체육",
+       "category": "진로선택",
+       "credits": 4.0
+      },
+      {
+       "subject": "인공지능 기초",
+       "area": "정보",
+       "category": "진로선택",
+       "credits": 2.0
+      },
+      {
+       "subject": "진로와 직업",
+       "area": "교양",
+       "category": "일반선택",
+       "credits": 4.0
+      },
+      {
+       "subject": "세계사",
+       "area": "사회",
+       "category": "일반선택",
+       "credits": 4.0
+      },
+      {
+       "subject": "경제",
+       "area": "사회",
+       "category": "일반선택",
+       "credits": 4.0
+      },
+      {
+       "subject": "일본어Ⅰ",
+       "area": "제2외국어",
+       "category": "일반선택",
+       "credits": 4.0
+      },
+      {
+       "subject": "중국어Ⅰ",
+       "area": "제2외국어",
+       "category": "일반선택",
+       "credits": 4.0
+      },
+      {
+       "subject": "한문Ⅰ",
+       "area": "한문",
+       "category": "일반선택",
+       "credits": 4.0
+      },
+      {
+       "subject": "음악 감상과 비평",
+       "area": "예술",
+       "category": "진로선택",
+       "credits": 2.0
+      },
+      {
+       "subject": "미술 감상과 비평",
+       "area": "예술",
+       "category": "진로선택",
+       "credits": 2.0
+      }
+     ]
+    }
+   ],
+   "curriculum": "2015"
+  }
+ ],
+ "achievement": null,
+ "gradeStats": {},
+ "subjectAchievement": null,
+ "metrics": null,
+ "creditPlan": {
+  "source": "학교알리미 교육과정 편성·운영(2-가) 첨부 학점배당표 · 2022 개정 (2026 입학생)",
+  "note": "첨부 문서에서 자동으로 읽어 정리했습니다. 학년·학기 배치와 학점은 원본과 대조해 주세요. 묶음 선택(택N)은 표시하지 않았습니다.",
+  "byGrade": {
+   "1": [
+    {
+     "subject": "공통국어1",
+     "area": "국어",
+     "category": "공통과목",
+     "credits": "3"
+    },
+    {
+     "subject": "공통국어2",
+     "area": "국어",
+     "category": "일반선택",
+     "credits": "3"
+    },
+    {
+     "subject": "공통수학1",
+     "area": "수학",
+     "category": "공통과목",
+     "credits": "3"
+    },
+    {
+     "subject": "공통수학2",
+     "area": "수학",
+     "category": "공통과목",
+     "credits": "3"
+    },
+    {
+     "subject": "심화수학",
+     "area": "수학",
+     "category": "진로선택",
+     "credits": "6"
+    },
+    {
+     "subject": "공통영어1",
+     "area": "영어",
+     "category": "공통과목",
+     "credits": "3"
+    },
+    {
+     "subject": "공통영어2",
+     "area": "영어",
+     "category": "공통과목",
+     "credits": "3"
+    },
+    {
+     "subject": "통합사회1",
+     "area": "사회",
+     "category": "공통과목",
+     "credits": "3"
+    },
+    {
+     "subject": "통합사회2",
+     "area": "사회",
+     "category": "공통과목",
+     "credits": "3"
+    },
+    {
+     "subject": "통합과학1",
+     "area": "과학",
+     "category": "공통과목",
+     "credits": "3"
+    },
+    {
+     "subject": "통합과학2",
+     "area": "과학",
+     "category": "공통과목",
+     "credits": "3"
+    },
+    {
+     "subject": "과학탐구실험1",
+     "area": "과학",
+     "category": "공통과목",
+     "credits": "1"
+    },
+    {
+     "subject": "역학과 에너지",
+     "area": "과학",
+     "category": "진로선택",
+     "credits": "3"
+    },
+    {
+     "subject": "전자기와 양자",
+     "area": "과학",
+     "category": "진로선택",
+     "credits": "3"
+    },
+    {
+     "subject": "화학",
+     "area": "과학",
+     "category": "일반선택",
+     "credits": "3"
+    },
+    {
+     "subject": "물질과 에너지",
+     "area": "과학",
+     "category": "진로선택",
+     "credits": "3"
+    },
+    {
+     "subject": "세포와 물질대사",
+     "area": "과학",
+     "category": "진로선택",
+     "credits": "3"
+    },
+    {
+     "subject": "행성우주과학",
+     "area": "과학",
+     "category": "진로선택",
+     "credits": "3"
+    },
+    {
+     "subject": "체육1",
+     "area": "체육",
+     "category": "일반선택",
+     "credits": "2"
+    },
+    {
+     "subject": "스포츠 과학",
+     "area": "체육",
+     "category": "진로선택",
+     "credits": "1"
+    },
+    {
+     "subject": "정보과학",
+     "area": "정보",
+     "category": "진로선택",
+     "credits": "2"
+    },
+    {
+     "subject": "데이터 시각과 프로그래밍",
+     "area": "정보",
+     "category": "진로선택",
+     "credits": "2"
+    }
+   ],
+   "2": [
+    {
+     "subject": "독서와 작문",
+     "area": "국어",
+     "category": "일반선택",
+     "credits": "3"
+    },
+    {
+     "subject": "전문 수학",
+     "area": "수학",
+     "category": "진로선택",
+     "credits": "4"
+    },
+    {
+     "subject": "미적분Ⅱ",
+     "area": "수학",
+     "category": "진로선택",
+     "credits": "3"
+    },
+    {
+     "subject": "영어 발표와 토론",
+     "area": "영어",
+     "category": "진로선택",
+     "credits": "3"
+    },
+    {
+     "subject": "영어Ⅰ",
+     "area": "영어",
+     "category": "진로선택",
+     "credits": "3"
+    },
+    {
+     "subject": "한국사1",
+     "area": "사회",
+     "category": "공통과목",
+     "credits": "3"
+    },
+    {
+     "subject": "한국사2",
+     "area": "사회",
+     "category": "공통과목",
+     "credits": "3"
+    },
+    {
+     "subject": "과학탐구실험2",
+     "area": "과학",
+     "category": "공통과목",
+     "credits": "1"
+    },
+    {
+     "subject": "고급 물리학",
+     "area": "과학",
+     "category": "진로선택",
+     "credits": "3"
+    },
+    {
+     "subject": "고급 화학",
+     "area": "과학",
+     "category": "진로선택",
+     "credits": "3"
+    },
+    {
+     "subject": "고급 생명과학",
+     "area": "과학",
+     "category": "진로선택",
+     "credits": "3"
+    },
+    {
+     "subject": "고급 지구과학",
+     "area": "과학",
+     "category": "진로선택",
+     "credits": "3"
+    },
+    {
+     "subject": "체육2",
+     "area": "체육",
+     "category": "일반선택",
+     "credits": "2"
+    },
+    {
+     "subject": "스포츠 문화",
+     "area": "체육",
+     "category": "진로선택",
+     "credits": "1"
+    },
+    {
+     "subject": "정보과학융합 탐구",
+     "area": "정보",
+     "category": "진로선택",
+     "credits": "2"
+    },
+    {
+     "subject": "인공지능 기반 정보과학 탐구(가)",
+     "area": "정보",
+     "category": "진로선택",
+     "credits": "2"
+    },
+    {
+     "subject": "음악",
+     "area": "예술",
+     "category": "일반선택",
+     "credits": "3"
+    },
+    {
+     "subject": "미술",
+     "area": "예술",
+     "category": "일반선택",
+     "credits": "3"
+    },
+    {
+     "subject": "물리학 주제토론",
+     "area": "과학",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "화학 원리 탐구",
+     "area": "과학",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "유전학개론",
+     "area": "기타",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "지구시스템의 이해",
+     "area": "과학",
+     "category": "전문교과",
+     "credits": "-"
+    },
+    {
+     "subject": "융합과학 탐구",
+     "area": "과학",
+     "category": "융합선택",
+     "credits": "-"
+    },
+    {
+     "subject": "고급 대수",
+     "area": "수학",
+     "category": "진로선택",
+     "credits": "6"
+    },
+    {
+     "subject": "이산 수학",
+     "area": "수학",
+     "category": "진로선택",
+     "credits": "6"
+    }
+   ],
+   "3": [
+    {
+     "subject": "주제 탐구 독서",
+     "area": "국어",
+     "category": "진로선택",
+     "credits": "3"
+    },
+    {
+     "subject": "사회문제 탐구",
+     "area": "사회",
+     "category": "융합선택",
+     "credits": "3"
+    },
+    {
+     "subject": "과학과제 연구",
+     "area": "과학",
+     "category": "진로선택",
+     "credits": "2"
+    },
+    {
+     "subject": "스포츠 생활1",
+     "area": "체육",
+     "category": "융합선택",
+     "credits": "2"
+    },
+    {
+     "subject": "스포츠 생활2",
+     "area": "체육",
+     "category": "융합선택",
+     "credits": "2"
+    },
+    {
+     "subject": "논술",
+     "area": "교양",
+     "category": "융합선택",
+     "credits": "2"
+    },
+    {
+     "subject": "진로와 직업",
+     "area": "교양",
+     "category": "진로선택",
+     "credits": "3"
+    },
+    {
+     "subject": "음악 감상과 비평",
+     "area": "예술",
+     "category": "진로선택",
+     "credits": "3"
+    },
+    {
+     "subject": "미술 감상과 비평",
+     "area": "예술",
+     "category": "진로선택",
+     "credits": "3"
+    },
+    {
+     "subject": "고급 미적분",
+     "area": "수학",
+     "category": "진로선택",
+     "credits": "6"
+    },
+    {
+     "subject": "AP선형대수학",
+     "area": "수학",
+     "category": "진로선택",
+     "credits": "6"
+    },
+    {
+     "subject": "AP미적분학",
+     "area": "수학",
+     "category": "진로선택",
+     "credits": "6"
+    },
+    {
+     "subject": "수학세미나Ⅰ",
+     "area": "수학",
+     "category": "진로선택",
+     "credits": "6"
+    },
+    {
+     "subject": "물리학 실험",
+     "area": "과학",
+     "category": "진로선택",
+     "credits": "6"
+    },
+    {
+     "subject": "화학 실험",
+     "area": "과학",
+     "category": "진로선택",
+     "credits": "6"
+    },
+    {
+     "subject": "생명과학 실험",
+     "area": "과학",
+     "category": "진로선택",
+     "credits": "6"
+    },
+    {
+     "subject": "지구과학 실험",
+     "area": "과학",
+     "category": "진로선택",
+     "credits": "6"
+    },
+    {
+     "subject": "AP일반물리Ⅰ",
+     "area": "과학",
+     "category": "진로선택",
+     "credits": "8"
+    },
+    {
+     "subject": "AP일반화학Ⅰ",
+     "area": "과학",
+     "category": "진로선택",
+     "credits": "8"
+    },
+    {
+     "subject": "AP일반생물학",
+     "area": "기타",
+     "category": "진로선택",
+     "credits": "8"
+    },
+    {
+     "subject": "지구환경과학Ⅰ",
+     "area": "과학",
+     "category": "전문교과",
+     "credits": "8"
+    },
+    {
+     "subject": "AP일반물리Ⅱ",
+     "area": "과학",
+     "category": "진로선택",
+     "credits": "8"
+    },
+    {
+     "subject": "AP일반화학Ⅱ",
+     "area": "과학",
+     "category": "진로선택",
+     "credits": "8"
+    },
+    {
+     "subject": "생명과학 주제 토론",
+     "area": "과학",
+     "category": "진로선택",
+     "credits": "8"
+    },
+    {
+     "subject": "지구과학 주제 토론",
+     "area": "과학",
+     "category": "진로선택",
+     "credits": "8"
+    }
+   ]
+  },
+  "alt": {
+   "label": "2015 개정 (2024 입학생) · 비교용",
+   "source": "학교알리미 2-가 첨부 학점배당표",
+   "byGrade": {
+    "1": [
+     {
+      "subject": "국어",
+      "area": "국어",
+      "category": "공통과목",
+      "credits": "6"
+     },
+     {
+      "subject": "수학",
+      "area": "수학",
+      "category": "공통과목",
+      "credits": "6"
+     },
+     {
+      "subject": "심화 수학Ⅰ",
+      "area": "수학",
+      "category": "일반선택",
+      "credits": "6"
+     },
+     {
+      "subject": "영어",
+      "area": "영어",
+      "category": "공통과목",
+      "credits": "6"
+     },
+     {
+      "subject": "통합사회",
+      "area": "사회",
+      "category": "공통과목",
+      "credits": "6"
+     },
+     {
+      "subject": "통합과학",
+      "area": "과학",
+      "category": "공통과목",
+      "credits": "6"
+     },
+     {
+      "subject": "생명과학Ⅰ",
+      "area": "과학",
+      "category": "일반선택",
+      "credits": "4"
+     },
+     {
+      "subject": "물리학Ⅱ",
+      "area": "과학",
+      "category": "진로선택",
+      "credits": "2"
+     },
+     {
+      "subject": "화학Ⅱ",
+      "area": "과학",
+      "category": "진로선택",
+      "credits": "2"
+     },
+     {
+      "subject": "지구과학Ⅱ",
+      "area": "과학",
+      "category": "진로선택",
+      "credits": "2"
+     },
+     {
+      "subject": "과학과제 연구",
+      "area": "과학",
+      "category": "진로선택",
+      "credits": "1"
+     },
+     {
+      "subject": "체육",
+      "area": "체육",
+      "category": "일반선택",
+      "credits": "3"
+     },
+     {
+      "subject": "정보",
+      "area": "정보",
+      "category": "일반선택",
+      "credits": "4"
+     },
+     {
+      "subject": "고급 물리학",
+      "area": "과학",
+      "category": "전문교과",
+      "credits": "3"
+     },
+     {
+      "subject": "고급 화학",
+      "area": "과학",
+      "category": "전문교과",
+      "credits": "3"
+     },
+     {
+      "subject": "고급 지구과학",
+      "area": "과학",
+      "category": "전문교과",
+      "credits": "2"
+     }
+    ],
+    "2": [
+     {
+      "subject": "고전 읽기",
+      "area": "국어",
+      "category": "진로선택",
+      "credits": "3"
+     },
+     {
+      "subject": "영어Ⅰ",
+      "area": "영어",
+      "category": "일반선택",
+      "credits": "4"
+     },
+     {
+      "subject": "한국사",
+      "area": "한국사",
+      "category": "공통과목",
+      "credits": "6"
+     },
+     {
+      "subject": "과학과제 연구",
+      "area": "과학",
+      "category": "진로선택",
+      "credits": "1"
+     },
+     {
+      "subject": "운동과 건강",
+      "area": "체육",
+      "category": "일반선택",
+      "credits": "3"
+     },
+     {
+      "subject": "심화 수학Ⅱ",
+      "area": "수학",
+      "category": "전문교과",
+      "credits": "7"
+     },
+     {
+      "subject": "고급 물리학",
+      "area": "과학",
+      "category": "전문교과",
+      "credits": "3"
+     },
+     {
+      "subject": "고급 화학",
+      "area": "과학",
+      "category": "전문교과",
+      "credits": "3"
+     },
+     {
+      "subject": "고급 생명과학",
+      "area": "과학",
+      "category": "전문교과",
+      "credits": "3"
+     },
+     {
+      "subject": "고급 지구과학",
+      "area": "과학",
+      "category": "전문교과",
+      "credits": "3"
+     },
+     {
+      "subject": "논술",
+      "area": "교양",
+      "category": "일반선택",
+      "credits": "2"
+     },
+     {
+      "subject": "음악 연주",
+      "area": "예술",
+      "category": "진로선택",
+      "credits": "3"
+     },
+     {
+      "subject": "미술 창작",
+      "area": "예술",
+      "category": "진로선택",
+      "credits": "3"
+     },
+     {
+      "subject": "물리학 주제 토론",
+      "area": "과학",
+      "category": "전문교과",
+      "credits": "-"
+     },
+     {
+      "subject": "융합과학 탐구",
+      "area": "과학",
+      "category": "전문교과",
+      "credits": "-"
+     },
+     {
+      "subject": "생태와 환경",
+      "area": "교양",
+      "category": "전문교과",
+      "credits": "-"
+     },
+     {
+      "subject": "화학 원리 탐구",
+      "area": "과학",
+      "category": "전문교과",
+      "credits": "-"
+     },
+     {
+      "subject": "유전학개론",
+      "area": "기타",
+      "category": "전문교과",
+      "credits": "-"
+     },
+     {
+      "subject": "지구시스템의 이해",
+      "area": "과학",
+      "category": "전문교과",
+      "credits": "-"
+     },
+     {
+      "subject": "고급 수학Ⅰ",
+      "area": "수학",
+      "category": "전문교과",
+      "credits": "7"
+     },
+     {
+      "subject": "응용 이산수학",
+      "area": "수학",
+      "category": "전문교과",
+      "credits": "7"
+     }
+    ],
+    "3": [
+     {
+      "subject": "독서",
+      "area": "국어",
+      "category": "일반선택",
+      "credits": "4"
+     },
+     {
+      "subject": "영어Ⅱ",
+      "area": "영어",
+      "category": "일반선택",
+      "credits": "4"
+     },
+     {
+      "subject": "스포츠 생활",
+      "area": "체육",
+      "category": "진로선택",
+      "credits": "4"
+     },
+     {
+      "subject": "인공지능 기초",
+      "area": "정보",
+      "category": "진로선택",
+      "credits": "2"
+     },
+     {
+      "subject": "진로와 직업",
+      "area": "교양",
+      "category": "일반선택",
+      "credits": "4"
+     },
+     {
+      "subject": "AP 미적분학Ⅰ",
+      "area": "수학",
+      "category": "전문교과",
+      "credits": "6"
+     },
+     {
+      "subject": "수학과 인공지능",
+      "area": "수학",
+      "category": "전문교과",
+      "credits": "6"
+     },
+     {
+      "subject": "고급 수학Ⅱ",
+      "area": "수학",
+      "category": "전문교과",
+      "credits": "6"
+     },
+     {
+      "subject": "AP 선형대수학",
+      "area": "수학",
+      "category": "전문교과",
+      "credits": "6"
+     },
+     {
+      "subject": "물리학 실험",
+      "area": "과학",
+      "category": "전문교과",
+      "credits": "4"
+     },
+     {
+      "subject": "화학 실험",
+      "area": "과학",
+      "category": "전문교과",
+      "credits": "4"
+     },
+     {
+      "subject": "생명과학 실험",
+      "area": "과학",
+      "category": "전문교과",
+      "credits": "4"
+     },
+     {
+      "subject": "지구과학 실험",
+      "area": "과학",
+      "category": "전문교과",
+      "credits": "4"
+     },
+     {
+      "subject": "AP 일반 화학Ⅱ",
+      "area": "과학",
+      "category": "전문교과",
+      "credits": "8"
+     },
+     {
+      "subject": "AP 일반 물리Ⅱ",
+      "area": "과학",
+      "category": "전문교과",
+      "credits": "8"
+     },
+     {
+      "subject": "일반생물학(AP)",
+      "area": "기타",
+      "category": "전문교과",
+      "credits": "8"
+     },
+     {
+      "subject": "지구환경과학 Ⅱ",
+      "area": "과학",
+      "category": "전문교과",
+      "credits": "8"
+     },
+     {
+      "subject": "AP 일반 화학Ι",
+      "area": "과학",
+      "category": "전문교과",
+      "credits": "8"
+     },
+     {
+      "subject": "AP 일반 물리Ι",
+      "area": "과학",
+      "category": "전문교과",
+      "credits": "8"
+     },
+     {
+      "subject": "AP일반생물학",
+      "area": "기타",
+      "category": "전문교과",
+      "credits": "8"
+     },
+     {
+      "subject": "지구환경과학Ⅰ",
+      "area": "과학",
+      "category": "전문교과",
+      "credits": "8"
+     },
+     {
+      "subject": "세계사",
+      "area": "사회",
+      "category": "일반선택",
+      "credits": "4"
+     },
+     {
+      "subject": "경제",
+      "area": "사회",
+      "category": "일반선택",
+      "credits": "4"
+     },
+     {
+      "subject": "일본어Ⅰ",
+      "area": "제2외국어",
+      "category": "일반선택",
+      "credits": "4"
+     },
+     {
+      "subject": "중국어Ⅰ",
+      "area": "제2외국어",
+      "category": "일반선택",
+      "credits": "4"
+     },
+     {
+      "subject": "한문Ⅰ",
+      "area": "한문",
+      "category": "일반선택",
+      "credits": "4"
+     },
+     {
+      "subject": "음악 감상과 비평",
+      "area": "예술",
+      "category": "진로선택",
+      "credits": "2"
+     },
+     {
+      "subject": "미술 감상과 비평",
+      "area": "예술",
+      "category": "진로선택",
+      "credits": "2"
+     }
+    ]
+   }
+  }
+ }
+}

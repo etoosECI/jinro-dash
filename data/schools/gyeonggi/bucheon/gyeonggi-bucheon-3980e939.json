@@ -1,0 +1,575 @@
+{
+ "schemaVersion": "4.1",
+ "schoolId": "gyeonggi-bucheon-3980e939",
+ "name": "부천고등학교",
+ "schoolType": "일반고",
+ "region": {
+  "sido": "경기도",
+  "sigungu": "부천시"
+ },
+ "source": "학교알리미 교육과정 편성·운영(2-가) 첨부파일 자동 정리 (2026 공시)",
+ "confidence": "자동 추출 — 원본 대조 권장",
+ "schoolinfoId": "3980e939-ce63-46e9-b5f1-a35668f4d578",
+ "branches": [
+  "목동"
+ ],
+ "referenceGroup": null,
+ "programs": [],
+ "professionalSubjects": [],
+ "tracks": [
+  {
+   "trackId": "yx",
+   "label": "편제 (입학연도 미상)",
+   "phases": [
+    {
+     "phaseId": "g2",
+     "label": "2학년 선택 과목",
+     "grade": 2,
+     "requiredPickCount": null,
+     "totalCredits": null,
+     "options": [
+      {
+       "subject": "체육1",
+       "area": "체육",
+       "category": "일반선택",
+       "credits": 2.0
+      },
+      {
+       "subject": "체육2",
+       "area": "체육",
+       "category": "일반선택",
+       "credits": 2.0
+      },
+      {
+       "subject": "문학",
+       "area": "국어",
+       "category": "일반선택",
+       "credits": null
+      },
+      {
+       "subject": "영어Ⅱ",
+       "area": "영어",
+       "category": "일반선택",
+       "credits": null
+      },
+      {
+       "subject": "데이터 과학",
+       "area": "정보",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "운동과 건강",
+       "area": "체육",
+       "category": "일반선택",
+       "credits": null
+      },
+      {
+       "subject": "스포츠 교육",
+       "area": "체육",
+       "category": "융합선택",
+       "credits": null
+      },
+      {
+       "subject": "독서 토론과 글쓰기",
+       "area": "국어",
+       "category": "융합선택",
+       "credits": null
+      },
+      {
+       "subject": "기하",
+       "area": "수학",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "사회와 문화",
+       "area": "사회",
+       "category": "일반선택",
+       "credits": null
+      },
+      {
+       "subject": "법과 사회",
+       "area": "사회",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "정치",
+       "area": "사회",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "세계시민과 지리",
+       "area": "사회",
+       "category": "일반선택",
+       "credits": null
+      },
+      {
+       "subject": "도시의 미래 탐구",
+       "area": "사회",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "현대사회와 윤리",
+       "area": "사회",
+       "category": "일반선택",
+       "credits": null
+      },
+      {
+       "subject": "윤리와 사상",
+       "area": "사회",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "세계사",
+       "area": "사회",
+       "category": "일반선택",
+       "credits": null
+      },
+      {
+       "subject": "역사로 탐구하는 현대 세계",
+       "area": "사회",
+       "category": "융합선택",
+       "credits": null
+      },
+      {
+       "subject": "중국어",
+       "area": "제2외국어",
+       "category": "일반선택",
+       "credits": null
+      },
+      {
+       "subject": "일본어",
+       "area": "제2외국어",
+       "category": "일반선택",
+       "credits": null
+      }
+     ]
+    },
+    {
+     "phaseId": "g3",
+     "label": "3학년 선택 과목",
+     "grade": 3,
+     "requiredPickCount": null,
+     "totalCredits": null,
+     "options": [
+      {
+       "subject": "스포츠 생활1",
+       "area": "체육",
+       "category": "융합선택",
+       "credits": 2.0
+      },
+      {
+       "subject": "스포츠 생활2",
+       "area": "체육",
+       "category": "융합선택",
+       "credits": 2.0
+      },
+      {
+       "subject": "화법과 언어",
+       "area": "국어",
+       "category": "일반선택",
+       "credits": null
+      },
+      {
+       "subject": "언어생활 탐구",
+       "area": "국어",
+       "category": "융합선택",
+       "credits": null
+      },
+      {
+       "subject": "수학과제 탐구",
+       "area": "수학",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "심화 영어 독해와 작문",
+       "area": "영어",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "생태와 환경",
+       "area": "교양",
+       "category": "일반선택",
+       "credits": null
+      },
+      {
+       "subject": "스포츠 개론",
+       "area": "체육",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "스포츠 경기 체력",
+       "area": "체육",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "미적분Ⅱ",
+       "area": "수학",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "인공지능 수학",
+       "area": "수학",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "실용 통계",
+       "area": "수학",
+       "category": "융합선택",
+       "credits": null
+      },
+      {
+       "subject": "경제",
+       "area": "사회",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "사회문제 탐구",
+       "area": "사회",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "금융과 경제생활",
+       "area": "사회",
+       "category": "융합선택",
+       "credits": null
+      },
+      {
+       "subject": "여행지리",
+       "area": "사회",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "기후변화와 지속가능한 세계",
+       "area": "사회",
+       "category": "융합선택",
+       "credits": null
+      },
+      {
+       "subject": "인문학과 윤리",
+       "area": "사회",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "윤리문제 탐구",
+       "area": "사회",
+       "category": "융합선택",
+       "credits": null
+      },
+      {
+       "subject": "중국어 회화",
+       "area": "제2외국어",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "중국 문화",
+       "area": "제2외국어",
+       "category": "융합선택",
+       "credits": null
+      },
+      {
+       "subject": "일본어 회화",
+       "area": "제2외국어",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "일본 문화",
+       "area": "제2외국어",
+       "category": "융합선택",
+       "credits": null
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "achievement": null,
+ "gradeStats": {},
+ "subjectAchievement": null,
+ "metrics": null,
+ "creditPlan": {
+  "source": "학교알리미 교육과정 편성·운영(2-가) 첨부 학점배당표 · 편제 (입학연도 미상)",
+  "note": "첨부 문서에서 자동으로 읽어 정리했습니다. 학년·학기 배치와 학점은 원본과 대조해 주세요. 묶음 선택(택N)은 표시하지 않았습니다.",
+  "byGrade": {
+   "2": [
+    {
+     "subject": "체육1",
+     "area": "체육",
+     "category": "일반선택",
+     "credits": "2"
+    },
+    {
+     "subject": "체육2",
+     "area": "체육",
+     "category": "일반선택",
+     "credits": "2"
+    },
+    {
+     "subject": "문학",
+     "area": "국어",
+     "category": "일반선택",
+     "credits": "-"
+    },
+    {
+     "subject": "영어Ⅱ",
+     "area": "영어",
+     "category": "일반선택",
+     "credits": "-"
+    },
+    {
+     "subject": "데이터 과학",
+     "area": "정보",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "운동과 건강",
+     "area": "체육",
+     "category": "일반선택",
+     "credits": "-"
+    },
+    {
+     "subject": "스포츠 교육",
+     "area": "체육",
+     "category": "융합선택",
+     "credits": "-"
+    },
+    {
+     "subject": "독서 토론과 글쓰기",
+     "area": "국어",
+     "category": "융합선택",
+     "credits": "-"
+    },
+    {
+     "subject": "기하",
+     "area": "수학",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "사회와 문화",
+     "area": "사회",
+     "category": "일반선택",
+     "credits": "-"
+    },
+    {
+     "subject": "법과 사회",
+     "area": "사회",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "정치",
+     "area": "사회",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "세계시민과 지리",
+     "area": "사회",
+     "category": "일반선택",
+     "credits": "-"
+    },
+    {
+     "subject": "도시의 미래 탐구",
+     "area": "사회",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "현대사회와 윤리",
+     "area": "사회",
+     "category": "일반선택",
+     "credits": "-"
+    },
+    {
+     "subject": "윤리와 사상",
+     "area": "사회",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "세계사",
+     "area": "사회",
+     "category": "일반선택",
+     "credits": "-"
+    },
+    {
+     "subject": "역사로 탐구하는 현대 세계",
+     "area": "사회",
+     "category": "융합선택",
+     "credits": "-"
+    },
+    {
+     "subject": "중국어",
+     "area": "제2외국어",
+     "category": "일반선택",
+     "credits": "-"
+    },
+    {
+     "subject": "일본어",
+     "area": "제2외국어",
+     "category": "일반선택",
+     "credits": "-"
+    }
+   ],
+   "3": [
+    {
+     "subject": "스포츠 생활1",
+     "area": "체육",
+     "category": "융합선택",
+     "credits": "2"
+    },
+    {
+     "subject": "스포츠 생활2",
+     "area": "체육",
+     "category": "융합선택",
+     "credits": "2"
+    },
+    {
+     "subject": "화법과 언어",
+     "area": "국어",
+     "category": "일반선택",
+     "credits": "-"
+    },
+    {
+     "subject": "언어생활 탐구",
+     "area": "국어",
+     "category": "융합선택",
+     "credits": "-"
+    },
+    {
+     "subject": "수학과제 탐구",
+     "area": "수학",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "심화 영어 독해와 작문",
+     "area": "영어",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "생태와 환경",
+     "area": "교양",
+     "category": "일반선택",
+     "credits": "-"
+    },
+    {
+     "subject": "스포츠 개론",
+     "area": "체육",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "스포츠 경기 체력",
+     "area": "체육",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "미적분Ⅱ",
+     "area": "수학",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "인공지능 수학",
+     "area": "수학",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "실용 통계",
+     "area": "수학",
+     "category": "융합선택",
+     "credits": "-"
+    },
+    {
+     "subject": "경제",
+     "area": "사회",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "사회문제 탐구",
+     "area": "사회",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "금융과 경제생활",
+     "area": "사회",
+     "category": "융합선택",
+     "credits": "-"
+    },
+    {
+     "subject": "여행지리",
+     "area": "사회",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "기후변화와 지속가능한 세계",
+     "area": "사회",
+     "category": "융합선택",
+     "credits": "-"
+    },
+    {
+     "subject": "인문학과 윤리",
+     "area": "사회",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "윤리문제 탐구",
+     "area": "사회",
+     "category": "융합선택",
+     "credits": "-"
+    },
+    {
+     "subject": "중국어 회화",
+     "area": "제2외국어",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "중국 문화",
+     "area": "제2외국어",
+     "category": "융합선택",
+     "credits": "-"
+    },
+    {
+     "subject": "일본어 회화",
+     "area": "제2외국어",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "일본 문화",
+     "area": "제2외국어",
+     "category": "융합선택",
+     "credits": "-"
+    }
+   ]
+  }
+ }
+}

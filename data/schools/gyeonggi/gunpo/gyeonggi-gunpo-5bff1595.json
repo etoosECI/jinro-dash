@@ -1,0 +1,368 @@
+{
+ "schemaVersion": "4.1",
+ "schoolId": "gyeonggi-gunpo-5bff1595",
+ "name": "산본고등학교",
+ "schoolType": "일반고",
+ "region": {
+  "sido": "경기도",
+  "sigungu": "군포시"
+ },
+ "source": "학교알리미 교육과정 편성·운영(2-가) 첨부파일 자동 정리 (2026 공시)",
+ "confidence": "자동 추출 — 원본 대조 권장",
+ "schoolinfoId": "5bff1595-f4ef-4b11-81ac-7eecac4e5a19",
+ "branches": [
+  "서울송파",
+  "인천송도"
+ ],
+ "referenceGroup": null,
+ "programs": [],
+ "professionalSubjects": [],
+ "tracks": [
+  {
+   "trackId": "yx",
+   "label": "편제 (입학연도 미상)",
+   "phases": [
+    {
+     "phaseId": "g2",
+     "label": "2학년 선택 과목",
+     "grade": 2,
+     "requiredPickCount": null,
+     "totalCredits": null,
+     "options": [
+      {
+       "subject": "스포츠 생활",
+       "area": "체육",
+       "category": "진로선택",
+       "credits": 4.0
+      },
+      {
+       "subject": "영어 독해와 작문",
+       "area": "영어",
+       "category": "일반선택",
+       "credits": 4.0
+      },
+      {
+       "subject": "환경",
+       "area": "교양",
+       "category": "일반선택",
+       "credits": 2.0
+      },
+      {
+       "subject": "심화 국어",
+       "area": "국어",
+       "category": "진로선택",
+       "credits": 2.0
+      },
+      {
+       "subject": "사회문제 탐구",
+       "area": "사회",
+       "category": "진로선택",
+       "credits": 2.0
+      },
+      {
+       "subject": "미술 전공 실기",
+       "area": "예술",
+       "category": "진로선택",
+       "credits": 1.0
+      },
+      {
+       "subject": "체육전공실기",
+       "area": "체육",
+       "category": "진로선택",
+       "credits": 1.0
+      },
+      {
+       "subject": "사회·문화",
+       "area": "사회",
+       "category": "일반선택",
+       "credits": 2.0
+      },
+      {
+       "subject": "심화 영어 독해Ⅰ",
+       "area": "영어",
+       "category": "진로선택",
+       "credits": 1.0
+      },
+      {
+       "subject": "가정과학",
+       "area": "기술",
+       "category": "진로선택",
+       "credits": 1.0
+      }
+     ]
+    },
+    {
+     "phaseId": "g3",
+     "label": "3학년 선택 과목",
+     "grade": 3,
+     "requiredPickCount": null,
+     "totalCredits": null,
+     "options": [
+      {
+       "subject": "스포츠 생활",
+       "area": "체육",
+       "category": "진로선택",
+       "credits": 4.0
+      },
+      {
+       "subject": "영어 독해와 작문",
+       "area": "영어",
+       "category": "일반선택",
+       "credits": 2.0
+      },
+      {
+       "subject": "심화 영어Ⅰ",
+       "area": "영어",
+       "category": "진로선택",
+       "credits": 2.0
+      },
+      {
+       "subject": "환경",
+       "area": "교양",
+       "category": "일반선택",
+       "credits": 2.0
+      },
+      {
+       "subject": "심화 국어",
+       "area": "국어",
+       "category": "진로선택",
+       "credits": 2.0
+      },
+      {
+       "subject": "사회문제 탐구",
+       "area": "사회",
+       "category": "진로선택",
+       "credits": 2.0
+      },
+      {
+       "subject": "미술 전공 실기",
+       "area": "예술",
+       "category": "진로선택",
+       "credits": 2.0
+      },
+      {
+       "subject": "체육전공실기",
+       "area": "체육",
+       "category": "진로선택",
+       "credits": 1.0
+      },
+      {
+       "subject": "사회·문화",
+       "area": "사회",
+       "category": "일반선택",
+       "credits": 4.0
+      },
+      {
+       "subject": "심화 영어 독해Ⅰ",
+       "area": "영어",
+       "category": "진로선택",
+       "credits": 1.0
+      },
+      {
+       "subject": "가정과학",
+       "area": "기술",
+       "category": "진로선택",
+       "credits": 2.0
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "achievement": null,
+ "gradeStats": {},
+ "subjectAchievement": null,
+ "metrics": null,
+ "creditPlan": {
+  "source": "학교알리미 교육과정 편성·운영(2-가) 첨부 학점배당표 · 편제 (입학연도 미상)",
+  "note": "첨부 문서에서 자동으로 읽어 정리했습니다. 학년·학기 배치와 학점은 원본과 대조해 주세요. 묶음 선택(택N)은 표시하지 않았습니다.",
+  "byGrade": {
+   "1": [
+    {
+     "subject": "스포츠 생활",
+     "area": "체육",
+     "category": "진로선택",
+     "credits": "4"
+    },
+    {
+     "subject": "영어 독해와 작문",
+     "area": "영어",
+     "category": "일반선택",
+     "credits": "4"
+    },
+    {
+     "subject": "환경",
+     "area": "교양",
+     "category": "일반선택",
+     "credits": "6"
+    },
+    {
+     "subject": "사회문제 탐구",
+     "area": "사회",
+     "category": "진로선택",
+     "credits": "2"
+    },
+    {
+     "subject": "미술 전공 실기",
+     "area": "예술",
+     "category": "진로선택",
+     "credits": "2"
+    },
+    {
+     "subject": "체육전공실기",
+     "area": "체육",
+     "category": "진로선택",
+     "credits": "1"
+    },
+    {
+     "subject": "사회·문화",
+     "area": "사회",
+     "category": "일반선택",
+     "credits": "4"
+    },
+    {
+     "subject": "심화 영어 독해Ⅰ",
+     "area": "영어",
+     "category": "진로선택",
+     "credits": "1"
+    },
+    {
+     "subject": "가정과학",
+     "area": "기술",
+     "category": "진로선택",
+     "credits": "2"
+    }
+   ],
+   "2": [
+    {
+     "subject": "스포츠 생활",
+     "area": "체육",
+     "category": "진로선택",
+     "credits": "4"
+    },
+    {
+     "subject": "영어 독해와 작문",
+     "area": "영어",
+     "category": "일반선택",
+     "credits": "4"
+    },
+    {
+     "subject": "환경",
+     "area": "교양",
+     "category": "일반선택",
+     "credits": "2"
+    },
+    {
+     "subject": "심화 국어",
+     "area": "국어",
+     "category": "진로선택",
+     "credits": "2"
+    },
+    {
+     "subject": "사회문제 탐구",
+     "area": "사회",
+     "category": "진로선택",
+     "credits": "2"
+    },
+    {
+     "subject": "미술 전공 실기",
+     "area": "예술",
+     "category": "진로선택",
+     "credits": "1"
+    },
+    {
+     "subject": "체육전공실기",
+     "area": "체육",
+     "category": "진로선택",
+     "credits": "1"
+    },
+    {
+     "subject": "사회·문화",
+     "area": "사회",
+     "category": "일반선택",
+     "credits": "2"
+    },
+    {
+     "subject": "심화 영어 독해Ⅰ",
+     "area": "영어",
+     "category": "진로선택",
+     "credits": "1"
+    },
+    {
+     "subject": "가정과학",
+     "area": "기술",
+     "category": "진로선택",
+     "credits": "1"
+    }
+   ],
+   "3": [
+    {
+     "subject": "스포츠 생활",
+     "area": "체육",
+     "category": "진로선택",
+     "credits": "4"
+    },
+    {
+     "subject": "영어 독해와 작문",
+     "area": "영어",
+     "category": "일반선택",
+     "credits": "2"
+    },
+    {
+     "subject": "심화 영어Ⅰ",
+     "area": "영어",
+     "category": "진로선택",
+     "credits": "2"
+    },
+    {
+     "subject": "환경",
+     "area": "교양",
+     "category": "일반선택",
+     "credits": "2"
+    },
+    {
+     "subject": "심화 국어",
+     "area": "국어",
+     "category": "진로선택",
+     "credits": "2"
+    },
+    {
+     "subject": "사회문제 탐구",
+     "area": "사회",
+     "category": "진로선택",
+     "credits": "2"
+    },
+    {
+     "subject": "미술 전공 실기",
+     "area": "예술",
+     "category": "진로선택",
+     "credits": "2"
+    },
+    {
+     "subject": "체육전공실기",
+     "area": "체육",
+     "category": "진로선택",
+     "credits": "1"
+    },
+    {
+     "subject": "사회·문화",
+     "area": "사회",
+     "category": "일반선택",
+     "credits": "4"
+    },
+    {
+     "subject": "심화 영어 독해Ⅰ",
+     "area": "영어",
+     "category": "진로선택",
+     "credits": "1"
+    },
+    {
+     "subject": "가정과학",
+     "area": "기술",
+     "category": "진로선택",
+     "credits": "2"
+    }
+   ]
+  }
+ }
+}

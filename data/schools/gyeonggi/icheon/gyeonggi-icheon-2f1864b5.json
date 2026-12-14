@@ -1,0 +1,60 @@
+{
+ "schemaVersion": "4.1",
+ "schoolId": "gyeonggi-icheon-2f1864b5",
+ "name": "이천양정여자고등학교",
+ "schoolType": "일반고",
+ "region": {
+  "sido": "경기도",
+  "sigungu": "이천시"
+ },
+ "source": "학교알리미 교육과정 편성·운영(2-가) 첨부파일 자동 정리 (2026 공시)",
+ "confidence": "자동 추출 — 원본 대조 권장",
+ "schoolinfoId": "2f1864b5-36cb-46f3-bb5a-0c0d4b6d3749",
+ "branches": [
+  "목동"
+ ],
+ "referenceGroup": null,
+ "programs": [],
+ "professionalSubjects": [],
+ "tracks": [
+  {
+   "trackId": "yx",
+   "label": "편제 (입학연도 미상)",
+   "phases": [
+    {
+     "phaseId": "gx",
+     "label": "학년 미표기 과목",
+     "grade": null,
+     "requiredPickCount": null,
+     "totalCredits": null,
+     "options": [
+      {
+       "subject": "영어Ⅰ",
+       "area": "영어",
+       "category": "일반선택",
+       "credits": null
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "achievement": null,
+ "gradeStats": {},
+ "subjectAchievement": null,
+ "metrics": null,
+ "creditPlan": {
+  "source": "학교알리미 교육과정 편성·운영(2-가) 첨부 학점배당표 · 편제 (입학연도 미상)",
+  "note": "첨부 문서에서 자동으로 읽어 정리했습니다. 학년·학기 배치와 학점은 원본과 대조해 주세요. 묶음 선택(택N)은 표시하지 않았습니다.",
+  "byGrade": {
+   "1": [
+    {
+     "subject": "문학",
+     "area": "국어",
+     "category": "일반선택",
+     "credits": "2"
+    }
+   ]
+  }
+ }
+}

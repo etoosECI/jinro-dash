@@ -1,0 +1,197 @@
+{
+ "schemaVersion": "4.1",
+ "schoolId": "gyeonggi-uiwang-b95c0c13",
+ "name": "경기외국어고등학교",
+ "schoolType": "특목고",
+ "region": {
+  "sido": "경기도",
+  "sigungu": "의왕시"
+ },
+ "source": "학교알리미 교육과정 편성·운영(2-가) 첨부파일 자동 정리 (2026 공시)",
+ "confidence": "자동 추출 — 원본 대조 권장",
+ "schoolinfoId": "b95c0c13-e59e-4539-9fc7-d4633e017285",
+ "branches": [
+  "다산",
+  "목동",
+  "서울성북",
+  "서울송파",
+  "일산서구"
+ ],
+ "referenceGroup": null,
+ "programs": [],
+ "professionalSubjects": [],
+ "tracks": [
+  {
+   "trackId": "y2022",
+   "label": "2022 개정 (2026 입학생)",
+   "phases": [
+    {
+     "phaseId": "g2",
+     "label": "2학년 선택 과목",
+     "grade": 2,
+     "requiredPickCount": null,
+     "totalCredits": null,
+     "options": [
+      {
+       "subject": "체육",
+       "area": "체육",
+       "category": "일반선택",
+       "credits": 4.0
+      }
+     ]
+    },
+    {
+     "phaseId": "g3",
+     "label": "3학년 선택 과목",
+     "grade": 3,
+     "requiredPickCount": null,
+     "totalCredits": null,
+     "options": [
+      {
+       "subject": "체육",
+       "area": "체육",
+       "category": "일반선택",
+       "credits": 4.0
+      }
+     ]
+    }
+   ],
+   "curriculum": "2022"
+  },
+  {
+   "trackId": "y2015",
+   "label": "2015 개정 (2024 입학생) · 비교용",
+   "phases": [
+    {
+     "phaseId": "g2",
+     "label": "2학년 선택 과목",
+     "grade": 2,
+     "requiredPickCount": null,
+     "totalCredits": null,
+     "options": [
+      {
+       "subject": "체육",
+       "area": "체육",
+       "category": "일반선택",
+       "credits": 4.0
+      }
+     ]
+    },
+    {
+     "phaseId": "g3",
+     "label": "3학년 선택 과목",
+     "grade": 3,
+     "requiredPickCount": null,
+     "totalCredits": null,
+     "options": [
+      {
+       "subject": "독서",
+       "area": "국어",
+       "category": "일반선택",
+       "credits": 3.0
+      },
+      {
+       "subject": "운동과 건강",
+       "area": "체육",
+       "category": "일반선택",
+       "credits": 4.0
+      }
+     ]
+    }
+   ],
+   "curriculum": "2015"
+  }
+ ],
+ "achievement": null,
+ "gradeStats": {},
+ "subjectAchievement": null,
+ "metrics": null,
+ "creditPlan": {
+  "source": "학교알리미 교육과정 편성·운영(2-가) 첨부 학점배당표 · 2022 개정 (2026 입학생)",
+  "note": "첨부 문서에서 자동으로 읽어 정리했습니다. 학년·학기 배치와 학점은 원본과 대조해 주세요. 묶음 선택(택N)은 표시하지 않았습니다.",
+  "byGrade": {
+   "1": [
+    {
+     "subject": "국어",
+     "area": "국어",
+     "category": "공통과목",
+     "credits": "8"
+    },
+    {
+     "subject": "수학",
+     "area": "수학",
+     "category": "공통과목",
+     "credits": "8"
+    },
+    {
+     "subject": "영어",
+     "area": "영어",
+     "category": "공통과목",
+     "credits": "8"
+    },
+    {
+     "subject": "체육",
+     "area": "체육",
+     "category": "일반선택",
+     "credits": "2"
+    }
+   ],
+   "2": [
+    {
+     "subject": "체육",
+     "area": "체육",
+     "category": "일반선택",
+     "credits": "4"
+    },
+    {
+     "subject": "국어",
+     "area": "국어",
+     "category": "공통과목",
+     "credits": "6"
+    },
+    {
+     "subject": "수학",
+     "area": "수학",
+     "category": "공통과목",
+     "credits": "6"
+    }
+   ],
+   "3": [
+    {
+     "subject": "체육",
+     "area": "체육",
+     "category": "일반선택",
+     "credits": "4"
+    }
+   ]
+  },
+  "alt": {
+   "label": "2015 개정 (2024 입학생) · 비교용",
+   "source": "학교알리미 2-가 첨부 학점배당표",
+   "byGrade": {
+    "2": [
+     {
+      "subject": "체육",
+      "area": "체육",
+      "category": "일반선택",
+      "credits": "4"
+     }
+    ],
+    "3": [
+     {
+      "subject": "독서",
+      "area": "국어",
+      "category": "일반선택",
+      "credits": "3"
+     },
+     {
+      "subject": "운동과 건강",
+      "area": "체육",
+      "category": "일반선택",
+      "credits": "4"
+     }
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,801 @@
+{
+ "schemaVersion": "4.1",
+ "schoolId": "gyeonggi-goyang-1e45b58e",
+ "name": "고양국제고등학교",
+ "schoolType": "특목고",
+ "region": {
+  "sido": "경기도",
+  "sigungu": "고양시"
+ },
+ "source": "학교알리미 교육과정 편성·운영(2-가) 첨부파일 자동 정리 (2026 공시)",
+ "confidence": "자동 추출 — 원본 대조 권장",
+ "schoolinfoId": "1e45b58e-50d8-4b90-9ecc-c3b5baa88c31",
+ "branches": [
+  "광주동구 2관",
+  "목동",
+  "서울성북",
+  "일산서구"
+ ],
+ "referenceGroup": null,
+ "programs": [],
+ "professionalSubjects": [],
+ "tracks": [
+  {
+   "trackId": "y2022",
+   "label": "2022 개정 (2026 입학생)",
+   "phases": [
+    {
+     "phaseId": "g2",
+     "label": "2학년 선택 과목",
+     "grade": 2,
+     "requiredPickCount": null,
+     "totalCredits": null,
+     "options": [
+      {
+       "subject": "독서와 작문",
+       "area": "국어",
+       "category": "일반선택",
+       "credits": 4.0
+      },
+      {
+       "subject": "미적분Ⅰ",
+       "area": "수학",
+       "category": "일반선택",
+       "credits": 4.0
+      },
+      {
+       "subject": "영미 문학 읽기",
+       "area": "영어",
+       "category": "진로선택",
+       "credits": 2.0
+      },
+      {
+       "subject": "체육2",
+       "area": "체육",
+       "category": "일반선택",
+       "credits": 2.0
+      },
+      {
+       "subject": "체육",
+       "area": "체육",
+       "category": "일반선택",
+       "credits": 2.0
+      },
+      {
+       "subject": "영어 비판적 사고와 논증",
+       "area": "영어",
+       "category": "진로선택",
+       "credits": 5.0
+      },
+      {
+       "subject": "심화 영어Ⅱ",
+       "area": "영어",
+       "category": "진로선택",
+       "credits": 4.0
+      },
+      {
+       "subject": "독서와 의사소통",
+       "area": "국어",
+       "category": "진로선택",
+       "credits": 2.0
+      },
+      {
+       "subject": "문학",
+       "area": "국어",
+       "category": "일반선택",
+       "credits": 4.0
+      },
+      {
+       "subject": "대수",
+       "area": "수학",
+       "category": "일반선택",
+       "credits": 4.0
+      },
+      {
+       "subject": "체육1",
+       "area": "체육",
+       "category": "일반선택",
+       "credits": 3.0
+      },
+      {
+       "subject": "심화 영어Ⅰ",
+       "area": "영어",
+       "category": "진로선택",
+       "credits": 5.0
+      },
+      {
+       "subject": "국제 관계와 국제기구",
+       "area": "사회",
+       "category": "진로선택",
+       "credits": 2.0
+      }
+     ]
+    },
+    {
+     "phaseId": "g3",
+     "label": "3학년 선택 과목",
+     "grade": 3,
+     "requiredPickCount": null,
+     "totalCredits": null,
+     "options": [
+      {
+       "subject": "체육",
+       "area": "체육",
+       "category": "일반선택",
+       "credits": 1.0
+      },
+      {
+       "subject": "심화 영어 독해Ⅱ",
+       "area": "영어",
+       "category": "진로선택",
+       "credits": 5.0
+      },
+      {
+       "subject": "전통예술과사상",
+       "area": "사회",
+       "category": "진로선택",
+       "credits": 4.0
+      },
+      {
+       "subject": "독서와 의사소통",
+       "area": "국어",
+       "category": "진로선택",
+       "credits": 2.0
+      },
+      {
+       "subject": "통계로 바라보는 국제 문제",
+       "area": "수학",
+       "category": "진로선택",
+       "credits": 4.0
+      },
+      {
+       "subject": "화법과 언어",
+       "area": "국어",
+       "category": "일반선택",
+       "credits": 3.0
+      },
+      {
+       "subject": "확률과 통계",
+       "area": "수학",
+       "category": "일반선택",
+       "credits": 3.0
+      },
+      {
+       "subject": "스포츠 생활1",
+       "area": "체육",
+       "category": "융합선택",
+       "credits": 2.0
+      },
+      {
+       "subject": "스포츠 과학",
+       "area": "체육",
+       "category": "진로선택",
+       "credits": 1.0
+      },
+      {
+       "subject": "심화 영어Ⅱ",
+       "area": "영어",
+       "category": "진로선택",
+       "credits": 4.0
+      },
+      {
+       "subject": "영문학",
+       "area": "국어",
+       "category": "진로선택",
+       "credits": 2.0
+      },
+      {
+       "subject": "심화 영어 독해Ⅰ",
+       "area": "영어",
+       "category": "진로선택",
+       "credits": 5.0
+      },
+      {
+       "subject": "예술과 미적 경험에 대한 철학적 이해",
+       "area": "기타",
+       "category": "진로선택",
+       "credits": 5.0
+      },
+      {
+       "subject": "통계로 바라보는 국제문제",
+       "area": "수학",
+       "category": "진로선택",
+       "credits": 3.0
+      }
+     ]
+    },
+    {
+     "phaseId": "gx",
+     "label": "학년 미표기 과목",
+     "grade": null,
+     "requiredPickCount": null,
+     "totalCredits": null,
+     "options": [
+      {
+       "subject": "미술과 매체",
+       "area": "예술",
+       "category": "융합선택",
+       "credits": null
+      }
+     ]
+    }
+   ],
+   "curriculum": "2022"
+  },
+  {
+   "trackId": "y2015",
+   "label": "2015 개정 (2024 입학생) · 비교용",
+   "phases": [
+    {
+     "phaseId": "g2",
+     "label": "2학년 선택 과목",
+     "grade": 2,
+     "requiredPickCount": null,
+     "totalCredits": null,
+     "options": [
+      {
+       "subject": "문학",
+       "area": "국어",
+       "category": "일반선택",
+       "credits": 4.0
+      },
+      {
+       "subject": "독서",
+       "area": "국어",
+       "category": "일반선택",
+       "credits": 4.0
+      },
+      {
+       "subject": "수학Ⅰ",
+       "area": "수학",
+       "category": "일반선택",
+       "credits": 4.0
+      },
+      {
+       "subject": "수학Ⅱ",
+       "area": "수학",
+       "category": "일반선택",
+       "credits": 4.0
+      },
+      {
+       "subject": "운동과 건강",
+       "area": "체육",
+       "category": "일반선택",
+       "credits": 5.0
+      },
+      {
+       "subject": "심화 영어Ⅰ",
+       "area": "영어",
+       "category": "진로선택",
+       "credits": 5.0
+      },
+      {
+       "subject": "비판적 영어 글쓰기와 말하기",
+       "area": "영어",
+       "category": "진로선택",
+       "credits": 5.0
+      }
+     ]
+    },
+    {
+     "phaseId": "g3",
+     "label": "3학년 선택 과목",
+     "grade": 3,
+     "requiredPickCount": null,
+     "totalCredits": null,
+     "options": [
+      {
+       "subject": "영미 문학 읽기",
+       "area": "영어",
+       "category": "진로선택",
+       "credits": 2.0
+      },
+      {
+       "subject": "체육",
+       "area": "체육",
+       "category": "일반선택",
+       "credits": 3.0
+      },
+      {
+       "subject": "심화 영어Ⅱ",
+       "area": "영어",
+       "category": "진로선택",
+       "credits": 4.0
+      },
+      {
+       "subject": "심화 영어 독해Ⅱ",
+       "area": "영어",
+       "category": "진로선택",
+       "credits": 5.0
+      },
+      {
+       "subject": "독서와 의사소통",
+       "area": "국어",
+       "category": "진로선택",
+       "credits": 4.0
+      },
+      {
+       "subject": "전통예술과사상",
+       "area": "사회",
+       "category": "진로선택",
+       "credits": 4.0
+      },
+      {
+       "subject": "통계로 바라보는 국제문제",
+       "area": "수학",
+       "category": "진로선택",
+       "credits": 4.0
+      }
+     ]
+    }
+   ],
+   "curriculum": "2015"
+  }
+ ],
+ "achievement": null,
+ "gradeStats": {},
+ "subjectAchievement": null,
+ "metrics": null,
+ "creditPlan": {
+  "source": "학교알리미 교육과정 편성·운영(2-가) 첨부 학점배당표 · 2022 개정 (2026 입학생)",
+  "note": "첨부 문서에서 자동으로 읽어 정리했습니다. 학년·학기 배치와 학점은 원본과 대조해 주세요. 묶음 선택(택N)은 표시하지 않았습니다.",
+  "byGrade": {
+   "1": [
+    {
+     "subject": "공통국어1",
+     "area": "국어",
+     "category": "공통과목",
+     "credits": "3"
+    },
+    {
+     "subject": "공통국어2",
+     "area": "국어",
+     "category": "공통과목",
+     "credits": "3"
+    },
+    {
+     "subject": "문학",
+     "area": "국어",
+     "category": "일반선택",
+     "credits": "4"
+    },
+    {
+     "subject": "공통수학1",
+     "area": "수학",
+     "category": "공통과목",
+     "credits": "3"
+    },
+    {
+     "subject": "공통수학2",
+     "area": "수학",
+     "category": "공통과목",
+     "credits": "4"
+    },
+    {
+     "subject": "대수",
+     "area": "수학",
+     "category": "일반선택",
+     "credits": "4"
+    },
+    {
+     "subject": "공통영어1",
+     "area": "영어",
+     "category": "공통과목",
+     "credits": "4"
+    },
+    {
+     "subject": "공통영어2",
+     "area": "영어",
+     "category": "공통과목",
+     "credits": "4"
+    },
+    {
+     "subject": "한국사1",
+     "area": "사회",
+     "category": "공통과목",
+     "credits": "3"
+    },
+    {
+     "subject": "한국사2",
+     "area": "사회",
+     "category": "공통과목",
+     "credits": "3"
+    },
+    {
+     "subject": "통합사회1",
+     "area": "사회",
+     "category": "공통과목",
+     "credits": "4"
+    },
+    {
+     "subject": "통합사회2",
+     "area": "사회",
+     "category": "공통과목",
+     "credits": "4"
+    },
+    {
+     "subject": "통합과학1",
+     "area": "과학",
+     "category": "공통과목",
+     "credits": "4"
+    },
+    {
+     "subject": "통합과학2",
+     "area": "과학",
+     "category": "공통과목",
+     "credits": "4"
+    },
+    {
+     "subject": "과학탐구실험1",
+     "area": "과학",
+     "category": "공통과목",
+     "credits": "1"
+    },
+    {
+     "subject": "과학탐구실험2",
+     "area": "과학",
+     "category": "공통과목",
+     "credits": "1"
+    },
+    {
+     "subject": "스포츠 문화",
+     "area": "체육",
+     "category": "진로선택",
+     "credits": "1"
+    },
+    {
+     "subject": "뉴스포츠 전략 및 실기",
+     "area": "체육",
+     "category": "융합선택",
+     "credits": "1"
+    },
+    {
+     "subject": "체육1",
+     "area": "체육",
+     "category": "일반선택",
+     "credits": "3"
+    },
+    {
+     "subject": "심화 영어Ⅰ",
+     "area": "영어",
+     "category": "진로선택",
+     "credits": "5"
+    },
+    {
+     "subject": "국제 관계와 국제기구",
+     "area": "사회",
+     "category": "진로선택",
+     "credits": "2"
+    },
+    {
+     "subject": "음악 연주와 창작",
+     "area": "예술",
+     "category": "진로선택",
+     "credits": "2"
+    }
+   ],
+   "2": [
+    {
+     "subject": "독서와 작문",
+     "area": "국어",
+     "category": "일반선택",
+     "credits": "4"
+    },
+    {
+     "subject": "미적분Ⅰ",
+     "area": "수학",
+     "category": "일반선택",
+     "credits": "4"
+    },
+    {
+     "subject": "영미 문학 읽기",
+     "area": "영어",
+     "category": "진로선택",
+     "credits": "2"
+    },
+    {
+     "subject": "체육2",
+     "area": "체육",
+     "category": "일반선택",
+     "credits": "2"
+    },
+    {
+     "subject": "체육",
+     "area": "체육",
+     "category": "일반선택",
+     "credits": "2"
+    },
+    {
+     "subject": "영어 비판적 사고와 논증",
+     "area": "영어",
+     "category": "진로선택",
+     "credits": "5"
+    },
+    {
+     "subject": "심화 영어Ⅱ",
+     "area": "영어",
+     "category": "진로선택",
+     "credits": "4"
+    },
+    {
+     "subject": "독서와 의사소통",
+     "area": "국어",
+     "category": "진로선택",
+     "credits": "2"
+    },
+    {
+     "subject": "문학",
+     "area": "국어",
+     "category": "일반선택",
+     "credits": "4"
+    },
+    {
+     "subject": "대수",
+     "area": "수학",
+     "category": "일반선택",
+     "credits": "4"
+    },
+    {
+     "subject": "체육1",
+     "area": "체육",
+     "category": "일반선택",
+     "credits": "3"
+    },
+    {
+     "subject": "심화 영어Ⅰ",
+     "area": "영어",
+     "category": "진로선택",
+     "credits": "5"
+    },
+    {
+     "subject": "국제 관계와 국제기구",
+     "area": "사회",
+     "category": "진로선택",
+     "credits": "2"
+    }
+   ],
+   "3": [
+    {
+     "subject": "체육",
+     "area": "체육",
+     "category": "일반선택",
+     "credits": "1"
+    },
+    {
+     "subject": "심화 영어 독해Ⅱ",
+     "area": "영어",
+     "category": "진로선택",
+     "credits": "5"
+    },
+    {
+     "subject": "전통예술과사상",
+     "area": "사회",
+     "category": "진로선택",
+     "credits": "4"
+    },
+    {
+     "subject": "독서와 의사소통",
+     "area": "국어",
+     "category": "진로선택",
+     "credits": "2"
+    },
+    {
+     "subject": "통계로 바라보는 국제 문제",
+     "area": "수학",
+     "category": "진로선택",
+     "credits": "4"
+    },
+    {
+     "subject": "화법과 언어",
+     "area": "국어",
+     "category": "일반선택",
+     "credits": "3"
+    },
+    {
+     "subject": "확률과 통계",
+     "area": "수학",
+     "category": "일반선택",
+     "credits": "3"
+    },
+    {
+     "subject": "스포츠 생활1",
+     "area": "체육",
+     "category": "융합선택",
+     "credits": "2"
+    },
+    {
+     "subject": "스포츠 과학",
+     "area": "체육",
+     "category": "진로선택",
+     "credits": "1"
+    },
+    {
+     "subject": "심화 영어Ⅱ",
+     "area": "영어",
+     "category": "진로선택",
+     "credits": "4"
+    },
+    {
+     "subject": "영문학",
+     "area": "국어",
+     "category": "진로선택",
+     "credits": "2"
+    },
+    {
+     "subject": "심화 영어 독해Ⅰ",
+     "area": "영어",
+     "category": "진로선택",
+     "credits": "5"
+    },
+    {
+     "subject": "예술과 미적 경험에 대한 철학적 이해",
+     "area": "기타",
+     "category": "진로선택",
+     "credits": "5"
+    },
+    {
+     "subject": "통계로 바라보는 국제문제",
+     "area": "수학",
+     "category": "진로선택",
+     "credits": "3"
+    }
+   ]
+  },
+  "alt": {
+   "label": "2015 개정 (2024 입학생) · 비교용",
+   "source": "학교알리미 2-가 첨부 학점배당표",
+   "byGrade": {
+    "1": [
+     {
+      "subject": "국어",
+      "area": "국어",
+      "category": "공통과목",
+      "credits": "6"
+     },
+     {
+      "subject": "수학",
+      "area": "수학",
+      "category": "공통과목",
+      "credits": "7"
+     },
+     {
+      "subject": "영어",
+      "area": "영어",
+      "category": "공통과목",
+      "credits": "8"
+     },
+     {
+      "subject": "한국사",
+      "area": "한국사",
+      "category": "공통과목",
+      "credits": "6"
+     },
+     {
+      "subject": "통합사회",
+      "area": "사회",
+      "category": "공통과목",
+      "credits": "6"
+     },
+     {
+      "subject": "통합과학",
+      "area": "과학",
+      "category": "공통과목",
+      "credits": "6"
+     },
+     {
+      "subject": "과학탐구실험",
+      "area": "과학",
+      "category": "공통과목",
+      "credits": "2"
+     },
+     {
+      "subject": "스포츠 생활",
+      "area": "체육",
+      "category": "진로선택",
+      "credits": "2"
+     },
+     {
+      "subject": "음악 연주",
+      "area": "예술",
+      "category": "진로선택",
+      "credits": "3"
+     },
+     {
+      "subject": "국제 관계의 이해",
+      "area": "사회",
+      "category": "진로선택",
+      "credits": "4"
+     }
+    ],
+    "2": [
+     {
+      "subject": "문학",
+      "area": "국어",
+      "category": "일반선택",
+      "credits": "4"
+     },
+     {
+      "subject": "독서",
+      "area": "국어",
+      "category": "일반선택",
+      "credits": "4"
+     },
+     {
+      "subject": "수학Ⅰ",
+      "area": "수학",
+      "category": "일반선택",
+      "credits": "4"
+     },
+     {
+      "subject": "수학Ⅱ",
+      "area": "수학",
+      "category": "일반선택",
+      "credits": "4"
+     },
+     {
+      "subject": "운동과 건강",
+      "area": "체육",
+      "category": "일반선택",
+      "credits": "5"
+     },
+     {
+      "subject": "심화 영어Ⅰ",
+      "area": "영어",
+      "category": "진로선택",
+      "credits": "5"
+     },
+     {
+      "subject": "비판적 영어 글쓰기와 말하기",
+      "area": "영어",
+      "category": "진로선택",
+      "credits": "5"
+     }
+    ],
+    "3": [
+     {
+      "subject": "영미 문학 읽기",
+      "area": "영어",
+      "category": "진로선택",
+      "credits": "2"
+     },
+     {
+      "subject": "체육",
+      "area": "체육",
+      "category": "일반선택",
+      "credits": "3"
+     },
+     {
+      "subject": "심화 영어Ⅱ",
+      "area": "영어",
+      "category": "진로선택",
+      "credits": "4"
+     },
+     {
+      "subject": "심화 영어 독해Ⅱ",
+      "area": "영어",
+      "category": "진로선택",
+      "credits": "5"
+     },
+     {
+      "subject": "독서와 의사소통",
+      "area": "국어",
+      "category": "진로선택",
+      "credits": "4"
+     },
+     {
+      "subject": "전통예술과사상",
+      "area": "사회",
+      "category": "진로선택",
+      "credits": "4"
+     },
+     {
+      "subject": "통계로 바라보는 국제문제",
+      "area": "수학",
+      "category": "진로선택",
+      "credits": "4"
+     }
+    ]
+   }
+  }
+ }
+}

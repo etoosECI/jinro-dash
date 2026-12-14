@@ -1,0 +1,862 @@
+{
+ "schemaVersion": "4.1",
+ "schoolId": "jeonnam-gwangju-namgu-767e07bf",
+ "name": "광주여자상업고등학교",
+ "schoolType": "특성화고",
+ "region": {
+  "sido": "전남광주통합특별시",
+  "sigungu": "남구"
+ },
+ "source": "학교알리미 교육과정 편성·운영(2-가) 첨부파일 자동 정리 (2026 공시)",
+ "confidence": "자동 추출 — 원본 대조 권장",
+ "schoolinfoId": "767e07bf-bc3c-4558-811c-21c6b75cb368",
+ "branches": [
+  "광주동구 1관",
+  "광주동구 2관"
+ ],
+ "referenceGroup": null,
+ "programs": [],
+ "professionalSubjects": [
+  {
+   "name": "세무 일반",
+   "track": "전문교과",
+   "grade": 2
+  },
+  {
+   "name": "취업 실무 국어(고시외)",
+   "track": "전문교과",
+   "grade": 2
+  },
+  {
+   "name": "커뮤니케이션 문학(고시외)",
+   "track": "전문교과",
+   "grade": 2
+  },
+  {
+   "name": "빅데이터 엑셀(고시외)",
+   "track": "전문교과",
+   "grade": 2
+  },
+  {
+   "name": "회계 실무",
+   "track": "전문교과",
+   "grade": 2
+  },
+  {
+   "name": "세무 실무",
+   "track": "전문교과",
+   "grade": 2
+  },
+  {
+   "name": "빅데이터 분석",
+   "track": "전문교과",
+   "grade": 2
+  },
+  {
+   "name": "지식 재산 일반",
+   "track": "전문교과",
+   "grade": 2
+  },
+  {
+   "name": "지식 재산 관리",
+   "track": "전문교과",
+   "grade": 2
+  },
+  {
+   "name": "기업 자원 통합 관리",
+   "track": "전문교과",
+   "grade": 2
+  },
+  {
+   "name": "창구 사무",
+   "track": "전문교과",
+   "grade": 2
+  },
+  {
+   "name": "전자 상거래 일반",
+   "track": "전문교과",
+   "grade": 2
+  },
+  {
+   "name": "마케팅과 광고",
+   "track": "전문교과",
+   "grade": 2
+  },
+  {
+   "name": "비즈니스 커뮤니케이션",
+   "track": "전문교과",
+   "grade": 2
+  },
+  {
+   "name": "상업 수학(고시외)",
+   "track": "전문교과",
+   "grade": 3
+  },
+  {
+   "name": "토익 연습 일반(고시외)",
+   "track": "전문교과",
+   "grade": 3
+  },
+  {
+   "name": "사무 행정",
+   "track": "전문교과",
+   "grade": 3
+  },
+  {
+   "name": "고객관리",
+   "track": "전문교과",
+   "grade": 3
+  },
+  {
+   "name": "비즈니스 기획 실무(고시외)",
+   "track": "전문교과",
+   "grade": 3
+  },
+  {
+   "name": "예산•자금",
+   "track": "전문교과",
+   "grade": 3
+  },
+  {
+   "name": "고객 관리",
+   "track": "전문교과",
+   "grade": 3
+  },
+  {
+   "name": "데이터베이스 프로그래밍",
+   "track": "전문교과",
+   "grade": 3
+  },
+  {
+   "name": "성공적인 직업 생활",
+   "track": "전문교과",
+   "grade": 3
+  },
+  {
+   "name": "노동 인권과 산업 안전 보건",
+   "track": "전문교과",
+   "grade": 3
+  },
+  {
+   "name": "발명〮특허 기초",
+   "track": "전문교과",
+   "grade": 3
+  },
+  {
+   "name": "발명과 기업가 정신",
+   "track": "전문교과",
+   "grade": 3
+  },
+  {
+   "name": "무역 영어",
+   "track": "전문교과",
+   "grade": 3
+  },
+  {
+   "name": "취업 실무 수학(고시외)",
+   "track": "전문교과",
+   "grade": 3
+  },
+  {
+   "name": "비서",
+   "track": "전문교과",
+   "grade": 3
+  },
+  {
+   "name": "노무 관리",
+   "track": "전문교과",
+   "grade": 3
+  },
+  {
+   "name": "인사",
+   "track": "전문교과",
+   "grade": 3
+  },
+  {
+   "name": "전자 상거래 실무",
+   "track": "전문교과",
+   "grade": 3
+  },
+  {
+   "name": "발명과 디자인",
+   "track": "전문교과",
+   "grade": 3
+  },
+  {
+   "name": "발명과 메이커",
+   "track": "전문교과",
+   "grade": 3
+  },
+  {
+   "name": "유통 일반",
+   "track": "전문교과",
+   "grade": 3
+  },
+  {
+   "name": "유통 관리",
+   "track": "전문교과",
+   "grade": 3
+  }
+ ],
+ "tracks": [
+  {
+   "trackId": "y2022",
+   "label": "2022 개정 (입학연도 미상)",
+   "phases": [
+    {
+     "phaseId": "g2",
+     "label": "2학년 선택 과목",
+     "grade": 2,
+     "requiredPickCount": null,
+     "totalCredits": null,
+     "options": [
+      {
+       "subject": "확률과 통계",
+       "area": "수학",
+       "category": "일반선택",
+       "credits": 3.0
+      },
+      {
+       "subject": "직무 수학",
+       "area": "수학",
+       "category": "진로선택",
+       "credits": 3.0
+      },
+      {
+       "subject": "영어Ⅰ",
+       "area": "영어",
+       "category": "일반선택",
+       "credits": 3.0
+      },
+      {
+       "subject": "직무 영어",
+       "area": "영어",
+       "category": "진로선택",
+       "credits": 3.0
+      },
+      {
+       "subject": "스포츠 생활1",
+       "area": "체육",
+       "category": "융합선택",
+       "credits": 2.0
+      },
+      {
+       "subject": "스포츠 생활2",
+       "area": "체육",
+       "category": "융합선택",
+       "credits": 2.0
+      },
+      {
+       "subject": "진로와 직업",
+       "area": "교양",
+       "category": "일반선택",
+       "credits": 2.0
+      },
+      {
+       "subject": "보건",
+       "area": "교양",
+       "category": "진로선택",
+       "credits": 2.0
+      }
+     ]
+    },
+    {
+     "phaseId": "g3",
+     "label": "3학년 선택 과목",
+     "grade": 3,
+     "requiredPickCount": null,
+     "totalCredits": null,
+     "options": [
+      {
+       "subject": "문학",
+       "area": "국어",
+       "category": "일반선택",
+       "credits": 4.0
+      },
+      {
+       "subject": "체육 탐구",
+       "area": "체육",
+       "category": "진로선택",
+       "credits": 2.0
+      },
+      {
+       "subject": "지식 재산 일반",
+       "area": "기술",
+       "category": "진로선택",
+       "credits": 2.0
+      },
+      {
+       "subject": "노동 인권",
+       "area": "기타",
+       "category": "일반선택",
+       "credits": 2.0
+      },
+      {
+       "subject": "화법과 언어",
+       "area": "국어",
+       "category": "일반선택",
+       "credits": 3.0
+      },
+      {
+       "subject": "스포츠 문화",
+       "area": "체육",
+       "category": "진로선택",
+       "credits": 1.0
+      },
+      {
+       "subject": "스포츠 과학",
+       "area": "체육",
+       "category": "진로선택",
+       "credits": 1.0
+      },
+      {
+       "subject": "한문",
+       "area": "한문",
+       "category": "일반선택",
+       "credits": 3.0
+      },
+      {
+       "subject": "언어생활과 한자",
+       "area": "한문",
+       "category": "융합선택",
+       "credits": 3.0
+      },
+      {
+       "subject": "무역 금융 업무",
+       "area": "사회",
+       "category": "진로선택",
+       "credits": 4.0
+      }
+     ]
+    }
+   ],
+   "curriculum": "2022"
+  }
+ ],
+ "achievement": null,
+ "gradeStats": {},
+ "subjectAchievement": null,
+ "metrics": null,
+ "creditPlan": {
+  "source": "학교알리미 교육과정 편성·운영(2-가) 첨부 학점배당표 · 2022 개정 (입학연도 미상)",
+  "note": "첨부 문서에서 자동으로 읽어 정리했습니다. 학년·학기 배치와 학점은 원본과 대조해 주세요. 묶음 선택(택N)은 표시하지 않았습니다.",
+  "byGrade": {
+   "1": [
+    {
+     "subject": "공통국어1",
+     "area": "국어",
+     "category": "공통과목",
+     "credits": "3"
+    },
+    {
+     "subject": "공통국어2",
+     "area": "국어",
+     "category": "공통과목",
+     "credits": "3"
+    },
+    {
+     "subject": "공통수학1",
+     "area": "수학",
+     "category": "공통과목",
+     "credits": "3"
+    },
+    {
+     "subject": "공통수학2",
+     "area": "수학",
+     "category": "공통과목",
+     "credits": "3"
+    },
+    {
+     "subject": "공통영어1",
+     "area": "영어",
+     "category": "공통과목",
+     "credits": "3"
+    },
+    {
+     "subject": "공통영어2",
+     "area": "영어",
+     "category": "공통과목",
+     "credits": "3"
+    },
+    {
+     "subject": "체육1",
+     "area": "체육",
+     "category": "일반선택",
+     "credits": "2"
+    },
+    {
+     "subject": "체육2",
+     "area": "체육",
+     "category": "일반선택",
+     "credits": "2"
+    },
+    {
+     "subject": "음악",
+     "area": "예술",
+     "category": "일반선택",
+     "credits": "2"
+    },
+    {
+     "subject": "음악 감상과 비평",
+     "area": "예술",
+     "category": "진로선택",
+     "credits": "2"
+    },
+    {
+     "subject": "미술",
+     "area": "예술",
+     "category": "일반선택",
+     "credits": "2"
+    },
+    {
+     "subject": "미술 창작",
+     "area": "예술",
+     "category": "진로선택",
+     "credits": "2"
+    },
+    {
+     "subject": "회계 원리",
+     "area": "기타",
+     "category": "전문교과",
+     "credits": "4"
+    },
+    {
+     "subject": "상업 경제",
+     "area": "사회",
+     "category": "전문교과",
+     "credits": "3"
+    },
+    {
+     "subject": "금융 일반",
+     "area": "사회",
+     "category": "전문교과",
+     "credits": "2"
+    },
+    {
+     "subject": "회계 정보 처리 시스템",
+     "area": "정보",
+     "category": "전문교과",
+     "credits": "4"
+    },
+    {
+     "subject": "기업과 경영",
+     "area": "기타",
+     "category": "전문교과",
+     "credits": "3"
+    },
+    {
+     "subject": "보험 일반",
+     "area": "기타",
+     "category": "전문교과",
+     "credits": "2"
+    },
+    {
+     "subject": "정보 처리와 관리",
+     "area": "정보",
+     "category": "전문교과",
+     "credits": "5"
+    },
+    {
+     "subject": "컴퓨터 시스템 일반",
+     "area": "정보",
+     "category": "전문교과",
+     "credits": "3"
+    },
+    {
+     "subject": "사무 관리",
+     "area": "기타",
+     "category": "전문교과",
+     "credits": "2"
+    }
+   ],
+   "2": [
+    {
+     "subject": "확률과 통계",
+     "area": "수학",
+     "category": "일반선택",
+     "credits": "3"
+    },
+    {
+     "subject": "직무 수학",
+     "area": "수학",
+     "category": "진로선택",
+     "credits": "3"
+    },
+    {
+     "subject": "영어Ⅰ",
+     "area": "영어",
+     "category": "일반선택",
+     "credits": "3"
+    },
+    {
+     "subject": "직무 영어",
+     "area": "영어",
+     "category": "진로선택",
+     "credits": "3"
+    },
+    {
+     "subject": "한국사1",
+     "area": "사회",
+     "category": "공통과목",
+     "credits": "3"
+    },
+    {
+     "subject": "한국사2",
+     "area": "사회",
+     "category": "공통과목",
+     "credits": "3"
+    },
+    {
+     "subject": "통합과학1",
+     "area": "과학",
+     "category": "공통과목",
+     "credits": "3"
+    },
+    {
+     "subject": "통합과학2",
+     "area": "과학",
+     "category": "공통과목",
+     "credits": "3"
+    },
+    {
+     "subject": "스포츠 생활1",
+     "area": "체육",
+     "category": "융합선택",
+     "credits": "2"
+    },
+    {
+     "subject": "스포츠 생활2",
+     "area": "체육",
+     "category": "융합선택",
+     "credits": "2"
+    },
+    {
+     "subject": "진로와 직업",
+     "area": "교양",
+     "category": "일반선택",
+     "credits": "2"
+    },
+    {
+     "subject": "보건",
+     "area": "교양",
+     "category": "진로선택",
+     "credits": "2"
+    },
+    {
+     "subject": "세무 일반",
+     "area": "기타",
+     "category": "전문교과",
+     "credits": "5"
+    },
+    {
+     "subject": "취업 실무 국어(고시외)",
+     "area": "국어",
+     "category": "전문교과",
+     "credits": "2"
+    },
+    {
+     "subject": "커뮤니케이션 문학(고시외)",
+     "area": "국어",
+     "category": "전문교과",
+     "credits": "2"
+    },
+    {
+     "subject": "빅데이터 엑셀(고시외)",
+     "area": "정보",
+     "category": "전문교과",
+     "credits": "2"
+    },
+    {
+     "subject": "회계 실무",
+     "area": "기타",
+     "category": "전문교과",
+     "credits": "8"
+    },
+    {
+     "subject": "세무 실무",
+     "area": "기타",
+     "category": "전문교과",
+     "credits": "3"
+    },
+    {
+     "subject": "빅데이터 분석",
+     "area": "정보",
+     "category": "전문교과",
+     "credits": "2"
+    },
+    {
+     "subject": "지식 재산 일반",
+     "area": "기술",
+     "category": "전문교과",
+     "credits": "3"
+    },
+    {
+     "subject": "지식 재산 관리",
+     "area": "기타",
+     "category": "전문교과",
+     "credits": "3"
+    },
+    {
+     "subject": "기업 자원 통합 관리",
+     "area": "기타",
+     "category": "전문교과",
+     "credits": "3"
+    },
+    {
+     "subject": "창구 사무",
+     "area": "기타",
+     "category": "전문교과",
+     "credits": "3"
+    },
+    {
+     "subject": "전자 상거래 일반",
+     "area": "기타",
+     "category": "전문교과",
+     "credits": "2"
+    },
+    {
+     "subject": "마케팅과 광고",
+     "area": "기타",
+     "category": "전문교과",
+     "credits": "2"
+    },
+    {
+     "subject": "비즈니스 커뮤니케이션",
+     "area": "기타",
+     "category": "전문교과",
+     "credits": "2"
+    }
+   ],
+   "3": [
+    {
+     "subject": "문학",
+     "area": "국어",
+     "category": "일반선택",
+     "credits": "4"
+    },
+    {
+     "subject": "통합사회",
+     "area": "사회",
+     "category": "공통과목",
+     "credits": "6"
+    },
+    {
+     "subject": "체육 탐구",
+     "area": "체육",
+     "category": "진로선택",
+     "credits": "2"
+    },
+    {
+     "subject": "지식 재산 일반",
+     "area": "기술",
+     "category": "진로선택",
+     "credits": "2"
+    },
+    {
+     "subject": "노동 인권",
+     "area": "기타",
+     "category": "일반선택",
+     "credits": "2"
+    },
+    {
+     "subject": "상업 수학(고시외)",
+     "area": "수학",
+     "category": "전문교과",
+     "credits": "4"
+    },
+    {
+     "subject": "토익 연습 일반(고시외)",
+     "area": "기타",
+     "category": "전문교과",
+     "credits": "4"
+    },
+    {
+     "subject": "빅데이터 분석",
+     "area": "정보",
+     "category": "전문교과",
+     "credits": "6"
+    },
+    {
+     "subject": "사무 행정",
+     "area": "기타",
+     "category": "전문교과",
+     "credits": "4"
+    },
+    {
+     "subject": "고객관리",
+     "area": "기타",
+     "category": "전문교과",
+     "credits": "6"
+    },
+    {
+     "subject": "비즈니스 기획 실무(고시외)",
+     "area": "기타",
+     "category": "전문교과",
+     "credits": "6"
+    },
+    {
+     "subject": "예산•자금",
+     "area": "기타",
+     "category": "전문교과",
+     "credits": "6"
+    },
+    {
+     "subject": "고객 관리",
+     "area": "기타",
+     "category": "전문교과",
+     "credits": "6"
+    },
+    {
+     "subject": "데이터베이스 프로그래밍",
+     "area": "정보",
+     "category": "전문교과",
+     "credits": "6"
+    },
+    {
+     "subject": "화법과 언어",
+     "area": "국어",
+     "category": "일반선택",
+     "credits": "3"
+    },
+    {
+     "subject": "통합사회1",
+     "area": "사회",
+     "category": "공통과목",
+     "credits": "3"
+    },
+    {
+     "subject": "통합사회2",
+     "area": "사회",
+     "category": "공통과목",
+     "credits": "3"
+    },
+    {
+     "subject": "스포츠 문화",
+     "area": "체육",
+     "category": "진로선택",
+     "credits": "1"
+    },
+    {
+     "subject": "스포츠 과학",
+     "area": "체육",
+     "category": "진로선택",
+     "credits": "1"
+    },
+    {
+     "subject": "한문",
+     "area": "한문",
+     "category": "일반선택",
+     "credits": "3"
+    },
+    {
+     "subject": "언어생활과 한자",
+     "area": "한문",
+     "category": "융합선택",
+     "credits": "3"
+    },
+    {
+     "subject": "성공적인 직업 생활",
+     "area": "기타",
+     "category": "전문교과",
+     "credits": "2"
+    },
+    {
+     "subject": "노동 인권과 산업 안전 보건",
+     "area": "기타",
+     "category": "전문교과",
+     "credits": "2"
+    },
+    {
+     "subject": "발명〮특허 기초",
+     "area": "기술",
+     "category": "전문교과",
+     "credits": "2"
+    },
+    {
+     "subject": "발명과 기업가 정신",
+     "area": "기술",
+     "category": "전문교과",
+     "credits": "2"
+    },
+    {
+     "subject": "무역 영어",
+     "area": "영어",
+     "category": "전문교과",
+     "credits": "2"
+    },
+    {
+     "subject": "취업 실무 수학(고시외)",
+     "area": "수학",
+     "category": "전문교과",
+     "credits": "2"
+    },
+    {
+     "subject": "비서",
+     "area": "기타",
+     "category": "전문교과",
+     "credits": "4"
+    },
+    {
+     "subject": "노무 관리",
+     "area": "기타",
+     "category": "전문교과",
+     "credits": "4"
+    },
+    {
+     "subject": "인사",
+     "area": "기타",
+     "category": "전문교과",
+     "credits": "4"
+    },
+    {
+     "subject": "전자 상거래 실무",
+     "area": "기타",
+     "category": "전문교과",
+     "credits": "4"
+    },
+    {
+     "subject": "발명과 디자인",
+     "area": "예술",
+     "category": "전문교과",
+     "credits": "2"
+    },
+    {
+     "subject": "발명과 메이커",
+     "area": "기술",
+     "category": "전문교과",
+     "credits": "2"
+    },
+    {
+     "subject": "지식 재산 관리",
+     "area": "기타",
+     "category": "전문교과",
+     "credits": "4"
+    },
+    {
+     "subject": "세무 실무",
+     "area": "기타",
+     "category": "전문교과",
+     "credits": "4"
+    },
+    {
+     "subject": "유통 일반",
+     "area": "기타",
+     "category": "전문교과",
+     "credits": "2"
+    },
+    {
+     "subject": "유통 관리",
+     "area": "기타",
+     "category": "전문교과",
+     "credits": "2"
+    },
+    {
+     "subject": "무역 금융 업무",
+     "area": "사회",
+     "category": "진로선택",
+     "credits": "4"
+    }
+   ]
+  }
+ }
+}

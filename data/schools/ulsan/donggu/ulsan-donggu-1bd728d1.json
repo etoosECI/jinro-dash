@@ -1,0 +1,708 @@
+{
+ "schemaVersion": "4.1",
+ "schoolId": "ulsan-donggu-1bd728d1",
+ "name": "현대청운고등학교",
+ "schoolType": "자율고",
+ "region": {
+  "sido": "울산광역시",
+  "sigungu": "동구"
+ },
+ "source": "학교알리미 교육과정 편성·운영(2-가) 첨부파일 자동 정리 (2026 공시)",
+ "confidence": "자동 추출 — 원본 대조 권장",
+ "schoolinfoId": "1bd728d1-5d71-47ed-ab24-bf8f600e2edc",
+ "branches": [
+  "부산교대",
+  "서울성북"
+ ],
+ "referenceGroup": null,
+ "programs": [],
+ "professionalSubjects": [],
+ "tracks": [
+  {
+   "trackId": "y2022",
+   "label": "2022 개정 (입학연도 미상)",
+   "phases": [
+    {
+     "phaseId": "g2",
+     "label": "2학년 선택 과목",
+     "grade": 2,
+     "requiredPickCount": null,
+     "totalCredits": null,
+     "options": [
+      {
+       "subject": "문학",
+       "area": "국어",
+       "category": "일반선택",
+       "credits": 4.0
+      },
+      {
+       "subject": "화법과 언어",
+       "area": "국어",
+       "category": "일반선택",
+       "credits": 4.0
+      },
+      {
+       "subject": "미적분Ⅰ",
+       "area": "수학",
+       "category": "일반선택",
+       "credits": 4.0
+      },
+      {
+       "subject": "확률과 통계",
+       "area": "수학",
+       "category": "일반선택",
+       "credits": 4.0
+      },
+      {
+       "subject": "영어Ⅱ",
+       "area": "영어",
+       "category": "일반선택",
+       "credits": 4.0
+      },
+      {
+       "subject": "영어 비판적 읽기",
+       "area": "영어",
+       "category": "진로선택",
+       "credits": 4.0
+      },
+      {
+       "subject": "스포츠 문화",
+       "area": "체육",
+       "category": "진로선택",
+       "credits": 1.0
+      },
+      {
+       "subject": "스포츠 과학",
+       "area": "체육",
+       "category": "진로선택",
+       "credits": 1.0
+      },
+      {
+       "subject": "주제 탐구 독서",
+       "area": "국어",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "기하",
+       "area": "수학",
+       "category": "진로선택",
+       "credits": 3.0
+      },
+      {
+       "subject": "정치",
+       "area": "사회",
+       "category": "진로선택",
+       "credits": 3.0
+      },
+      {
+       "subject": "화학, 생명과학, 지구과학",
+       "area": "과학",
+       "category": "일반선택",
+       "credits": 3.0
+      },
+      {
+       "subject": "프로그래밍",
+       "area": "정보",
+       "category": "진로선택",
+       "credits": 3.0
+      },
+      {
+       "subject": "한문",
+       "area": "한문",
+       "category": "일반선택",
+       "credits": 3.0
+      },
+      {
+       "subject": "보건",
+       "area": "교양",
+       "category": "진로선택",
+       "credits": 4.0
+      },
+      {
+       "subject": "논술",
+       "area": "교양",
+       "category": "융합선택",
+       "credits": 2.0
+      },
+      {
+       "subject": "영어 비판적 읽기☆",
+       "area": "영어",
+       "category": "진로선택",
+       "credits": 4.0
+      },
+      {
+       "subject": "고급 대수",
+       "area": "수학",
+       "category": "진로선택",
+       "credits": 3.0
+      }
+     ]
+    },
+    {
+     "phaseId": "g3",
+     "label": "3학년 선택 과목",
+     "grade": 3,
+     "requiredPickCount": null,
+     "totalCredits": null,
+     "options": [
+      {
+       "subject": "운동과 건강",
+       "area": "체육",
+       "category": "일반선택",
+       "credits": 4.0
+      },
+      {
+       "subject": "언어와 매체",
+       "area": "국어",
+       "category": "일반선택",
+       "credits": null
+      },
+      {
+       "subject": "심화 국어",
+       "area": "국어",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "보건",
+       "area": "교양",
+       "category": "일반선택",
+       "credits": null
+      },
+      {
+       "subject": "논리학, 철학, 논술, 환경",
+       "area": "기타",
+       "category": "일반선택",
+       "credits": 2.0
+      },
+      {
+       "subject": "독서와 작문",
+       "area": "국어",
+       "category": "일반선택",
+       "credits": 4.0
+      },
+      {
+       "subject": "독서 토론과 글쓰기",
+       "area": "국어",
+       "category": "융합선택",
+       "credits": 4.0
+      },
+      {
+       "subject": "통합수학Ⅰ☆",
+       "area": "수학",
+       "category": "진로선택",
+       "credits": 4.0
+      },
+      {
+       "subject": "통합수학Ⅱ☆",
+       "area": "수학",
+       "category": "진로선택",
+       "credits": 4.0
+      },
+      {
+       "subject": "영어 비판적 사고와 논증☆",
+       "area": "영어",
+       "category": "진로선택",
+       "credits": 4.0
+      },
+      {
+       "subject": "심화 영어 독해와 작문",
+       "area": "영어",
+       "category": "진로선택",
+       "credits": 4.0
+      },
+      {
+       "subject": "스포츠 생활1",
+       "area": "체육",
+       "category": "융합선택",
+       "credits": 2.0
+      },
+      {
+       "subject": "스포츠 생활2",
+       "area": "체육",
+       "category": "융합선택",
+       "credits": 2.0
+      },
+      {
+       "subject": "한문",
+       "area": "한문",
+       "category": "일반선택",
+       "credits": 3.0
+      },
+      {
+       "subject": "전문 수학*, 고급 미적분",
+       "area": "수학",
+       "category": "진로선택",
+       "credits": 3.0
+      },
+      {
+       "subject": "동아시아 역사 기행",
+       "area": "사회",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "사회문제 탐구",
+       "area": "사회",
+       "category": "융합선택",
+       "credits": 3.0
+      },
+      {
+       "subject": "과학의 역사와 문화",
+       "area": "과학",
+       "category": "융합선택",
+       "credits": null
+      },
+      {
+       "subject": "융합과학 탐구",
+       "area": "과학",
+       "category": "융합선택",
+       "credits": 3.0
+      },
+      {
+       "subject": "논술",
+       "area": "교양",
+       "category": "융합선택",
+       "credits": 2.0
+      },
+      {
+       "subject": "생태와 환경",
+       "area": "교양",
+       "category": "일반선택",
+       "credits": 2.0
+      }
+     ]
+    },
+    {
+     "phaseId": "gx",
+     "label": "학년 미표기 과목",
+     "grade": null,
+     "requiredPickCount": null,
+     "totalCredits": null,
+     "options": [
+      {
+       "subject": "음악",
+       "area": "예술",
+       "category": "일반선택",
+       "credits": null
+      },
+      {
+       "subject": "정보",
+       "area": "정보",
+       "category": "일반선택",
+       "credits": null
+      },
+      {
+       "subject": "심화 영어Ⅱ",
+       "area": "영어",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "세계사",
+       "area": "사회",
+       "category": "일반선택",
+       "credits": null
+      },
+      {
+       "subject": "기후변화와 환경생태",
+       "area": "과학",
+       "category": "융합선택",
+       "credits": null
+      }
+     ]
+    }
+   ],
+   "curriculum": "2022"
+  }
+ ],
+ "achievement": null,
+ "gradeStats": {},
+ "subjectAchievement": null,
+ "metrics": null,
+ "creditPlan": {
+  "source": "학교알리미 교육과정 편성·운영(2-가) 첨부 학점배당표 · 2022 개정 (입학연도 미상)",
+  "note": "첨부 문서에서 자동으로 읽어 정리했습니다. 학년·학기 배치와 학점은 원본과 대조해 주세요. 묶음 선택(택N)은 표시하지 않았습니다.",
+  "byGrade": {
+   "1": [
+    {
+     "subject": "공통국어1",
+     "area": "국어",
+     "category": "공통과목",
+     "credits": "4"
+    },
+    {
+     "subject": "공통국어2",
+     "area": "국어",
+     "category": "공통과목",
+     "credits": "4"
+    },
+    {
+     "subject": "공통수학1",
+     "area": "수학",
+     "category": "공통과목",
+     "credits": "3"
+    },
+    {
+     "subject": "공통수학2",
+     "area": "수학",
+     "category": "공통과목",
+     "credits": "3"
+    },
+    {
+     "subject": "대수",
+     "area": "수학",
+     "category": "일반선택",
+     "credits": "3"
+    },
+    {
+     "subject": "기하",
+     "area": "수학",
+     "category": "진로선택",
+     "credits": "3"
+    },
+    {
+     "subject": "공통영어1",
+     "area": "영어",
+     "category": "공통과목",
+     "credits": "4"
+    },
+    {
+     "subject": "공통영어2",
+     "area": "영어",
+     "category": "공통과목",
+     "credits": "4"
+    },
+    {
+     "subject": "통합사회1",
+     "area": "사회",
+     "category": "공통과목",
+     "credits": "3"
+    },
+    {
+     "subject": "통합사회2",
+     "area": "사회",
+     "category": "공통과목",
+     "credits": "3"
+    },
+    {
+     "subject": "통합과학1",
+     "area": "과학",
+     "category": "공통과목",
+     "credits": "3"
+    },
+    {
+     "subject": "통합과학2",
+     "area": "과학",
+     "category": "공통과목",
+     "credits": "3"
+    },
+    {
+     "subject": "과학탐구실험1",
+     "area": "과학",
+     "category": "공통과목",
+     "credits": "1"
+    },
+    {
+     "subject": "과학탐구실험2",
+     "area": "과학",
+     "category": "공통과목",
+     "credits": "1"
+    },
+    {
+     "subject": "물리학",
+     "area": "과학",
+     "category": "일반선택",
+     "credits": "3"
+    },
+    {
+     "subject": "체육1",
+     "area": "체육",
+     "category": "일반선택",
+     "credits": "2"
+    },
+    {
+     "subject": "체육2",
+     "area": "체육",
+     "category": "일반선택",
+     "credits": "2"
+    },
+    {
+     "subject": "미술",
+     "area": "예술",
+     "category": "일반선택",
+     "credits": "4"
+    },
+    {
+     "subject": "중국어, 일본어",
+     "area": "제2외국어",
+     "category": "일반선택",
+     "credits": "6"
+    },
+    {
+     "subject": "국제 정치",
+     "area": "사회",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "한문 고전 읽기",
+     "area": "한문",
+     "category": "진로선택",
+     "credits": "-"
+    }
+   ],
+   "2": [
+    {
+     "subject": "문학",
+     "area": "국어",
+     "category": "일반선택",
+     "credits": "4"
+    },
+    {
+     "subject": "화법과 언어",
+     "area": "국어",
+     "category": "일반선택",
+     "credits": "4"
+    },
+    {
+     "subject": "미적분Ⅰ",
+     "area": "수학",
+     "category": "일반선택",
+     "credits": "4"
+    },
+    {
+     "subject": "확률과 통계",
+     "area": "수학",
+     "category": "일반선택",
+     "credits": "4"
+    },
+    {
+     "subject": "영어Ⅱ",
+     "area": "영어",
+     "category": "일반선택",
+     "credits": "4"
+    },
+    {
+     "subject": "영어 비판적 읽기",
+     "area": "영어",
+     "category": "진로선택",
+     "credits": "4"
+    },
+    {
+     "subject": "한국사1",
+     "area": "사회",
+     "category": "공통과목",
+     "credits": "3"
+    },
+    {
+     "subject": "한국사2",
+     "area": "사회",
+     "category": "공통과목",
+     "credits": "3"
+    },
+    {
+     "subject": "스포츠 문화",
+     "area": "체육",
+     "category": "진로선택",
+     "credits": "1"
+    },
+    {
+     "subject": "스포츠 과학",
+     "area": "체육",
+     "category": "진로선택",
+     "credits": "1"
+    },
+    {
+     "subject": "주제 탐구 독서",
+     "area": "국어",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "기하",
+     "area": "수학",
+     "category": "진로선택",
+     "credits": "3"
+    },
+    {
+     "subject": "정치",
+     "area": "사회",
+     "category": "진로선택",
+     "credits": "3"
+    },
+    {
+     "subject": "화학, 생명과학, 지구과학",
+     "area": "과학",
+     "category": "일반선택",
+     "credits": "3"
+    },
+    {
+     "subject": "프로그래밍",
+     "area": "정보",
+     "category": "진로선택",
+     "credits": "3"
+    },
+    {
+     "subject": "한문",
+     "area": "한문",
+     "category": "일반선택",
+     "credits": "3"
+    },
+    {
+     "subject": "보건",
+     "area": "교양",
+     "category": "진로선택",
+     "credits": "4"
+    },
+    {
+     "subject": "논술",
+     "area": "교양",
+     "category": "융합선택",
+     "credits": "2"
+    },
+    {
+     "subject": "영어 비판적 읽기☆",
+     "area": "영어",
+     "category": "진로선택",
+     "credits": "4"
+    },
+    {
+     "subject": "고급 대수",
+     "area": "수학",
+     "category": "진로선택",
+     "credits": "3"
+    }
+   ],
+   "3": [
+    {
+     "subject": "운동과 건강",
+     "area": "체육",
+     "category": "일반선택",
+     "credits": "4"
+    },
+    {
+     "subject": "언어와 매체",
+     "area": "국어",
+     "category": "일반선택",
+     "credits": "-"
+    },
+    {
+     "subject": "심화 국어",
+     "area": "국어",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "보건",
+     "area": "교양",
+     "category": "일반선택",
+     "credits": "-"
+    },
+    {
+     "subject": "논리학, 철학, 논술, 환경",
+     "area": "기타",
+     "category": "일반선택",
+     "credits": "2"
+    },
+    {
+     "subject": "독서와 작문",
+     "area": "국어",
+     "category": "일반선택",
+     "credits": "4"
+    },
+    {
+     "subject": "독서 토론과 글쓰기",
+     "area": "국어",
+     "category": "융합선택",
+     "credits": "4"
+    },
+    {
+     "subject": "통합수학Ⅰ☆",
+     "area": "수학",
+     "category": "진로선택",
+     "credits": "4"
+    },
+    {
+     "subject": "통합수학Ⅱ☆",
+     "area": "수학",
+     "category": "진로선택",
+     "credits": "4"
+    },
+    {
+     "subject": "영어 비판적 사고와 논증☆",
+     "area": "영어",
+     "category": "진로선택",
+     "credits": "4"
+    },
+    {
+     "subject": "심화 영어 독해와 작문",
+     "area": "영어",
+     "category": "진로선택",
+     "credits": "4"
+    },
+    {
+     "subject": "스포츠 생활1",
+     "area": "체육",
+     "category": "융합선택",
+     "credits": "2"
+    },
+    {
+     "subject": "스포츠 생활2",
+     "area": "체육",
+     "category": "융합선택",
+     "credits": "2"
+    },
+    {
+     "subject": "한문",
+     "area": "한문",
+     "category": "일반선택",
+     "credits": "3"
+    },
+    {
+     "subject": "전문 수학*, 고급 미적분",
+     "area": "수학",
+     "category": "진로선택",
+     "credits": "3"
+    },
+    {
+     "subject": "동아시아 역사 기행",
+     "area": "사회",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "사회문제 탐구",
+     "area": "사회",
+     "category": "융합선택",
+     "credits": "3"
+    },
+    {
+     "subject": "과학의 역사와 문화",
+     "area": "과학",
+     "category": "융합선택",
+     "credits": "-"
+    },
+    {
+     "subject": "융합과학 탐구",
+     "area": "과학",
+     "category": "융합선택",
+     "credits": "3"
+    },
+    {
+     "subject": "논술",
+     "area": "교양",
+     "category": "융합선택",
+     "credits": "2"
+    },
+    {
+     "subject": "생태와 환경",
+     "area": "교양",
+     "category": "일반선택",
+     "credits": "2"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,1104 @@
+{
+ "schemaVersion": "4.1",
+ "schoolId": "daegu-dalseo-13f7e501",
+ "name": "대구외국어고등학교",
+ "schoolType": "특목고",
+ "region": {
+  "sido": "대구광역시",
+  "sigungu": "달서구"
+ },
+ "source": "학교알리미 교육과정 편성·운영(2-가) 첨부파일 자동 정리 (2026 공시)",
+ "confidence": "자동 추출 — 원본 대조 권장",
+ "schoolinfoId": "13f7e501-a3e1-4f79-acfa-fd2421d5921b",
+ "branches": [
+  "서울성북"
+ ],
+ "referenceGroup": null,
+ "programs": [],
+ "professionalSubjects": [],
+ "tracks": [
+  {
+   "trackId": "y2022",
+   "label": "2022 개정 (2026 입학생)",
+   "phases": [
+    {
+     "phaseId": "g2",
+     "label": "2학년 선택 과목",
+     "grade": 2,
+     "requiredPickCount": null,
+     "totalCredits": null,
+     "options": [
+      {
+       "subject": "대수",
+       "area": "수학",
+       "category": "일반선택",
+       "credits": 3.0
+      },
+      {
+       "subject": "미적분Ⅰ",
+       "area": "수학",
+       "category": "일반선택",
+       "credits": 3.0
+      },
+      {
+       "subject": "IB 영어 SL Ⅰ, Ⅱ",
+       "area": "영어",
+       "category": "진로선택",
+       "credits": 8.0
+      },
+      {
+       "subject": "심화 영어 회화Ⅱ",
+       "area": "영어",
+       "category": "진로선택",
+       "credits": 4.0
+      },
+      {
+       "subject": "심화 영어Ⅱ",
+       "area": "영어",
+       "category": "진로선택",
+       "credits": 4.0
+      },
+      {
+       "subject": "사회 탐구 방법",
+       "area": "사회",
+       "category": "진로선택",
+       "credits": 2.0
+      },
+      {
+       "subject": "음악",
+       "area": "예술",
+       "category": "일반선택",
+       "credits": 3.0
+      },
+      {
+       "subject": "음악 감상과 비평",
+       "area": "예술",
+       "category": "진로선택",
+       "credits": 2.0
+      },
+      {
+       "subject": "IB 지식이론 Ⅰ, Ⅱ",
+       "area": "기타",
+       "category": "진로선택",
+       "credits": 4.0
+      },
+      {
+       "subject": "IB 언어와 문학 HL Ⅰ, Ⅱ, Ⅲ, Ⅳ",
+       "area": "국어",
+       "category": "진로선택",
+       "credits": 6.0
+      },
+      {
+       "subject": "IB 영어 HL Ⅰ, Ⅱ, Ⅲ, Ⅳ",
+       "area": "영어",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "IB 역사 HL Ⅰ, Ⅱ, Ⅲ, Ⅳ",
+       "area": "사회",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "IB 경제 HL Ⅰ, Ⅱ, Ⅲ, Ⅳ",
+       "area": "사회",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "IB 물리 SL Ⅰ, Ⅱ, Ⅲ",
+       "area": "과학",
+       "category": "진로선택",
+       "credits": 6.0
+      },
+      {
+       "subject": "IB 화학 SL Ⅰ, Ⅱ, Ⅲ",
+       "area": "과학",
+       "category": "진로선택",
+       "credits": 6.0
+      },
+      {
+       "subject": "IB 생명과학 SL Ⅰ, Ⅱ, Ⅲ",
+       "area": "과학",
+       "category": "진로선택",
+       "credits": 6.0
+      },
+      {
+       "subject": "IB 수학 분석과 접근 SL Ⅰ, Ⅱ, Ⅲ",
+       "area": "수학",
+       "category": "진로선택",
+       "credits": 6.0
+      },
+      {
+       "subject": "문학",
+       "area": "국어",
+       "category": "일반선택",
+       "credits": 6.0
+      },
+      {
+       "subject": "화법과 언어",
+       "area": "국어",
+       "category": "일반선택",
+       "credits": null
+      }
+     ]
+    },
+    {
+     "phaseId": "g3",
+     "label": "3학년 선택 과목",
+     "grade": 3,
+     "requiredPickCount": null,
+     "totalCredits": null,
+     "options": [
+      {
+       "subject": "심화 영어 독해Ⅱ",
+       "area": "영어",
+       "category": "진로선택",
+       "credits": 8.0
+      },
+      {
+       "subject": "비판적 사고와 영어 작문",
+       "area": "영어",
+       "category": "진로선택",
+       "credits": 4.0
+      },
+      {
+       "subject": "심화 영어 작문Ⅱ",
+       "area": "영어",
+       "category": "진로선택",
+       "credits": 8.0
+      },
+      {
+       "subject": "비판적 사고와 영어 토론",
+       "area": "영어",
+       "category": "진로선택",
+       "credits": 4.0
+      },
+      {
+       "subject": "융합과학 탐구",
+       "area": "과학",
+       "category": "융합선택",
+       "credits": 3.0
+      },
+      {
+       "subject": "음악",
+       "area": "예술",
+       "category": "일반선택",
+       "credits": 3.0
+      },
+      {
+       "subject": "문학과 매체",
+       "area": "국어",
+       "category": "융합선택",
+       "credits": 2.0
+      },
+      {
+       "subject": "IB 지식이론 Ⅲ",
+       "area": "기타",
+       "category": "진로선택",
+       "credits": 5.0
+      },
+      {
+       "subject": "논리와 사고",
+       "area": "교양",
+       "category": "진로선택",
+       "credits": 4.0
+      },
+      {
+       "subject": "창의융합 과제연구",
+       "area": "기타",
+       "category": "진로선택",
+       "credits": 2.0
+      },
+      {
+       "subject": "IB 언어와 문학 HL Ⅰ, Ⅱ, Ⅲ, Ⅳ",
+       "area": "국어",
+       "category": "진로선택",
+       "credits": 8.0
+      },
+      {
+       "subject": "IB 영어 HL Ⅰ, Ⅱ, Ⅲ, Ⅳ",
+       "area": "영어",
+       "category": "진로선택",
+       "credits": 8.0
+      },
+      {
+       "subject": "IB 역사 HL Ⅰ, Ⅱ, Ⅲ, Ⅳ",
+       "area": "사회",
+       "category": "진로선택",
+       "credits": 6.0
+      },
+      {
+       "subject": "IB 경제 HL Ⅰ, Ⅱ, Ⅲ, Ⅳ",
+       "area": "사회",
+       "category": "진로선택",
+       "credits": 6.0
+      },
+      {
+       "subject": "IB 물리 SL Ⅰ, Ⅱ, Ⅲ",
+       "area": "과학",
+       "category": "진로선택",
+       "credits": 3.0
+      },
+      {
+       "subject": "IB 화학 SL Ⅰ, Ⅱ, Ⅲ",
+       "area": "과학",
+       "category": "진로선택",
+       "credits": 3.0
+      },
+      {
+       "subject": "IB 생명과학 SL Ⅰ, Ⅱ, Ⅲ",
+       "area": "과학",
+       "category": "진로선택",
+       "credits": 3.0
+      },
+      {
+       "subject": "IB 수학 분석과 접근 SL Ⅰ, Ⅱ, Ⅲ",
+       "area": "수학",
+       "category": "진로선택",
+       "credits": 3.0
+      },
+      {
+       "subject": "IB 수학 분석과 접근 SL Ⅲ",
+       "area": "수학",
+       "category": "진로선택",
+       "credits": 3.0
+      },
+      {
+       "subject": "IB 수학 분석과 접근 SL Ⅳ",
+       "area": "수학",
+       "category": "진로선택",
+       "credits": 2.0
+      },
+      {
+       "subject": "영어권 문화",
+       "area": "영어",
+       "category": "진로선택",
+       "credits": 4.0
+      },
+      {
+       "subject": "체육",
+       "area": "체육",
+       "category": "일반선택",
+       "credits": 4.0
+      },
+      {
+       "subject": "창의융합과제연구",
+       "area": "기타",
+       "category": "진로선택",
+       "credits": 4.0
+      },
+      {
+       "subject": "논리학",
+       "area": "교양",
+       "category": "일반선택",
+       "credits": 4.0
+      },
+      {
+       "subject": "IB 영어 연극이론과 창작 SL Ⅲ",
+       "area": "영어",
+       "category": "진로선택",
+       "credits": 8.0
+      },
+      {
+       "subject": "언어와 매체",
+       "area": "국어",
+       "category": "일반선택",
+       "credits": 3.0
+      },
+      {
+       "subject": "심화 국어",
+       "area": "국어",
+       "category": "진로선택",
+       "credits": 2.0
+      },
+      {
+       "subject": "확률과 통계",
+       "area": "수학",
+       "category": "일반선택",
+       "credits": 3.0
+      },
+      {
+       "subject": "수학과제 탐구",
+       "area": "수학",
+       "category": "진로선택",
+       "credits": 2.0
+      },
+      {
+       "subject": "사회·문화",
+       "area": "사회",
+       "category": "진로선택",
+       "credits": 3.0
+      }
+     ]
+    },
+    {
+     "phaseId": "gx",
+     "label": "학년 미표기 과목",
+     "grade": null,
+     "requiredPickCount": null,
+     "totalCredits": null,
+     "options": [
+      {
+       "subject": "경제",
+       "area": "사회",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "현대사회와 윤리",
+       "area": "사회",
+       "category": "일반선택",
+       "credits": null
+      }
+     ]
+    }
+   ],
+   "curriculum": "2022"
+  },
+  {
+   "trackId": "y2015",
+   "label": "2015 개정 (2024 입학생) · 비교용",
+   "phases": [
+    {
+     "phaseId": "g2",
+     "label": "2학년 선택 과목",
+     "grade": 2,
+     "requiredPickCount": null,
+     "totalCredits": null,
+     "options": [
+      {
+       "subject": "문학",
+       "area": "국어",
+       "category": "일반선택",
+       "credits": 3.0
+      },
+      {
+       "subject": "독서",
+       "area": "국어",
+       "category": "일반선택",
+       "credits": 3.0
+      },
+      {
+       "subject": "수학Ⅰ",
+       "area": "수학",
+       "category": "일반선택",
+       "credits": 3.0
+      },
+      {
+       "subject": "수학Ⅱ",
+       "area": "수학",
+       "category": "일반선택",
+       "credits": 3.0
+      },
+      {
+       "subject": "IB 수학 분석과 접근 SL Ⅰ",
+       "area": "수학",
+       "category": "진로선택",
+       "credits": 3.0
+      },
+      {
+       "subject": "IB 수학 분석과 접근 SL Ⅱ",
+       "area": "수학",
+       "category": "진로선택",
+       "credits": 3.0
+      },
+      {
+       "subject": "운동과 건강",
+       "area": "체육",
+       "category": "일반선택",
+       "credits": 4.0
+      },
+      {
+       "subject": "미술 창작",
+       "area": "예술",
+       "category": "진로선택",
+       "credits": 3.0
+      },
+      {
+       "subject": "논술",
+       "area": "교양",
+       "category": "일반선택",
+       "credits": 4.0
+      },
+      {
+       "subject": "IB 지식이론 Ⅰ",
+       "area": "기타",
+       "category": "진로선택",
+       "credits": 2.0
+      },
+      {
+       "subject": "IB 지식이론 Ⅱ",
+       "area": "기타",
+       "category": "진로선택",
+       "credits": 2.0
+      },
+      {
+       "subject": "심화 영어 회화Ⅱ",
+       "area": "영어",
+       "category": "진로선택",
+       "credits": 4.0
+      },
+      {
+       "subject": "심화 영어Ⅱ",
+       "area": "영어",
+       "category": "진로선택",
+       "credits": 4.0
+      },
+      {
+       "subject": "IB 영어 연극이론과 창작 SL Ⅰ",
+       "area": "영어",
+       "category": "진로선택",
+       "credits": 3.0
+      },
+      {
+       "subject": "IB 영어 연극이론과 창작 SL Ⅱ",
+       "area": "영어",
+       "category": "진로선택",
+       "credits": 3.0
+      }
+     ]
+    },
+    {
+     "phaseId": "g3",
+     "label": "3학년 선택 과목",
+     "grade": 3,
+     "requiredPickCount": null,
+     "totalCredits": null,
+     "options": [
+      {
+       "subject": "IB 수학 분석과 접근 SL Ⅲ",
+       "area": "수학",
+       "category": "진로선택",
+       "credits": 3.0
+      },
+      {
+       "subject": "IB 수학 분석과 접근 SL Ⅳ",
+       "area": "수학",
+       "category": "진로선택",
+       "credits": 2.0
+      },
+      {
+       "subject": "영어권 문화",
+       "area": "영어",
+       "category": "진로선택",
+       "credits": 4.0
+      },
+      {
+       "subject": "체육",
+       "area": "체육",
+       "category": "일반선택",
+       "credits": 4.0
+      },
+      {
+       "subject": "창의융합과제연구",
+       "area": "기타",
+       "category": "진로선택",
+       "credits": 4.0
+      },
+      {
+       "subject": "논리학",
+       "area": "교양",
+       "category": "일반선택",
+       "credits": 4.0
+      },
+      {
+       "subject": "IB 지식이론 Ⅲ",
+       "area": "기타",
+       "category": "진로선택",
+       "credits": 4.0
+      },
+      {
+       "subject": "심화 영어 작문Ⅱ",
+       "area": "영어",
+       "category": "진로선택",
+       "credits": 8.0
+      },
+      {
+       "subject": "심화 영어 독해Ⅱ",
+       "area": "영어",
+       "category": "진로선택",
+       "credits": 8.0
+      },
+      {
+       "subject": "IB 영어 연극이론과 창작 SL Ⅲ",
+       "area": "영어",
+       "category": "진로선택",
+       "credits": 8.0
+      }
+     ]
+    }
+   ],
+   "curriculum": "2015"
+  }
+ ],
+ "achievement": null,
+ "gradeStats": {},
+ "subjectAchievement": null,
+ "metrics": null,
+ "creditPlan": {
+  "source": "학교알리미 교육과정 편성·운영(2-가) 첨부 학점배당표 · 2022 개정 (2026 입학생)",
+  "note": "첨부 문서에서 자동으로 읽어 정리했습니다. 학년·학기 배치와 학점은 원본과 대조해 주세요. 묶음 선택(택N)은 표시하지 않았습니다.",
+  "byGrade": {
+   "1": [
+    {
+     "subject": "심화 영어 회화Ⅰ",
+     "area": "영어",
+     "category": "진로선택",
+     "credits": "5"
+    },
+    {
+     "subject": "심화 영어Ⅰ",
+     "area": "영어",
+     "category": "진로선택",
+     "credits": "5"
+    },
+    {
+     "subject": "스포츠 문화",
+     "area": "체육",
+     "category": "진로선택",
+     "credits": "1"
+    },
+    {
+     "subject": "스포츠 과학",
+     "area": "체육",
+     "category": "진로선택",
+     "credits": "1"
+    }
+   ],
+   "2": [
+    {
+     "subject": "대수",
+     "area": "수학",
+     "category": "일반선택",
+     "credits": "3"
+    },
+    {
+     "subject": "미적분Ⅰ",
+     "area": "수학",
+     "category": "일반선택",
+     "credits": "3"
+    },
+    {
+     "subject": "IB 영어 SL Ⅰ, Ⅱ",
+     "area": "영어",
+     "category": "진로선택",
+     "credits": "8"
+    },
+    {
+     "subject": "심화 영어 회화Ⅱ",
+     "area": "영어",
+     "category": "진로선택",
+     "credits": "4"
+    },
+    {
+     "subject": "심화 영어Ⅱ",
+     "area": "영어",
+     "category": "진로선택",
+     "credits": "4"
+    },
+    {
+     "subject": "사회 탐구 방법",
+     "area": "사회",
+     "category": "진로선택",
+     "credits": "2"
+    },
+    {
+     "subject": "음악",
+     "area": "예술",
+     "category": "일반선택",
+     "credits": "3"
+    },
+    {
+     "subject": "음악 감상과 비평",
+     "area": "예술",
+     "category": "진로선택",
+     "credits": "2"
+    },
+    {
+     "subject": "IB 지식이론 Ⅰ, Ⅱ",
+     "area": "기타",
+     "category": "진로선택",
+     "credits": "4"
+    },
+    {
+     "subject": "IB 언어와 문학 HL Ⅰ, Ⅱ, Ⅲ, Ⅳ",
+     "area": "국어",
+     "category": "진로선택",
+     "credits": "6"
+    },
+    {
+     "subject": "IB 영어 HL Ⅰ, Ⅱ, Ⅲ, Ⅳ",
+     "area": "영어",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "IB 역사 HL Ⅰ, Ⅱ, Ⅲ, Ⅳ",
+     "area": "사회",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "IB 경제 HL Ⅰ, Ⅱ, Ⅲ, Ⅳ",
+     "area": "사회",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "IB 물리 SL Ⅰ, Ⅱ, Ⅲ",
+     "area": "과학",
+     "category": "진로선택",
+     "credits": "6"
+    },
+    {
+     "subject": "IB 화학 SL Ⅰ, Ⅱ, Ⅲ",
+     "area": "과학",
+     "category": "진로선택",
+     "credits": "6"
+    },
+    {
+     "subject": "IB 생명과학 SL Ⅰ, Ⅱ, Ⅲ",
+     "area": "과학",
+     "category": "진로선택",
+     "credits": "6"
+    },
+    {
+     "subject": "IB 수학 분석과 접근 SL Ⅰ, Ⅱ, Ⅲ",
+     "area": "수학",
+     "category": "진로선택",
+     "credits": "6"
+    },
+    {
+     "subject": "문학",
+     "area": "국어",
+     "category": "일반선택",
+     "credits": "6"
+    },
+    {
+     "subject": "화법과 언어",
+     "area": "국어",
+     "category": "일반선택",
+     "credits": "-"
+    }
+   ],
+   "3": [
+    {
+     "subject": "심화 영어 독해Ⅱ",
+     "area": "영어",
+     "category": "진로선택",
+     "credits": "8"
+    },
+    {
+     "subject": "비판적 사고와 영어 작문",
+     "area": "영어",
+     "category": "진로선택",
+     "credits": "4"
+    },
+    {
+     "subject": "심화 영어 작문Ⅱ",
+     "area": "영어",
+     "category": "진로선택",
+     "credits": "8"
+    },
+    {
+     "subject": "비판적 사고와 영어 토론",
+     "area": "영어",
+     "category": "진로선택",
+     "credits": "4"
+    },
+    {
+     "subject": "융합과학 탐구",
+     "area": "과학",
+     "category": "융합선택",
+     "credits": "3"
+    },
+    {
+     "subject": "음악",
+     "area": "예술",
+     "category": "일반선택",
+     "credits": "3"
+    },
+    {
+     "subject": "문학과 매체",
+     "area": "국어",
+     "category": "융합선택",
+     "credits": "2"
+    },
+    {
+     "subject": "IB 지식이론 Ⅲ",
+     "area": "기타",
+     "category": "진로선택",
+     "credits": "5"
+    },
+    {
+     "subject": "논리와 사고",
+     "area": "교양",
+     "category": "진로선택",
+     "credits": "4"
+    },
+    {
+     "subject": "창의융합 과제연구",
+     "area": "기타",
+     "category": "진로선택",
+     "credits": "2"
+    },
+    {
+     "subject": "IB 언어와 문학 HL Ⅰ, Ⅱ, Ⅲ, Ⅳ",
+     "area": "국어",
+     "category": "진로선택",
+     "credits": "8"
+    },
+    {
+     "subject": "IB 영어 HL Ⅰ, Ⅱ, Ⅲ, Ⅳ",
+     "area": "영어",
+     "category": "진로선택",
+     "credits": "8"
+    },
+    {
+     "subject": "IB 역사 HL Ⅰ, Ⅱ, Ⅲ, Ⅳ",
+     "area": "사회",
+     "category": "진로선택",
+     "credits": "6"
+    },
+    {
+     "subject": "IB 경제 HL Ⅰ, Ⅱ, Ⅲ, Ⅳ",
+     "area": "사회",
+     "category": "진로선택",
+     "credits": "6"
+    },
+    {
+     "subject": "IB 물리 SL Ⅰ, Ⅱ, Ⅲ",
+     "area": "과학",
+     "category": "진로선택",
+     "credits": "3"
+    },
+    {
+     "subject": "IB 화학 SL Ⅰ, Ⅱ, Ⅲ",
+     "area": "과학",
+     "category": "진로선택",
+     "credits": "3"
+    },
+    {
+     "subject": "IB 생명과학 SL Ⅰ, Ⅱ, Ⅲ",
+     "area": "과학",
+     "category": "진로선택",
+     "credits": "3"
+    },
+    {
+     "subject": "IB 수학 분석과 접근 SL Ⅰ, Ⅱ, Ⅲ",
+     "area": "수학",
+     "category": "진로선택",
+     "credits": "3"
+    },
+    {
+     "subject": "IB 수학 분석과 접근 SL Ⅲ",
+     "area": "수학",
+     "category": "진로선택",
+     "credits": "3"
+    },
+    {
+     "subject": "IB 수학 분석과 접근 SL Ⅳ",
+     "area": "수학",
+     "category": "진로선택",
+     "credits": "2"
+    },
+    {
+     "subject": "영어권 문화",
+     "area": "영어",
+     "category": "진로선택",
+     "credits": "4"
+    },
+    {
+     "subject": "체육",
+     "area": "체육",
+     "category": "일반선택",
+     "credits": "4"
+    },
+    {
+     "subject": "창의융합과제연구",
+     "area": "기타",
+     "category": "진로선택",
+     "credits": "4"
+    },
+    {
+     "subject": "논리학",
+     "area": "교양",
+     "category": "일반선택",
+     "credits": "4"
+    },
+    {
+     "subject": "IB 영어 연극이론과 창작 SL Ⅲ",
+     "area": "영어",
+     "category": "진로선택",
+     "credits": "8"
+    },
+    {
+     "subject": "언어와 매체",
+     "area": "국어",
+     "category": "일반선택",
+     "credits": "3"
+    },
+    {
+     "subject": "심화 국어",
+     "area": "국어",
+     "category": "진로선택",
+     "credits": "2"
+    },
+    {
+     "subject": "확률과 통계",
+     "area": "수학",
+     "category": "일반선택",
+     "credits": "3"
+    },
+    {
+     "subject": "수학과제 탐구",
+     "area": "수학",
+     "category": "진로선택",
+     "credits": "2"
+    },
+    {
+     "subject": "사회·문화",
+     "area": "사회",
+     "category": "진로선택",
+     "credits": "3"
+    }
+   ]
+  },
+  "alt": {
+   "label": "2015 개정 (2024 입학생) · 비교용",
+   "source": "학교알리미 2-가 첨부 학점배당표",
+   "byGrade": {
+    "1": [
+     {
+      "subject": "국어",
+      "area": "국어",
+      "category": "공통과목",
+      "credits": "6"
+     },
+     {
+      "subject": "수학",
+      "area": "수학",
+      "category": "공통과목",
+      "credits": "6"
+     },
+     {
+      "subject": "영어",
+      "area": "영어",
+      "category": "공통과목",
+      "credits": "6"
+     },
+     {
+      "subject": "한국사",
+      "area": "한국사",
+      "category": "공통과목",
+      "credits": "4"
+     },
+     {
+      "subject": "통합사회",
+      "area": "사회",
+      "category": "공통과목",
+      "credits": "6"
+     },
+     {
+      "subject": "통합과학",
+      "area": "과학",
+      "category": "공통과목",
+      "credits": "6"
+     },
+     {
+      "subject": "과학탐구실험",
+      "area": "과학",
+      "category": "공통과목",
+      "credits": "2"
+     },
+     {
+      "subject": "스포츠 생활",
+      "area": "체육",
+      "category": "진로선택",
+      "credits": "2"
+     },
+     {
+      "subject": "음악 감상과 비평",
+      "area": "예술",
+      "category": "진로선택",
+      "credits": "2"
+     },
+     {
+      "subject": "심화 영어 회화Ⅰ",
+      "area": "영어",
+      "category": "진로선택",
+      "credits": "6"
+     },
+     {
+      "subject": "심화 영어Ⅰ",
+      "area": "영어",
+      "category": "진로선택",
+      "credits": "6"
+     }
+    ],
+    "2": [
+     {
+      "subject": "문학",
+      "area": "국어",
+      "category": "일반선택",
+      "credits": "3"
+     },
+     {
+      "subject": "독서",
+      "area": "국어",
+      "category": "일반선택",
+      "credits": "3"
+     },
+     {
+      "subject": "수학Ⅰ",
+      "area": "수학",
+      "category": "일반선택",
+      "credits": "3"
+     },
+     {
+      "subject": "수학Ⅱ",
+      "area": "수학",
+      "category": "일반선택",
+      "credits": "3"
+     },
+     {
+      "subject": "IB 수학 분석과 접근 SL Ⅰ",
+      "area": "수학",
+      "category": "진로선택",
+      "credits": "3"
+     },
+     {
+      "subject": "IB 수학 분석과 접근 SL Ⅱ",
+      "area": "수학",
+      "category": "진로선택",
+      "credits": "3"
+     },
+     {
+      "subject": "한국사",
+      "area": "한국사",
+      "category": "공통과목",
+      "credits": "2"
+     },
+     {
+      "subject": "운동과 건강",
+      "area": "체육",
+      "category": "일반선택",
+      "credits": "4"
+     },
+     {
+      "subject": "미술 창작",
+      "area": "예술",
+      "category": "진로선택",
+      "credits": "3"
+     },
+     {
+      "subject": "논술",
+      "area": "교양",
+      "category": "일반선택",
+      "credits": "4"
+     },
+     {
+      "subject": "IB 지식이론 Ⅰ",
+      "area": "기타",
+      "category": "진로선택",
+      "credits": "2"
+     },
+     {
+      "subject": "IB 지식이론 Ⅱ",
+      "area": "기타",
+      "category": "진로선택",
+      "credits": "2"
+     },
+     {
+      "subject": "심화 영어 회화Ⅱ",
+      "area": "영어",
+      "category": "진로선택",
+      "credits": "4"
+     },
+     {
+      "subject": "심화 영어Ⅱ",
+      "area": "영어",
+      "category": "진로선택",
+      "credits": "4"
+     },
+     {
+      "subject": "IB 영어 연극이론과 창작 SL Ⅰ",
+      "area": "영어",
+      "category": "진로선택",
+      "credits": "3"
+     },
+     {
+      "subject": "IB 영어 연극이론과 창작 SL Ⅱ",
+      "area": "영어",
+      "category": "진로선택",
+      "credits": "3"
+     }
+    ],
+    "3": [
+     {
+      "subject": "IB 수학 분석과 접근 SL Ⅲ",
+      "area": "수학",
+      "category": "진로선택",
+      "credits": "3"
+     },
+     {
+      "subject": "IB 수학 분석과 접근 SL Ⅳ",
+      "area": "수학",
+      "category": "진로선택",
+      "credits": "2"
+     },
+     {
+      "subject": "영어권 문화",
+      "area": "영어",
+      "category": "진로선택",
+      "credits": "4"
+     },
+     {
+      "subject": "체육",
+      "area": "체육",
+      "category": "일반선택",
+      "credits": "4"
+     },
+     {
+      "subject": "창의융합과제연구",
+      "area": "기타",
+      "category": "진로선택",
+      "credits": "4"
+     },
+     {
+      "subject": "논리학",
+      "area": "교양",
+      "category": "일반선택",
+      "credits": "4"
+     },
+     {
+      "subject": "IB 지식이론 Ⅲ",
+      "area": "기타",
+      "category": "진로선택",
+      "credits": "4"
+     },
+     {
+      "subject": "심화 영어 작문Ⅱ",
+      "area": "영어",
+      "category": "진로선택",
+      "credits": "8"
+     },
+     {
+      "subject": "심화 영어 독해Ⅱ",
+      "area": "영어",
+      "category": "진로선택",
+      "credits": "8"
+     },
+     {
+      "subject": "IB 영어 연극이론과 창작 SL Ⅲ",
+      "area": "영어",
+      "category": "진로선택",
+      "credits": "8"
+     }
+    ]
+   }
+  }
+ }
+}

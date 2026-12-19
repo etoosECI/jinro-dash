@@ -283,7 +283,7 @@
     "sem2": null
    },
    {
-    "grade": "2",
+    "grade": "1",
     "area": "수학",
     "areaGroup": "수학",
     "subject": "수학Ⅰ",
@@ -297,7 +297,7 @@
     "sem2": null
    },
    {
-    "grade": "2",
+    "grade": "1",
     "area": "수학",
     "areaGroup": "수학",
     "subject": "수학Ⅱ",
@@ -311,7 +311,7 @@
     "sem2": null
    },
    {
-    "grade": "2",
+    "grade": "1",
     "area": "영어",
     "areaGroup": "영어",
     "subject": "영어Ⅰ",
@@ -325,7 +325,7 @@
     "sem2": null
    },
    {
-    "grade": "2",
+    "grade": "1",
     "area": "예술",
     "areaGroup": "예술",
     "subject": "음악과생활",
@@ -339,7 +339,7 @@
     "sem2": null
    },
    {
-    "grade": "2",
+    "grade": "1",
     "area": "과학",
     "areaGroup": "과학",
     "subject": "지구과학Ⅰ",
@@ -353,7 +353,7 @@
     "sem2": null
    },
    {
-    "grade": "2",
+    "grade": "1",
     "area": "체육",
     "areaGroup": "체육",
     "subject": "체육Ⅰ",
@@ -367,7 +367,7 @@
     "sem2": null
    },
    {
-    "grade": "2",
+    "grade": "1",
     "area": "과학",
     "areaGroup": "과학",
     "subject": "화학Ⅰ",
@@ -381,7 +381,7 @@
     "sem2": null
    },
    {
-    "grade": "2",
+    "grade": "1",
     "area": "예술",
     "areaGroup": "예술",
     "subject": "미술창작",
@@ -395,7 +395,7 @@
     "sem2": null
    },
    {
-    "grade": "2",
+    "grade": "1",
     "area": "정보",
     "areaGroup": "정보",
     "subject": "정보과학Ⅰ",
@@ -409,7 +409,7 @@
     "sem2": null
    },
    {
-    "grade": "2",
+    "grade": "1",
     "area": "과학",
     "areaGroup": "과학",
     "subject": "화학실험Ⅰ",
@@ -423,7 +423,7 @@
     "sem2": null
    },
    {
-    "grade": "2",
+    "grade": "1",
     "area": "과학",
     "areaGroup": "과학",
     "subject": "생명과학실험Ⅰ",
@@ -437,7 +437,7 @@
     "sem2": null
    },
    {
-    "grade": "2",
+    "grade": "1",
     "area": "과학",
     "areaGroup": "과학",
     "subject": "물리실험Ⅰ",
@@ -451,7 +451,7 @@
     "sem2": null
    },
    {
-    "grade": "2",
+    "grade": "1",
     "area": "과학",
     "areaGroup": "과학",
     "subject": "생명과학Ⅰ",
@@ -493,7 +493,7 @@
     "sem2": null
    },
    {
-    "grade": "3",
+    "grade": "2",
     "area": "영어",
     "areaGroup": "영어",
     "subject": "영어회화Ⅰ",
@@ -507,7 +507,7 @@
     "sem2": null
    },
    {
-    "grade": "3",
+    "grade": "2",
     "area": "수학",
     "areaGroup": "수학",
     "subject": "확률과통계",
@@ -521,7 +521,7 @@
     "sem2": null
    },
    {
-    "grade": "3",
+    "grade": "2",
     "area": "국어",
     "areaGroup": "국어",
     "subject": "문학I",
@@ -535,7 +535,7 @@
     "sem2": null
    },
    {
-    "grade": "3",
+    "grade": "2",
     "area": "체육",
     "areaGroup": "체육",
     "subject": "체육Ⅲ",
@@ -549,7 +549,7 @@
     "sem2": null
    },
    {
-    "grade": "3",
+    "grade": "2",
     "area": "과학",
     "areaGroup": "과학",
     "subject": "화학Ⅲ",
@@ -563,7 +563,7 @@
     "sem2": null
    },
    {
-    "grade": "3",
+    "grade": "2",
     "area": "과학",
     "areaGroup": "과학",
     "subject": "생명과학Ⅲ",
@@ -577,7 +577,7 @@
     "sem2": null
    },
    {
-    "grade": "3",
+    "grade": "2",
     "area": "과학",
     "areaGroup": "과학",
     "subject": "지구과학Ⅲ",
@@ -591,7 +591,7 @@
     "sem2": null
    },
    {
-    "grade": "3",
+    "grade": "2",
     "area": "과학",
     "areaGroup": "과학",
     "subject": "물리Ⅲ",
@@ -605,7 +605,7 @@
     "sem2": null
    },
    {
-    "grade": "3",
+    "grade": "2",
     "area": "정보",
     "areaGroup": "정보",
     "subject": "인공지능프로그래밍",
@@ -619,7 +619,7 @@
     "sem2": null
    },
    {
-    "grade": "3",
+    "grade": "2",
     "area": "사회",
     "areaGroup": "사회",
     "subject": "고급영문법",

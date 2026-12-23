@@ -276,6 +276,8 @@ function supplement(doc, vocab, stat) {
       }
       return;
     }
+    /* 학과별로 과정이 나뉜 학교는 어느 학과 과목인지 알 수 없으므로 채우지 않는다 */
+    if (doc.tracks.filter(x => x.curriculum === cur).length > 1) return;
     const have = new Set(subjects(t).map(key));
     const hit = list.filter(o => have.has(key(o.subject))).length;
     if (hit / list.length >= COVER_MIN) return;

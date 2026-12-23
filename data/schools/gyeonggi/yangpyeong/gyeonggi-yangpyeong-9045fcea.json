@@ -7,8 +7,8 @@
   "sido": "경기도",
   "sigungu": "양평군"
  },
- "source": "학교알리미 교과별 학업성취 사항(4-나) 개설 과목으로 구성 (편제표 첨부 없음)",
- "confidence": "성적 공시 과목으로 추정 — 1학기 과목만 반영",
+ "source": "학교알리미 교육과정 편성·운영(2-가) 첨부파일 자동 정리",
+ "confidence": "자동 추출 — 원본 대조 권장",
  "schoolinfoId": "9045fcea-0fda-4f7a-8291-2f55578b3a27",
  "branches": [
   "다산",
@@ -37,7 +37,7 @@
  "tracks": [
   {
    "trackId": "y2022",
-   "label": "2022 개정 (2025 입학생 · 1학기 개설 과목 기준)",
+   "label": "2022 개정 (2025 입학생)",
    "phases": [
     {
      "phaseId": "g2",
@@ -65,9 +65,51 @@
        "credits": 3
       },
       {
-       "subject": "세계시민과 지리",
-       "area": "사회",
+       "subject": "운동과 건강",
+       "area": "체육",
        "category": "일반선택",
+       "credits": 2
+      },
+      {
+       "subject": "독서와 작문",
+       "area": "국어",
+       "category": "일반선택",
+       "credits": 4
+      },
+      {
+       "subject": "미적분Ⅰ",
+       "area": "수학",
+       "category": "일반선택",
+       "credits": 3
+      },
+      {
+       "subject": "영어Ⅱ",
+       "area": "영어",
+       "category": "일반선택",
+       "credits": 3
+      },
+      {
+       "subject": "스포츠 생활1",
+       "area": "체육",
+       "category": "융합선택",
+       "credits": 2
+      },
+      {
+       "subject": "음악 연주와 창작",
+       "area": "예술",
+       "category": "진로선택",
+       "credits": 2
+      },
+      {
+       "subject": "미술 창작",
+       "area": "예술",
+       "category": "진로선택",
+       "credits": 2
+      },
+      {
+       "subject": "동아시아 역사 기행",
+       "area": "사회",
+       "category": "진로선택",
        "credits": 4
       },
       {
@@ -77,15 +119,15 @@
        "credits": 4
       },
       {
-       "subject": "동아시아 역사 기행",
+       "subject": "윤리와 사상",
        "area": "사회",
        "category": "진로선택",
        "credits": 4
       },
       {
-       "subject": "윤리와 사상",
+       "subject": "세계시민과 지리",
        "area": "사회",
-       "category": "진로선택",
+       "category": "일반선택",
        "credits": 4
       },
       {
@@ -113,22 +155,16 @@
        "credits": 4
       },
       {
-       "subject": "운동과 건강",
-       "area": "체육",
-       "category": "일반선택",
-       "credits": 2
+       "subject": "한문 고전 읽기",
+       "area": "한문",
+       "category": "진로선택",
+       "credits": 4
       },
       {
-       "subject": "음악 연주와 창작",
-       "area": "예술",
-       "category": "진로선택",
-       "credits": 2
-      },
-      {
-       "subject": "미술 창작",
-       "area": "예술",
-       "category": "진로선택",
-       "credits": 2
+       "subject": "일본 문화",
+       "area": "제2외국어",
+       "category": "융합선택",
+       "credits": 4
       },
       {
        "subject": "인공지능 기초",
@@ -143,15 +179,75 @@
        "credits": 4
       },
       {
-       "subject": "한문 고전 읽기",
-       "area": "한문",
+       "subject": "세계사",
+       "area": "사회",
+       "category": "일반선택",
+       "credits": 4
+      },
+      {
+       "subject": "법과 사회",
+       "area": "사회",
        "category": "진로선택",
        "credits": 4
       },
       {
-       "subject": "일본 문화",
-       "area": "제2외국어",
+       "subject": "현대사회와 윤리",
+       "area": "사회",
+       "category": "일반선택",
+       "credits": 4
+      },
+      {
+       "subject": "한국지리 탐구",
+       "area": "사회",
+       "category": "진로선택",
+       "credits": 4
+      },
+      {
+       "subject": "역학과 에너지",
+       "area": "과학",
+       "category": "진로선택",
+       "credits": 4
+      },
+      {
+       "subject": "물질과 에너지",
+       "area": "과학",
+       "category": "진로선택",
+       "credits": 4
+      },
+      {
+       "subject": "세포와 물질대사",
+       "area": "과학",
+       "category": "진로선택",
+       "credits": 4
+      },
+      {
+       "subject": "지구시스템과학",
+       "area": "과학",
+       "category": "진로선택",
+       "credits": 4
+      },
+      {
+       "subject": "언어생활과 한자",
+       "area": "한문",
        "category": "융합선택",
+       "credits": 4
+      },
+      {
+       "subject": "심화 일본어",
+       "area": "제2외국어",
+       "category": "진로선택",
+       "credits": 4
+      },
+      {
+       "subject": "중국어",
+       "area": "제2외국어",
+       "category": "일반선택",
+       "credits": 4
+      },
+      {
+       "subject": "논술",
+       "area": "교양",
+       "category": "일반선택",
        "credits": 4
       }
      ]
@@ -1960,8 +2056,8 @@
   "elective23Basis": "1학기"
  },
  "creditPlan": {
-  "source": "학교알리미 교과별 학업성취 사항(4-나) 2026학년도 1학기 개설 과목",
-  "note": "교육과정 편제표 첨부가 없어 2026학년도 1학기 성적 공시에 나온 과목으로 대신 만들었습니다. 2학기 과목과 선택 묶음은 빠져 있습니다.",
+  "source": "학교알리미 교육과정 편성·운영(2-가) 첨부 학점배당표 · 2022 개정 (2025 입학생)",
+  "note": "첨부 문서에서 자동으로 읽어 정리했습니다. 학년·학기 배치와 학점은 원본과 대조해 주세요. 묶음 선택(택N)은 표시하지 않았습니다.",
   "byGrade": {
    "1": [
     {
@@ -2057,9 +2153,51 @@
      "credits": "3"
     },
     {
-     "subject": "세계시민과 지리",
-     "area": "사회",
+     "subject": "운동과 건강",
+     "area": "체육",
      "category": "일반선택",
+     "credits": "2"
+    },
+    {
+     "subject": "독서와 작문",
+     "area": "국어",
+     "category": "일반선택",
+     "credits": "4"
+    },
+    {
+     "subject": "미적분Ⅰ",
+     "area": "수학",
+     "category": "일반선택",
+     "credits": "3"
+    },
+    {
+     "subject": "영어Ⅱ",
+     "area": "영어",
+     "category": "일반선택",
+     "credits": "3"
+    },
+    {
+     "subject": "스포츠 생활1",
+     "area": "체육",
+     "category": "융합선택",
+     "credits": "2"
+    },
+    {
+     "subject": "음악 연주와 창작",
+     "area": "예술",
+     "category": "진로선택",
+     "credits": "2"
+    },
+    {
+     "subject": "미술 창작",
+     "area": "예술",
+     "category": "진로선택",
+     "credits": "2"
+    },
+    {
+     "subject": "동아시아 역사 기행",
+     "area": "사회",
+     "category": "진로선택",
      "credits": "4"
     },
     {
@@ -2069,15 +2207,15 @@
      "credits": "4"
     },
     {
-     "subject": "동아시아 역사 기행",
+     "subject": "윤리와 사상",
      "area": "사회",
      "category": "진로선택",
      "credits": "4"
     },
     {
-     "subject": "윤리와 사상",
+     "subject": "세계시민과 지리",
      "area": "사회",
-     "category": "진로선택",
+     "category": "일반선택",
      "credits": "4"
     },
     {
@@ -2105,22 +2243,16 @@
      "credits": "4"
     },
     {
-     "subject": "운동과 건강",
-     "area": "체육",
-     "category": "일반선택",
-     "credits": "2"
+     "subject": "한문 고전 읽기",
+     "area": "한문",
+     "category": "진로선택",
+     "credits": "4"
     },
     {
-     "subject": "음악 연주와 창작",
-     "area": "예술",
-     "category": "진로선택",
-     "credits": "2"
-    },
-    {
-     "subject": "미술 창작",
-     "area": "예술",
-     "category": "진로선택",
-     "credits": "2"
+     "subject": "일본 문화",
+     "area": "제2외국어",
+     "category": "융합선택",
+     "credits": "4"
     },
     {
      "subject": "인공지능 기초",
@@ -2135,18 +2267,79 @@
      "credits": "4"
     },
     {
-     "subject": "한문 고전 읽기",
-     "area": "한문",
+     "subject": "세계사",
+     "area": "사회",
+     "category": "일반선택",
+     "credits": "4"
+    },
+    {
+     "subject": "법과 사회",
+     "area": "사회",
      "category": "진로선택",
      "credits": "4"
     },
     {
-     "subject": "일본 문화",
-     "area": "제2외국어",
+     "subject": "현대사회와 윤리",
+     "area": "사회",
+     "category": "일반선택",
+     "credits": "4"
+    },
+    {
+     "subject": "한국지리 탐구",
+     "area": "사회",
+     "category": "진로선택",
+     "credits": "4"
+    },
+    {
+     "subject": "역학과 에너지",
+     "area": "과학",
+     "category": "진로선택",
+     "credits": "4"
+    },
+    {
+     "subject": "물질과 에너지",
+     "area": "과학",
+     "category": "진로선택",
+     "credits": "4"
+    },
+    {
+     "subject": "세포와 물질대사",
+     "area": "과학",
+     "category": "진로선택",
+     "credits": "4"
+    },
+    {
+     "subject": "지구시스템과학",
+     "area": "과학",
+     "category": "진로선택",
+     "credits": "4"
+    },
+    {
+     "subject": "언어생활과 한자",
+     "area": "한문",
      "category": "융합선택",
      "credits": "4"
+    },
+    {
+     "subject": "심화 일본어",
+     "area": "제2외국어",
+     "category": "진로선택",
+     "credits": "4"
+    },
+    {
+     "subject": "중국어",
+     "area": "제2외국어",
+     "category": "일반선택",
+     "credits": "4"
+    },
+    {
+     "subject": "논술",
+     "area": "교양",
+     "category": "일반선택",
+     "credits": "4"
     }
-   ]
+   ],
+   "3": []
   },
   "alt": {
    "label": "2015 개정 (2024 입학생, 3학년 1학기)",

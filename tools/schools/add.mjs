@@ -2,7 +2,7 @@
    add.mjs — 새 학교를 한 번에 추가하거나, 성적을 새 학기 자료로 갱신한다
    사용법:
      node tools/schools/add.mjs --curriculum <JSON 파일 또는 폴더> --ach <성적.tsv> [--ach <성적2.tsv> …]
-                                [--list <학교목록.json>] [--term 2026-1] [--dir 의왕시=uiwang] [--write]
+                                [--list <학교목록.json>] [--term 2026-1] [--dir 의왕시=uiwang] [--replace] [--write]
      --write 를 붙이지 않으면 무엇을 할지만 보여 준다.
 
    입력 형식
@@ -14,6 +14,8 @@
      ③ 학교 목록   : [{ name, id, region, type, branch }]  — 편제표가 없는 학교는 여기 정보로 만든다
    둘 중 하나만 있어도 된다. 편제표가 없으면 성적 공시 과목으로 편제를 대신한다.
    사람이 직접 정리한 학교(confidence 없음)와 이미 있는 학교의 편제는 덮어쓰지 않는다.
+   다만 --replace 를 붙이면, 자동으로 읽은 학교의 2022 개정 편제를 새로 읽은 편제표로 바꾼다.
+   (2015 개정 비교 과정과 성적은 그대로 두고, 사람이 정리한 학교는 이때도 건드리지 않는다)
    =========================================================== */
 import fs from 'node:fs';
 import path from 'node:path';
@@ -23,9 +25,10 @@ import { loadAll, buildVocab, repairDoc, writeDoc, readJSON, buildAchievement, b
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
 const opt = { ach: [], curriculum: [], list: [], dir: [], term: ['2026-1'] };
-const argv = process.argv.slice(2); let WRITE = false;
+const argv = process.argv.slice(2); let WRITE = false, REPLACE = false;
 for (let i = 0; i < argv.length; i++) {
   if (argv[i] === '--write') { WRITE = true; continue; }
+  if (argv[i] === '--replace') { REPLACE = true; continue; }
   const k = argv[i].replace(/^--/, '');
   if (!argv[i].startsWith('--') || !opt[k] || argv[i + 1] == null) { console.error('알 수 없는 옵션: ' + argv[i] + ' (사용법은 파일 맨 위 참고)'); process.exit(2); }
   if (k === 'term') opt.term = [argv[++i]]; else opt[k].push(argv[++i]);
@@ -91,6 +94,9 @@ opt.ach.forEach(p => {
 });
 
 /* ---------- 편제표 → 과정(track) ---------- */
+const CUR_SOURCE = '학교알리미 교육과정 편성·운영(2-가) 첨부파일 자동 정리', CUR_CONFIDENCE = '자동 추출 — 원본 대조 권장';
+const PLAN_SOURCE = '학교알리미 교육과정 편성·운영(2-가) 첨부 학점배당표 · ';
+const PLAN_NOTE = '첨부 문서에서 자동으로 읽어 정리했습니다. 학년·학기 배치와 학점은 원본과 대조해 주세요. 묶음 선택(택N)은 표시하지 않았습니다.';
 const label = (c, cur) => /^\d{4}$/.test(c) ? `${cur} 개정 (${c} 입학생)` : `${cur} 개정 (입학연도 미상)`;
 function pickCohorts(cohorts) {
   const has = k => (cohorts[k] || []).length;
@@ -128,12 +134,29 @@ function buildTracks(doc, cohorts) {
     l15 && toTrack(l15, 'y2015', '2015', label(c[2015], 2015) + (l22 ? ' · 비교용' : '')),
     lx && toTrack(lx, 'yx', null, '편제 (입학연도 미상)'),
   ].filter(Boolean);
-  const src = '학교알리미 교육과정 편성·운영(2-가) 첨부 학점배당표 · ';
   const main = l22 || l15 || lx;
   doc.creditPlan = main && doc.tracks.length ? {
-    source: src + doc.tracks[0].label, note: '첨부 문서에서 자동으로 읽어 정리했습니다. 학년·학기 배치와 학점은 원본과 대조해 주세요. 묶음 선택(택N)은 표시하지 않았습니다.',
-    byGrade: planOf(main), ...(l22 && l15 ? { alt: { source: src + label(c[2015], 2015), label: label(c[2015], 2015), byGrade: planOf(l15) } } : {}),
+    source: PLAN_SOURCE + doc.tracks[0].label, note: PLAN_NOTE,
+    byGrade: planOf(main), ...(l22 && l15 ? { alt: { source: PLAN_SOURCE + label(c[2015], 2015), label: label(c[2015], 2015), byGrade: planOf(l15) } } : {}),
   } : null;
+}
+
+/* 이미 있는 학교의 2022 개정 편제를 새로 읽은 편제표로 바꾼다. 3학년 과목이 줄어드는 자료는 받지 않는다 */
+function replaceCurriculum(doc, cohorts) {
+  const c = pickCohorts(cohorts || {})[2022];
+  if (!c) return '2022 개정 편제표가 아닙니다';
+  const list = merged(cohorts[c]), t = toTrack(list, 'y2022', '2022', label(c, 2022));
+  const count = (x, g) => x ? x.phases.filter(p => p.grade === g).flatMap(p => p.options).length : 0;
+  const old = doc.tracks.find(x => x.curriculum === '2022');
+  if (!count(t, 3) || count(t, 3) < count(old, 3)) return '지금 자료보다 3학년 과목이 적습니다';
+  doc.tracks = [t, ...doc.tracks.filter(x => x !== old)];
+  doc.tracks.forEach(x => { if (x.curriculum === '2015' && !/비교용/.test(x.label)) x.label += ' · 비교용'; });
+  if (/성적 공시/.test(doc.confidence)) { doc.source = CUR_SOURCE; doc.confidence = CUR_CONFIDENCE; }
+  const cp = doc.creditPlan, plan = planOf(list), was15 = cp && /2015 개정/.test(cp.source || '');
+  if (cp && !was15 && plan[1].length < ((cp.byGrade || {})[1] || []).length) plan[1] = cp.byGrade[1];
+  const alt = (cp && cp.alt) || (was15 ? { source: cp.source, label: '2015 개정', byGrade: cp.byGrade } : null);
+  doc.creditPlan = { source: PLAN_SOURCE + t.label, note: PLAN_NOTE, byGrade: plan, ...(alt ? { alt } : {}) };
+  return null;
 }
 
 /* ---------- 성적 넣기 (같은 학년도면 학기만 더하고, 다른 학년도면 새 자료로 바꾼다) ---------- */
@@ -182,11 +205,21 @@ const bare = n => String(n).replace(/\(.*?\)|\s/g, '').replace(/사범대학/g, 
 
 /* ---------- 실행 ---------- */
 const byId = new Map(schools.filter(s => s.doc.schoolinfoId).map(s => [s.doc.schoolinfoId.slice(0, 8), s]));
-const res = { 추가: [], '성적 갱신': [], '그대로 둠': [], 실패: [] };
+const res = { 추가: [], '편제 교체': [], '성적 갱신': [], '그대로 둠': [], 실패: [] };
 for (const [id8, s] of input) {
   const name = (s.meta && s.meta.name) || s.achName;
   const hit = byId.get(id8);
   if (hit) {
+    if (REPLACE && s.cohorts) {
+      const no = hit.doc.confidence ? replaceCurriculum(hit.doc, s.cohorts) : '직접 정리한 학교';
+      if (no) res['그대로 둠'].push(`${name} — ${no}`);
+      else {
+        repairDoc(hit.doc, vocab);
+        if (WRITE) writeDoc(hit.file, hit.doc, hit.raw);
+        res['편제 교체'].push(name);
+      }
+      if (!s.rows) continue;
+    }
     if (!s.rows || !s.rows.length) { res['그대로 둠'].push(`${name} — 이미 있음`); continue; }
     if (!hit.doc.confidence) { res['그대로 둠'].push(`${name} — 직접 정리한 학교`); continue; }
     if (!putAchievement(hit.doc, s.rows)) { res['그대로 둠'].push(`${name} — 바뀐 내용 없음`); continue; }
@@ -205,7 +238,7 @@ for (const [id8, s] of input) {
   const schoolId = `${loc.sd.dir}-${loc.sg.dir}-${id8}`, rel = `schools/${loc.sd.dir}/${loc.sg.dir}/${schoolId}.json`;
   const type = TYPE[s.meta.type] || s.meta.type;
   const doc = { schemaVersion: '4.1', schoolId, name, schoolType: type, region: { sido: loc.sd.name, sigungu: loc.sg.name },
-    source: '학교알리미 교육과정 편성·운영(2-가) 첨부파일 자동 정리', confidence: '자동 추출 — 원본 대조 권장', schoolinfoId: s.meta.id,
+    source: CUR_SOURCE, confidence: CUR_CONFIDENCE, schoolinfoId: s.meta.id,
     branches: s.meta.branches, referenceGroup: null, programs: [], professionalSubjects: [], tracks: [], achievement: null, gradeStats: {},
     subjectAchievement: null, metrics: null, creditPlan: null };
   buildTracks(doc, s.cohorts);
@@ -225,7 +258,7 @@ for (const [id8, s] of input) {
   if (WRITE) writeDoc(path.join(data, rel), doc);
   res.추가.push(`${name} (${loc.sd.name} ${loc.sg.name}) → data/${rel}`);
 }
-if (WRITE && (res.추가.length || res['성적 갱신'].length)) {
+if (WRITE && (res.추가.length || res['편제 교체'].length || res['성적 갱신'].length)) {
   if (tm) regions.updatedAt = new Date().toISOString().slice(0, 7);
   fs.writeFileSync(path.join(data, 'regions.json'), JSON.stringify(regions, null, 2) + '\n');
 }

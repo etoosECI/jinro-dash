@@ -5,7 +5,7 @@
   "schoolType": "일반고",
   "region": {
     "sido": "서울특별시",
-    "sigungu": "강남구"
+    "sigungu": "서초구"
   },
   "source": "학교 교육과정 편제표(2022 개정) / 학교알리미",
   "referenceGroup": null,
@@ -1837,7 +1837,7 @@
     },
     "coreAvg": 61.1,
     "coreArate": 33.4,
-    "elective23": 47,
+    "elective23": 46,
     "source": "학교알리미 공시자료 집계",
     "confidence": "공개데이터"
   }

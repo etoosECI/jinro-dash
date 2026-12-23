@@ -19,6 +19,128 @@
  "professionalSubjects": [],
  "tracks": [
   {
+   "trackId": "y2022",
+   "label": "2022 개정 (2025 입학생 · 1학기 개설 과목 기준)",
+   "phases": [
+    {
+     "phaseId": "g2",
+     "label": "2학년 선택 과목",
+     "grade": 2,
+     "requiredPickCount": null,
+     "totalCredits": null,
+     "options": [
+      {
+       "subject": "문학",
+       "area": "국어",
+       "category": "일반선택",
+       "credits": 4,
+       "from": "성적공시"
+      },
+      {
+       "subject": "대수",
+       "area": "수학",
+       "category": "일반선택",
+       "credits": 4,
+       "from": "성적공시"
+      },
+      {
+       "subject": "영어Ⅰ",
+       "area": "영어",
+       "category": "일반선택",
+       "credits": 4,
+       "from": "성적공시"
+      },
+      {
+       "subject": "세계사",
+       "area": "사회",
+       "category": "일반선택",
+       "credits": 3,
+       "from": "성적공시"
+      },
+      {
+       "subject": "사회와 문화",
+       "area": "사회",
+       "category": "일반선택",
+       "credits": 3,
+       "from": "성적공시"
+      },
+      {
+       "subject": "현대사회와 윤리",
+       "area": "사회",
+       "category": "일반선택",
+       "credits": 3,
+       "from": "성적공시"
+      },
+      {
+       "subject": "한국지리 탐구",
+       "area": "사회",
+       "category": "진로선택",
+       "credits": 3,
+       "from": "성적공시"
+      },
+      {
+       "subject": "물리학",
+       "area": "과학",
+       "category": "일반선택",
+       "credits": 3,
+       "from": "성적공시"
+      },
+      {
+       "subject": "화학",
+       "area": "과학",
+       "category": "일반선택",
+       "credits": 3,
+       "from": "성적공시"
+      },
+      {
+       "subject": "생명과학",
+       "area": "과학",
+       "category": "일반선택",
+       "credits": 3,
+       "from": "성적공시"
+      },
+      {
+       "subject": "지구과학",
+       "area": "과학",
+       "category": "일반선택",
+       "credits": 3,
+       "from": "성적공시"
+      },
+      {
+       "subject": "융합과학 탐구",
+       "area": "과학",
+       "category": "융합선택",
+       "credits": 3,
+       "from": "성적공시"
+      },
+      {
+       "subject": "운동과 건강",
+       "area": "체육",
+       "category": "일반선택",
+       "credits": 2,
+       "from": "성적공시"
+      },
+      {
+       "subject": "중국어",
+       "area": "제2외국어",
+       "category": "일반선택",
+       "credits": 3,
+       "from": "성적공시"
+      },
+      {
+       "subject": "일본어",
+       "area": "제2외국어",
+       "category": "일반선택",
+       "credits": 3,
+       "from": "성적공시"
+      }
+     ]
+    }
+   ],
+   "curriculum": "2022",
+   "note": "편제표에서 2022 개정 과정을 찾지 못해 2026학년도 1학기 2학년 성적 공시 과목으로 만들었습니다. 2학기 과목과 3학년 과목은 빠져 있습니다."
+  },
+  {
    "trackId": "y2015",
    "label": "2015 개정 (2024 입학생)",
    "phases": [
@@ -33,49 +155,49 @@
        "subject": "문학",
        "area": "국어",
        "category": "일반선택",
-       "credits": 3.0
+       "credits": 3
       },
       {
        "subject": "독서",
        "area": "국어",
        "category": "일반선택",
-       "credits": 3.0
+       "credits": 3
       },
       {
        "subject": "수학Ⅰ",
        "area": "수학",
        "category": "일반선택",
-       "credits": 4.0
+       "credits": 4
       },
       {
        "subject": "수학Ⅱ",
        "area": "수학",
        "category": "일반선택",
-       "credits": 3.0
+       "credits": 3
       },
       {
        "subject": "영어Ⅰ",
        "area": "영어",
        "category": "일반선택",
-       "credits": 3.0
+       "credits": 3
       },
       {
        "subject": "영어Ⅱ",
        "area": "영어",
        "category": "일반선택",
-       "credits": 4.0
+       "credits": 4
       },
       {
        "subject": "체육",
        "area": "체육",
        "category": "일반선택",
-       "credits": 4.0
+       "credits": 4
       },
       {
        "subject": "미술",
        "area": "예술",
        "category": "일반선택",
-       "credits": 4.0
+       "credits": 4
       }
      ]
     },
@@ -90,18 +212,229 @@
        "subject": "영어 독해와 작문",
        "area": "영어",
        "category": "일반선택",
-       "credits": 6.0
+       "credits": 6
       },
       {
        "subject": "스포츠 생활",
        "area": "체육",
        "category": "진로선택",
-       "credits": 4.0
+       "credits": 4
+      },
+      {
+       "subject": "화법과 작문",
+       "area": "국어",
+       "category": "일반선택",
+       "credits": 3,
+       "from": "성적공시"
+      },
+      {
+       "subject": "언어와 매체",
+       "area": "국어",
+       "category": "일반선택",
+       "credits": 3,
+       "from": "성적공시"
+      },
+      {
+       "subject": "심화 국어",
+       "area": "국어",
+       "category": "진로선택",
+       "credits": 3,
+       "from": "성적공시"
+      },
+      {
+       "subject": "미적분",
+       "area": "수학",
+       "category": "일반선택",
+       "credits": 3,
+       "from": "성적공시"
+      },
+      {
+       "subject": "기하",
+       "area": "수학",
+       "category": "진로선택",
+       "credits": 3,
+       "from": "성적공시"
+      },
+      {
+       "subject": "경제 수학",
+       "area": "수학",
+       "category": "진로선택",
+       "credits": 3,
+       "from": "성적공시"
+      },
+      {
+       "subject": "수학과제 탐구",
+       "area": "수학",
+       "category": "진로선택",
+       "credits": 3,
+       "from": "성적공시"
+      },
+      {
+       "subject": "심화 영어Ⅰ",
+       "area": "영어",
+       "category": "진로선택",
+       "credits": 3,
+       "from": "성적공시"
+      },
+      {
+       "subject": "한국지리",
+       "area": "사회",
+       "category": "일반선택",
+       "credits": 3,
+       "from": "성적공시"
+      },
+      {
+       "subject": "동아시아사",
+       "area": "사회",
+       "category": "일반선택",
+       "credits": 3,
+       "from": "성적공시"
+      },
+      {
+       "subject": "사회·문화",
+       "area": "사회",
+       "category": "일반선택",
+       "credits": 3,
+       "from": "성적공시"
+      },
+      {
+       "subject": "생활과 윤리",
+       "area": "사회",
+       "category": "일반선택",
+       "credits": 3,
+       "from": "성적공시"
+      },
+      {
+       "subject": "여행지리",
+       "area": "사회",
+       "category": "진로선택",
+       "credits": 3,
+       "from": "성적공시"
+      },
+      {
+       "subject": "사회문제 탐구",
+       "area": "사회",
+       "category": "진로선택",
+       "credits": 3,
+       "from": "성적공시"
+      },
+      {
+       "subject": "세계 문제와 미래 사회",
+       "area": "사회",
+       "category": "진로선택",
+       "credits": 2,
+       "from": "성적공시"
+      },
+      {
+       "subject": "물리학Ⅱ",
+       "area": "과학",
+       "category": "진로선택",
+       "credits": 3,
+       "from": "성적공시"
+      },
+      {
+       "subject": "화학Ⅱ",
+       "area": "과학",
+       "category": "진로선택",
+       "credits": 3,
+       "from": "성적공시"
+      },
+      {
+       "subject": "생명과학Ⅱ",
+       "area": "과학",
+       "category": "진로선택",
+       "credits": 3,
+       "from": "성적공시"
+      },
+      {
+       "subject": "지구과학Ⅱ",
+       "area": "과학",
+       "category": "진로선택",
+       "credits": 3,
+       "from": "성적공시"
+      },
+      {
+       "subject": "생활과 과학",
+       "area": "과학",
+       "category": "진로선택",
+       "credits": 3,
+       "from": "성적공시"
+      },
+      {
+       "subject": "물리학 실험",
+       "area": "과학",
+       "category": "진로선택",
+       "credits": 1,
+       "from": "성적공시"
+      },
+      {
+       "subject": "화학 실험",
+       "area": "과학",
+       "category": "진로선택",
+       "credits": 1,
+       "from": "성적공시"
+      },
+      {
+       "subject": "생명과학 실험",
+       "area": "과학",
+       "category": "진로선택",
+       "credits": 1,
+       "from": "성적공시"
+      },
+      {
+       "subject": "생태와 환경",
+       "area": "교양",
+       "category": "일반선택",
+       "credits": 2,
+       "from": "성적공시"
+      },
+      {
+       "subject": "음악 연주",
+       "area": "예술",
+       "category": "진로선택",
+       "credits": 1,
+       "from": "성적공시"
+      },
+      {
+       "subject": "미술 창작",
+       "area": "예술",
+       "category": "진로선택",
+       "credits": 1,
+       "from": "성적공시"
+      },
+      {
+       "subject": "음악 전공 실기",
+       "area": "예술",
+       "category": "진로선택",
+       "credits": 1,
+       "from": "성적공시"
+      },
+      {
+       "subject": "미술 전공 실기",
+       "area": "예술",
+       "category": "진로선택",
+       "credits": 1,
+       "from": "성적공시"
+      },
+      {
+       "subject": "중국 문화",
+       "area": "제2외국어",
+       "category": "융합선택",
+       "credits": 2,
+       "from": "성적공시"
+      },
+      {
+       "subject": "일본 문화",
+       "area": "제2외국어",
+       "category": "융합선택",
+       "credits": 2,
+       "from": "성적공시"
       }
      ]
     }
    ],
-   "curriculum": "2015"
+   "curriculum": "2015",
+   "note": "편제표에서 읽지 못한 3학년 과목 30개를 2026학년도 1학기 성적 공시로 채웠습니다. 2학기에만 여는 과목은 빠져 있을 수 있습니다."
   }
  ],
  "achievement": {
@@ -146,7 +479,7 @@
      },
      "사회": {
       "credits": 7,
-      "avgScore": 66.0,
+      "avgScore": 66,
       "dist": {
        "A": 28.4,
        "B": 19.5,
@@ -159,10 +492,10 @@
       "credits": 4,
       "avgScore": 57.9,
       "dist": {
-       "A": 17.0,
-       "B": 15.0,
+       "A": 17,
+       "B": 15,
        "C": 10.7,
-       "D": 13.0,
+       "D": 13,
        "E": 44.3
       }
      },
@@ -199,7 +532,7 @@
        "A": 23.4,
        "B": 16.9,
        "C": 8.2,
-       "D": 19.0,
+       "D": 19,
        "E": 32.5
       }
      },
@@ -216,18 +549,18 @@
      },
      "영어": {
       "credits": 4,
-      "avgScore": 60.0,
+      "avgScore": 60,
       "dist": {
        "A": 23.8,
        "B": 11.3,
        "C": 4.3,
        "D": 5.6,
-       "E": 55.0
+       "E": 55
       }
      },
      "사회": {
       "credits": 12,
-      "avgScore": 61.0,
+      "avgScore": 61,
       "dist": {
        "A": 15.4,
        "B": 16.5,
@@ -269,7 +602,7 @@
        "A": 18.4,
        "B": 14.2,
        "C": 9.5,
-       "D": 11.0,
+       "D": 11,
        "E": 46.8
       }
      },
@@ -277,7 +610,7 @@
       "credits": 3,
       "avgScore": 64.4,
       "dist": {
-       "A": 10.0,
+       "A": 10,
        "B": 22.9,
        "C": 18.6,
        "D": 12.9,
@@ -390,8 +723,8 @@
       "A": 22.5,
       "B": 15.4,
       "C": 11.1,
-      "D": 15.0,
-      "E": 36.0
+      "D": 15,
+      "E": 36
      }
     },
     "sem2": null
@@ -424,13 +757,13 @@
     "credits": 4,
     "sem1": {
      "avg": 57.9,
-     "A": 17.0,
-     "B": 15.0,
+     "A": 17,
+     "B": 15,
      "dist": {
-      "A": 17.0,
-      "B": 15.0,
+      "A": 17,
+      "B": 15,
       "C": 10.7,
-      "D": 13.0,
+      "D": 13,
       "E": 44.3
      }
     },
@@ -562,7 +895,7 @@
       "A": 23.4,
       "B": 16.9,
       "C": 8.2,
-      "D": 19.0,
+      "D": 19,
       "E": 32.5
      }
     },
@@ -595,7 +928,7 @@
     "subject": "영어Ⅰ",
     "credits": 4,
     "sem1": {
-     "avg": 60.0,
+     "avg": 60,
      "A": 23.8,
      "B": 11.3,
      "dist": {
@@ -603,7 +936,7 @@
       "B": 11.3,
       "C": 4.3,
       "D": 5.6,
-      "E": 55.0
+      "E": 55
      }
     },
     "sem2": null
@@ -636,10 +969,10 @@
     "credits": 3,
     "sem1": {
      "avg": 65.7,
-     "A": 22.0,
+     "A": 22,
      "B": 19.5,
      "dist": {
-      "A": 22.0,
+      "A": 22,
       "B": 19.5,
       "C": 14.6,
       "D": 23.2,
@@ -662,7 +995,7 @@
       "A": 12.5,
       "B": 13.6,
       "C": 8.7,
-      "D": 6.0,
+      "D": 6,
       "E": 59.2
      }
     },
@@ -696,10 +1029,10 @@
     "credits": 3,
     "sem1": {
      "avg": 59.8,
-     "A": 21.0,
+     "A": 21,
      "B": 11.3,
      "dist": {
-      "A": 21.0,
+      "A": 21,
       "B": 11.3,
       "C": 16.1,
       "D": 19.4,
@@ -715,7 +1048,7 @@
     "subject": "화학",
     "credits": 3,
     "sem1": {
-     "avg": 60.0,
+     "avg": 60,
      "A": 11.1,
      "B": 22.2,
      "dist": {
@@ -736,10 +1069,10 @@
     "credits": 3,
     "sem1": {
      "avg": 65.7,
-     "A": 30.0,
+     "A": 30,
      "B": 13.3,
      "dist": {
-      "A": 30.0,
+      "A": 30,
       "B": 13.3,
       "C": 8.9,
       "D": 12.2,
@@ -815,13 +1148,13 @@
     "sem1": {
      "avg": 77.6,
      "A": 34.8,
-     "B": 20.0,
+     "B": 20,
      "dist": {
       "A": 34.8,
-      "B": 20.0,
+      "B": 20,
       "C": 19.1,
       "D": 6.1,
-      "E": 20.0
+      "E": 20
      }
     },
     "sem2": null
@@ -853,7 +1186,7 @@
     "subject": "화법과 작문",
     "credits": 3,
     "sem1": {
-     "avg": 62.0,
+     "avg": 62,
      "A": 13.6,
      "B": 21.8,
      "dist": {
@@ -879,9 +1212,9 @@
      "dist": {
       "A": 23.3,
       "B": 6.7,
-      "C": 10.0,
-      "D": 10.0,
-      "E": 50.0
+      "C": 10,
+      "D": 10,
+      "E": 50
      }
     },
     "sem2": null
@@ -894,10 +1227,10 @@
     "credits": 3,
     "sem1": {
      "avg": 80.3,
-     "A": 59.0,
+     "A": 59,
      "B": 22.4,
      "dist": {
-      "A": 59.0,
+      "A": 59,
       "B": 22.4,
       "C": 18.7
      }
@@ -912,10 +1245,10 @@
     "credits": 3,
     "sem1": {
      "avg": 64.4,
-     "A": 10.0,
+     "A": 10,
      "B": 22.9,
      "dist": {
-      "A": 10.0,
+      "A": 10,
       "B": 22.9,
       "C": 18.6,
       "D": 12.9,
@@ -1043,13 +1376,13 @@
     "subject": "동아시아사",
     "credits": 3,
     "sem1": {
-     "avg": 51.0,
+     "avg": 51,
      "A": 20.8,
      "B": 8.3,
      "dist": {
       "A": 20.8,
       "B": 8.3,
-      "C": 0.0,
+      "C": 0,
       "D": 8.3,
       "E": 62.5
      }
@@ -1083,7 +1416,7 @@
     "subject": "생활과 윤리",
     "credits": 3,
     "sem1": {
-     "avg": 63.0,
+     "avg": 63,
      "A": 20.4,
      "B": 19.2,
      "dist": {
@@ -1109,7 +1442,7 @@
      "dist": {
       "A": 37.9,
       "B": 27.2,
-      "C": 35.0
+      "C": 35
      }
     },
     "sem2": null
@@ -1122,10 +1455,10 @@
     "credits": 3,
     "sem1": {
      "avg": 72.2,
-     "A": 50.0,
+     "A": 50,
      "B": 17.6,
      "dist": {
-      "A": 50.0,
+      "A": 50,
       "B": 17.6,
       "C": 32.4
      }
@@ -1157,7 +1490,7 @@
     "subject": "물리학Ⅱ",
     "credits": 3,
     "sem1": {
-     "avg": 75.0,
+     "avg": 75,
      "A": 52.3,
      "B": 20.5,
      "dist": {
@@ -1177,10 +1510,10 @@
     "sem1": {
      "avg": 72.6,
      "A": 38.3,
-     "B": 40.0,
+     "B": 40,
      "dist": {
       "A": 38.3,
-      "B": 40.0,
+      "B": 40,
       "C": 21.7
      }
     },
@@ -1194,10 +1527,10 @@
     "credits": 3,
     "sem1": {
      "avg": 70.7,
-     "A": 39.0,
+     "A": 39,
      "B": 27.3,
      "dist": {
-      "A": 39.0,
+      "A": 39,
       "B": 27.3,
       "C": 33.8
      }
@@ -1271,7 +1604,7 @@
      "dist": {
       "A": 66.7,
       "B": 33.3,
-      "C": 0.0
+      "C": 0
      }
     },
     "sem2": null
@@ -1284,10 +1617,10 @@
     "credits": 1,
     "sem1": {
      "avg": 85.1,
-     "A": 75.0,
+     "A": 75,
      "B": 13.5,
      "dist": {
-      "A": 75.0,
+      "A": 75,
       "B": 13.5,
       "C": 11.5
      }
@@ -1355,12 +1688,12 @@
     "subject": "미술 창작",
     "credits": 1,
     "sem1": {
-     "avg": 83.0,
+     "avg": 83,
      "A": 75.3,
-     "B": 10.0,
+     "B": 10,
      "dist": {
       "A": 75.3,
-      "B": 10.0,
+      "B": 10,
       "C": 14.7
      }
     },
@@ -1392,12 +1725,12 @@
     "credits": 1,
     "sem1": {
      "avg": 81.6,
-     "A": 68.0,
-     "B": 16.0,
+     "A": 68,
+     "B": 16,
      "dist": {
-      "A": 68.0,
-      "B": 16.0,
-      "C": 16.0
+      "A": 68,
+      "B": 16,
+      "C": 16
      }
     },
     "sem2": null
@@ -1409,12 +1742,12 @@
     "subject": "중국 문화",
     "credits": 2,
     "sem1": {
-     "avg": 56.0,
+     "avg": 56,
      "A": 29.4,
-     "B": 0.0,
+     "B": 0,
      "dist": {
       "A": 29.4,
-      "B": 0.0,
+      "B": 0,
       "C": 70.6
      }
     },
@@ -1465,68 +1798,87 @@
   },
   "coreAvg": 61.9,
   "coreArate": 20.3,
-  "elective23": 10,
+  "elective23": 47,
   "source": "2026학년도 1학기 교과별 학업성취 사항에서 집계 (학점 가중 평균)",
-  "confidence": "학교알리미 공시 집계 — 수강자수가 공개되지 않아 학점으로 가중한 근사치"
+  "confidence": "학교알리미 공시 집계 — 수강자수가 공개되지 않아 학점으로 가중한 근사치",
+  "elective23Basis": "1학기"
  },
  "creditPlan": {
-  "source": "학교알리미 교육과정 편성·운영(2-가) 첨부 학점배당표 · 2015 개정 (2024 입학생)",
-  "note": "첨부 문서에서 자동으로 읽어 정리했습니다. 학년·학기 배치와 학점은 원본과 대조해 주세요. 묶음 선택(택N)은 표시하지 않았습니다.",
+  "source": "학교알리미 교과별 학업성취 사항(4-나) 2026학년도 1학기 개설 과목",
+  "note": "2022 개정 편제표를 찾지 못해 성적 공시에 나온 과목으로 대신 만들었습니다. 2학기 과목과 선택 묶음은 빠져 있습니다.",
   "byGrade": {
    "1": [
     {
-     "subject": "국어",
+     "subject": "공통국어1",
      "area": "국어",
      "category": "공통과목",
-     "credits": "8"
+     "credits": "3"
     },
     {
-     "subject": "수학",
+     "subject": "공통수학1",
      "area": "수학",
      "category": "공통과목",
-     "credits": "8"
+     "credits": "4"
     },
     {
-     "subject": "영어",
+     "subject": "공통영어1",
      "area": "영어",
      "category": "공통과목",
-     "credits": "8"
+     "credits": "3"
     },
     {
-     "subject": "한국사",
-     "area": "한국사",
-     "category": "공통과목",
-     "credits": "6"
-    },
-    {
-     "subject": "통합사회",
+     "subject": "한국사1",
      "area": "사회",
      "category": "공통과목",
-     "credits": "6"
+     "credits": "3"
     },
     {
-     "subject": "통합과학",
+     "subject": "통합사회1",
+     "area": "사회",
+     "category": "공통과목",
+     "credits": "4"
+    },
+    {
+     "subject": "통합과학1",
      "area": "과학",
      "category": "공통과목",
-     "credits": "8"
+     "credits": "4"
     },
     {
-     "subject": "과학탐구실험",
+     "subject": "과학탐구실험1",
      "area": "과학",
      "category": "공통과목",
-     "credits": "2"
+     "credits": "1"
     },
     {
-     "subject": "체육 탐구",
+     "subject": "체육1",
      "area": "체육",
-     "category": "진로선택",
+     "category": "일반선택",
      "credits": "2"
     },
     {
      "subject": "음악",
      "area": "예술",
      "category": "일반선택",
-     "credits": "4"
+     "credits": "2"
+    },
+    {
+     "subject": "미술",
+     "area": "예술",
+     "category": "일반선택",
+     "credits": "2"
+    },
+    {
+     "subject": "정보",
+     "area": "정보",
+     "category": "일반선택",
+     "credits": "3"
+    },
+    {
+     "subject": "로봇과 공학세계",
+     "area": "기술",
+     "category": "진로선택",
+     "credits": "3"
     }
    ],
    "2": [
@@ -1534,65 +1886,219 @@
      "subject": "문학",
      "area": "국어",
      "category": "일반선택",
-     "credits": "3"
-    },
-    {
-     "subject": "독서",
-     "area": "국어",
-     "category": "일반선택",
-     "credits": "3"
-    },
-    {
-     "subject": "수학Ⅰ",
-     "area": "수학",
-     "category": "일반선택",
      "credits": "4"
     },
     {
-     "subject": "수학Ⅱ",
+     "subject": "대수",
      "area": "수학",
      "category": "일반선택",
-     "credits": "3"
+     "credits": "4"
     },
     {
      "subject": "영어Ⅰ",
      "area": "영어",
      "category": "일반선택",
+     "credits": "4"
+    },
+    {
+     "subject": "세계사",
+     "area": "사회",
+     "category": "일반선택",
      "credits": "3"
     },
     {
-     "subject": "영어Ⅱ",
-     "area": "영어",
+     "subject": "사회와 문화",
+     "area": "사회",
      "category": "일반선택",
-     "credits": "4"
+     "credits": "3"
     },
     {
-     "subject": "체육",
-     "area": "체육",
+     "subject": "현대사회와 윤리",
+     "area": "사회",
      "category": "일반선택",
-     "credits": "4"
+     "credits": "3"
     },
     {
-     "subject": "미술",
-     "area": "예술",
-     "category": "일반선택",
-     "credits": "4"
-    }
-   ],
-   "3": [
-    {
-     "subject": "영어 독해와 작문",
-     "area": "영어",
-     "category": "일반선택",
-     "credits": "6"
-    },
-    {
-     "subject": "스포츠 생활",
-     "area": "체육",
+     "subject": "한국지리 탐구",
+     "area": "사회",
      "category": "진로선택",
-     "credits": "4"
+     "credits": "3"
+    },
+    {
+     "subject": "물리학",
+     "area": "과학",
+     "category": "일반선택",
+     "credits": "3"
+    },
+    {
+     "subject": "화학",
+     "area": "과학",
+     "category": "일반선택",
+     "credits": "3"
+    },
+    {
+     "subject": "생명과학",
+     "area": "과학",
+     "category": "일반선택",
+     "credits": "3"
+    },
+    {
+     "subject": "지구과학",
+     "area": "과학",
+     "category": "일반선택",
+     "credits": "3"
+    },
+    {
+     "subject": "융합과학 탐구",
+     "area": "과학",
+     "category": "융합선택",
+     "credits": "3"
+    },
+    {
+     "subject": "운동과 건강",
+     "area": "체육",
+     "category": "일반선택",
+     "credits": "2"
+    },
+    {
+     "subject": "중국어",
+     "area": "제2외국어",
+     "category": "일반선택",
+     "credits": "3"
+    },
+    {
+     "subject": "일본어",
+     "area": "제2외국어",
+     "category": "일반선택",
+     "credits": "3"
     }
    ]
+  },
+  "alt": {
+   "source": "학교알리미 교육과정 편성·운영(2-가) 첨부 학점배당표 · 2015 개정 (2024 입학생)",
+   "label": "2015 개정",
+   "byGrade": {
+    "1": [
+     {
+      "subject": "국어",
+      "area": "국어",
+      "category": "공통과목",
+      "credits": "8"
+     },
+     {
+      "subject": "수학",
+      "area": "수학",
+      "category": "공통과목",
+      "credits": "8"
+     },
+     {
+      "subject": "영어",
+      "area": "영어",
+      "category": "공통과목",
+      "credits": "8"
+     },
+     {
+      "subject": "한국사",
+      "area": "한국사",
+      "category": "공통과목",
+      "credits": "6"
+     },
+     {
+      "subject": "통합사회",
+      "area": "사회",
+      "category": "공통과목",
+      "credits": "6"
+     },
+     {
+      "subject": "통합과학",
+      "area": "과학",
+      "category": "공통과목",
+      "credits": "8"
+     },
+     {
+      "subject": "과학탐구실험",
+      "area": "과학",
+      "category": "공통과목",
+      "credits": "2"
+     },
+     {
+      "subject": "체육 탐구",
+      "area": "체육",
+      "category": "진로선택",
+      "credits": "2"
+     },
+     {
+      "subject": "음악",
+      "area": "예술",
+      "category": "일반선택",
+      "credits": "4"
+     }
+    ],
+    "2": [
+     {
+      "subject": "문학",
+      "area": "국어",
+      "category": "일반선택",
+      "credits": "3"
+     },
+     {
+      "subject": "독서",
+      "area": "국어",
+      "category": "일반선택",
+      "credits": "3"
+     },
+     {
+      "subject": "수학Ⅰ",
+      "area": "수학",
+      "category": "일반선택",
+      "credits": "4"
+     },
+     {
+      "subject": "수학Ⅱ",
+      "area": "수학",
+      "category": "일반선택",
+      "credits": "3"
+     },
+     {
+      "subject": "영어Ⅰ",
+      "area": "영어",
+      "category": "일반선택",
+      "credits": "3"
+     },
+     {
+      "subject": "영어Ⅱ",
+      "area": "영어",
+      "category": "일반선택",
+      "credits": "4"
+     },
+     {
+      "subject": "체육",
+      "area": "체육",
+      "category": "일반선택",
+      "credits": "4"
+     },
+     {
+      "subject": "미술",
+      "area": "예술",
+      "category": "일반선택",
+      "credits": "4"
+     }
+    ],
+    "3": [
+     {
+      "subject": "영어 독해와 작문",
+      "area": "영어",
+      "category": "일반선택",
+      "credits": "6"
+     },
+     {
+      "subject": "스포츠 생활",
+      "area": "체육",
+      "category": "진로선택",
+      "credits": "4"
+     }
+    ]
+   }
   }
  }
 }

@@ -123,79 +123,79 @@
        "subject": "문학",
        "area": "국어",
        "category": "일반선택",
-       "credits": 3.0
+       "credits": 3
       },
       {
        "subject": "독서와 작문",
        "area": "국어",
        "category": "일반선택",
-       "credits": 3.0
+       "credits": 3
       },
       {
        "subject": "대수",
        "area": "수학",
        "category": "일반선택",
-       "credits": 3.0
+       "credits": 3
       },
       {
        "subject": "미적분Ⅰ",
        "area": "수학",
        "category": "일반선택",
-       "credits": 3.0
+       "credits": 3
       },
       {
        "subject": "영어Ⅰ",
        "area": "영어",
        "category": "일반선택",
-       "credits": 3.0
+       "credits": 3
       },
       {
        "subject": "영어Ⅱ",
        "area": "영어",
        "category": "일반선택",
-       "credits": 3.0
+       "credits": 3
       },
       {
        "subject": "운동과 건강",
        "area": "체육",
        "category": "일반선택",
-       "credits": 2.0
+       "credits": 2
       },
       {
        "subject": "스포츠 과학",
        "area": "체육",
        "category": "진로선택",
-       "credits": 2.0
+       "credits": 2
       },
       {
        "subject": "음악",
        "area": "예술",
        "category": "일반선택",
-       "credits": 6.0
+       "credits": 6
       },
       {
        "subject": "미술",
        "area": "예술",
        "category": "일반선택",
-       "credits": 6.0
+       "credits": 6
       },
       {
        "subject": "사진의 이해",
        "area": "예술",
        "category": "진로선택",
-       "credits": 6.0
+       "credits": 6
       },
       {
        "subject": "영화의 이해",
        "area": "예술",
        "category": "진로선택",
-       "credits": 6.0
+       "credits": 6
       },
       {
        "subject": "전자 응용 기기 소프트웨어 개발",
        "area": "정보",
        "category": "진로선택",
-       "credits": 6.0
+       "credits": 6
       }
      ]
     },
@@ -210,7 +210,7 @@
        "subject": "영화 감상과 비평",
        "area": "국어",
        "category": "진로선택",
-       "credits": 4.0
+       "credits": 4
       },
       {
        "subject": "전기 설비 운영",
@@ -222,7 +222,7 @@
        "subject": "전기·전자 측정",
        "area": "기타",
        "category": "진로선택",
-       "credits": 7.0
+       "credits": 7
       }
      ]
     }
@@ -244,73 +244,73 @@
        "subject": "문학",
        "area": "국어",
        "category": "일반선택",
-       "credits": 3.0
+       "credits": 3
       },
       {
        "subject": "수학Ⅰ",
        "area": "수학",
        "category": "일반선택",
-       "credits": 3.0
+       "credits": 3
       },
       {
        "subject": "영어Ⅰ",
        "area": "영어",
        "category": "일반선택",
-       "credits": 3.0
+       "credits": 3
       },
       {
        "subject": "물리학Ⅰ",
        "area": "과학",
        "category": "일반선택",
-       "credits": 4.0
+       "credits": 4
       },
       {
        "subject": "운동과 건강",
        "area": "체육",
        "category": "일반선택",
-       "credits": 4.0
+       "credits": 4
       },
       {
        "subject": "영화의 이해",
        "area": "예술",
        "category": "진로선택",
-       "credits": 6.0
+       "credits": 6
       },
       {
        "subject": "사진의 이해",
        "area": "예술",
        "category": "진로선택",
-       "credits": 7.0
+       "credits": 7
       },
       {
-       "subject": "드론 제작과 운용",
+       "subject": "드론제작과 운용",
        "area": "기타",
        "category": "진로선택",
-       "credits": 4.0
+       "credits": 4
       },
       {
        "subject": "영화 감상과 비평",
        "area": "국어",
        "category": "진로선택",
-       "credits": 4.0
+       "credits": 4
       },
       {
        "subject": "파이썬프로그래밍",
        "area": "정보",
        "category": "진로선택",
-       "credits": 6.0
+       "credits": 6
       },
       {
-       "subject": "공업일반",
+       "subject": "공업 일반",
        "area": "기타",
        "category": "진로선택",
-       "credits": 4.0
+       "credits": 4
       },
       {
        "subject": "건축 CAD",
        "area": "기타",
        "category": "진로선택",
-       "credits": 8.0
+       "credits": 8
       }
      ]
     },
@@ -325,19 +325,19 @@
        "subject": "문학",
        "area": "국어",
        "category": "일반선택",
-       "credits": 2.0
+       "credits": 2
       },
       {
        "subject": "수학Ⅰ",
        "area": "수학",
        "category": "일반선택",
-       "credits": 2.0
+       "credits": 2
       },
       {
        "subject": "영어Ⅰ",
        "area": "영어",
        "category": "일반선택",
-       "credits": 2.0
+       "credits": 2
       },
       {
        "subject": "네트워크 구축",
@@ -349,10 +349,10 @@
        "subject": "전기·전자 측정",
        "area": "기타",
        "category": "진로선택",
-       "credits": 7.0
+       "credits": 7
       },
       {
-       "subject": "전자 응용 기기 소프트웨어개발",
+       "subject": "전자 응용 기기 소프트웨어 개발",
        "area": "정보",
        "category": "진로선택",
        "credits": null
@@ -415,7 +415,7 @@
      "credits": "3"
     },
     {
-     "subject": "한국사2",
+     "subject": "한국사Ⅱ",
      "area": "사회",
      "category": "공통과목",
      "credits": "3"
@@ -445,7 +445,7 @@
      "credits": "2"
     },
     {
-     "subject": "컴퓨터그래픽",
+     "subject": "컴퓨터 그래픽",
      "area": "정보",
      "category": "전문교과",
      "credits": "4"
@@ -463,7 +463,7 @@
      "credits": "2"
     },
     {
-     "subject": "미디어 콘텐츠 일반",
+     "subject": "미디어콘텐츠일반",
      "area": "예술",
      "category": "전문교과",
      "credits": "6"
@@ -503,12 +503,6 @@
      "area": "기타",
      "category": "전문교과",
      "credits": "7"
-    },
-    {
-     "subject": "정보처리와 관리",
-     "area": "정보",
-     "category": "전문교과",
-     "credits": "4"
     },
     {
      "subject": "전자 제어",
@@ -665,7 +659,7 @@
    ],
    "3": [
     {
-     "subject": "성공적인 직업생활",
+     "subject": "성공적인 직업 생활",
      "area": "기타",
      "category": "공통과목",
      "credits": "3"
@@ -689,7 +683,7 @@
      "credits": "-"
     },
     {
-     "subject": "미디어 콘텐츠 일반",
+     "subject": "미디어콘텐츠일반",
      "area": "예술",
      "category": "전문교과",
      "credits": "8"
@@ -707,19 +701,13 @@
      "credits": "-"
     },
     {
-     "subject": "성공적인 직업 생활",
-     "area": "기타",
-     "category": "전문교과",
-     "credits": "3"
-    },
-    {
      "subject": "정보 통신 기기 소프트웨어 개발",
      "area": "정보",
      "category": "전문교과",
      "credits": "-"
     },
     {
-     "subject": "VR·AR 콘텐츠 제작",
+     "subject": "VR⋅AR 콘텐츠 제작",
      "area": "기타",
      "category": "전문교과",
      "credits": "-"
@@ -834,31 +822,25 @@
       "credits": "3"
      },
      {
-      "subject": "드론 제작과 운용",
+      "subject": "드론제작과 운용",
       "area": "기타",
       "category": "진로선택",
       "credits": "4"
      },
      {
-      "subject": "미디어 콘텐츠 일반",
+      "subject": "미디어콘텐츠일반",
       "area": "예술",
       "category": "전문교과",
       "credits": "6"
      },
      {
-      "subject": "성공적인 직업생활",
+      "subject": "성공적인 직업 생활",
       "area": "기타",
       "category": "공통과목",
       "credits": "3"
      },
      {
-      "subject": "정보처리와 관리",
-      "area": "정보",
-      "category": "전문교과",
-      "credits": "3"
-     },
-     {
-      "subject": "기초제도",
+      "subject": "기초 제도",
       "area": "기타",
       "category": "진로선택",
       "credits": "4"
@@ -956,7 +938,7 @@
       "credits": "7"
      },
      {
-      "subject": "드론 제작과 운용",
+      "subject": "드론제작과 운용",
       "area": "기타",
       "category": "진로선택",
       "credits": "4"
@@ -978,12 +960,6 @@
       "area": "정보",
       "category": "진로선택",
       "credits": "6"
-     },
-     {
-      "subject": "공업일반",
-      "area": "기타",
-      "category": "진로선택",
-      "credits": "4"
      },
      {
       "subject": "컴퓨터 그래픽",
@@ -1024,7 +1000,7 @@
       "credits": "2"
      },
      {
-      "subject": "성공적인 직업생활",
+      "subject": "성공적인 직업 생활",
       "area": "기타",
       "category": "공통과목",
       "credits": "7"
@@ -1078,7 +1054,7 @@
       "credits": "7"
      },
      {
-      "subject": "전자 응용 기기 소프트웨어개발",
+      "subject": "전자 응용 기기 소프트웨어 개발",
       "area": "정보",
       "category": "진로선택",
       "credits": "-"

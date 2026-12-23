@@ -1,6 +1,6 @@
 import { chromium } from '/tmp/node_modules/playwright/index.mjs';
 import fs from 'node:fs';
-const idx = JSON.parse(fs.readFileSync('/home/claude/jinro-dash/data/programs/index.json','utf8'));
+const idx = JSON.parse(fs.readFileSync('./data/programs/index.json','utf8'));
 const only = process.argv[2] ? process.argv[2].split(',') : null;
 const b = await chromium.launch({ executablePath: '/opt/pw-browsers/chromium' });
 const p = await b.newPage({ viewport:{width:1300,height:1000} });
@@ -15,7 +15,7 @@ await p.fill('#schoolSearch','경기고'); await p.waitForTimeout(400);
 await p.click('#acList button'); await p.waitForTimeout(700);
 const list = only ? idx.programs.filter(x=>only.includes(x.programId)) : idx.programs;
 for (const prog of list) {
-  const doc = JSON.parse(fs.readFileSync('/home/claude/jinro-dash/data/'+prog.path,'utf8'));
+  const doc = JSON.parse(fs.readFileSync('./data/'+prog.path,'utf8'));
   await p.click('#steps button[data-step="major"]'); await p.waitForTimeout(200);
   await p.click(`#fields .field[data-id="${prog.majorId}"]`); await p.waitForTimeout(350);
   await p.locator('#progGrid .progcard:not(.soon)', { hasText: prog.name }).first().click();

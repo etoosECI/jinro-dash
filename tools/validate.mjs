@@ -5,8 +5,9 @@
    =========================================================== */
 import fs from 'node:fs';
 import path from 'node:path';
+import { ONLY_2015, ONLY_2022, key } from './schools/lib.mjs';
 
-const ROOT = path.resolve(process.argv[2] || '.');
+const ROOT = path.resolve(process.argv.slice(2).find(a => !a.startsWith('--')) || '.');
 const D = p => path.join(ROOT, 'data', p);
 const errors = [], warns = [];
 const err = (f, m) => errors.push(`❌ ${f} — ${m}`);
@@ -18,6 +19,11 @@ function readJSON(rel) {
   try { return JSON.parse(fs.readFileSync(p, 'utf8')); }
   catch (e) { err(rel, 'JSON 문법 오류: ' + e.message); return null; }
 }
+
+const VERBOSE = process.argv.includes('--all');
+/* 같은 종류가 수천 건씩 나오는 안내는 학교 수만 세어 한 줄로 보여 준다 (--all 을 붙이면 전부 출력) */
+const bulk = {};
+const note = (kind, f, m) => { (bulk[kind] = bulk[kind] || []).push(`${f} — ${m}`); };
 
 const CATS = ['공통과목', '일반선택', '진로선택', '융합선택'];
 const PLAN_CATS = [...CATS, '전문교과'];
@@ -34,13 +40,22 @@ if (regions) {
       if (!sg.name) err('regions.json', `${sd.name} sigungu[${j}]에 name이 없습니다`);
       (sg.schools || []).forEach(sc => {
         if (!sc.schoolId || !sc.name || !sc.path) err('regions.json', `${sd.name} ${sg.name}의 학교 항목에 schoolId/name/path 중 빠진 값이 있습니다`);
-        else schoolPaths.push(sc);
+        else { sc.where = [sd.name, sg.name]; schoolPaths.push(sc); }
       });
     });
   });
 }
 
+/* ---- 등록되지 않은 파일 · 합쳐진 학교 ---- */
+if (regions) {
+  const reg = new Set(schoolPaths.map(s => s.path));
+  const walk = d => fs.existsSync(D(d)) ? fs.readdirSync(D(d), { withFileTypes: true }).flatMap(e => e.isDirectory() ? walk(d + '/' + e.name) : e.name.endsWith('.json') ? [d + '/' + e.name] : []) : [];
+  walk('schools').filter(p => !reg.has(p)).forEach(p => err(p, 'regions.json에 등록되지 않은 파일입니다 — 화면에 나오지 않습니다'));
+  Object.entries(regions.redirects || {}).forEach(([a, b]) => { if (!reg.has(b)) err('regions.json', `redirects의 도착지가 없습니다: ${a} → ${b}`); });
+}
+
 /* ---- 학교 파일 ---- */
+const sameName = new Map(), seenInfo = new Map();
 const seenIds = new Set();
 for (const entry of schoolPaths) {
   const doc = readJSON(entry.path);
@@ -51,6 +66,13 @@ for (const entry of schoolPaths) {
   if (seenIds.has(doc.schoolId)) err(f, `schoolId가 중복됩니다: ${doc.schoolId}`);
   seenIds.add(doc.schoolId);
   if (!doc.name) err(f, 'name이 없습니다');
+  if (doc.name !== entry.name) err(f, `학교명이 regions.json(${entry.name})과 다릅니다: ${doc.name}`);
+  if (doc.schoolType !== entry.type) warn(f, `학교 유형이 regions.json(${entry.type})과 다릅니다: ${doc.schoolType}`);
+  if (doc.region && (doc.region.sido !== entry.where[0] || doc.region.sigungu !== entry.where[1])) err(f, `지역이 regions.json(${entry.where.join(' ')})과 다릅니다: ${doc.region.sido} ${doc.region.sigungu}`);
+  if (!!doc.subjectAchievement !== !!entry.hasAchievement && !!doc.achievement !== !!entry.hasAchievement) warn(f, `hasAchievement 표시(${entry.hasAchievement})가 실제 자료와 다릅니다`);
+  const nk = entry.where[0] + String(doc.name).replace(/\(.*?\)|\s/g, '');
+  if (sameName.has(nk)) warn(f, `같은 시·도에 같은 이름의 학교가 또 있습니다 — 중복인지 확인하세요 (${sameName.get(nk)})`); else sameName.set(nk, f);
+  if (doc.schoolinfoId) { if (seenInfo.has(doc.schoolinfoId)) err(f, `같은 학교알리미 ID의 학교가 또 있습니다 (${seenInfo.get(doc.schoolinfoId)})`); else seenInfo.set(doc.schoolinfoId, f); }
   if (!Array.isArray(doc.tracks) || !doc.tracks.length) { err(f, 'tracks(개설 과정)가 비어 있습니다'); continue; }
 
   doc.tracks.forEach(t => {
@@ -59,7 +81,7 @@ for (const entry of schoolPaths) {
     t.phases.forEach(p => {
       // grade가 null이면 "학년 공통·학교지정 구간"으로 보고 통과시킨다 (앱은 두 학년 모두에 노출)
       if (p.grade != null && ![2, 3].includes(p.grade)) err(f, `${t.label} / ${p.label}: grade는 2, 3 또는 null이어야 합니다 (${p.grade})`);
-      if (p.grade != null && !p.requiredPickCount) warn(f, `${t.label} / ${p.label}: requiredPickCount(선택 과목 수)가 없습니다`);
+      if (p.grade != null && !p.requiredPickCount) note('requiredPickCount(선택 과목 수)가 없는 구간', f, `${t.label} / ${p.label}: requiredPickCount(선택 과목 수)가 없습니다`);
       if (!Array.isArray(p.options) || !p.options.length) { warn(f, `${t.label} / ${p.label}: 개설 과목(options)이 비어 있습니다`); return; }
       p.options.forEach(o => {
         if (!o.subject) err(f, `${p.label}: subject 없는 과목 항목이 있습니다`);
@@ -71,6 +93,17 @@ for (const entry of schoolPaths) {
       if (dup.length) warn(f, `${p.label}: 같은 과목이 중복 개설되어 있습니다 — ${[...new Set(dup)].join(', ')}`);
     });
   });
+
+  /* 교육과정이 섞였는지 · 빠진 과목이 많은지 */
+  doc.tracks.forEach(t => {
+    if (!t.curriculum || !doc.confidence) return;
+    const wrong = t.curriculum === '2022' ? ONLY_2015 : ONLY_2022;
+    const mix = (t.phases || []).flatMap(p => p.options || []).map(o => o.subject).filter(n => wrong.has(key(n)));
+    if (mix.length) warn(f, `${t.label}: 다른 교육과정 과목이 섞여 있습니다 — ${mix.slice(0, 4).join(', ')}${mix.length > 4 ? ' 외' : ''} (tools/schools/repair.mjs 로 정리)`);
+  });
+  const t22 = doc.tracks.filter(t => t.curriculum === '2022');
+  if (doc.confidence && !t22.length) note('2022 개정 편제가 없는 학교', f, doc.name);
+  else if (t22.length && !t22.some(t => (t.phases || []).some(p => p.grade !== 2 && (p.options || []).length))) note('3학년(2022 개정) 편제를 확보하지 못한 학교', f, doc.name);
 
   if (doc.achievement && doc.achievement.byGrade) {
     for (const [g, sems] of Object.entries(doc.achievement.byGrade))
@@ -107,7 +140,7 @@ for (const entry of schoolPaths) {
     if (!m.byArea || typeof m.byArea !== 'object') err(f, 'metrics.byArea가 객체가 아닙니다');
     else CORE_AREAS.forEach(k => { if (!m.byArea[k]) warn(f, `metrics.byArea에 "${k}" 교과가 없어 참조 바스켓 비교에서 빠집니다`); });
     if (m.coreAvg == null) warn(f, 'metrics.coreAvg가 없어 종합 비교가 표시되지 않습니다');
-  } else warn(f, 'metrics가 없어 참조 바스켓 비교를 할 수 없습니다 (비교 화면에 "미입력"으로 표시됨)');
+  } else note('학업성취 자료가 없는 학교', f, 'metrics가 없어 참조 바스켓 비교를 할 수 없습니다 (비교 화면에 "미입력"으로 표시됨)');
 
   /* 학점배당표 */
   if (doc.creditPlan) {
@@ -199,8 +232,13 @@ if (pidx) {
 
 /* ---- 결과 ---- */
 console.log(`\n검사 대상: 학교 ${schoolPaths.length}곳 · 계열 ${midx ? (midx.majors || []).length : 0}개 · 학과 ${pidx ? (pidx.programs || []).length : 0}개 · 탐구과목 ${res && res.subjects ? Object.keys(res.subjects).length : 0}개 · 참조군 ${ref ? (ref.groups || []).length : 0}개\n`);
+Object.entries(bulk).forEach(([k, l]) => {
+  console.log(`ℹ️  ${k}: 학교 ${new Set(l.map(x => x.split(' — ')[0])).size}곳`);
+  if (VERBOSE) l.forEach(x => console.log('     ' + x));
+});
 warns.forEach(w => console.log(w));
 errors.forEach(e => console.log(e));
 if (!errors.length && !warns.length) console.log('✅ 모두 정상입니다.');
-else console.log(`\n오류 ${errors.length}건 / 경고 ${warns.length}건 — 오류는 반드시 고쳐야 하고, 경고는 데이터가 비어 있다는 안내입니다.`);
+else console.log(`\n오류 ${errors.length}건 / 경고 ${warns.length}건 — 오류는 반드시 고쳐야 하고, 경고는 확인이 필요한 항목입니다.`);
+if (Object.keys(bulk).length && !VERBOSE) console.log('ℹ️ 항목의 학교 목록은 node tools/validate.mjs --all 로 볼 수 있습니다.');
 process.exit(errors.length ? 1 : 0);

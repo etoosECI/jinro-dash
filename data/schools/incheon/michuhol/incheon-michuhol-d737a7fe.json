@@ -123,85 +123,85 @@
        "subject": "독서와 작문",
        "area": "국어",
        "category": "일반선택",
-       "credits": 3.0
+       "credits": 3
       },
       {
        "subject": "직무 의사소통",
        "area": "기타",
        "category": "진로선택",
-       "credits": 3.0
+       "credits": 3
       },
       {
        "subject": "대수",
        "area": "수학",
        "category": "일반선택",
-       "credits": 3.0
+       "credits": 3
       },
       {
        "subject": "미적분Ⅰ",
        "area": "수학",
        "category": "일반선택",
-       "credits": 3.0
+       "credits": 3
       },
       {
        "subject": "영어Ⅰ",
        "area": "영어",
        "category": "일반선택",
-       "credits": 3.0
+       "credits": 3
       },
       {
        "subject": "영어Ⅱ",
        "area": "영어",
        "category": "일반선택",
-       "credits": 3.0
+       "credits": 3
       },
       {
        "subject": "운동과 건강",
        "area": "체육",
        "category": "진로선택",
-       "credits": 2.0
+       "credits": 2
       },
       {
        "subject": "스포츠 과학",
        "area": "체육",
        "category": "진로선택",
-       "credits": 2.0
+       "credits": 2
       },
       {
        "subject": "미술 감상과 비평",
        "area": "예술",
        "category": "진로선택",
-       "credits": 4.0
+       "credits": 4
       },
       {
        "subject": "창의 공학 설계",
        "area": "기술",
        "category": "융합선택",
-       "credits": 3.0
+       "credits": 3
       },
       {
        "subject": "기계 일반",
        "area": "기타",
        "category": "일반선택",
-       "credits": 3.0
+       "credits": 3
       },
       {
        "subject": "인공지능 기초",
        "area": "정보",
        "category": "진로선택",
-       "credits": 3.0
+       "credits": 3
       },
       {
        "subject": "전기·전자 일반",
        "area": "기타",
        "category": "일반선택",
-       "credits": 3.0
+       "credits": 3
       },
       {
        "subject": "전문",
        "area": "기타",
        "category": "진로선택",
-       "credits": 2.0
+       "credits": 2
       }
      ]
     },
@@ -216,61 +216,61 @@
        "subject": "드론 기초",
        "area": "기타",
        "category": "일반선택",
-       "credits": 3.0
+       "credits": 3
       },
       {
        "subject": "전기 회로",
        "area": "기타",
        "category": "일반선택",
-       "credits": 3.0
+       "credits": 3
       },
       {
        "subject": "확률과 통계",
        "area": "수학",
        "category": "일반선택",
-       "credits": 3.0
+       "credits": 3
       },
       {
        "subject": "통신 일반",
        "area": "기타",
        "category": "일반선택",
-       "credits": 3.0
+       "credits": 3
       },
       {
        "subject": "영어 독해와 작문",
        "area": "영어",
        "category": "일반선택",
-       "credits": 3.0
+       "credits": 3
       },
       {
        "subject": "항공기 실무 기초",
        "area": "기타",
        "category": "일반선택",
-       "credits": 5.0
+       "credits": 5
       },
       {
        "subject": "전자 회로",
        "area": "기타",
        "category": "일반선택",
-       "credits": 3.0
+       "credits": 3
       },
       {
        "subject": "사물 인터넷과 센서 제어",
        "area": "기타",
        "category": "일반선택",
-       "credits": 1.0
+       "credits": 1
       },
       {
        "subject": "프로그래밍",
        "area": "정보",
        "category": "일반선택",
-       "credits": 2.0
+       "credits": 2
       },
       {
        "subject": "전문",
        "area": "기타",
        "category": "진로선택",
-       "credits": 3.0
+       "credits": 3
       }
      ]
     },
@@ -307,61 +307,61 @@
        "subject": "수학Ⅰ",
        "area": "수학",
        "category": "일반선택",
-       "credits": 3.0
+       "credits": 3
       },
       {
        "subject": "영어Ⅰ",
        "area": "영어",
        "category": "일반선택",
-       "credits": 3.0
+       "credits": 3
       },
       {
        "subject": "체육",
        "area": "체육",
        "category": "일반선택",
-       "credits": 2.0
+       "credits": 2
       },
       {
        "subject": "운동과 건강",
        "area": "체육",
        "category": "일반선택",
-       "credits": 2.0
+       "credits": 2
       },
       {
        "subject": "음악 연주",
        "area": "예술",
        "category": "진로선택",
-       "credits": 2.0
+       "credits": 2
       },
       {
        "subject": "전기 회로",
        "area": "기타",
        "category": "일반선택",
-       "credits": 6.0
+       "credits": 6
       },
       {
        "subject": "항공기 실무 기초",
        "area": "기타",
        "category": "일반선택",
-       "credits": 2.0
+       "credits": 2
       },
       {
        "subject": "산업 설비",
        "area": "기타",
        "category": "일반선택",
-       "credits": 6.0
+       "credits": 6
       },
       {
        "subject": "디지털 논리 회로",
        "area": "기타",
        "category": "일반선택",
-       "credits": 6.0
+       "credits": 6
       },
       {
        "subject": "전문",
        "area": "기타",
        "category": "진로선택",
-       "credits": 2.0
+       "credits": 2
       }
      ]
     },
@@ -376,43 +376,43 @@
        "subject": "운동과 건강",
        "area": "체육",
        "category": "일반선택",
-       "credits": 2.0
+       "credits": 2
       },
       {
        "subject": "항공기 실무 기초",
        "area": "기타",
        "category": "일반선택",
-       "credits": 7.0
+       "credits": 7
       },
       {
        "subject": "프로그래밍",
        "area": "정보",
        "category": "진로선택",
-       "credits": 6.0
+       "credits": 6
       },
       {
        "subject": "항공기 정비 관리",
        "area": "기타",
        "category": "진로선택",
-       "credits": 2.0
+       "credits": 2
       },
       {
        "subject": "자동 제어 시스템 유지 정비",
        "area": "기타",
        "category": "진로선택",
-       "credits": 6.0
+       "credits": 6
       },
       {
        "subject": "재료 일반",
        "area": "기타",
        "category": "진로선택",
-       "credits": 6.0
+       "credits": 6
       },
       {
        "subject": "전문",
        "area": "기타",
        "category": "진로선택",
-       "credits": 4.0
+       "credits": 4
       }
      ]
     },
@@ -559,7 +559,7 @@
      "credits": "1"
     },
     {
-     "subject": "가전 기기 하드웨어 개발",
+     "subject": "가전기기 하드웨어 개발",
      "area": "기타",
      "category": "전문교과",
      "credits": "1"
@@ -615,7 +615,7 @@
      "credits": "3"
     },
     {
-     "subject": "한국사2",
+     "subject": "한국사Ⅱ",
      "area": "사회",
      "category": "공통과목",
      "credits": "3"
@@ -663,7 +663,7 @@
      "credits": "1"
     },
     {
-     "subject": "항공기 전기·전자 장비 정비",
+     "subject": "항공기전기·전자장비정비",
      "area": "기타",
      "category": "전문교과",
      "credits": "1"
@@ -743,7 +743,7 @@
      "credits": "5"
     },
     {
-     "subject": "항공기 전기·전자 장비 정비",
+     "subject": "항공기전기·전자장비정비",
      "area": "기타",
      "category": "전문교과",
      "credits": "2"
@@ -761,7 +761,7 @@
      "credits": "1"
     },
     {
-     "subject": "소형 무인기 정비",
+     "subject": "소형무인기정비",
      "area": "기타",
      "category": "전문교과",
      "credits": "6"
@@ -882,7 +882,7 @@
       "credits": "2"
      },
      {
-      "subject": "항공기 전기·전자 장비 정비",
+      "subject": "항공기전기·전자장비정비",
       "area": "기타",
       "category": "전문교과",
       "credits": "1"
@@ -918,7 +918,7 @@
       "credits": "1"
      },
      {
-      "subject": "가전 기기 하드웨어 개발",
+      "subject": "가전기기 하드웨어 개발",
       "area": "기타",
       "category": "전문교과",
       "credits": "1"
@@ -1022,7 +1022,7 @@
       "credits": "1"
      },
      {
-      "subject": "항공기 전기·전자 장비 정비",
+      "subject": "항공기전기·전자장비정비",
       "area": "기타",
       "category": "전문교과",
       "credits": "2"
@@ -1102,7 +1102,7 @@
       "credits": "2"
      },
      {
-      "subject": "성공적인 직업생활",
+      "subject": "성공적인 직업 생활",
       "area": "기타",
       "category": "공통과목",
       "credits": "4"
@@ -1126,13 +1126,13 @@
       "credits": "1"
      },
      {
-      "subject": "항공기 전기·전자 장비 정비",
+      "subject": "항공기전기·전자장비정비",
       "area": "기타",
       "category": "전문교과",
       "credits": "4"
      },
      {
-      "subject": "소형 무인기 정비",
+      "subject": "소형무인기정비",
       "area": "기타",
       "category": "전문교과",
       "credits": "7"
@@ -1180,7 +1180,7 @@
       "credits": "6"
      },
      {
-      "subject": "기계 제도",
+      "subject": "기계제도",
       "area": "기타",
       "category": "전문교과",
       "credits": "6"

@@ -1,6 +1,6 @@
 import { chromium } from '/tmp/node_modules/playwright/index.mjs';
 import fs from 'node:fs';
-const ROOT='/home/claude/jinro-dash';
+const ROOT='.';
 const REG=ROOT+'/data/regions.json';
 const regBackup=fs.readFileSync(REG,'utf8');
 fs.writeFileSync(ROOT+'/data/schools/seoul/gangnam/broken-test.json','{ "schoolId": "broken-test", "tracks": [ ,, ]');

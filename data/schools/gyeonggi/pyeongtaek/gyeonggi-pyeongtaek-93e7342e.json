@@ -1,0 +1,1172 @@
+{
+ "schemaVersion": "4.1",
+ "schoolId": "gyeonggi-pyeongtaek-93e7342e",
+ "name": "청담고등학교",
+ "schoolType": "특성화고",
+ "region": {
+  "sido": "경기도",
+  "sigungu": "평택시"
+ },
+ "source": "학교알리미 교육과정 편성·운영(2-가) 첨부파일 자동 정리",
+ "confidence": "자동 추출 — 원본 대조 권장",
+ "schoolinfoId": "93e7342e-e40e-4663-ac3e-4df50c088039",
+ "branches": [
+  "서울송파"
+ ],
+ "referenceGroup": null,
+ "programs": [],
+ "professionalSubjects": [],
+ "tracks": [
+  {
+   "trackId": "y2022",
+   "label": "2022 개정 (2026 입학생)",
+   "phases": [
+    {
+     "phaseId": "g2",
+     "label": "2학년 선택 과목",
+     "grade": 2,
+     "requiredPickCount": null,
+     "totalCredits": null,
+     "options": [
+      {
+       "subject": "문학",
+       "area": "국어",
+       "category": "일반선택",
+       "credits": 3
+      },
+      {
+       "subject": "독서와 작문",
+       "area": "국어",
+       "category": "일반선택",
+       "credits": 3
+      },
+      {
+       "subject": "대수",
+       "area": "수학",
+       "category": "일반선택",
+       "credits": 3
+      },
+      {
+       "subject": "미적분Ⅰ",
+       "area": "수학",
+       "category": "일반선택",
+       "credits": 3
+      },
+      {
+       "subject": "영어Ⅰ",
+       "area": "영어",
+       "category": "일반선택",
+       "credits": 3
+      },
+      {
+       "subject": "영어 독해와 작문",
+       "area": "영어",
+       "category": "일반선택",
+       "credits": 3
+      },
+      {
+       "subject": "스포츠 생활1",
+       "area": "체육",
+       "category": "융합선택",
+       "credits": 2
+      },
+      {
+       "subject": "스포츠 생활2",
+       "area": "체육",
+       "category": "융합선택",
+       "credits": 2
+      },
+      {
+       "subject": "사무 관리",
+       "area": "기타",
+       "category": "일반선택",
+       "credits": 6
+      },
+      {
+       "subject": "기업 자원 통합관리",
+       "area": "기타",
+       "category": "진로선택",
+       "credits": 6
+      },
+      {
+       "subject": "회계 실무",
+       "area": "기타",
+       "category": "일반선택",
+       "credits": 11
+      },
+      {
+       "subject": "비즈니스 프레젠테이션",
+       "area": "기타",
+       "category": "일반선택",
+       "credits": 4
+      },
+      {
+       "subject": "회계 원리",
+       "area": "기타",
+       "category": "일반선택",
+       "credits": 3
+      },
+      {
+       "subject": "드론 기초",
+       "area": "기타",
+       "category": "일반선택",
+       "credits": 5
+      },
+      {
+       "subject": "소방설비Ⅰ",
+       "area": "기타",
+       "category": "일반선택",
+       "credits": 3
+      },
+      {
+       "subject": "소방 심리학",
+       "area": "기타",
+       "category": "일반선택",
+       "credits": 2
+      },
+      {
+       "subject": "중국어",
+       "area": "제2외국어",
+       "category": "일반선택",
+       "credits": 3
+      },
+      {
+       "subject": "문화 콘텐츠 산업 일반",
+       "area": "사회",
+       "category": "일반선택",
+       "credits": 4
+      },
+      {
+       "subject": "소형 무인기 운용·조종",
+       "area": "기타",
+       "category": "일반선택",
+       "credits": 7
+      },
+      {
+       "subject": "드론콘텐츠제작",
+       "area": "기타",
+       "category": "일반선택",
+       "credits": 6
+      },
+      {
+       "subject": "빅데이터 엑셀",
+       "area": "정보",
+       "category": "진로선택",
+       "credits": 4
+      },
+      {
+       "subject": "군리더십",
+       "area": "기타",
+       "category": "진로선택",
+       "credits": 2
+      },
+      {
+       "subject": "전쟁사",
+       "area": "기타",
+       "category": "일반선택",
+       "credits": 2
+      },
+      {
+       "subject": "시각 디자인",
+       "area": "예술",
+       "category": "일반선택",
+       "credits": 5
+      },
+      {
+       "subject": "게임 기획",
+       "area": "기타",
+       "category": "일반선택",
+       "credits": 8
+      },
+      {
+       "subject": "캐릭터 제작",
+       "area": "기타",
+       "category": "일반선택",
+       "credits": 9
+      },
+      {
+       "subject": "게임 디자인",
+       "area": "기타",
+       "category": "일반선택",
+       "credits": 5
+      },
+      {
+       "subject": "영상 제작 기초",
+       "area": "기타",
+       "category": "진로선택",
+       "credits": 2
+      },
+      {
+       "subject": "편집 디자인",
+       "area": "기타",
+       "category": "일반선택",
+       "credits": 16
+      },
+      {
+       "subject": "영상편집",
+       "area": "기타",
+       "category": "진로선택",
+       "credits": 9
+      }
+     ]
+    },
+    {
+     "phaseId": "g3",
+     "label": "3학년 선택 과목",
+     "grade": 3,
+     "requiredPickCount": null,
+     "totalCredits": null,
+     "options": [
+      {
+       "subject": "언어생활 탐구",
+       "area": "국어",
+       "category": "융합선택",
+       "credits": 3
+      },
+      {
+       "subject": "기술·가정",
+       "area": "기술",
+       "category": "일반선택",
+       "credits": 6
+      },
+      {
+       "subject": "성공적인 직업 생활",
+       "area": "기타",
+       "category": "진로선택",
+       "credits": 6
+      },
+      {
+       "subject": "마케팅과 광고",
+       "area": "기타",
+       "category": "일반선택",
+       "credits": 10
+      },
+      {
+       "subject": "창업 일반",
+       "area": "기타",
+       "category": "진로선택",
+       "credits": 5
+      },
+      {
+       "subject": "비즈니스 커뮤니케이션",
+       "area": "기타",
+       "category": "진로선택",
+       "credits": 3
+      },
+      {
+       "subject": "사무 행정",
+       "area": "기타",
+       "category": "일반선택",
+       "credits": 17
+      },
+      {
+       "subject": "인사",
+       "area": "기타",
+       "category": "일반선택",
+       "credits": 4
+      },
+      {
+       "subject": "비즈니스 엑셀",
+       "area": "기타",
+       "category": "일반선택",
+       "credits": 3
+      },
+      {
+       "subject": "비즈니스기획실무",
+       "area": "기타",
+       "category": "일반선택",
+       "credits": 3
+      },
+      {
+       "subject": "스포츠 마케팅",
+       "area": "기타",
+       "category": "일반선택",
+       "credits": 6
+      },
+      {
+       "subject": "창업 미디어 마케팅",
+       "area": "기타",
+       "category": "일반선택",
+       "credits": 5
+      },
+      {
+       "subject": "무역 일반",
+       "area": "기타",
+       "category": "일반선택",
+       "credits": 3
+      },
+      {
+       "subject": "직무 의사소통",
+       "area": "기타",
+       "category": "진로선택",
+       "credits": 3
+      },
+      {
+       "subject": "직무 영어",
+       "area": "영어",
+       "category": "진로선택",
+       "credits": 3
+      },
+      {
+       "subject": "직무 수학",
+       "area": "수학",
+       "category": "진로선택",
+       "credits": 3
+      },
+      {
+       "subject": "수출입관리",
+       "area": "기타",
+       "category": "진로선택",
+       "credits": 3
+      },
+      {
+       "subject": "영어 발표와 토론",
+       "area": "영어",
+       "category": "진로선택",
+       "credits": 3
+      },
+      {
+       "subject": "실용 통계",
+       "area": "수학",
+       "category": "융합선택",
+       "credits": 3
+      },
+      {
+       "subject": "소방 안전 관리",
+       "area": "기타",
+       "category": "일반선택",
+       "credits": 8
+      },
+      {
+       "subject": "산업 안전 보건 기초",
+       "area": "기타",
+       "category": "일반선택",
+       "credits": 3
+      },
+      {
+       "subject": "정보 통신",
+       "area": "정보",
+       "category": "진로선택",
+       "credits": 3
+      },
+      {
+       "subject": "스포츠 경기 체력",
+       "area": "체육",
+       "category": "진로선택",
+       "credits": 4
+      },
+      {
+       "subject": "소방 법규",
+       "area": "기타",
+       "category": "일반선택",
+       "credits": 4
+      },
+      {
+       "subject": "소형 무인기 운용·조종",
+       "area": "기타",
+       "category": "일반선택",
+       "credits": 7
+      },
+      {
+       "subject": "화법과 언어",
+       "area": "국어",
+       "category": "일반선택",
+       "credits": 3
+      },
+      {
+       "subject": "소형무인기정비",
+       "area": "기타",
+       "category": "진로선택",
+       "credits": 6
+      },
+      {
+       "subject": "기초 체육 전공 실기",
+       "area": "체육",
+       "category": "진로선택",
+       "credits": 4
+      },
+      {
+       "subject": "심화 체육 전공 실기",
+       "area": "체육",
+       "category": "진로선택",
+       "credits": 2
+      },
+      {
+       "subject": "지게차 운전",
+       "area": "기타",
+       "category": "일반선택",
+       "credits": 3
+      },
+      {
+       "subject": "독도법",
+       "area": "기타",
+       "category": "일반선택",
+       "credits": 4
+      },
+      {
+       "subject": "금융법규",
+       "area": "기타",
+       "category": "일반선택",
+       "credits": 3
+      },
+      {
+       "subject": "뉴스포츠 전략 및 실기",
+       "area": "체육",
+       "category": "융합선택",
+       "credits": 4
+      },
+      {
+       "subject": "스포츠 경기 체력 심화",
+       "area": "체육",
+       "category": "진로선택",
+       "credits": 3
+      },
+      {
+       "subject": "인명구조학",
+       "area": "기타",
+       "category": "일반선택",
+       "credits": 3
+      },
+      {
+       "subject": "응급처치",
+       "area": "기타",
+       "category": "일반선택",
+       "credits": 3
+      },
+      {
+       "subject": "생활명상",
+       "area": "기타",
+       "category": "일반선택",
+       "credits": 3
+      },
+      {
+       "subject": "학생자치와 민주시민",
+       "area": "사회",
+       "category": "융합선택",
+       "credits": 3
+      },
+      {
+       "subject": "디지털과 직업 생활",
+       "area": "기타",
+       "category": "일반선택",
+       "credits": 2
+      },
+      {
+       "subject": "게임 디자인",
+       "area": "기타",
+       "category": "일반선택",
+       "credits": 6
+      },
+      {
+       "subject": "애니메이션 콘텐츠 제작",
+       "area": "기타",
+       "category": "일반선택",
+       "credits": 12
+      },
+      {
+       "subject": "게임 프로그래밍",
+       "area": "정보",
+       "category": "일반선택",
+       "credits": 12
+      },
+      {
+       "subject": "색채 디자인",
+       "area": "예술",
+       "category": "일반선택",
+       "credits": 6
+      },
+      {
+       "subject": "스마트 문화 앱 콘텐츠 제작",
+       "area": "사회",
+       "category": "일반선택",
+       "credits": 11
+      },
+      {
+       "subject": "방송 콘텐츠 제작",
+       "area": "기타",
+       "category": "일반선택",
+       "credits": 11
+      },
+      {
+       "subject": "광고콘텐츠제작",
+       "area": "기타",
+       "category": "진로선택",
+       "credits": 6
+      }
+     ]
+    }
+   ],
+   "curriculum": "2022"
+  }
+ ],
+ "achievement": null,
+ "gradeStats": {},
+ "subjectAchievement": null,
+ "metrics": null,
+ "creditPlan": {
+  "source": "학교알리미 교육과정 편성·운영(2-가) 첨부 학점배당표 · 2022 개정 (2026 입학생)",
+  "note": "첨부 문서에서 자동으로 읽어 정리했습니다. 학년·학기 배치와 학점은 원본과 대조해 주세요. 묶음 선택(택N)은 표시하지 않았습니다.",
+  "byGrade": {
+   "1": [
+    {
+     "subject": "공통국어1",
+     "area": "기타",
+     "category": "공통과목",
+     "credits": "3"
+    },
+    {
+     "subject": "공통국어2",
+     "area": "기타",
+     "category": "공통과목",
+     "credits": "3"
+    },
+    {
+     "subject": "공통수학1",
+     "area": "기타",
+     "category": "공통과목",
+     "credits": "3"
+    },
+    {
+     "subject": "공통수학2",
+     "area": "기타",
+     "category": "공통과목",
+     "credits": "3"
+    },
+    {
+     "subject": "공통영어1",
+     "area": "기타",
+     "category": "공통과목",
+     "credits": "3"
+    },
+    {
+     "subject": "공통영어2",
+     "area": "기타",
+     "category": "공통과목",
+     "credits": "3"
+    },
+    {
+     "subject": "한국사1",
+     "area": "사회",
+     "category": "공통과목",
+     "credits": "3"
+    },
+    {
+     "subject": "한국사Ⅱ",
+     "area": "사회",
+     "category": "공통과목",
+     "credits": "3"
+    },
+    {
+     "subject": "통합과학1",
+     "area": "기타",
+     "category": "공통과목",
+     "credits": "3"
+    },
+    {
+     "subject": "통합과학2",
+     "area": "기타",
+     "category": "공통과목",
+     "credits": "3"
+    },
+    {
+     "subject": "체육1",
+     "area": "체육",
+     "category": "일반선택",
+     "credits": "2"
+    },
+    {
+     "subject": "체육2",
+     "area": "체육",
+     "category": "일반선택",
+     "credits": "2"
+    },
+    {
+     "subject": "미술 창작",
+     "area": "예술",
+     "category": "진로선택",
+     "credits": "6"
+    },
+    {
+     "subject": "음악",
+     "area": "예술",
+     "category": "일반선택",
+     "credits": "6"
+    },
+    {
+     "subject": "상업 경제",
+     "area": "사회",
+     "category": "일반선택",
+     "credits": "3"
+    },
+    {
+     "subject": "금융 일반",
+     "area": "사회",
+     "category": "일반선택",
+     "credits": "3"
+    },
+    {
+     "subject": "회계 원리",
+     "area": "기타",
+     "category": "일반선택",
+     "credits": "4"
+    },
+    {
+     "subject": "회계정보처리 시스템",
+     "area": "정보",
+     "category": "진로선택",
+     "credits": "3"
+    },
+    {
+     "subject": "기업과 경영",
+     "area": "기타",
+     "category": "일반선택",
+     "credits": "3"
+    },
+    {
+     "subject": "소방 기초",
+     "area": "기타",
+     "category": "일반선택",
+     "credits": "4"
+    },
+    {
+     "subject": "위험물 안전관리",
+     "area": "기타",
+     "category": "일반선택",
+     "credits": "12"
+    },
+    {
+     "subject": "정보 처리와 관리",
+     "area": "정보",
+     "category": "진로선택",
+     "credits": "3"
+    },
+    {
+     "subject": "프로그래밍",
+     "area": "정보",
+     "category": "진로선택",
+     "credits": "3"
+    },
+    {
+     "subject": "컴퓨터 시스템 일반",
+     "area": "정보",
+     "category": "진로선택",
+     "credits": "7"
+    },
+    {
+     "subject": "미디어콘텐츠일반",
+     "area": "예술",
+     "category": "진로선택",
+     "credits": "8"
+    },
+    {
+     "subject": "군대윤리",
+     "area": "기타",
+     "category": "일반선택",
+     "credits": "2"
+    },
+    {
+     "subject": "미술과창작",
+     "area": "기타",
+     "category": "일반선택",
+     "credits": "3"
+    },
+    {
+     "subject": "디지털 디자인",
+     "area": "예술",
+     "category": "일반선택",
+     "credits": "6"
+    },
+    {
+     "subject": "시각 디자인",
+     "area": "예술",
+     "category": "일반선택",
+     "credits": "7"
+    },
+    {
+     "subject": "드로잉",
+     "area": "예술",
+     "category": "진로선택",
+     "credits": "3"
+    },
+    {
+     "subject": "컴퓨터 그래픽",
+     "area": "정보",
+     "category": "진로선택",
+     "credits": "4"
+    }
+   ],
+   "2": [
+    {
+     "subject": "문학",
+     "area": "국어",
+     "category": "일반선택",
+     "credits": "3"
+    },
+    {
+     "subject": "독서와 작문",
+     "area": "국어",
+     "category": "일반선택",
+     "credits": "3"
+    },
+    {
+     "subject": "대수",
+     "area": "수학",
+     "category": "일반선택",
+     "credits": "3"
+    },
+    {
+     "subject": "미적분Ⅰ",
+     "area": "수학",
+     "category": "일반선택",
+     "credits": "3"
+    },
+    {
+     "subject": "영어Ⅰ",
+     "area": "영어",
+     "category": "일반선택",
+     "credits": "3"
+    },
+    {
+     "subject": "영어 독해와 작문",
+     "area": "영어",
+     "category": "일반선택",
+     "credits": "3"
+    },
+    {
+     "subject": "통합사회1",
+     "area": "기타",
+     "category": "공통과목",
+     "credits": "3"
+    },
+    {
+     "subject": "통합사회2",
+     "area": "기타",
+     "category": "공통과목",
+     "credits": "3"
+    },
+    {
+     "subject": "스포츠 생활1",
+     "area": "체육",
+     "category": "융합선택",
+     "credits": "2"
+    },
+    {
+     "subject": "스포츠 생활2",
+     "area": "체육",
+     "category": "융합선택",
+     "credits": "2"
+    },
+    {
+     "subject": "사무 관리",
+     "area": "기타",
+     "category": "일반선택",
+     "credits": "6"
+    },
+    {
+     "subject": "기업 자원 통합관리",
+     "area": "기타",
+     "category": "진로선택",
+     "credits": "6"
+    },
+    {
+     "subject": "회계 실무",
+     "area": "기타",
+     "category": "일반선택",
+     "credits": "11"
+    },
+    {
+     "subject": "비즈니스 프레젠테이션",
+     "area": "기타",
+     "category": "일반선택",
+     "credits": "4"
+    },
+    {
+     "subject": "회계 원리",
+     "area": "기타",
+     "category": "일반선택",
+     "credits": "3"
+    },
+    {
+     "subject": "드론 기초",
+     "area": "기타",
+     "category": "일반선택",
+     "credits": "5"
+    },
+    {
+     "subject": "소방설비Ⅰ",
+     "area": "기타",
+     "category": "일반선택",
+     "credits": "3"
+    },
+    {
+     "subject": "소방 심리학",
+     "area": "기타",
+     "category": "일반선택",
+     "credits": "2"
+    },
+    {
+     "subject": "중국어",
+     "area": "제2외국어",
+     "category": "일반선택",
+     "credits": "3"
+    },
+    {
+     "subject": "문화 콘텐츠 산업 일반",
+     "area": "사회",
+     "category": "일반선택",
+     "credits": "4"
+    },
+    {
+     "subject": "소형 무인기 운용·조종",
+     "area": "기타",
+     "category": "일반선택",
+     "credits": "7"
+    },
+    {
+     "subject": "드론콘텐츠제작",
+     "area": "기타",
+     "category": "일반선택",
+     "credits": "6"
+    },
+    {
+     "subject": "빅데이터 엑셀",
+     "area": "정보",
+     "category": "진로선택",
+     "credits": "4"
+    },
+    {
+     "subject": "군리더십",
+     "area": "기타",
+     "category": "진로선택",
+     "credits": "2"
+    },
+    {
+     "subject": "전쟁사",
+     "area": "기타",
+     "category": "일반선택",
+     "credits": "2"
+    },
+    {
+     "subject": "시각 디자인",
+     "area": "예술",
+     "category": "일반선택",
+     "credits": "5"
+    },
+    {
+     "subject": "게임 기획",
+     "area": "기타",
+     "category": "일반선택",
+     "credits": "8"
+    },
+    {
+     "subject": "캐릭터 제작",
+     "area": "기타",
+     "category": "일반선택",
+     "credits": "9"
+    },
+    {
+     "subject": "게임 디자인",
+     "area": "기타",
+     "category": "일반선택",
+     "credits": "5"
+    },
+    {
+     "subject": "영상 제작 기초",
+     "area": "기타",
+     "category": "진로선택",
+     "credits": "2"
+    },
+    {
+     "subject": "편집 디자인",
+     "area": "기타",
+     "category": "일반선택",
+     "credits": "16"
+    },
+    {
+     "subject": "영상편집",
+     "area": "기타",
+     "category": "진로선택",
+     "credits": "9"
+    }
+   ],
+   "3": [
+    {
+     "subject": "언어생활 탐구",
+     "area": "국어",
+     "category": "융합선택",
+     "credits": "3"
+    },
+    {
+     "subject": "기술·가정",
+     "area": "기술",
+     "category": "일반선택",
+     "credits": "6"
+    },
+    {
+     "subject": "성공적인 직업 생활",
+     "area": "기타",
+     "category": "진로선택",
+     "credits": "6"
+    },
+    {
+     "subject": "마케팅과 광고",
+     "area": "기타",
+     "category": "일반선택",
+     "credits": "10"
+    },
+    {
+     "subject": "창업 일반",
+     "area": "기타",
+     "category": "진로선택",
+     "credits": "5"
+    },
+    {
+     "subject": "비즈니스 커뮤니케이션",
+     "area": "기타",
+     "category": "진로선택",
+     "credits": "3"
+    },
+    {
+     "subject": "사무 행정",
+     "area": "기타",
+     "category": "일반선택",
+     "credits": "17"
+    },
+    {
+     "subject": "인사",
+     "area": "기타",
+     "category": "일반선택",
+     "credits": "4"
+    },
+    {
+     "subject": "비즈니스 엑셀",
+     "area": "기타",
+     "category": "일반선택",
+     "credits": "3"
+    },
+    {
+     "subject": "비즈니스기획실무",
+     "area": "기타",
+     "category": "일반선택",
+     "credits": "3"
+    },
+    {
+     "subject": "스포츠 마케팅",
+     "area": "기타",
+     "category": "일반선택",
+     "credits": "6"
+    },
+    {
+     "subject": "창업 미디어 마케팅",
+     "area": "기타",
+     "category": "일반선택",
+     "credits": "5"
+    },
+    {
+     "subject": "무역 일반",
+     "area": "기타",
+     "category": "일반선택",
+     "credits": "3"
+    },
+    {
+     "subject": "직무 의사소통",
+     "area": "기타",
+     "category": "진로선택",
+     "credits": "3"
+    },
+    {
+     "subject": "직무 영어",
+     "area": "영어",
+     "category": "진로선택",
+     "credits": "3"
+    },
+    {
+     "subject": "직무 수학",
+     "area": "수학",
+     "category": "진로선택",
+     "credits": "3"
+    },
+    {
+     "subject": "수출입관리",
+     "area": "기타",
+     "category": "진로선택",
+     "credits": "3"
+    },
+    {
+     "subject": "영어 발표와 토론",
+     "area": "영어",
+     "category": "진로선택",
+     "credits": "3"
+    },
+    {
+     "subject": "실용 통계",
+     "area": "수학",
+     "category": "융합선택",
+     "credits": "3"
+    },
+    {
+     "subject": "소방 안전 관리",
+     "area": "기타",
+     "category": "일반선택",
+     "credits": "8"
+    },
+    {
+     "subject": "산업 안전 보건 기초",
+     "area": "기타",
+     "category": "일반선택",
+     "credits": "3"
+    },
+    {
+     "subject": "정보 통신",
+     "area": "정보",
+     "category": "진로선택",
+     "credits": "3"
+    },
+    {
+     "subject": "스포츠 경기 체력",
+     "area": "체육",
+     "category": "진로선택",
+     "credits": "4"
+    },
+    {
+     "subject": "소방 법규",
+     "area": "기타",
+     "category": "일반선택",
+     "credits": "4"
+    },
+    {
+     "subject": "소형 무인기 운용·조종",
+     "area": "기타",
+     "category": "일반선택",
+     "credits": "7"
+    },
+    {
+     "subject": "화법과 언어",
+     "area": "국어",
+     "category": "일반선택",
+     "credits": "3"
+    },
+    {
+     "subject": "소형무인기정비",
+     "area": "기타",
+     "category": "진로선택",
+     "credits": "6"
+    },
+    {
+     "subject": "기초 체육 전공 실기",
+     "area": "체육",
+     "category": "진로선택",
+     "credits": "4"
+    },
+    {
+     "subject": "심화 체육 전공 실기",
+     "area": "체육",
+     "category": "진로선택",
+     "credits": "2"
+    },
+    {
+     "subject": "지게차 운전",
+     "area": "기타",
+     "category": "일반선택",
+     "credits": "3"
+    },
+    {
+     "subject": "독도법",
+     "area": "기타",
+     "category": "일반선택",
+     "credits": "4"
+    },
+    {
+     "subject": "금융법규",
+     "area": "기타",
+     "category": "일반선택",
+     "credits": "3"
+    },
+    {
+     "subject": "뉴스포츠 전략 및 실기",
+     "area": "체육",
+     "category": "융합선택",
+     "credits": "4"
+    },
+    {
+     "subject": "스포츠 경기 체력 심화",
+     "area": "체육",
+     "category": "진로선택",
+     "credits": "3"
+    },
+    {
+     "subject": "인명구조학",
+     "area": "기타",
+     "category": "일반선택",
+     "credits": "3"
+    },
+    {
+     "subject": "응급처치",
+     "area": "기타",
+     "category": "일반선택",
+     "credits": "3"
+    },
+    {
+     "subject": "생활명상",
+     "area": "기타",
+     "category": "일반선택",
+     "credits": "3"
+    },
+    {
+     "subject": "학생자치와 민주시민",
+     "area": "사회",
+     "category": "융합선택",
+     "credits": "3"
+    },
+    {
+     "subject": "디지털과 직업 생활",
+     "area": "기타",
+     "category": "일반선택",
+     "credits": "2"
+    },
+    {
+     "subject": "게임 디자인",
+     "area": "기타",
+     "category": "일반선택",
+     "credits": "6"
+    },
+    {
+     "subject": "애니메이션 콘텐츠 제작",
+     "area": "기타",
+     "category": "일반선택",
+     "credits": "12"
+    },
+    {
+     "subject": "게임 프로그래밍",
+     "area": "정보",
+     "category": "일반선택",
+     "credits": "12"
+    },
+    {
+     "subject": "색채 디자인",
+     "area": "예술",
+     "category": "일반선택",
+     "credits": "6"
+    },
+    {
+     "subject": "스마트 문화 앱 콘텐츠 제작",
+     "area": "사회",
+     "category": "일반선택",
+     "credits": "11"
+    },
+    {
+     "subject": "방송 콘텐츠 제작",
+     "area": "기타",
+     "category": "일반선택",
+     "credits": "11"
+    },
+    {
+     "subject": "광고콘텐츠제작",
+     "area": "기타",
+     "category": "진로선택",
+     "credits": "6"
+    }
+   ]
+  }
+ }
+}

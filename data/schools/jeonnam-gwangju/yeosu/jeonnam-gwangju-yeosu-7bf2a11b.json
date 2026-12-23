@@ -273,61 +273,61 @@
        "subject": "문학",
        "area": "국어",
        "category": "일반선택",
-       "credits": 3.0
+       "credits": 3
       },
       {
        "subject": "직무 수학",
        "area": "수학",
        "category": "진로선택",
-       "credits": 3.0
+       "credits": 3
       },
       {
        "subject": "영어Ⅰ",
        "area": "영어",
        "category": "일반선택",
-       "credits": 3.0
+       "credits": 3
       },
       {
        "subject": "운동과 건강",
        "area": "체육",
        "category": "일반선택",
-       "credits": 2.0
+       "credits": 2
       },
       {
        "subject": "정보",
        "area": "정보",
        "category": "일반선택",
-       "credits": 4.0
+       "credits": 4
       },
       {
        "subject": "향토 음식 조리",
        "area": "기타",
        "category": "진로선택",
-       "credits": 3.0
+       "credits": 3
       },
       {
        "subject": "호텔 서양 조리",
        "area": "기타",
        "category": "진로선택",
-       "credits": 3.0
+       "credits": 3
       },
       {
        "subject": "전시·컨벤션·이벤트 실무",
        "area": "기타",
        "category": "진로선택",
-       "credits": 4.0
+       "credits": 4
       },
       {
        "subject": "프로그래밍",
        "area": "정보",
        "category": "진로선택",
-       "credits": 4.0
+       "credits": 4
       },
       {
        "subject": "중국어 독해와 작문Ⅰ",
        "area": "제2외국어",
        "category": "진로선택",
-       "credits": 3.0
+       "credits": 3
       },
       {
        "subject": "일본어 독해와 작문Ⅰ",
@@ -336,28 +336,10 @@
        "credits": null
       },
       {
-       "subject": "실용 국어",
-       "area": "국어",
-       "category": "진로선택",
-       "credits": 2.0
-      },
-      {
-       "subject": "실용 영어",
-       "area": "영어",
-       "category": "진로선택",
-       "credits": 3.0
-      },
-      {
        "subject": "한문Ｉ",
        "area": "한문",
        "category": "진로선택",
-       "credits": 2.0
-      },
-      {
-       "subject": "일본어Ⅱ",
-       "area": "제2외국어",
-       "category": "진로선택",
-       "credits": 5.0
+       "credits": 2
       }
      ]
     },
@@ -372,97 +354,125 @@
        "subject": "운동과 건강",
        "area": "체육",
        "category": "일반선택",
-       "credits": 1.0
+       "credits": 1
       },
       {
        "subject": "증강현실(AR) 콘텐츠 제작",
        "area": "기타",
        "category": "진로선택",
-       "credits": 3.0
+       "credits": 3
       },
       {
        "subject": "VR 콘텐츠디자인",
        "area": "예술",
        "category": "진로선택",
-       "credits": 5.0
+       "credits": 5
       },
       {
        "subject": "인공지능과 미래사회",
        "area": "정보",
        "category": "진로선택",
-       "credits": 5.0
+       "credits": 5
       },
       {
        "subject": "시스템 관리 및 지원",
        "area": "기타",
        "category": "진로선택",
-       "credits": 5.0
+       "credits": 5
       },
       {
        "subject": "빅데이터 분석",
        "area": "정보",
        "category": "진로선택",
-       "credits": 3.0
+       "credits": 3
       },
       {
        "subject": "스포츠 생활1",
        "area": "체육",
        "category": "융합선택",
-       "credits": 2.0
+       "credits": 2
       },
       {
        "subject": "궁중 음식 조리",
        "area": "기타",
        "category": "진로선택",
-       "credits": 5.0
+       "credits": 5
       },
       {
        "subject": "유럽 서양 조리",
        "area": "기타",
        "category": "진로선택",
-       "credits": 4.0
+       "credits": 4
       },
       {
        "subject": "시각 디자인 실무",
        "area": "예술",
        "category": "진로선택",
-       "credits": 3.0
+       "credits": 3
       },
       {
        "subject": "제품 디자인 실무",
        "area": "예술",
        "category": "진로선택",
-       "credits": 3.0
-      },
-      {
-       "subject": "빅 데이터 분석",
-       "area": "정보",
-       "category": "진로선택",
-       "credits": 4.0
+       "credits": 3
       },
       {
        "subject": "시스템 프로그래밍",
        "area": "정보",
        "category": "진로선택",
-       "credits": 5.0
+       "credits": 5
       },
       {
        "subject": "컴퓨터 보안",
        "area": "정보",
        "category": "진로선택",
-       "credits": 4.0
+       "credits": 4
       },
       {
        "subject": "수출입관리",
        "area": "기타",
        "category": "진로선택",
-       "credits": 3.0
+       "credits": 3
       },
       {
        "subject": "관광 일본어",
        "area": "제2외국어",
        "category": "진로선택",
-       "credits": 5.0
+       "credits": 5
+      }
+     ]
+    }
+   ],
+   "curriculum": "2022"
+  },
+  {
+   "trackId": "y2015",
+   "label": "2015 개정 (입학연도 미상)",
+   "phases": [
+    {
+     "phaseId": "g2",
+     "label": "2학년 선택 과목",
+     "grade": 2,
+     "requiredPickCount": null,
+     "totalCredits": null,
+     "options": [
+      {
+       "subject": "실용 국어",
+       "area": "국어",
+       "category": "진로선택",
+       "credits": 2
+      },
+      {
+       "subject": "실용 영어",
+       "area": "영어",
+       "category": "진로선택",
+       "credits": 3
+      },
+      {
+       "subject": "일본어Ⅱ",
+       "area": "제2외국어",
+       "category": "진로선택",
+       "credits": 5
       }
      ]
     },
@@ -488,7 +498,7 @@
      ]
     }
    ],
-   "curriculum": "2022"
+   "curriculum": "2015"
   }
  ],
  "achievement": null,
@@ -555,7 +565,7 @@
      "credits": "3"
     },
     {
-     "subject": "한국사2",
+     "subject": "한국사Ⅱ",
      "area": "사회",
      "category": "공통과목",
      "credits": "3"
@@ -627,7 +637,7 @@
      "credits": "4"
     },
     {
-     "subject": "성공적인 직업생활",
+     "subject": "성공적인 직업 생활",
      "area": "기타",
      "category": "공통과목",
      "credits": "2"
@@ -669,7 +679,7 @@
      "credits": "3"
     },
     {
-     "subject": "중식 조리",
+     "subject": "중식조리",
      "area": "기타",
      "category": "전문교과",
      "credits": "4"
@@ -711,14 +721,8 @@
      "credits": "3"
     },
     {
-     "subject": "컴퓨터그래픽",
+     "subject": "컴퓨터 그래픽",
      "area": "정보",
-     "category": "전문교과",
-     "credits": "3"
-    },
-    {
-     "subject": "사무관리",
-     "area": "기타",
      "category": "전문교과",
      "credits": "3"
     },
@@ -729,7 +733,7 @@
      "credits": "3"
     },
     {
-     "subject": "제품디자인",
+     "subject": "제품 디자인",
      "area": "예술",
      "category": "전문교과",
      "credits": "7"
@@ -813,7 +817,7 @@
      "credits": "8"
     },
     {
-     "subject": "자료구조",
+     "subject": "자료 구조",
      "area": "기타",
      "category": "진로선택",
      "credits": "8"
@@ -831,7 +835,7 @@
      "credits": "5"
     },
     {
-     "subject": "응용 프로그래밍 개발",
+     "subject": "응용프로그래밍 개발",
      "area": "정보",
      "category": "전문교과",
      "credits": "-"
@@ -897,7 +901,7 @@
      "credits": "-"
     },
     {
-     "subject": "창구 사무",
+     "subject": "창구사무",
      "area": "기타",
      "category": "전문교과",
      "credits": "4"
@@ -909,7 +913,7 @@
      "credits": "4"
     },
     {
-     "subject": "사무행정",
+     "subject": "사무 행정",
      "area": "기타",
      "category": "전문교과",
      "credits": "3"
@@ -945,18 +949,6 @@
      "credits": "4"
     },
     {
-     "subject": "컴퓨터 그래픽",
-     "area": "정보",
-     "category": "전문교과",
-     "credits": "6"
-    },
-    {
-     "subject": "제품 디자인",
-     "area": "예술",
-     "category": "전문교과",
-     "credits": "5"
-    },
-    {
      "subject": "게임 디자인",
      "area": "예술",
      "category": "전문교과",
@@ -975,7 +967,7 @@
      "credits": "4"
     },
     {
-     "subject": "VR·AR 콘텐츠 제작",
+     "subject": "VR⋅AR 콘텐츠 제작",
      "area": "기타",
      "category": "전문교과",
      "credits": "4"
@@ -1023,21 +1015,9 @@
      "credits": "5"
     },
     {
-     "subject": "자료 구조",
-     "area": "기타",
-     "category": "진로선택",
-     "credits": "8"
-    },
-    {
      "subject": "컴퓨터 네트워크",
      "area": "정보",
      "category": "전문교과",
-     "credits": "4"
-    },
-    {
-     "subject": "빅 데이터 분석",
-     "area": "정보",
-     "category": "진로선택",
      "credits": "4"
     },
     {
@@ -1053,19 +1033,13 @@
      "credits": "4"
     },
     {
-     "subject": "사무 행정",
-     "area": "기타",
-     "category": "전문교과",
-     "credits": "3"
-    },
-    {
      "subject": "인사",
      "area": "기타",
      "category": "전문교과",
      "credits": "4"
     },
     {
-     "subject": "수출입 관리",
+     "subject": "수출입관리",
      "area": "기타",
      "category": "전문교과",
      "credits": "4"
@@ -1107,7 +1081,7 @@
      "credits": "6"
     },
     {
-     "subject": "떡제조",
+     "subject": "떡 제조",
      "area": "기타",
      "category": "전문교과",
      "credits": "4"
@@ -1119,13 +1093,13 @@
      "credits": "3"
     },
     {
-     "subject": "미디어 콘텐츠 일반",
+     "subject": "미디어콘텐츠일반",
      "area": "예술",
      "category": "전문교과",
      "credits": "3"
     },
     {
-     "subject": "캐릭터 디자인",
+     "subject": "캐릭터디자인",
      "area": "예술",
      "category": "전문교과",
      "credits": "4"
@@ -1179,82 +1153,10 @@
      "credits": "5"
     },
     {
-     "subject": "수출입관리",
-     "area": "기타",
-     "category": "진로선택",
-     "credits": "3"
-    },
-    {
      "subject": "비서",
      "area": "기타",
      "category": "전문교과",
      "credits": "3"
-    },
-    {
-     "subject": "국어",
-     "area": "국어",
-     "category": "공통과목",
-     "credits": "6"
-    },
-    {
-     "subject": "실용 국어",
-     "area": "국어",
-     "category": "진로선택",
-     "credits": "2"
-    },
-    {
-     "subject": "수학",
-     "area": "수학",
-     "category": "공통과목",
-     "credits": "4"
-    },
-    {
-     "subject": "실용 수학",
-     "area": "수학",
-     "category": "진로선택",
-     "credits": "2"
-    },
-    {
-     "subject": "영어",
-     "area": "영어",
-     "category": "공통과목",
-     "credits": "6"
-    },
-    {
-     "subject": "실용 영어",
-     "area": "영어",
-     "category": "진로선택",
-     "credits": "3"
-    },
-    {
-     "subject": "한국사",
-     "area": "한국사",
-     "category": "공통과목",
-     "credits": "3"
-    },
-    {
-     "subject": "통합사회",
-     "area": "사회",
-     "category": "공통과목",
-     "credits": "6"
-    },
-    {
-     "subject": "통합과학",
-     "area": "과학",
-     "category": "공통과목",
-     "credits": "6"
-    },
-    {
-     "subject": "체육",
-     "area": "체육",
-     "category": "일반선택",
-     "credits": "4"
-    },
-    {
-     "subject": "음악 연주",
-     "area": "예술",
-     "category": "진로선택",
-     "credits": "2"
     },
     {
      "subject": "정보",
@@ -1287,18 +1189,6 @@
      "credits": "2"
     },
     {
-     "subject": "일본어Ⅰ",
-     "area": "제2외국어",
-     "category": "일반선택",
-     "credits": "-"
-    },
-    {
-     "subject": "일본어Ⅱ",
-     "area": "제2외국어",
-     "category": "진로선택",
-     "credits": "5"
-    },
-    {
      "subject": "관광 일본어",
      "area": "제2외국어",
      "category": "진로선택",
@@ -1311,7 +1201,7 @@
      "credits": "4"
     },
     {
-     "subject": "기업 자원 통합 관리",
+     "subject": "기업 자원 통합관리",
      "area": "기타",
      "category": "전문교과",
      "credits": "4"
@@ -1385,7 +1275,7 @@
      "credits": "4"
     },
     {
-     "subject": "제품디자인",
+     "subject": "제품 디자인",
      "area": "예술",
      "category": "전문교과",
      "credits": "4"
@@ -1427,7 +1317,7 @@
      "credits": "3"
     },
     {
-     "subject": "기업 자원 통합 관리",
+     "subject": "기업 자원 통합관리",
      "area": "기타",
      "category": "전문교과",
      "credits": "4"
@@ -1439,7 +1329,7 @@
      "credits": "4"
     },
     {
-     "subject": "사무행정",
+     "subject": "사무 행정",
      "area": "기타",
      "category": "전문교과",
      "credits": "3"
@@ -1447,12 +1337,6 @@
     {
      "subject": "식품과 영양",
      "area": "기타",
-     "category": "전문교과",
-     "credits": "2"
-    },
-    {
-     "subject": "제품 디자인",
-     "area": "예술",
      "category": "전문교과",
      "credits": "2"
     },
@@ -1479,36 +1363,6 @@
      "area": "제2외국어",
      "category": "진로선택",
      "credits": "-"
-    },
-    {
-     "subject": "사무 행정",
-     "area": "기타",
-     "category": "전문교과",
-     "credits": "3"
-    },
-    {
-     "subject": "실용 국어",
-     "area": "국어",
-     "category": "진로선택",
-     "credits": "2"
-    },
-    {
-     "subject": "수학",
-     "area": "수학",
-     "category": "공통과목",
-     "credits": "2"
-    },
-    {
-     "subject": "실용 영어",
-     "area": "영어",
-     "category": "진로선택",
-     "credits": "3"
-    },
-    {
-     "subject": "한국사",
-     "area": "한국사",
-     "category": "공통과목",
-     "credits": "3"
     },
     {
      "subject": "한문Ｉ",
@@ -1541,12 +1395,6 @@
      "credits": "2"
     },
     {
-     "subject": "일본어Ⅱ",
-     "area": "제2외국어",
-     "category": "진로선택",
-     "credits": "5"
-    },
-    {
      "subject": "호텔 객실 서비스 실무",
      "area": "기타",
      "category": "전문교과",
@@ -1559,7 +1407,7 @@
      "credits": "3"
     },
     {
-     "subject": "응용 프로그래밍 개발",
+     "subject": "응용프로그래밍 개발",
      "area": "정보",
      "category": "전문교과",
      "credits": "4"
@@ -1573,7 +1421,7 @@
      "credits": "1"
     },
     {
-     "subject": "성공적인 직업생활",
+     "subject": "성공적인 직업 생활",
      "area": "기타",
      "category": "공통과목",
      "credits": "2"
@@ -1597,7 +1445,7 @@
      "credits": "-"
     },
     {
-     "subject": "중식 조리",
+     "subject": "중식조리",
      "area": "기타",
      "category": "전문교과",
      "credits": "4"
@@ -1607,12 +1455,6 @@
      "area": "기타",
      "category": "전문교과",
      "credits": "4"
-    },
-    {
-     "subject": "사무관리",
-     "area": "기타",
-     "category": "전문교과",
-     "credits": "3"
     },
     {
      "subject": "시각 디자인",
@@ -1657,7 +1499,7 @@
      "credits": "5"
     },
     {
-     "subject": "응용 프로그래밍 개발",
+     "subject": "응용프로그래밍 개발",
      "area": "정보",
      "category": "전문교과",
      "credits": "5"
@@ -1693,7 +1535,7 @@
      "credits": "4"
     },
     {
-     "subject": "창구 사무",
+     "subject": "창구사무",
      "area": "기타",
      "category": "전문교과",
      "credits": "4"
@@ -1705,7 +1547,7 @@
      "credits": "4"
     },
     {
-     "subject": "사무행정",
+     "subject": "사무 행정",
      "area": "기타",
      "category": "전문교과",
      "credits": "4"
@@ -1714,12 +1556,6 @@
      "subject": "스포츠 생활1",
      "area": "체육",
      "category": "융합선택",
-     "credits": "2"
-    },
-    {
-     "subject": "성공적인 직업 생활",
-     "area": "기타",
-     "category": "공통과목",
      "credits": "2"
     },
     {
@@ -1753,7 +1589,7 @@
      "credits": "4"
     },
     {
-     "subject": "VR·AR 콘텐츠 제작",
+     "subject": "VR⋅AR 콘텐츠 제작",
      "area": "기타",
      "category": "전문교과",
      "credits": "4"
@@ -1801,12 +1637,6 @@
      "credits": "3"
     },
     {
-     "subject": "빅 데이터 분석",
-     "area": "정보",
-     "category": "진로선택",
-     "credits": "4"
-    },
-    {
      "subject": "시스템 프로그래밍",
      "area": "정보",
      "category": "진로선택",
@@ -1819,13 +1649,7 @@
      "credits": "4"
     },
     {
-     "subject": "사무 행정",
-     "area": "기타",
-     "category": "전문교과",
-     "credits": "3"
-    },
-    {
-     "subject": "수출입 관리",
+     "subject": "수출입관리",
      "area": "기타",
      "category": "전문교과",
      "credits": "4"
@@ -1837,13 +1661,13 @@
      "credits": "3"
     },
     {
-     "subject": "떡제조",
+     "subject": "떡 제조",
      "area": "기타",
      "category": "전문교과",
      "credits": "4"
     },
     {
-     "subject": "캐릭터 디자인",
+     "subject": "캐릭터디자인",
      "area": "예술",
      "category": "전문교과",
      "credits": "4"
@@ -1867,12 +1691,6 @@
      "credits": "4"
     },
     {
-     "subject": "수출입관리",
-     "area": "기타",
-     "category": "진로선택",
-     "credits": "3"
-    },
-    {
      "subject": "한국 조리",
      "area": "기타",
      "category": "전문교과",
@@ -1885,6 +1703,125 @@
      "credits": "5"
     }
    ]
+  },
+  "alt": {
+   "source": "학교알리미 교육과정 편성·운영(2-가) 첨부 학점배당표 · 2022 개정 (입학연도 미상)",
+   "label": "2015 개정 (입학연도 미상)",
+   "byGrade": {
+    "1": [
+     {
+      "subject": "국어",
+      "area": "국어",
+      "category": "공통과목",
+      "credits": "6"
+     },
+     {
+      "subject": "실용 국어",
+      "area": "국어",
+      "category": "진로선택",
+      "credits": "2"
+     },
+     {
+      "subject": "수학",
+      "area": "수학",
+      "category": "공통과목",
+      "credits": "4"
+     },
+     {
+      "subject": "실용 수학",
+      "area": "수학",
+      "category": "진로선택",
+      "credits": "2"
+     },
+     {
+      "subject": "영어",
+      "area": "영어",
+      "category": "공통과목",
+      "credits": "6"
+     },
+     {
+      "subject": "실용 영어",
+      "area": "영어",
+      "category": "진로선택",
+      "credits": "3"
+     },
+     {
+      "subject": "한국사",
+      "area": "한국사",
+      "category": "공통과목",
+      "credits": "3"
+     },
+     {
+      "subject": "통합사회",
+      "area": "사회",
+      "category": "공통과목",
+      "credits": "6"
+     },
+     {
+      "subject": "통합과학",
+      "area": "과학",
+      "category": "공통과목",
+      "credits": "6"
+     },
+     {
+      "subject": "체육",
+      "area": "체육",
+      "category": "일반선택",
+      "credits": "4"
+     },
+     {
+      "subject": "음악 연주",
+      "area": "예술",
+      "category": "진로선택",
+      "credits": "2"
+     },
+     {
+      "subject": "일본어Ⅰ",
+      "area": "제2외국어",
+      "category": "일반선택",
+      "credits": "-"
+     },
+     {
+      "subject": "일본어Ⅱ",
+      "area": "제2외국어",
+      "category": "진로선택",
+      "credits": "5"
+     }
+    ],
+    "2": [
+     {
+      "subject": "실용 국어",
+      "area": "국어",
+      "category": "진로선택",
+      "credits": "2"
+     },
+     {
+      "subject": "수학",
+      "area": "수학",
+      "category": "공통과목",
+      "credits": "2"
+     },
+     {
+      "subject": "실용 영어",
+      "area": "영어",
+      "category": "진로선택",
+      "credits": "3"
+     },
+     {
+      "subject": "한국사",
+      "area": "한국사",
+      "category": "공통과목",
+      "credits": "3"
+     },
+     {
+      "subject": "일본어Ⅱ",
+      "area": "제2외국어",
+      "category": "진로선택",
+      "credits": "5"
+     }
+    ],
+    "3": []
+   }
   }
  }
 }

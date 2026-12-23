@@ -214,49 +214,49 @@
        "subject": "확률과 통계",
        "area": "수학",
        "category": "일반선택",
-       "credits": 3.0
+       "credits": 3
       },
       {
        "subject": "직무 수학",
        "area": "수학",
        "category": "진로선택",
-       "credits": 3.0
+       "credits": 3
       },
       {
        "subject": "영어Ⅰ",
        "area": "영어",
        "category": "일반선택",
-       "credits": 3.0
+       "credits": 3
       },
       {
        "subject": "직무 영어",
        "area": "영어",
        "category": "진로선택",
-       "credits": 3.0
+       "credits": 3
       },
       {
        "subject": "스포츠 생활1",
        "area": "체육",
        "category": "융합선택",
-       "credits": 2.0
+       "credits": 2
       },
       {
        "subject": "스포츠 생활2",
        "area": "체육",
        "category": "융합선택",
-       "credits": 2.0
+       "credits": 2
       },
       {
        "subject": "진로와 직업",
        "area": "교양",
        "category": "일반선택",
-       "credits": 2.0
+       "credits": 2
       },
       {
        "subject": "보건",
        "area": "교양",
        "category": "진로선택",
-       "credits": 2.0
+       "credits": 2
       }
      ]
     },
@@ -271,61 +271,55 @@
        "subject": "문학",
        "area": "국어",
        "category": "일반선택",
-       "credits": 4.0
-      },
-      {
-       "subject": "체육 탐구",
-       "area": "체육",
-       "category": "진로선택",
-       "credits": 2.0
+       "credits": 4
       },
       {
        "subject": "지식 재산 일반",
        "area": "기술",
        "category": "진로선택",
-       "credits": 2.0
+       "credits": 2
       },
       {
        "subject": "노동 인권",
        "area": "기타",
        "category": "일반선택",
-       "credits": 2.0
+       "credits": 2
       },
       {
        "subject": "화법과 언어",
        "area": "국어",
        "category": "일반선택",
-       "credits": 3.0
+       "credits": 3
       },
       {
        "subject": "스포츠 문화",
        "area": "체육",
        "category": "진로선택",
-       "credits": 1.0
+       "credits": 1
       },
       {
        "subject": "스포츠 과학",
        "area": "체육",
        "category": "진로선택",
-       "credits": 1.0
+       "credits": 1
       },
       {
        "subject": "한문",
        "area": "한문",
        "category": "일반선택",
-       "credits": 3.0
+       "credits": 3
       },
       {
        "subject": "언어생활과 한자",
        "area": "한문",
        "category": "융합선택",
-       "credits": 3.0
+       "credits": 3
       },
       {
        "subject": "무역 금융 업무",
        "area": "사회",
        "category": "진로선택",
-       "credits": 4.0
+       "credits": 4
       }
      ]
     }
@@ -433,7 +427,7 @@
      "credits": "2"
     },
     {
-     "subject": "회계 정보 처리 시스템",
+     "subject": "회계정보처리 시스템",
      "area": "정보",
      "category": "전문교과",
      "credits": "4"
@@ -501,7 +495,7 @@
      "credits": "3"
     },
     {
-     "subject": "한국사2",
+     "subject": "한국사Ⅱ",
      "area": "사회",
      "category": "공통과목",
      "credits": "3"
@@ -597,13 +591,13 @@
      "credits": "3"
     },
     {
-     "subject": "기업 자원 통합 관리",
+     "subject": "기업 자원 통합관리",
      "area": "기타",
      "category": "전문교과",
      "credits": "3"
     },
     {
-     "subject": "창구 사무",
+     "subject": "창구사무",
      "area": "기타",
      "category": "전문교과",
      "credits": "3"
@@ -633,18 +627,6 @@
      "area": "국어",
      "category": "일반선택",
      "credits": "4"
-    },
-    {
-     "subject": "통합사회",
-     "area": "사회",
-     "category": "공통과목",
-     "credits": "6"
-    },
-    {
-     "subject": "체육 탐구",
-     "area": "체육",
-     "category": "진로선택",
-     "credits": "2"
     },
     {
      "subject": "지식 재산 일반",
@@ -683,7 +665,7 @@
      "credits": "4"
     },
     {
-     "subject": "고객관리",
+     "subject": "고객 관리",
      "area": "기타",
      "category": "전문교과",
      "credits": "6"
@@ -696,12 +678,6 @@
     },
     {
      "subject": "예산•자금",
-     "area": "기타",
-     "category": "전문교과",
-     "credits": "6"
-    },
-    {
-     "subject": "고객 관리",
      "area": "기타",
      "category": "전문교과",
      "credits": "6"
@@ -809,7 +785,7 @@
      "credits": "4"
     },
     {
-     "subject": "전자 상거래 실무",
+     "subject": "전자상거래실무",
      "area": "기타",
      "category": "전문교과",
      "credits": "4"

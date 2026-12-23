@@ -113,12 +113,6 @@
        "credits": null
       },
       {
-       "subject": "수학Ⅱ",
-       "area": "수학",
-       "category": "일반선택",
-       "credits": null
-      },
-      {
        "subject": "운동과 건강",
        "area": "체육",
        "category": "일반선택",
@@ -134,12 +128,6 @@
        "subject": "미술",
        "area": "예술",
        "category": "일반선택",
-       "credits": null
-      },
-      {
-       "subject": "가정과학",
-       "area": "기술",
-       "category": "진로선택",
        "credits": null
       }
      ]

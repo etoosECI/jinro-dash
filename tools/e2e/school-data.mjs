@@ -36,7 +36,7 @@ for (const s of pick) {
 }
 ok('학교 화면', drawn === pick.length, `${drawn}/${pick.length}교`);
 
-const est = all.find(s => s.name === '북일고등학교');
+const est = all.find(s => s.name === '장성고등학교');          // 학교가 공시한 첨부에 편제표가 없는 곳
 await open(est.path);
 ok('3학년 편제 미확보 안내', (await page.innerText('#currGrid')).includes('아직 확보하지 못했습니다'));
 ok('1학기만 센 과목 수는 판정하지 않음', (await page.innerText('#compareBoard')).includes('1학기만'));
@@ -47,7 +47,7 @@ await open(all.find(s => s.name === '부산강서고등학교').path);
 const chips = await page.locator('#currGrid .pill').allInnerTexts();
 ok('2022 과정에 2015 과목이 없음', !chips.some(x => ['수학Ⅰ', '물리학Ⅰ', '사회·문화', '언어와 매체'].includes(x)) && chips.includes('대수'), `${chips.length}과목`);
 await page.screenshot({ path: '/tmp/shots/sd-gangseo.png', fullPage: true });
-await open(est.path); await page.screenshot({ path: '/tmp/shots/sd-bukil.png', fullPage: true });
+await open(est.path); await page.screenshot({ path: '/tmp/shots/sd-jangseong.png', fullPage: true });
 ok('콘솔 오류 없음', !errs.length, errs.slice(0, 3).join(' / '));
 await browser.close();
 process.exit(fail ? 1 : 0);

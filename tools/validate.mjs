@@ -230,6 +230,21 @@ if (pidx) {
   });
 }
 
+/* ---- 고급·심화 과목과 공동교육과정 안내 ---- */
+const adv = readJSON('advanced.json');
+if (adv) {
+  const f = 'advanced.json', names = new Set((adv.subjects || []).map(s => s.name));
+  (adv.subjects || []).forEach(s => { if (!(adv.tiers || {})[s.tier]) err(f, `"${s.name}": 구분 "${s.tier}"이(가) tiers에 없습니다`); });
+  [['programs', (pidx && pidx.programs || []).map(p => p.programId)], ['majors', (midx && midx.majors || []).map(m => m.majorId)]].forEach(([k, ids]) => {
+    Object.entries(adv[k] || {}).forEach(([id, l]) => {
+      if (!ids.includes(id)) err(f, `${k}의 "${id}"은(는) 없는 학과·계열입니다`);
+      l.forEach(n => { if (!names.has(n)) err(f, `${k}.${id}: "${n}"이(가) subjects에 없습니다`); });
+    });
+    ids.forEach(id => { if (!(adv[k] || {})[id]) warn(f, `${k}에 "${id}" 추천 과목이 없습니다`); });
+  });
+  ((regions && regions.sido) || []).forEach(s => { if (!((adv.regions || {})[s.name] || []).length) warn(f, `${s.name}: 공동교육과정 신청 누리집이 없습니다`); });
+}
+
 /* ---- 결과 ---- */
 console.log(`\n검사 대상: 학교 ${schoolPaths.length}곳 · 계열 ${midx ? (midx.majors || []).length : 0}개 · 학과 ${pidx ? (pidx.programs || []).length : 0}개 · 탐구과목 ${res && res.subjects ? Object.keys(res.subjects).length : 0}개 · 참조군 ${ref ? (ref.groups || []).length : 0}개\n`);
 Object.entries(bulk).forEach(([k, l]) => {

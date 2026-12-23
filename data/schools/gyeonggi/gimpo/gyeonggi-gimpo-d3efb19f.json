@@ -89,7 +89,19 @@
        "credits": 3
       },
       {
-       "subject": "인공지능 기초, 스페인어 회화, 일본어 회화",
+       "subject": "인공지능 기초",
+       "area": "정보",
+       "category": "진로선택",
+       "credits": 3
+      },
+      {
+       "subject": "스페인어 회화",
+       "area": "제2외국어",
+       "category": "진로선택",
+       "credits": 3
+      },
+      {
+       "subject": "일본어 회화",
        "area": "제2외국어",
        "category": "진로선택",
        "credits": 3
@@ -2108,7 +2120,19 @@
      "credits": "3"
     },
     {
-     "subject": "인공지능 기초, 스페인어 회화, 일본어 회화",
+     "subject": "인공지능 기초",
+     "area": "정보",
+     "category": "진로선택",
+     "credits": "3"
+    },
+    {
+     "subject": "스페인어 회화",
+     "area": "제2외국어",
+     "category": "진로선택",
+     "credits": "3"
+    },
+    {
+     "subject": "일본어 회화",
      "area": "제2외국어",
      "category": "진로선택",
      "credits": "3"

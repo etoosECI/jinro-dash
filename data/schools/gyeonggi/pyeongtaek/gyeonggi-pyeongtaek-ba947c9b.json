@@ -84,9 +84,21 @@
        "credits": 1
       },
       {
-       "subject": "인간과 경제활동, 논술, 생태와 환경",
-       "area": "과학",
-       "category": "진로선택",
+       "subject": "인간과 경제 활동",
+       "area": "교양",
+       "category": "융합선택",
+       "credits": 2
+      },
+      {
+       "subject": "논술",
+       "area": "교양",
+       "category": "일반선택",
+       "credits": 2
+      },
+      {
+       "subject": "생태와 환경",
+       "area": "교양",
+       "category": "일반선택",
        "credits": 2
       },
       {
@@ -1961,9 +1973,21 @@
      "credits": "1"
     },
     {
-     "subject": "인간과 경제활동, 논술, 생태와 환경",
-     "area": "과학",
-     "category": "진로선택",
+     "subject": "인간과 경제 활동",
+     "area": "교양",
+     "category": "융합선택",
+     "credits": "2"
+    },
+    {
+     "subject": "논술",
+     "area": "교양",
+     "category": "일반선택",
+     "credits": "2"
+    },
+    {
+     "subject": "생태와 환경",
+     "area": "교양",
+     "category": "일반선택",
      "credits": "2"
     },
     {

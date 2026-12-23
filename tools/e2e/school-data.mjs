@@ -36,7 +36,7 @@ for (const s of pick) {
 }
 ok('학교 화면', drawn === pick.length, `${drawn}/${pick.length}교`);
 
-const est = all.find(s => s.name === '장성고등학교');          // 학교가 공시한 첨부에 편제표가 없는 곳
+const est = all.find(s => s.name === '덕암고등학교');          // 학교가 공시한 첨부에 편제표가 없는 곳
 await open(est.path);
 ok('3학년 편제 미확보 안내', (await page.innerText('#currGrid')).includes('아직 확보하지 못했습니다'));
 ok('1학기만 센 과목 수는 판정하지 않음', (await page.innerText('#compareBoard')).includes('1학기만'));
@@ -47,7 +47,19 @@ await open(all.find(s => s.name === '부산강서고등학교').path);
 const chips = await page.locator('#currGrid .pill').allInnerTexts();
 ok('2022 과정에 2015 과목이 없음', !chips.some(x => ['수학Ⅰ', '물리학Ⅰ', '사회·문화', '언어와 매체'].includes(x)) && chips.includes('대수'), `${chips.length}과목`);
 await page.screenshot({ path: '/tmp/shots/sd-gangseo.png', fullPage: true });
-await open(est.path); await page.screenshot({ path: '/tmp/shots/sd-jangseong.png', fullPage: true });
+/* 학과마다 편제표가 다른 학교 — 단추를 누르면 과목과 학점배당표가 함께 바뀐다 */
+await open(all.find(s => s.name === '인천외국어고등학교').path);
+const seg = page.locator('#trackSeg button'), labels = await seg.allInnerTexts();
+ok('인천외고 학과별 과정', ['국제과', '영·스페인어과', '영·일본어과', '영·중국어과'].every((x, i) => (labels[i] || '').startsWith(x)), labels.join(' | '));
+const dept = [];
+for (let i = 0; i < 4; i++) { await seg.nth(i).click(); dept.push([await page.innerText('#currGrid'), await page.innerText('#creditPlan')]); }
+ok('학과를 바꾸면 과목이 바뀜', dept[0].every(t => t.includes('국제법')) && dept[1].every(t => t.includes('스페인어권 문화') && !t.includes('국제법'))
+  && dept[2].every(t => t.includes('일본어 독해와 작문Ⅱ')) && dept[3].every(t => t.includes('중국어 독해와 작문Ⅱ') && !t.includes('일본어 독해')));
+await page.evaluate(() => document.querySelector('#currSeg [data-curr="2022"]').click());
+ok('교육과정 단추를 눌러도 학과 유지', (await page.locator('#trackSeg button.on').innerText()).startsWith('영·중국어과'));
+ok('과정 단추가 화면 밖으로 나가지 않음', await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth));
+await page.screenshot({ path: '/tmp/shots/sd-incheonfl.png', fullPage: true });
+await open(est.path); await page.screenshot({ path: '/tmp/shots/sd-deogam.png', fullPage: true });
 ok('콘솔 오류 없음', !errs.length, errs.slice(0, 3).join(' / '));
 await browser.close();
 process.exit(fail ? 1 : 0);

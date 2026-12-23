@@ -20,7 +20,7 @@
  "tracks": [
   {
    "trackId": "y2022",
-   "label": "2022 개정 (입학연도 미상)",
+   "label": "2022 개정 (2025 입학생)",
    "phases": [
     {
      "phaseId": "g2",
@@ -36,19 +36,7 @@
        "credits": 4
       },
       {
-       "subject": "독서와 작문",
-       "area": "국어",
-       "category": "일반선택",
-       "credits": 4
-      },
-      {
        "subject": "대수",
-       "area": "수학",
-       "category": "일반선택",
-       "credits": 4
-      },
-      {
-       "subject": "미적분Ⅰ",
        "area": "수학",
        "category": "일반선택",
        "credits": 4
@@ -56,6 +44,18 @@
       {
        "subject": "영어Ⅰ",
        "area": "영어",
+       "category": "일반선택",
+       "credits": 4
+      },
+      {
+       "subject": "독서와 작문",
+       "area": "국어",
+       "category": "일반선택",
+       "credits": 4
+      },
+      {
+       "subject": "미적분Ⅰ",
+       "area": "수학",
        "category": "일반선택",
        "credits": 4
       },
@@ -80,112 +80,181 @@
       {
        "subject": "미래주제연구Ⅱ",
        "area": "기타",
-       "category": "진로선택",
+       "category": "융합선택",
        "credits": 1
-      },
-      {
-       "subject": "독서 토론과 글쓰기",
-       "area": "국어",
-       "category": "융합선택",
-       "credits": 3,
-       "from": "성적공시"
-      },
-      {
-       "subject": "기하",
-       "area": "수학",
-       "category": "진로선택",
-       "credits": 3,
-       "from": "성적공시"
-      },
-      {
-       "subject": "미디어 영어",
-       "area": "영어",
-       "category": "융합선택",
-       "credits": 3,
-       "from": "성적공시"
-      },
-      {
-       "subject": "세계시민과 지리",
-       "area": "사회",
-       "category": "일반선택",
-       "credits": 3,
-       "from": "성적공시"
-      },
-      {
-       "subject": "세계사",
-       "area": "사회",
-       "category": "일반선택",
-       "credits": 3,
-       "from": "성적공시"
-      },
-      {
-       "subject": "사회와 문화",
-       "area": "사회",
-       "category": "일반선택",
-       "credits": 3,
-       "from": "성적공시"
-      },
-      {
-       "subject": "현대사회와 윤리",
-       "area": "사회",
-       "category": "일반선택",
-       "credits": 3,
-       "from": "성적공시"
-      },
-      {
-       "subject": "물리학",
-       "area": "과학",
-       "category": "일반선택",
-       "credits": 3,
-       "from": "성적공시"
-      },
-      {
-       "subject": "화학",
-       "area": "과학",
-       "category": "일반선택",
-       "credits": 3,
-       "from": "성적공시"
-      },
-      {
-       "subject": "생명과학",
-       "area": "과학",
-       "category": "일반선택",
-       "credits": 3,
-       "from": "성적공시"
-      },
-      {
-       "subject": "지구과학",
-       "area": "과학",
-       "category": "일반선택",
-       "credits": 3,
-       "from": "성적공시"
-      },
-      {
-       "subject": "기초 체육 전공 실기",
-       "area": "체육",
-       "category": "진로선택",
-       "credits": 3,
-       "from": "성적공시"
       },
       {
        "subject": "중국어",
        "area": "제2외국어",
        "category": "일반선택",
-       "credits": 3,
-       "from": "성적공시"
+       "credits": 3
       },
       {
        "subject": "일본어",
        "area": "제2외국어",
        "category": "일반선택",
-       "credits": 3,
-       "from": "성적공시"
+       "credits": 3
+      },
+      {
+       "subject": "기초 체육 전공 실기",
+       "area": "체육",
+       "category": "진로선택",
+       "credits": 3
+      },
+      {
+       "subject": "독서 토론과 글쓰기",
+       "area": "국어",
+       "category": "융합선택",
+       "credits": 3
+      },
+      {
+       "subject": "미디어 영어",
+       "area": "영어",
+       "category": "융합선택",
+       "credits": 3
+      },
+      {
+       "subject": "기하",
+       "area": "수학",
+       "category": "진로선택",
+       "credits": 3
+      },
+      {
+       "subject": "세계시민과 지리",
+       "area": "사회",
+       "category": "일반선택",
+       "credits": 3
+      },
+      {
+       "subject": "사회와 문화",
+       "area": "사회",
+       "category": "일반선택",
+       "credits": 3
+      },
+      {
+       "subject": "현대사회와 윤리",
+       "area": "사회",
+       "category": "일반선택",
+       "credits": 3
+      },
+      {
+       "subject": "세계사",
+       "area": "사회",
+       "category": "일반선택",
+       "credits": 3
+      },
+      {
+       "subject": "물리학",
+       "area": "과학",
+       "category": "일반선택",
+       "credits": 3
+      },
+      {
+       "subject": "화학",
+       "area": "과학",
+       "category": "일반선택",
+       "credits": 3
+      },
+      {
+       "subject": "생명과학",
+       "area": "과학",
+       "category": "일반선택",
+       "credits": 3
+      },
+      {
+       "subject": "지구과학",
+       "area": "과학",
+       "category": "일반선택",
+       "credits": 3
+      },
+      {
+       "subject": "중국어 회화",
+       "area": "제2외국어",
+       "category": "진로선택",
+       "credits": 3
+      },
+      {
+       "subject": "일본어 회화",
+       "area": "제2외국어",
+       "category": "진로선택",
+       "credits": 3
+      },
+      {
+       "subject": "심화 체육 전공 실기",
+       "area": "체육",
+       "category": "진로선택",
+       "credits": 3
+      },
+      {
+       "subject": "언어생활 탐구",
+       "area": "국어",
+       "category": "융합선택",
+       "credits": 3
+      },
+      {
+       "subject": "심화 영어",
+       "area": "영어",
+       "category": "진로선택",
+       "credits": 3
+      },
+      {
+       "subject": "인공지능 수학",
+       "area": "수학",
+       "category": "진로선택",
+       "credits": 3
+      },
+      {
+       "subject": "도시의 미래 탐구",
+       "area": "사회",
+       "category": "진로선택",
+       "credits": 3
+      },
+      {
+       "subject": "법과 사회",
+       "area": "사회",
+       "category": "진로선택",
+       "credits": 3
+      },
+      {
+       "subject": "윤리와 사상",
+       "area": "사회",
+       "category": "진로선택",
+       "credits": 3
+      },
+      {
+       "subject": "동아시아 역사 기행",
+       "area": "사회",
+       "category": "진로선택",
+       "credits": 3
+      },
+      {
+       "subject": "역학과 에너지",
+       "area": "과학",
+       "category": "진로선택",
+       "credits": 3
+      },
+      {
+       "subject": "물질과 에너지",
+       "area": "과학",
+       "category": "진로선택",
+       "credits": 3
+      },
+      {
+       "subject": "세포와 물질대사",
+       "area": "과학",
+       "category": "진로선택",
+       "credits": 3
+      },
+      {
+       "subject": "지구시스템과학",
+       "area": "과학",
+       "category": "진로선택",
+       "credits": 3
       }
      ]
     }
    ],
-   "curriculum": "2022",
-   "note": "편제표에서 읽지 못한 2학년 과목 14개를 2026학년도 1학기 성적 공시로 채웠습니다. 2학기에만 여는 과목은 빠져 있을 수 있습니다."
+   "curriculum": "2022"
   }
  ],
  "achievement": {
@@ -1617,7 +1686,7 @@
   "elective23Basis": "1학기"
  },
  "creditPlan": {
-  "source": "학교알리미 교육과정 편성·운영(2-가) 첨부 학점배당표 · 2022 개정 (입학연도 미상)",
+  "source": "학교알리미 교육과정 편성·운영(2-가) 첨부 학점배당표 · 2022 개정 (2025 입학생)",
   "note": "첨부 문서에서 자동으로 읽어 정리했습니다. 학년·학기 배치와 학점은 원본과 대조해 주세요. 묶음 선택(택N)은 표시하지 않았습니다.",
   "byGrade": {
    "1": [
@@ -1732,19 +1801,7 @@
      "credits": "4"
     },
     {
-     "subject": "독서와 작문",
-     "area": "국어",
-     "category": "일반선택",
-     "credits": "4"
-    },
-    {
      "subject": "대수",
-     "area": "수학",
-     "category": "일반선택",
-     "credits": "4"
-    },
-    {
-     "subject": "미적분Ⅰ",
      "area": "수학",
      "category": "일반선택",
      "credits": "4"
@@ -1752,6 +1809,18 @@
     {
      "subject": "영어Ⅰ",
      "area": "영어",
+     "category": "일반선택",
+     "credits": "4"
+    },
+    {
+     "subject": "독서와 작문",
+     "area": "국어",
+     "category": "일반선택",
+     "credits": "4"
+    },
+    {
+     "subject": "미적분Ⅰ",
+     "area": "수학",
      "category": "일반선택",
      "credits": "4"
     },
@@ -1776,8 +1845,176 @@
     {
      "subject": "미래주제연구Ⅱ",
      "area": "기타",
-     "category": "진로선택",
+     "category": "융합선택",
      "credits": "1"
+    },
+    {
+     "subject": "중국어",
+     "area": "제2외국어",
+     "category": "일반선택",
+     "credits": "3"
+    },
+    {
+     "subject": "일본어",
+     "area": "제2외국어",
+     "category": "일반선택",
+     "credits": "3"
+    },
+    {
+     "subject": "기초 체육 전공 실기",
+     "area": "체육",
+     "category": "진로선택",
+     "credits": "3"
+    },
+    {
+     "subject": "독서 토론과 글쓰기",
+     "area": "국어",
+     "category": "융합선택",
+     "credits": "3"
+    },
+    {
+     "subject": "미디어 영어",
+     "area": "영어",
+     "category": "융합선택",
+     "credits": "3"
+    },
+    {
+     "subject": "기하",
+     "area": "수학",
+     "category": "진로선택",
+     "credits": "3"
+    },
+    {
+     "subject": "세계시민과 지리",
+     "area": "사회",
+     "category": "일반선택",
+     "credits": "3"
+    },
+    {
+     "subject": "사회와 문화",
+     "area": "사회",
+     "category": "일반선택",
+     "credits": "3"
+    },
+    {
+     "subject": "현대사회와 윤리",
+     "area": "사회",
+     "category": "일반선택",
+     "credits": "3"
+    },
+    {
+     "subject": "세계사",
+     "area": "사회",
+     "category": "일반선택",
+     "credits": "3"
+    },
+    {
+     "subject": "물리학",
+     "area": "과학",
+     "category": "일반선택",
+     "credits": "3"
+    },
+    {
+     "subject": "화학",
+     "area": "과학",
+     "category": "일반선택",
+     "credits": "3"
+    },
+    {
+     "subject": "생명과학",
+     "area": "과학",
+     "category": "일반선택",
+     "credits": "3"
+    },
+    {
+     "subject": "지구과학",
+     "area": "과학",
+     "category": "일반선택",
+     "credits": "3"
+    },
+    {
+     "subject": "중국어 회화",
+     "area": "제2외국어",
+     "category": "진로선택",
+     "credits": "3"
+    },
+    {
+     "subject": "일본어 회화",
+     "area": "제2외국어",
+     "category": "진로선택",
+     "credits": "3"
+    },
+    {
+     "subject": "심화 체육 전공 실기",
+     "area": "체육",
+     "category": "진로선택",
+     "credits": "3"
+    },
+    {
+     "subject": "언어생활 탐구",
+     "area": "국어",
+     "category": "융합선택",
+     "credits": "3"
+    },
+    {
+     "subject": "심화 영어",
+     "area": "영어",
+     "category": "진로선택",
+     "credits": "3"
+    },
+    {
+     "subject": "인공지능 수학",
+     "area": "수학",
+     "category": "진로선택",
+     "credits": "3"
+    },
+    {
+     "subject": "도시의 미래 탐구",
+     "area": "사회",
+     "category": "진로선택",
+     "credits": "3"
+    },
+    {
+     "subject": "법과 사회",
+     "area": "사회",
+     "category": "진로선택",
+     "credits": "3"
+    },
+    {
+     "subject": "윤리와 사상",
+     "area": "사회",
+     "category": "진로선택",
+     "credits": "3"
+    },
+    {
+     "subject": "동아시아 역사 기행",
+     "area": "사회",
+     "category": "진로선택",
+     "credits": "3"
+    },
+    {
+     "subject": "역학과 에너지",
+     "area": "과학",
+     "category": "진로선택",
+     "credits": "3"
+    },
+    {
+     "subject": "물질과 에너지",
+     "area": "과학",
+     "category": "진로선택",
+     "credits": "3"
+    },
+    {
+     "subject": "세포와 물질대사",
+     "area": "과학",
+     "category": "진로선택",
+     "credits": "3"
+    },
+    {
+     "subject": "지구시스템과학",
+     "area": "과학",
+     "category": "진로선택",
+     "credits": "3"
     }
    ],
    "3": []

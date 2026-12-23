@@ -8,6 +8,7 @@
    입력 형식
      ① 편제표 JSON : { name, schoolinfoId, region:"경기도 용인시", schoolType:"일반고등학교", branches:[…],
                        cohorts:{ "2026":[{subject,grade,sem,credits}], "2024":[…] } }
+                     학과·과정마다 편제표가 다른 학교는 cohorts 대신 departments:{ "국제과":{ "2026":[…] }, … } 로 적는다
      ② 성적 TSV    : "#학교명|학교ID앞8자리" 다음 줄부터
                        학년 <탭> 과목명 (학점) <탭> 평균 <탭> A <탭> B <탭> C <탭> D <탭> E
                      (학년 다음에 계열·학과 칸이 하나 더 있어도 읽는다)
@@ -16,6 +17,7 @@
    사람이 직접 정리한 학교(confidence 없음)와 이미 있는 학교의 편제는 덮어쓰지 않는다.
    다만 --replace 를 붙이면, 자동으로 읽은 학교의 2022 개정 편제를 새로 읽은 편제표로 바꾼다.
    (2015 개정 비교 과정과 성적은 그대로 두고, 사람이 정리한 학교는 이때도 건드리지 않는다)
+   새 편제표에 2학년만 있으면 2학년 과목만 넓히고, 3학년은 계속 '미확보'로 둔다.
    =========================================================== */
 import fs from 'node:fs';
 import path from 'node:path';
@@ -62,7 +64,7 @@ opt.curriculum.forEach(p => {
     const d = readJSON(f); if (!d.schoolinfoId) return;
     const s = slot(d.schoolinfoId.slice(0, 8));
     s.meta = { name: d.name, id: d.schoolinfoId, region: d.region, type: d.schoolType, branches: d.branches || [] };
-    s.cohorts = d.cohorts || {};
+    s.cohorts = d.cohorts || {}; s.departments = d.departments || null;
   });
 });
 opt.list.forEach(p => readJSON(p).forEach(x => {
@@ -141,21 +143,49 @@ function buildTracks(doc, cohorts) {
   } : null;
 }
 
-/* 이미 있는 학교의 2022 개정 편제를 새로 읽은 편제표로 바꾼다. 3학년 과목이 줄어드는 자료는 받지 않는다 */
-function replaceCurriculum(doc, cohorts) {
-  const c = pickCohorts(cohorts || {})[2022];
-  if (!c) return '2022 개정 편제표가 아닙니다';
-  const list = merged(cohorts[c]), t = toTrack(list, 'y2022', '2022', label(c, 2022));
-  const count = (x, g) => x ? x.phases.filter(p => p.grade === g).flatMap(p => p.options).length : 0;
-  const old = doc.tracks.find(x => x.curriculum === '2022');
-  if (!count(t, 3) || count(t, 3) < count(old, 3)) return '지금 자료보다 3학년 과목이 적습니다';
-  doc.tracks = [t, ...doc.tracks.filter(x => x !== old)];
+/* 학과·과정마다 편제표가 다른 학교 → 2022 개정 과정을 학과 수만큼 만든다. 학점배당표도 과정별로 둔다(byTrack) */
+function departmentTracks(departments) {
+  const list = Object.entries(departments).map(([dept, cohorts], i) => {
+    const c = pickCohorts(cohorts)[2022]; if (!c) return null;
+    const l = merged(cohorts[c]), t = toTrack(l, 'y2022' + (i ? '-' + (i + 1) : ''), '2022', `${dept} · ${label(c, 2022)}`);
+    return t && { t, plan: planOf(l) };
+  }).filter(Boolean);
+  return { tracks: list.map(x => x.t), plans: Object.fromEntries(list.map(x => [x.t.trackId, x.plan])) };
+}
+
+/* 이미 있는 학교의 2022 개정 편제를 새로 읽은 편제표로 바꾼다. 과목이 줄어드는 자료는 받지 않는다 */
+function replaceCurriculum(doc, cohorts, departments) {
+  const count = (list, g) => new Set(list.flatMap(x => x.phases).filter(p => p.grade === g).flatMap(p => p.options.map(o => key(o.subject)))).size;
+  const old = doc.tracks.filter(x => x.curriculum === '2022');
+  let tracks, plan, byTrack = null;
+  if (departments) {
+    const d = departmentTracks(departments); tracks = d.tracks;
+    if (tracks.length) { plan = d.plans[tracks[0].trackId]; byTrack = d.plans; }
+  } else {
+    const c = pickCohorts(cohorts || {})[2022];
+    if (c) { const list = merged(cohorts[c]); tracks = [toTrack(list, 'y2022', '2022', label(c, 2022))].filter(Boolean); plan = planOf(list); }
+  }
+  if (!tracks || !tracks.length) return '2022 개정 편제표가 아닙니다';
+  if (count(tracks, 3) < count(old, 3)) return '지금 자료보다 3학년 과목이 적습니다';
+  if (!count(tracks, 3)) {
+    /* 2학년까지만 있는 표 — 실제 운영이 확인된 기존 과목은 남기고 더한다 */
+    const g2 = tracks[0].phases.find(p => p.grade === 2); if (!g2) return '2·3학년 과목이 없습니다';
+    const had = new Set(g2.options.map(o => key(o.subject))), before = count(old, 2);
+    const keep = old.flatMap(x => x.phases).filter(p => p.grade === 2).flatMap(p => p.options).filter(o => !had.has(key(o.subject)));
+    g2.options.push(...keep);
+    if (g2.options.length <= before) return '지금 자료보다 2학년 과목이 늘지 않습니다';
+    plan[2].push(...keep.map(o => ({ subject: o.subject, area: o.area, category: o.category, credits: String(o.credits ?? '-') })));
+  }
+  doc.tracks = [...tracks, ...doc.tracks.filter(x => !old.includes(x))];
   doc.tracks.forEach(x => { if (x.curriculum === '2015' && !/비교용/.test(x.label)) x.label += ' · 비교용'; });
   if (/성적 공시/.test(doc.confidence)) { doc.source = CUR_SOURCE; doc.confidence = CUR_CONFIDENCE; }
-  const cp = doc.creditPlan, plan = planOf(list), was15 = cp && /2015 개정/.test(cp.source || '');
+  if (departments) doc.professionalSubjects = [];   // 학과 구분 없이 뽑아 둔 목록은 비우고, 화면이 학과별 편제에서 찾게 한다
+  const cp = doc.creditPlan, was15 = cp && /2015 개정/.test(cp.source || '');
   if (cp && !was15 && plan[1].length < ((cp.byGrade || {})[1] || []).length) plan[1] = cp.byGrade[1];
   const alt = (cp && cp.alt) || (was15 ? { source: cp.source, label: '2015 개정', byGrade: cp.byGrade } : null);
-  doc.creditPlan = { source: PLAN_SOURCE + t.label, note: PLAN_NOTE, byGrade: plan, ...(alt ? { alt } : {}) };
+  doc.creditPlan = { source: PLAN_SOURCE + tracks[0].label, note: PLAN_NOTE, byGrade: plan,
+    ...(byTrack ? { byTrack: Object.fromEntries(tracks.map(t => [t.trackId, { source: PLAN_SOURCE + t.label, byGrade: byTrack[t.trackId] }])) } : {}),
+    ...(alt ? { alt } : {}) };
   return null;
 }
 
@@ -211,7 +241,7 @@ for (const [id8, s] of input) {
   const hit = byId.get(id8);
   if (hit) {
     if (REPLACE && s.cohorts) {
-      const no = hit.doc.confidence ? replaceCurriculum(hit.doc, s.cohorts) : '직접 정리한 학교';
+      const no = hit.doc.confidence ? replaceCurriculum(hit.doc, s.cohorts, s.departments) : '직접 정리한 학교';
       if (no) res['그대로 둠'].push(`${name} — ${no}`);
       else {
         repairDoc(hit.doc, vocab);

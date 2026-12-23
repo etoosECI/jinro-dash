@@ -59,6 +59,11 @@ await page.evaluate(() => document.querySelector('#currSeg [data-curr="2022"]').
 ok('교육과정 단추를 눌러도 학과 유지', (await page.locator('#trackSeg button.on').innerText()).startsWith('영·중국어과'));
 ok('과정 단추가 화면 밖으로 나가지 않음', await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth));
 await page.screenshot({ path: '/tmp/shots/sd-incheonfl.png', fullPage: true });
+/* 무학년제 학교 — 개설 과목을 모아 2·3학년 선택 과목으로 보여 준다 */
+await open(all.find(s => s.name === '민족사관고등학교').path);
+const kmla = await page.innerText('#currGrid');
+ok('민족사관고 선택 가능한 과목', ['역학과 에너지', 'AP 통계학Ⅰ', '이산 수학', '무학년제'].every(x => kmla.includes(x)) && !kmla.includes('아직 확보하지 못했습니다'));
+await page.screenshot({ path: '/tmp/shots/sd-kmla.png', fullPage: true });
 await open(est.path); await page.screenshot({ path: '/tmp/shots/sd-deogam.png', fullPage: true });
 ok('콘솔 오류 없음', !errs.length, errs.slice(0, 3).join(' / '));
 await browser.close();

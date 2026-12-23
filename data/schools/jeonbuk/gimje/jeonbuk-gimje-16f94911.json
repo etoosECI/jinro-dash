@@ -47,21 +47,9 @@
        "credits": null
       },
       {
-       "subject": "독서",
-       "area": "국어",
-       "category": "일반선택",
-       "credits": null
-      },
-      {
        "subject": "논술",
        "area": "교양",
        "category": "일반선택",
-       "credits": null
-      },
-      {
-       "subject": "고전 읽기",
-       "area": "국어",
-       "category": "진로선택",
        "credits": null
       },
       {
@@ -125,12 +113,6 @@
        "credits": null
       },
       {
-       "subject": "한국지리",
-       "area": "사회",
-       "category": "일반선택",
-       "credits": null
-      },
-      {
        "subject": "사회와 문화",
        "area": "사회",
        "category": "일반선택",
@@ -146,12 +128,6 @@
        "subject": "국제 관계의 이해",
        "area": "사회",
        "category": "진로선택",
-       "credits": null
-      },
-      {
-       "subject": "정치와 법",
-       "area": "사회",
-       "category": "일반선택",
        "credits": null
       },
       {
@@ -185,18 +161,6 @@
        "credits": null
       },
       {
-       "subject": "화학Ⅱ",
-       "area": "과학",
-       "category": "진로선택",
-       "credits": null
-      },
-      {
-       "subject": "생명과학Ⅱ",
-       "area": "과학",
-       "category": "진로선택",
-       "credits": null
-      },
-      {
        "subject": "융합과학 탐구",
        "area": "과학",
        "category": "융합선택",
@@ -224,12 +188,6 @@
        "subject": "운동과 건강",
        "area": "체육",
        "category": "일반선택",
-       "credits": null
-      },
-      {
-       "subject": "체육 탐구",
-       "area": "체육",
-       "category": "진로선택",
        "credits": null
       },
       {
@@ -278,6 +236,64 @@
     }
    ],
    "curriculum": "2022"
+  },
+  {
+   "trackId": "y2015",
+   "label": "2015 개정 (입학연도 미상)",
+   "phases": [
+    {
+     "phaseId": "gx",
+     "label": "학년 미표기 과목",
+     "grade": null,
+     "requiredPickCount": null,
+     "totalCredits": null,
+     "options": [
+      {
+       "subject": "독서",
+       "area": "국어",
+       "category": "일반선택",
+       "credits": null
+      },
+      {
+       "subject": "고전 읽기",
+       "area": "국어",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "한국지리",
+       "area": "사회",
+       "category": "일반선택",
+       "credits": null
+      },
+      {
+       "subject": "정치와 법",
+       "area": "사회",
+       "category": "일반선택",
+       "credits": null
+      },
+      {
+       "subject": "화학Ⅱ",
+       "area": "과학",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "생명과학Ⅱ",
+       "area": "과학",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "체육 탐구",
+       "area": "체육",
+       "category": "진로선택",
+       "credits": null
+      }
+     ]
+    }
+   ],
+   "curriculum": "2015"
   }
  ],
  "achievement": null,

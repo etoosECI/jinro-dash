@@ -44,43 +44,43 @@
        "subject": "문학",
        "area": "국어",
        "category": "일반선택",
-       "credits": 3.0
+       "credits": 3
       },
       {
        "subject": "대수",
        "area": "수학",
        "category": "일반선택",
-       "credits": 3.0
+       "credits": 3
       },
       {
        "subject": "영어Ⅰ",
        "area": "영어",
        "category": "일반선택",
-       "credits": 3.0
+       "credits": 3
       },
       {
        "subject": "스포츠 문화",
        "area": "체육",
        "category": "진로선택",
-       "credits": 1.0
+       "credits": 1
       },
       {
        "subject": "미술 창작",
        "area": "예술",
        "category": "진로선택",
-       "credits": 3.0
+       "credits": 3
       },
       {
        "subject": "만화 콘텐츠 제작(NCS)",
        "area": "기타",
        "category": "진로선택",
-       "credits": 6.0
+       "credits": 6
       },
       {
-       "subject": "미디어 스토리텔링 (NCS)",
+       "subject": "미디어 스토리텔링(NCS)",
        "area": "예술",
        "category": "진로선택",
-       "credits": 2.0
+       "credits": 2
       }
      ]
     },
@@ -92,40 +92,34 @@
      "totalCredits": null,
      "options": [
       {
-       "subject": "화법과 작문",
-       "area": "국어",
-       "category": "일반선택",
-       "credits": 3.0
-      },
-      {
        "subject": "영어Ⅱ",
        "area": "영어",
        "category": "일반선택",
-       "credits": 3.0
+       "credits": 3
       },
       {
        "subject": "운동과 건강",
        "area": "체육",
        "category": "일반선택",
-       "credits": 2.0
+       "credits": 2
       },
       {
        "subject": "미술 감상과 비평",
        "area": "예술",
        "category": "진로선택",
-       "credits": 3.0
+       "credits": 3
       },
       {
-       "subject": "만화콘텐츠제작(NCS)",
+       "subject": "만화 콘텐츠 제작(NCS)",
        "area": "기타",
        "category": "진로선택",
-       "credits": 2.0
+       "credits": 2
       },
       {
        "subject": "시각 디자인(NCS)",
        "area": "예술",
        "category": "진로선택",
-       "credits": 5.0
+       "credits": 5
       }
      ]
     },
@@ -194,12 +188,6 @@
      "credits": "3"
     },
     {
-     "subject": "화법과 작문",
-     "area": "국어",
-     "category": "일반선택",
-     "credits": "3"
-    },
-    {
      "subject": "공통수학1",
      "area": "수학",
      "category": "공통과목",
@@ -254,7 +242,7 @@
      "credits": "3"
     },
     {
-     "subject": "한국사2",
+     "subject": "한국사Ⅱ",
      "area": "사회",
      "category": "공통과목",
      "credits": "3"
@@ -296,7 +284,7 @@
      "credits": "3"
     },
     {
-     "subject": "문화콘텐츠 산업 일반",
+     "subject": "문화 콘텐츠 산업 일반",
      "area": "사회",
      "category": "전문교과",
      "credits": "3"
@@ -326,7 +314,7 @@
      "credits": "5"
     },
     {
-     "subject": "만화 콘텐츠 제작기초 (NCS)",
+     "subject": "만화 콘텐츠 제작기초(NCS)",
      "area": "기타",
      "category": "진로선택",
      "credits": "-"
@@ -344,7 +332,7 @@
      "credits": "6"
     },
     {
-     "subject": "미디어 스토리텔링 (NCS)",
+     "subject": "미디어 스토리텔링(NCS)",
      "area": "예술",
      "category": "진로선택",
      "credits": "2"
@@ -354,12 +342,6 @@
      "area": "예술",
      "category": "전문교과",
      "credits": "6"
-    },
-    {
-     "subject": "만화콘텐츠제작(NCS)",
-     "area": "기타",
-     "category": "진로선택",
-     "credits": "2"
     },
     {
      "subject": "시각 디자인(NCS)",
@@ -418,19 +400,13 @@
      "credits": "6"
     },
     {
-     "subject": "미디어 스토리텔링 (NCS)",
+     "subject": "미디어 스토리텔링(NCS)",
      "area": "예술",
      "category": "진로선택",
      "credits": "2"
     }
    ],
    "3": [
-    {
-     "subject": "화법과 작문",
-     "area": "국어",
-     "category": "일반선택",
-     "credits": "3"
-    },
     {
      "subject": "영어Ⅱ",
      "area": "영어",
@@ -450,7 +426,7 @@
      "credits": "3"
     },
     {
-     "subject": "문화콘텐츠 산업 일반",
+     "subject": "문화 콘텐츠 산업 일반",
      "area": "사회",
      "category": "전문교과",
      "credits": "3"
@@ -462,7 +438,7 @@
      "credits": "6"
     },
     {
-     "subject": "만화콘텐츠제작(NCS)",
+     "subject": "만화 콘텐츠 제작(NCS)",
      "area": "기타",
      "category": "진로선택",
      "credits": "2"

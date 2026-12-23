@@ -119,73 +119,73 @@
        "subject": "문학",
        "area": "국어",
        "category": "일반선택",
-       "credits": 3.0
+       "credits": 3
       },
       {
        "subject": "화법과 언어",
        "area": "국어",
        "category": "일반선택",
-       "credits": 3.0
+       "credits": 3
       },
       {
        "subject": "영어Ⅰ",
        "area": "영어",
        "category": "일반선택",
-       "credits": 3.0
+       "credits": 3
       },
       {
        "subject": "영어Ⅱ",
        "area": "영어",
        "category": "일반선택",
-       "credits": 3.0
+       "credits": 3
       },
       {
        "subject": "운동과 건강",
        "area": "체육",
        "category": "진로선택",
-       "credits": 2.0
+       "credits": 2
       },
       {
        "subject": "스포츠 생활1",
        "area": "체육",
        "category": "융합선택",
-       "credits": 2.0
+       "credits": 2
       },
       {
        "subject": "음악 감상과 비평",
        "area": "예술",
        "category": "진로선택",
-       "credits": 2.0
+       "credits": 2
       },
       {
        "subject": "음악과 미디어",
        "area": "예술",
        "category": "융합선택",
-       "credits": 2.0
+       "credits": 2
       },
       {
        "subject": "미술",
        "area": "예술",
        "category": "일반선택",
-       "credits": 2.0
+       "credits": 2
       },
       {
        "subject": "미술 창작",
        "area": "예술",
        "category": "진로선택",
-       "credits": 2.0
+       "credits": 2
       },
       {
        "subject": "중국어",
        "area": "제2외국어",
        "category": "일반선택",
-       "credits": 8.0
+       "credits": 8
       },
       {
        "subject": "일본어",
        "area": "제2외국어",
        "category": "일반선택",
-       "credits": 8.0
+       "credits": 8
       }
      ]
     },
@@ -197,22 +197,38 @@
      "totalCredits": null,
      "options": [
       {
+       "subject": "정보",
+       "area": "정보",
+       "category": "일반선택",
+       "credits": 4
+      }
+     ]
+    }
+   ],
+   "curriculum": "2022"
+  },
+  {
+   "trackId": "y2015",
+   "label": "2015 개정 (입학연도 미상)",
+   "phases": [
+    {
+     "phaseId": "g3",
+     "label": "3학년 선택 과목",
+     "grade": 3,
+     "requiredPickCount": null,
+     "totalCredits": null,
+     "options": [
+      {
        "subject": "실용 영어",
        "area": "영어",
        "category": "일반선택",
-       "credits": 4.0
+       "credits": 4
       },
       {
        "subject": "체육 탐구",
        "area": "체육",
        "category": "진로선택",
-       "credits": 2.0
-      },
-      {
-       "subject": "정보",
-       "area": "정보",
-       "category": "일반선택",
-       "credits": 4.0
+       "credits": 2
       }
      ]
     },
@@ -238,7 +254,7 @@
      ]
     }
    ],
-   "curriculum": "2022"
+   "curriculum": "2015"
   }
  ],
  "achievement": null,
@@ -293,7 +309,7 @@
      "credits": "3"
     },
     {
-     "subject": "한국사2",
+     "subject": "한국사Ⅱ",
      "area": "사회",
      "category": "공통과목",
      "credits": "3"
@@ -347,25 +363,25 @@
      "credits": "2"
     },
     {
-     "subject": "사무관리",
+     "subject": "사무 관리",
      "area": "기타",
      "category": "전문교과",
      "credits": "3"
     },
     {
-     "subject": "정보처리와 관리",
+     "subject": "정보 처리와 관리",
      "area": "정보",
      "category": "전문교과",
      "credits": "3"
     },
     {
-     "subject": "회계원리",
+     "subject": "회계 원리",
      "area": "기타",
      "category": "전문교과",
      "credits": "4"
     },
     {
-     "subject": "회계정보처리시스템",
+     "subject": "회계정보처리 시스템",
      "area": "정보",
      "category": "전문교과",
      "credits": "4"
@@ -445,55 +461,55 @@
      "credits": "8"
     },
     {
-     "subject": "상업경제",
+     "subject": "상업 경제",
      "area": "사회",
      "category": "전문교과",
      "credits": "3"
     },
     {
-     "subject": "금융일반",
+     "subject": "금융 일반",
      "area": "사회",
      "category": "전문교과",
      "credits": "3"
     },
     {
-     "subject": "컴퓨터시스템일반",
+     "subject": "컴퓨터 시스템 일반",
      "area": "정보",
      "category": "전문교과",
      "credits": "6"
     },
     {
-     "subject": "회계실무",
+     "subject": "회계 실무",
      "area": "기타",
      "category": "전문교과",
      "credits": "8"
     },
     {
-     "subject": "응용 프로그래밍 개발",
+     "subject": "응용프로그래밍 개발",
      "area": "정보",
      "category": "전문교과",
      "credits": "6"
     },
     {
-     "subject": "유통일반",
+     "subject": "유통 일반",
      "area": "기타",
      "category": "전문교과",
      "credits": "3"
     },
     {
-     "subject": "컴퓨터그래픽",
+     "subject": "컴퓨터 그래픽",
      "area": "정보",
      "category": "전문교과",
      "credits": "6"
     },
     {
-     "subject": "시각디자인",
+     "subject": "시각 디자인",
      "area": "예술",
      "category": "전문교과",
      "credits": "6"
     },
     {
-     "subject": "식품위생",
+     "subject": "식품 위생",
      "area": "기타",
      "category": "전문교과",
      "credits": "2"
@@ -519,31 +535,19 @@
    ],
    "3": [
     {
-     "subject": "실용 영어",
-     "area": "영어",
-     "category": "일반선택",
-     "credits": "4"
-    },
-    {
-     "subject": "체육 탐구",
-     "area": "체육",
-     "category": "진로선택",
-     "credits": "2"
-    },
-    {
      "subject": "정보",
      "area": "정보",
      "category": "일반선택",
      "credits": "4"
     },
     {
-     "subject": "성공적인 직업생활",
+     "subject": "성공적인 직업 생활",
      "area": "기타",
      "category": "전문교과",
      "credits": "4"
     },
     {
-     "subject": "회계정보처리시스템",
+     "subject": "회계정보처리 시스템",
      "area": "정보",
      "category": "전문교과",
      "credits": "8"
@@ -555,7 +559,7 @@
      "credits": "8"
     },
     {
-     "subject": "고객관리",
+     "subject": "고객 관리",
      "area": "기타",
      "category": "전문교과",
      "credits": "4"

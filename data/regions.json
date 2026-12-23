@@ -88,13 +88,6 @@
               "hasAchievement": true
             },
             {
-              "schoolId": "seoul-gangnam-5d7e5684",
-              "name": "중동고등학교",
-              "type": "자율고",
-              "path": "schools/seoul/gangnam/seoul-gangnam-5d7e5684.json",
-              "hasAchievement": true
-            },
-            {
               "schoolId": "seoul-gangnam-jungdong",
               "name": "중동고등학교(자율형사립)",
               "type": "자율형사립고",
@@ -123,13 +116,6 @@
               "hasAchievement": true
             },
             {
-              "schoolId": "seoul-gangnam-cheongdam",
-              "name": "청담고등학교",
-              "type": "일반고",
-              "path": "schools/seoul/gangnam/seoul-gangnam-cheongdam.json",
-              "hasAchievement": true
-            },
-            {
               "schoolId": "seoul-gangnam-243ba55c",
               "name": "풍문고등학교",
               "type": "일반고",
@@ -137,24 +123,10 @@
               "hasAchievement": true
             },
             {
-              "schoolId": "seoul-gangnam-e7624b61",
-              "name": "현대고등학교",
-              "type": "자율고",
-              "path": "schools/seoul/gangnam/seoul-gangnam-e7624b61.json",
-              "hasAchievement": true
-            },
-            {
               "schoolId": "seoul-gangnam-hyundai",
               "name": "현대고등학교(자율형사립)",
               "type": "자율형사립고",
               "path": "schools/seoul/gangnam/seoul-gangnam-hyundai.json",
-              "hasAchievement": true
-            },
-            {
-              "schoolId": "seoul-gangnam-eccbb3e4",
-              "name": "휘문고등학교",
-              "type": "자율고",
-              "path": "schools/seoul/gangnam/seoul-gangnam-eccbb3e4.json",
               "hasAchievement": true
             },
             {
@@ -1100,6 +1072,13 @@
               "name": "언남고등학교",
               "type": "일반고",
               "path": "schools/seoul/seocho/seoul-seocho-20539a71.json",
+              "hasAchievement": true
+            },
+            {
+              "schoolId": "seoul-gangnam-cheongdam",
+              "name": "청담고등학교",
+              "type": "일반고",
+              "path": "schools/seoul/gangnam/seoul-gangnam-cheongdam.json",
               "hasAchievement": true
             }
           ]
@@ -3536,6 +3515,13 @@
               "hasAchievement": true
             },
             {
+              "schoolId": "gyeonggi-pyeongtaek-93e7342e",
+              "name": "청담고등학교",
+              "type": "특성화고",
+              "path": "schools/gyeonggi/pyeongtaek/gyeonggi-pyeongtaek-93e7342e.json",
+              "hasAchievement": false
+            },
+            {
               "schoolId": "gyeonggi-pyeongtaek-c965c0b8",
               "name": "청북고등학교",
               "type": "일반고",
@@ -3712,25 +3698,6 @@
               "name": "화성고등학교",
               "type": "일반고",
               "path": "schools/gyeonggi/hwaseong/gyeonggi-hwaseong-8d85f282.json",
-              "hasAchievement": true
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "충청권",
-      "dir": "chungcheong",
-      "sigungu": [
-        {
-          "name": "대전 유성구",
-          "dir": "daejeon-yuseong",
-          "schools": [
-            {
-              "schoolId": "chungcheong-daejeon-yuseong",
-              "name": "유성여자고등학교",
-              "type": "일반고",
-              "path": "schools/chungcheong/daejeon-yuseong/chungcheong-daejeon-yuseong.json",
               "hasAchievement": true
             }
           ]
@@ -6939,6 +6906,13 @@
               "hasAchievement": true
             },
             {
+              "schoolId": "jeonnam-gwangju-seogu-ada0a093",
+              "name": "광주대동고등학교",
+              "type": "일반고",
+              "path": "schools/jeonnam-gwangju/seogu/jeonnam-gwangju-seogu-ada0a093.json",
+              "hasAchievement": true
+            },
+            {
               "schoolId": "jeonnam-gwangju-seogu-03a38ca2",
               "name": "광주서석고등학교",
               "type": "일반고",
@@ -7182,6 +7156,19 @@
               "name": "완도고등학교",
               "type": "일반고",
               "path": "schools/jeonnam-gwangju/wando/jeonnam-gwangju-wando-116cdfcb.json",
+              "hasAchievement": true
+            }
+          ]
+        },
+        {
+          "name": "장성군",
+          "dir": "jangseong",
+          "schools": [
+            {
+              "schoolId": "jeonnam-gwangju-jangseong-3cb44402",
+              "name": "장성고등학교",
+              "type": "일반고",
+              "path": "schools/jeonnam-gwangju/jangseong/jeonnam-gwangju-jangseong-3cb44402.json",
               "hasAchievement": true
             }
           ]
@@ -8431,6 +8418,13 @@
               "hasAchievement": true
             },
             {
+              "schoolId": "chungnam-cheonan-a0f5d426",
+              "name": "북일고등학교",
+              "type": "자율고",
+              "path": "schools/chungnam/cheonan/chungnam-cheonan-a0f5d426.json",
+              "hasAchievement": true
+            },
+            {
               "schoolId": "chungnam-cheonan-182699b6",
               "name": "북일여자고등학교",
               "type": "일반고",
@@ -8735,6 +8729,13 @@
               "type": "일반고",
               "path": "schools/daejeon/yuseong/daejeon-yuseong-3d5f0f06.json",
               "hasAchievement": true
+            },
+            {
+              "schoolId": "chungcheong-daejeon-yuseong",
+              "name": "유성여자고등학교",
+              "type": "일반고",
+              "path": "schools/chungcheong/daejeon-yuseong/chungcheong-daejeon-yuseong.json",
+              "hasAchievement": true
             }
           ]
         },
@@ -8758,35 +8759,30 @@
       "dir": "sejong",
       "sigungu": [
         {
-          "name": "갈매로",
-          "dir": "galmaero",
+          "name": "세종시",
+          "dir": "sejong",
           "schools": [
             {
-              "schoolId": "sejong-galmaero-3316ef3b",
-              "name": "양지고등학교",
+              "schoolId": "sejong-bodeum4ro-e9ca3ecd",
+              "name": "도담고등학교",
               "type": "일반고",
-              "path": "schools/sejong/galmaero/sejong-galmaero-3316ef3b.json",
+              "path": "schools/sejong/bodeum4ro/sejong-bodeum4ro-e9ca3ecd.json",
               "hasAchievement": true
-            }
-          ]
-        },
-        {
-          "name": "누리로",
-          "dir": "nuriro",
-          "schools": [
+            },
             {
-              "schoolId": "sejong-nuriro-efb9924c",
-              "name": "한솔고등학교",
+              "schoolId": "sejong-saeromseoro-d2277d95",
+              "name": "새롬고등학교",
               "type": "일반고",
-              "path": "schools/sejong/nuriro/sejong-nuriro-efb9924c.json",
+              "path": "schools/sejong/saeromseoro/sejong-saeromseoro-d2277d95.json",
               "hasAchievement": true
-            }
-          ]
-        },
-        {
-          "name": "달빛1로",
-          "dir": "dalbit1ro",
-          "schools": [
+            },
+            {
+              "schoolId": "sejong-jochiwoneup-53a17224",
+              "name": "세종고등학교",
+              "type": "일반고",
+              "path": "schools/sejong/jochiwoneup/sejong-jochiwoneup-53a17224.json",
+              "hasAchievement": true
+            },
             {
               "schoolId": "sejong-dalbit1ro-09bf4af5",
               "name": "세종국제고등학교",
@@ -8802,49 +8798,24 @@
               "hasAchievement": true
             },
             {
+              "schoolId": "sejong-galmaero-3316ef3b",
+              "name": "양지고등학교",
+              "type": "일반고",
+              "path": "schools/sejong/galmaero/sejong-galmaero-3316ef3b.json",
+              "hasAchievement": true
+            },
+            {
               "schoolId": "sejong-dalbit1ro-22bba2ef",
               "name": "종촌고등학교",
               "type": "일반고",
               "path": "schools/sejong/dalbit1ro/sejong-dalbit1ro-22bba2ef.json",
               "hasAchievement": true
-            }
-          ]
-        },
-        {
-          "name": "보듬4로",
-          "dir": "bodeum4ro",
-          "schools": [
+            },
             {
-              "schoolId": "sejong-bodeum4ro-e9ca3ecd",
-              "name": "도담고등학교",
+              "schoolId": "sejong-nuriro-efb9924c",
+              "name": "한솔고등학교",
               "type": "일반고",
-              "path": "schools/sejong/bodeum4ro/sejong-bodeum4ro-e9ca3ecd.json",
-              "hasAchievement": true
-            }
-          ]
-        },
-        {
-          "name": "새롬서로",
-          "dir": "saeromseoro",
-          "schools": [
-            {
-              "schoolId": "sejong-saeromseoro-d2277d95",
-              "name": "새롬고등학교",
-              "type": "일반고",
-              "path": "schools/sejong/saeromseoro/sejong-saeromseoro-d2277d95.json",
-              "hasAchievement": true
-            }
-          ]
-        },
-        {
-          "name": "조치원읍",
-          "dir": "jochiwoneup",
-          "schools": [
-            {
-              "schoolId": "sejong-jochiwoneup-53a17224",
-              "name": "세종고등학교",
-              "type": "일반고",
-              "path": "schools/sejong/jochiwoneup/sejong-jochiwoneup-53a17224.json",
+              "path": "schools/sejong/nuriro/sejong-nuriro-efb9924c.json",
               "hasAchievement": true
             }
           ]
@@ -9025,5 +8996,10 @@
         }
       ]
     }
-  ]
+  ],
+  "redirects": {
+    "schools/seoul/gangnam/seoul-gangnam-5d7e5684.json": "schools/seoul/gangnam/seoul-gangnam-jungdong.json",
+    "schools/seoul/gangnam/seoul-gangnam-e7624b61.json": "schools/seoul/gangnam/seoul-gangnam-hyundai.json",
+    "schools/seoul/gangnam/seoul-gangnam-eccbb3e4.json": "schools/seoul/gangnam/seoul-gangnam-hwimun.json"
+  }
 }

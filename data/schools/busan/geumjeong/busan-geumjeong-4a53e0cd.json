@@ -44,31 +44,31 @@
        "subject": "음악 전공 실기",
        "area": "예술",
        "category": "진로선택",
-       "credits": 6.0
+       "credits": 6
       },
       {
-       "subject": "공연실습",
+       "subject": "공연 실습",
        "area": "예술",
        "category": "진로선택",
-       "credits": 8.0
+       "credits": 8
       },
       {
        "subject": "시창·청음",
        "area": "예술",
        "category": "진로선택",
-       "credits": 4.0
+       "credits": 4
       },
       {
        "subject": "음악 이론",
        "area": "예술",
        "category": "진로선택",
-       "credits": 4.0
+       "credits": 4
       },
       {
        "subject": "학문의 기초와 융합",
        "area": "기타",
        "category": "융합선택",
-       "credits": 1.0
+       "credits": 1
       },
       {
        "subject": "미술 전공 실기",
@@ -80,55 +80,25 @@
        "subject": "드로잉",
        "area": "예술",
        "category": "진로선택",
-       "credits": 8.0
+       "credits": 8
       },
       {
        "subject": "미술사",
        "area": "예술",
        "category": "진로선택",
-       "credits": 4.0
+       "credits": 4
       },
       {
        "subject": "안무",
        "area": "예술",
        "category": "진로선택",
-       "credits": 4.0
-      },
-      {
-       "subject": "독서",
-       "area": "국어",
-       "category": "일반선택",
-       "credits": 3.0
-      },
-      {
-       "subject": "수학Ⅰ",
-       "area": "수학",
-       "category": "일반선택",
-       "credits": 3.0
-      },
-      {
-       "subject": "수학Ⅱ",
-       "area": "수학",
-       "category": "일반선택",
-       "credits": 3.0
-      },
-      {
-       "subject": "스포츠 생활",
-       "area": "체육",
-       "category": "진로선택",
-       "credits": 2.0
-      },
-      {
-       "subject": "한문Ⅰ",
-       "area": "한문",
-       "category": "일반선택",
-       "credits": 4.0
+       "credits": 4
       },
       {
        "subject": "무용의 이해",
        "area": "예술",
        "category": "진로선택",
-       "credits": 2.0
+       "credits": 2
       }
      ]
     },
@@ -146,7 +116,7 @@
        "credits": null
       },
       {
-       "subject": "공연실습",
+       "subject": "공연 실습",
        "area": "예술",
        "category": "진로선택",
        "credits": null
@@ -155,25 +125,25 @@
        "subject": "시창·청음",
        "area": "예술",
        "category": "진로선택",
-       "credits": 6.0
+       "credits": 6
       },
       {
        "subject": "음악 이론",
        "area": "예술",
        "category": "진로선택",
-       "credits": 2.0
+       "credits": 2
       },
       {
        "subject": "고전으로 만나는 학문의 처음",
        "area": "국어",
        "category": "융합선택",
-       "credits": 1.0
+       "credits": 1
       },
       {
-       "subject": "진로·직업탐구",
+       "subject": "진로·직업 탐구",
        "area": "기타",
        "category": "진로선택",
-       "credits": 1.0
+       "credits": 1
       },
       {
        "subject": "미술 전공 실기",
@@ -185,49 +155,49 @@
        "subject": "드로잉",
        "area": "예술",
        "category": "진로선택",
-       "credits": 8.0
+       "credits": 8
       },
       {
-       "subject": "평면조형",
+       "subject": "평면 조형",
        "area": "예술",
        "category": "진로선택",
-       "credits": 2.0
+       "credits": 2
       },
       {
-       "subject": "입체조형",
+       "subject": "입체 조형",
        "area": "예술",
        "category": "진로선택",
-       "credits": 2.0
+       "credits": 2
       },
       {
        "subject": "안무",
        "area": "예술",
        "category": "진로선택",
-       "credits": 2.0
+       "credits": 2
       },
       {
        "subject": "사회문제 탐구",
        "area": "사회",
        "category": "진로선택",
-       "credits": 3.0
+       "credits": 3
       },
       {
        "subject": "스포츠 생활1",
        "area": "체육",
        "category": "융합선택",
-       "credits": 2.0
+       "credits": 2
       },
       {
        "subject": "스포츠 생활2",
        "area": "체육",
        "category": "융합선택",
-       "credits": 2.0
+       "credits": 2
       },
       {
        "subject": "진로와 직업",
        "area": "교양",
        "category": "일반선택",
-       "credits": 3.0
+       "credits": 3
       },
       {
        "subject": "독서와 작문",
@@ -293,30 +263,64 @@
        "subject": "조형 탐구",
        "area": "예술",
        "category": "진로선택",
-       "credits": 3.0
+       "credits": 3
       },
       {
        "subject": "미술 매체 탐구",
        "area": "예술",
        "category": "융합선택",
-       "credits": 3.0
-      },
-      {
-       "subject": "평면 조형",
-       "area": "예술",
-       "category": "진로선택",
-       "credits": 2.0
-      },
-      {
-       "subject": "입체 조형",
-       "area": "예술",
-       "category": "진로선택",
-       "credits": 2.0
+       "credits": 3
       }
      ]
     }
    ],
    "curriculum": "2022"
+  },
+  {
+   "trackId": "y2015",
+   "label": "2015 개정 (입학연도 미상)",
+   "phases": [
+    {
+     "phaseId": "g2",
+     "label": "2학년 선택 과목",
+     "grade": 2,
+     "requiredPickCount": null,
+     "totalCredits": null,
+     "options": [
+      {
+       "subject": "독서",
+       "area": "국어",
+       "category": "일반선택",
+       "credits": 3
+      },
+      {
+       "subject": "수학Ⅰ",
+       "area": "수학",
+       "category": "일반선택",
+       "credits": 3
+      },
+      {
+       "subject": "수학Ⅱ",
+       "area": "수학",
+       "category": "일반선택",
+       "credits": 3
+      },
+      {
+       "subject": "스포츠 생활",
+       "area": "체육",
+       "category": "진로선택",
+       "credits": 2
+      },
+      {
+       "subject": "한문Ⅰ",
+       "area": "한문",
+       "category": "일반선택",
+       "credits": 4
+      }
+     ]
+    }
+   ],
+   "curriculum": "2015"
   }
  ],
  "achievement": null,
@@ -419,7 +423,7 @@
      "credits": "6"
     },
     {
-     "subject": "공연실습",
+     "subject": "공연 실습",
      "area": "예술",
      "category": "진로선택",
      "credits": "8"
@@ -503,37 +507,7 @@
      "credits": "4"
     },
     {
-     "subject": "국어",
-     "area": "국어",
-     "category": "공통과목",
-     "credits": "6"
-    },
-    {
-     "subject": "수학",
-     "area": "수학",
-     "category": "공통과목",
-     "credits": "6"
-    },
-    {
-     "subject": "영어",
-     "area": "영어",
-     "category": "공통과목",
-     "credits": "6"
-    },
-    {
-     "subject": "통합과학",
-     "area": "과학",
-     "category": "공통과목",
-     "credits": "6"
-    },
-    {
-     "subject": "체육",
-     "area": "체육",
-     "category": "일반선택",
-     "credits": "4"
-    },
-    {
-     "subject": "무용 음악 실습",
+     "subject": "무용음악실습",
      "area": "예술",
      "category": "공통과목",
      "credits": "6"
@@ -583,7 +557,7 @@
      "credits": "3"
     },
     {
-     "subject": "한국사2",
+     "subject": "한국사Ⅱ",
      "area": "사회",
      "category": "공통과목",
      "credits": "3"
@@ -591,18 +565,6 @@
     {
      "subject": "통합사회1",
      "area": "사회",
-     "category": "공통과목",
-     "credits": "6"
-    },
-    {
-     "subject": "화학Ⅰ",
-     "area": "과학",
-     "category": "공통과목",
-     "credits": "6"
-    },
-    {
-     "subject": "생명과학Ⅰ",
-     "area": "과학",
      "category": "공통과목",
      "credits": "6"
     },
@@ -625,7 +587,7 @@
      "credits": "6"
     },
     {
-     "subject": "공연실습",
+     "subject": "공연 실습",
      "area": "예술",
      "category": "진로선택",
      "credits": "8"
@@ -691,48 +653,6 @@
      "credits": "3"
     },
     {
-     "subject": "독서",
-     "area": "국어",
-     "category": "일반선택",
-     "credits": "3"
-    },
-    {
-     "subject": "수학Ⅰ",
-     "area": "수학",
-     "category": "일반선택",
-     "credits": "3"
-    },
-    {
-     "subject": "수학Ⅱ",
-     "area": "수학",
-     "category": "일반선택",
-     "credits": "3"
-    },
-    {
-     "subject": "한국사",
-     "area": "한국사",
-     "category": "공통과목",
-     "credits": "2"
-    },
-    {
-     "subject": "통합사회",
-     "area": "사회",
-     "category": "공통과목",
-     "credits": "6"
-    },
-    {
-     "subject": "스포츠 생활",
-     "area": "체육",
-     "category": "진로선택",
-     "credits": "2"
-    },
-    {
-     "subject": "한문Ⅰ",
-     "area": "한문",
-     "category": "일반선택",
-     "credits": "4"
-    },
-    {
      "subject": "무용의 이해",
      "area": "예술",
      "category": "진로선택",
@@ -741,52 +661,10 @@
    ],
    "3": [
     {
-     "subject": "화법과 작문",
-     "area": "국어",
-     "category": "공통과목",
-     "credits": "4"
-    },
-    {
-     "subject": "언어와 매체",
-     "area": "국어",
-     "category": "공통과목",
-     "credits": "4"
-    },
-    {
      "subject": "영어 독해와 작문",
      "area": "영어",
      "category": "공통과목",
      "credits": "4"
-    },
-    {
-     "subject": "영어 회화",
-     "area": "영어",
-     "category": "공통과목",
-     "credits": "4"
-    },
-    {
-     "subject": "한국사",
-     "area": "한국사",
-     "category": "공통과목",
-     "credits": "4"
-    },
-    {
-     "subject": "생활과 윤리",
-     "area": "사회",
-     "category": "공통과목",
-     "credits": "6"
-    },
-    {
-     "subject": "한국지리",
-     "area": "사회",
-     "category": "공통과목",
-     "credits": "6"
-    },
-    {
-     "subject": "사회·문화",
-     "area": "사회",
-     "category": "공통과목",
-     "credits": "6"
     },
     {
      "subject": "운동과 건강",
@@ -807,7 +685,7 @@
      "credits": "-"
     },
     {
-     "subject": "공연실습",
+     "subject": "공연 실습",
      "area": "예술",
      "category": "진로선택",
      "credits": "-"
@@ -831,7 +709,7 @@
      "credits": "1"
     },
     {
-     "subject": "진로·직업탐구",
+     "subject": "진로·직업 탐구",
      "area": "기타",
      "category": "진로선택",
      "credits": "1"
@@ -849,13 +727,13 @@
      "credits": "8"
     },
     {
-     "subject": "평면조형",
+     "subject": "평면 조형",
      "area": "예술",
      "category": "진로선택",
      "credits": "2"
     },
     {
-     "subject": "입체조형",
+     "subject": "입체 조형",
      "area": "예술",
      "category": "진로선택",
      "credits": "2"
@@ -973,20 +851,146 @@
      "area": "예술",
      "category": "융합선택",
      "credits": "3"
-    },
-    {
-     "subject": "평면 조형",
-     "area": "예술",
-     "category": "진로선택",
-     "credits": "2"
-    },
-    {
-     "subject": "입체 조형",
-     "area": "예술",
-     "category": "진로선택",
-     "credits": "2"
     }
    ]
+  },
+  "alt": {
+   "source": "학교알리미 교육과정 편성·운영(2-가) 첨부 학점배당표 · 2022 개정 (입학연도 미상)",
+   "label": "2015 개정 (입학연도 미상)",
+   "byGrade": {
+    "1": [
+     {
+      "subject": "국어",
+      "area": "국어",
+      "category": "공통과목",
+      "credits": "6"
+     },
+     {
+      "subject": "수학",
+      "area": "수학",
+      "category": "공통과목",
+      "credits": "6"
+     },
+     {
+      "subject": "영어",
+      "area": "영어",
+      "category": "공통과목",
+      "credits": "6"
+     },
+     {
+      "subject": "통합과학",
+      "area": "과학",
+      "category": "공통과목",
+      "credits": "6"
+     },
+     {
+      "subject": "체육",
+      "area": "체육",
+      "category": "일반선택",
+      "credits": "4"
+     }
+    ],
+    "2": [
+     {
+      "subject": "화학Ⅰ",
+      "area": "과학",
+      "category": "공통과목",
+      "credits": "6"
+     },
+     {
+      "subject": "생명과학Ⅰ",
+      "area": "과학",
+      "category": "공통과목",
+      "credits": "6"
+     },
+     {
+      "subject": "독서",
+      "area": "국어",
+      "category": "일반선택",
+      "credits": "3"
+     },
+     {
+      "subject": "수학Ⅰ",
+      "area": "수학",
+      "category": "일반선택",
+      "credits": "3"
+     },
+     {
+      "subject": "수학Ⅱ",
+      "area": "수학",
+      "category": "일반선택",
+      "credits": "3"
+     },
+     {
+      "subject": "한국사",
+      "area": "한국사",
+      "category": "공통과목",
+      "credits": "2"
+     },
+     {
+      "subject": "통합사회",
+      "area": "사회",
+      "category": "공통과목",
+      "credits": "6"
+     },
+     {
+      "subject": "스포츠 생활",
+      "area": "체육",
+      "category": "진로선택",
+      "credits": "2"
+     },
+     {
+      "subject": "한문Ⅰ",
+      "area": "한문",
+      "category": "일반선택",
+      "credits": "4"
+     }
+    ],
+    "3": [
+     {
+      "subject": "화법과 작문",
+      "area": "국어",
+      "category": "공통과목",
+      "credits": "4"
+     },
+     {
+      "subject": "언어와 매체",
+      "area": "국어",
+      "category": "공통과목",
+      "credits": "4"
+     },
+     {
+      "subject": "영어 회화",
+      "area": "영어",
+      "category": "공통과목",
+      "credits": "4"
+     },
+     {
+      "subject": "한국사",
+      "area": "한국사",
+      "category": "공통과목",
+      "credits": "4"
+     },
+     {
+      "subject": "생활과 윤리",
+      "area": "사회",
+      "category": "공통과목",
+      "credits": "6"
+     },
+     {
+      "subject": "한국지리",
+      "area": "사회",
+      "category": "공통과목",
+      "credits": "6"
+     },
+     {
+      "subject": "사회·문화",
+      "area": "사회",
+      "category": "공통과목",
+      "credits": "6"
+     }
+    ]
+   }
   }
  }
 }

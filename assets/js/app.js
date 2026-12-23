@@ -240,6 +240,35 @@
      (지역이 여러 개가 되면서, 경기도 학교를 골랐는데 드롭다운은 "서울 강남구"로 남아 혼란을 준다) */
   let syncRegionSelects = null;
 
+  /* 학교 검색 — 이름 → 줄임말 → 지역 순으로 찾는다.
+     '경기여고'·'중대부고'처럼 줄여 부르는 이름은 정식 명칭에 그대로 들어 있지 않으므로
+     글자가 차례대로 나오는지로 한 번 더 찾는다. '광주 고려고'처럼 지역을 함께 적어도 된다. */
+  function searchSchools(flat, q) {
+    const nz = x => String(x).replace(/\s/g, '').toLowerCase();
+    const inOrder = (hay, need) => { let i = 0; for (const c of hay) if (c === need[i] && ++i === need.length) return true; return false; };
+    const score = (s, w) => {
+      const n = nz(s.name), k = nz(w);
+      if (n === k || n === k + '등학교') return 0;
+      if (n.startsWith(k)) return 1;
+      if (n.includes(k)) return 2;
+      if (k.length >= 3 && inOrder(n, k)) return n[0] === k[0] ? 3 : 4;
+      return nz(s.region).includes(k) ? 5 : -1;
+    };
+    const words = q.split(/\s+/).filter(Boolean);
+    const out = [];
+    flat.forEach(s => {
+      let v = score(s, q);
+      if (v < 0 && words.length > 1) {
+        const each = words.map(w => score(s, w));
+        if (each.every(x => x >= 0)) v = Math.min(...each);
+      }
+      if (v >= 0) out.push([v, s]);
+    });
+    const best = Math.min(...out.map(x => x[0]));
+    /* 이름에 그대로 들어맞는 학교가 있으면 줄임말·지역으로만 걸린 학교는 뺀다 */
+    return out.filter(([v]) => best > 2 || v <= 2 ).sort((a, b) => a[0] - b[0] || a[1].name.length - b[1].name.length).map(x => x[1]);
+  }
+
   async function initSchool() {
     S.regions = await loadJSON('regions.json', { schema: { sido: '배열' } });
     if (!S.regions) { $('#schoolNote').textContent = '지역 목록을 불러오지 못했습니다.'; return; }
@@ -282,7 +311,7 @@
       const q = input.value.trim();
       list.innerHTML = '';
       if (!q) { list.classList.remove('on'); input.setAttribute('aria-expanded', 'false'); return; }
-      const hits = flat.filter(s => matches(s.name, q)).slice(0, 12);
+      const found = searchSchools(flat, q), hits = found.slice(0, 20);
       if (!hits.length) {
         list.appendChild(el('button', { type: 'button', disabled: true, text: '일치하는 학교가 없습니다' }));
       }
@@ -293,6 +322,7 @@
         b.onclick = () => { input.value = s.name; list.classList.remove('on'); selectSchoolByPath(s.path); };
         list.appendChild(b);
       });
+      if (found.length > hits.length) list.appendChild(el('button', { type: 'button', disabled: true, text: `외 ${found.length - hits.length}곳 — 지역이나 이름을 더 입력하면 좁혀집니다 (예: 광주 동구)` }));
       list.classList.add('on'); input.setAttribute('aria-expanded', 'true');
     };
     input.addEventListener('input', debounce(draw, 120));
@@ -302,9 +332,12 @@
   }
 
   async function selectSchoolByPath(path, wantTrack) {
+    /* 합쳐진 학교 — 예전에 저장한 설계가 없어진 파일을 가리켜도 열리게 한다 */
+    path = ((S.regions && S.regions.redirects) || {})[path] || path;
     const data = await loadJSON(path, { schema: SCHOOL_SCHEMA });
     if (!data) { $('#schoolNote').textContent = '이 학교 데이터를 불러오지 못했습니다. 다른 학교를 선택하거나 관리자에게 알려 주세요.'; return; }
     S.school = data;
+    areaCache.clear();        // 과목 → 교과군은 학교마다 다르다. 앞 학교 값이 남으면 과목이 엉뚱한 곳에 묶인다
     if (S.profile) {
       S.profile.schoolId = data.schoolId; S.profile.schoolName = data.name; S.profile.schoolPath = path;
     }
@@ -391,6 +424,30 @@
     renderCurriculum();
   }
 
+  /* 편제 자료의 빈틈 — 화면을 보는 사람이 '이 학교엔 이 과목이 없다'고 오해하지 않게 알린다 */
+  const lacksGrade = (t, g) => !(t.phases || []).some(p => (p.grade === g || p.grade == null) && (p.options || []).length);
+  const noG3 = () => !!S.track && S.track.curriculum === '2022' && lacksGrade(S.track, 3);
+  function trackNotes(t) {
+    const out = [];
+    if (!t) return out;
+    if (t.note) out.push('※ ' + esc(t.note));
+    if (noG3()) out.push('※ 이 학교의 <b>3학년(2022 개정) 과목은 아직 확보하지 못했습니다.</b> 개설되지 않는다는 뜻이 아니니 학교 편제표에서 확인해 주세요.');
+    return out;
+  }
+  /* 전문교과·심화과목 — 따로 정리된 목록이 없으면 지금 과정의 편제와 성적 공시 과목명에서 찾는다 */
+  const RX_PRO = /^(고급|전문)\s|^심화 ?수학|실험$|과제 ?연구|이산 ?수학/;
+  function proList(school, track) {
+    const given = (school && school.professionalSubjects) || [];
+    if (given.length) return given;
+    const seen = new Set();
+    const fresh = n => RX_PRO.test(n) && !/탐구실험/.test(n) && !seen.has(normSub(n)) && seen.add(normSub(n));
+    const plan = ((track && track.phases) || []).flatMap(p => (p.options || []).filter(o => fresh(o.subject))
+      .map(o => ({ name: o.subject, track: '편제표 과목명', grade: p.grade })));
+    const run = ((school && school.subjectAchievement) || { rows: [] }).rows.filter(r => fresh(r.subject))
+      .map(r => ({ name: r.subject, track: '성적 공시에 나온 운영 과목', grade: Number(r.grade) }));
+    return plan.concat(run);
+  }
+
   function renderCurriculum() {
     const grid = $('#currGrid'); grid.innerHTML = '';
     if (!S.track) { grid.appendChild(el('p', { class: 'note', text: '편제 정보가 없습니다.' })); return; }
@@ -412,12 +469,14 @@
       col.appendChild(pool);
       grid.appendChild(col);
     });
+    const cn = trackNotes(S.track);
+    if (cn.length) grid.appendChild(el('p', { class: 'note', style: 'grid-column:1/-1', html: cn.join('<br>') }));
 
     /* 전문교과 */
     const pro = $('#proSubj'); pro.innerHTML = '';
-    const list = S.school.professionalSubjects || [];
+    const list = proList(S.school, S.track);
     if (!list.length) {
-      pro.appendChild(el('p', { class: 'note', html: '전문교과·심화과목 데이터 <span class="badge none">미입력</span> — 편제표에 표기된 명칭 그대로 넣어 주세요. (없으면 빈 배열)' }));
+      pro.appendChild(el('p', { class: 'note', html: '수록된 편제에서 고급·전문·실험·과제연구 과목이 확인되지 않습니다.' }));
     } else {
       const tracks = [...new Set(list.map(x => x.track).filter(Boolean))];
       if (tracks.length) pro.appendChild(el('p', { class: 'note', style: 'margin-bottom:6px', text: '구분: ' + tracks.join(' / ') }));
@@ -488,6 +547,13 @@
     return !!na && !!nb && na === nb;
   }
 
+  /* 내 학교 성적 자료가 언제 것인지 — 참조군과 학년도·학기가 다를 수 있어 함께 보여 준다 */
+  function yearBasis(school) {
+    const src = ((school && school.subjectAchievement) || {}).source || '', m = src.match(/(\d{4})학년도\s*([\d·]+학기)?/);
+    if (m) return `${m[1]}학년도${m[2] ? ' ' + m[2] : '(1·2학기)'}`;
+    return '학교알리미 공시(1·2학기)';
+  }
+
   function renderCompareBoard() {
     const host = $('#compareBoard'); host.innerHTML = '';
     const note = $('#basketNote');
@@ -533,28 +599,31 @@
     tr2.appendChild(el('td', { class: 'num', html: cmpBadge(m.coreAvg, ilban.coreAvg) }));
     tb.appendChild(tr2);
 
-    /* 2~3학년 선택과목 편성 규모 */
+    /* 2~3학년 선택과목 편성 규모 — 1학기만 공시된 학교는 1년 치 참조군과 유·불리를 따지지 않는다 */
+    const half = m.elective23Basis === '1학기';
     const tr3 = el('tr');
-    tr3.appendChild(el('td', { html: '<b>2·3학년 선택과목 편성</b><div class="aoc">개설 선택과목 규모(학점 기준 지표). 클수록 진로 맞춤 설계의 폭이 넓다</div>' }));
+    tr3.appendChild(el('td', { html: '<b>2·3학년 선택과목 편성</b><div class="aoc">2·3학년에 실제 운영한 과목 수. 클수록 진로 맞춤 설계의 폭이 넓다' +
+      (half ? '<br>내 학교는 1학기 과목만 센 값이라 1년 치인 참조군보다 적게 나옵니다' : '') + '</div>' }));
     [m.elective23, ilban.elective23, jasa.elective23].forEach((v, idx) =>
       tr3.appendChild(el('td', { class: 'num', html: idx === 0 ? `<b>${v ?? '—'}</b>` : String(v ?? '—') })));
-    tr3.appendChild(el('td', { class: 'num', html: cmpBadge(m.elective23, ilban.elective23) }));
+    tr3.appendChild(el('td', { class: 'num', html: half ? '<span class="badge none">1학기만</span>' : cmpBadge(m.elective23, ilban.elective23) }));
     tb.appendChild(tr3);
 
     /* 전문교과 */
-    const pro = (S.school.professionalSubjects || []);
+    const pro = proList(S.school, S.track);
     const tr4 = el('tr');
     tr4.appendChild(el('td', { html: '<b>전문교과·심화과목</b><div class="aoc">고급·실험·과제연구 등. 자사고·특목고와 격차가 가장 잘 드러나는 축</div>' }));
-    tr4.appendChild(el('td', { class: 'num', html: pro.length ? `<b>${pro.length}개</b><div class="aoc">${esc(pro.slice(0, 3).map(p => p.name).join(', '))}${pro.length > 3 ? ' 등' : ''}</div>` : '<span class="badge none">미입력</span>' }));
+    tr4.appendChild(el('td', { class: 'num', html: pro.length ? `<b>${pro.length}개</b><div class="aoc">${esc(pro.slice(0, 3).map(p => p.name).join(', '))}${pro.length > 3 ? ' 등' : ''}</div>` : '<span class="badge none">확인 안 됨</span>' }));
     tr4.appendChild(el('td', { class: 'num', html: '<span class="badge none">미입력</span>' }));
     tr4.appendChild(el('td', { class: 'num', html: '<span class="badge none">미입력</span>' }));
-    tr4.appendChild(el('td', { class: 'num', html: pro.length ? '<span class="badge b-real">연동</span>' : '<span class="badge none">미입력</span>' }));
+    tr4.appendChild(el('td', { class: 'num', html: '<span class="badge none">비교 안 함</span>' }));
     tb.appendChild(tr4);
 
     t.appendChild(tb);
     host.appendChild(t);
 
     host.appendChild(el('div', { class: 'members', html:
+      `<b>자료 시점</b> 내 학교 ${esc(yearBasis(S.school))} · 참조군 2025학년도(1·2학기). 학년도가 다르면 1~2점 차이는 의미를 두지 마세요.<br>` +
       `<b>일반고 참조군</b> ${esc(ilban.members.join(', '))}<br><b>자사고 참조군</b> ${esc(jasa.members.join(', '))}` }));
 
     /* 내 학교가 참조군에 포함된 경우 — 자기 자신과 비교하는 셈이므로 반드시 알린다 */
@@ -583,7 +652,7 @@
     });
     if (strong.length) out.push(`<b>강점 축</b> — ${esc(strong.join('·'))} 교과의 학교 평균이 일반고 참조군보다 높습니다. 이 교과에서 세특의 깊이를 만들면 학업역량이 가장 잘 드러납니다.`);
     if (weak.length) out.push(`<b>보완 축</b> — ${esc(weak.join('·'))} 교과 평균이 참조군보다 낮습니다. 이는 <u>학생 개인의 성취가 아니라 학교 평균</u>이며, 같은 등급이라도 학교 맥락에서 읽힌다는 뜻입니다. 해당 교과에서 도전적인 과목을 이수하고 탐구로 보완하세요.`);
-    if (m.elective23 != null && jasa.elective23 != null && m.elective23 < jasa.elective23 * 0.6)
+    if (m.elective23Basis !== '1학기' && m.elective23 != null && jasa.elective23 != null && m.elective23 < jasa.elective23 * 0.6)
       out.push(`<b>선택과목 폭</b> — 자사고 참조군 대비 개설 선택과목 규모가 작습니다. 학교에 없는 과목은 공동교육과정·온라인학교로 이수하고, STEP 5에서 직접 추가해 설계에 반영하세요.`);
     if (!pro.length)
       out.push(`<b>전문교과</b> — 고급·실험·과제연구 과목 개설이 확인되지 않습니다. 미개설은 감점 요인이 아니지만, 이공·의약 계열이라면 개인 심화탐구나 R&E로 대체 근거를 만드는 편이 유리합니다.`);
@@ -854,7 +923,9 @@
       const note = el('p', { class: 'note', style: 'grid-column:1/-1;margin-top:4px' });
       note.innerHTML = `<b>★ 표시가 ${esc(S.program.name)} 핵심 과목</b>입니다. ` +
         (any ? '' : '내 학교 편제에 이 학과의 권장 과목이 개설되어 있지 않습니다. ') +
-        (missing.length
+        (missing.length && noG3()
+          ? `핵심 과목 중 <b>${esc(missing.join(', '))}</b> 은(는) 수록된 자료에서 확인되지 않습니다. 3학년 편제를 아직 확보하지 못한 학교라 실제로는 개설될 수 있으니 학교 편제표에서 확인해 주세요.`
+          : missing.length
           ? `핵심 과목 중 <b>${esc(missing.join(', '))}</b> 은(는) 내 학교에 미개설입니다 — 공동교육과정·온라인학교로 이수하거나 개인 심화탐구로 보완하세요.`
           : '핵심 과목이 모두 내 학교에 개설되어 있습니다.');
       host.appendChild(note);
@@ -1184,6 +1255,9 @@
       builder.appendChild(g);
     });
 
+    if (noG3()) builder.appendChild(el('div', { class: 'banner warn', html:
+      '<div><b>이 학교의 3학년(2022 개정) 편제를 아직 확보하지 못했습니다.</b><br>학교 편제표에 있는 3학년 과목은 아래 [직접 추가]로 넣으면 설계와 리포트에 함께 반영됩니다.</div>' }));
+
     /* 편제 밖 과목 — 두 종류를 구분해 보여 준다.
        ★ 학생부에서 찾은 과목을 '공동교육과정'이라고 부르면 사실과 다르다.
          2015 개정 시절 과목이거나 편제표에 안 적힌 과목일 수 있다. */
@@ -1317,7 +1391,8 @@
       const offered = new Set();
       (S.track.phases || []).forEach(p => (p.options || []).forEach(o => offered.add(o.subject)));
       const notOffered = missing.filter(mm => ![...offered].some(o => o.includes(mm) || mm.includes(o)));
-      if (notOffered.length) ul.appendChild(el('li', { html: `이 중 <b>학교에 미개설</b>: ${esc(notOffered.slice(0, 8).join(', '))} — 미개설은 감점 요인이 아닙니다. 동아리·개인 심화탐구·외부 프로그램으로 대체 근거를 만드는 편이 평가에서 유리합니다.` }));
+      if (notOffered.length && noG3()) ul.appendChild(el('li', { html: `이 중 <b>수록된 자료에서 확인되지 않는 과목</b>: ${esc(notOffered.slice(0, 8).join(', '))} — 3학년 편제를 아직 확보하지 못한 학교입니다. 학교 편제표에 있으면 [직접 추가]로 넣어 주세요.` }));
+      else if (notOffered.length) ul.appendChild(el('li', { html: `이 중 <b>학교에 미개설</b>: ${esc(notOffered.slice(0, 8).join(', '))} — 미개설은 감점 요인이 아닙니다. 동아리·개인 심화탐구·외부 프로그램으로 대체 근거를 만드는 편이 평가에서 유리합니다.` }));
     }
     if ((S.profile && S.profile.entryGrade) === 3 && S.taken.size) {
       ul.appendChild(el('li', { html: `<b>3학년 설계 원칙:</b> 2학년에 이수한 ${esc([...S.taken].slice(0, 5).join(', '))} 와 <b>연속성</b>이 보이는 3학년 과목을 우선하세요. 선수과목 없이 상위 진로선택으로 건너뛰면 세특에서 깊이가 얕게 읽힙니다.` }));
@@ -2363,7 +2438,7 @@
         tb.appendChild(tr);
       });
       t.appendChild(tb); r.appendChild(t);
-      const pro = school.professionalSubjects || [];
+      const pro = proList(school, S.track);
       r.appendChild(el('p', { html: '전문교과·심화과목: ' + (pro.length ? esc(pro.map(x => x.name).join(', ')) : '<span class="badge none">데이터 미입력</span>') }));
     }
 
@@ -2415,7 +2490,14 @@
         addRow(k, my.avg, i.avg, j.avg, null, 1);
       });
       addRow('핵심 5교과 종합', mt.coreAvg, il.coreAvg, ja.coreAvg, 'sum', 1);
-      addRow('2·3학년 선택과목 편성', mt.elective23, il.elective23, ja.elective23, 'year', 3);
+      if (mt.elective23Basis === '1학기') {
+        /* 1학기 과목만 센 값은 1년 치 참조군과 비교하지 않는다 */
+        const tr = el('tr', { class: 'year' });
+        tr.appendChild(el('th', { text: '2·3학년 운영 과목 수' }));
+        [mt.elective23, il.elective23, null, ja.elective23, null].forEach(v => tr.appendChild(el('td', { class: 'num', text: v == null ? '—' : f1(v) })));
+        tr.appendChild(el('td', { class: 'num', text: '1학기만' }));
+        tb.appendChild(tr);
+      } else addRow('2·3학년 운영 과목 수', mt.elective23, il.elective23, ja.elective23, 'year', 3);
       t.appendChild(tb); r.appendChild(t);
       r.appendChild(el('p', { class: 'note', html:
         `일반고 참조군: ${esc(il.members.join(', '))} · 자사고 참조군: ${esc(ja.members.join(', '))}<br>` +
@@ -2424,7 +2506,7 @@
       if (selfGroups.length) r.appendChild(el('p', { html:
         `<b>참고 —</b> ${esc(school.name)}은(는) ${esc(selfGroups.map(g => g.label).join('·'))}의 구성 학교입니다. ` +
         `해당 열의 평균에는 내 학교 값이 포함되어 있으므로, 상대 위치는 다른 유형 참조군 열을 기준으로 읽어 주세요.` }));
-      r.appendChild(cmpCommentBox(mt, il, ja, school.professionalSubjects || []));
+      r.appendChild(cmpCommentBox(mt, il, ja, proList(school, S.track)));
     }
 
     /* 3. 계열 방향 */

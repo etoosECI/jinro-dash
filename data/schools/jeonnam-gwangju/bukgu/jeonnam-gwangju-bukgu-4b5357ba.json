@@ -55,6 +55,146 @@
  ],
  "tracks": [
   {
+   "trackId": "y2022",
+   "label": "2022 개정 (입학연도 미상)",
+   "phases": [
+    {
+     "phaseId": "g2",
+     "label": "2학년 선택 과목",
+     "grade": 2,
+     "requiredPickCount": null,
+     "totalCredits": null,
+     "options": [
+      {
+       "subject": "중국어",
+       "area": "제2외국어",
+       "category": "일반선택",
+       "credits": null
+      },
+      {
+       "subject": "일본어",
+       "area": "제2외국어",
+       "category": "일반선택",
+       "credits": null
+      },
+      {
+       "subject": "스페인어",
+       "area": "제2외국어",
+       "category": "일반선택",
+       "credits": null
+      },
+      {
+       "subject": "경제",
+       "area": "사회",
+       "category": "진로선택",
+       "credits": 3,
+       "from": "성적공시"
+      },
+      {
+       "subject": "미분과적분",
+       "area": "기타",
+       "category": "일반선택",
+       "credits": 4,
+       "from": "성적공시"
+      },
+      {
+       "subject": "영어회화Ⅰ",
+       "area": "영어",
+       "category": "진로선택",
+       "credits": 1,
+       "from": "성적공시"
+      },
+      {
+       "subject": "확률과 통계",
+       "area": "수학",
+       "category": "일반선택",
+       "credits": 2,
+       "from": "성적공시"
+      },
+      {
+       "subject": "문학Ⅰ",
+       "area": "국어",
+       "category": "진로선택",
+       "credits": 3,
+       "from": "성적공시"
+      },
+      {
+       "subject": "체육Ⅲ",
+       "area": "체육",
+       "category": "진로선택",
+       "credits": 1,
+       "from": "성적공시"
+      },
+      {
+       "subject": "화학Ⅲ",
+       "area": "과학",
+       "category": "일반선택",
+       "credits": 3,
+       "from": "성적공시"
+      },
+      {
+       "subject": "생명과학Ⅲ",
+       "area": "과학",
+       "category": "일반선택",
+       "credits": 3,
+       "from": "성적공시"
+      },
+      {
+       "subject": "지구과학Ⅲ",
+       "area": "과학",
+       "category": "일반선택",
+       "credits": 3,
+       "from": "성적공시"
+      },
+      {
+       "subject": "물리Ⅲ",
+       "area": "과학",
+       "category": "일반선택",
+       "credits": 3,
+       "from": "성적공시"
+      },
+      {
+       "subject": "인공지능프로그래밍",
+       "area": "정보",
+       "category": "일반선택",
+       "credits": 2,
+       "from": "성적공시"
+      },
+      {
+       "subject": "고급영문법",
+       "area": "사회",
+       "category": "진로선택",
+       "credits": 2,
+       "from": "성적공시"
+      }
+     ]
+    },
+    {
+     "phaseId": "g3",
+     "label": "3학년 선택 과목",
+     "grade": 3,
+     "requiredPickCount": null,
+     "totalCredits": null,
+     "options": [
+      {
+       "subject": "심화 영어",
+       "area": "영어",
+       "category": "진로선택",
+       "credits": 2
+      },
+      {
+       "subject": "스포츠 문화",
+       "area": "체육",
+       "category": "진로선택",
+       "credits": 1
+      }
+     ]
+    }
+   ],
+   "curriculum": "2022",
+   "note": "편제표에서 읽지 못한 2학년 과목 12개를 2026학년도 1학기 성적 공시로 채웠습니다. 2학기에만 여는 과목은 빠져 있을 수 있습니다."
+  },
+  {
    "trackId": "y2015",
    "label": "2015 개정 (입학연도 미상)",
    "phases": [
@@ -69,91 +209,73 @@
        "subject": "문학Ⅰ",
        "area": "국어",
        "category": "진로선택",
-       "credits": 3.0
+       "credits": 3
       },
       {
        "subject": "문학Ⅱ",
        "area": "국어",
        "category": "진로선택",
-       "credits": 3.0
+       "credits": 3
       },
       {
        "subject": "경제",
        "area": "사회",
        "category": "진로선택",
-       "credits": 3.0
+       "credits": 3
       },
       {
        "subject": "고급영문법",
        "area": "사회",
        "category": "진로선택",
-       "credits": 2.0
+       "credits": 2
       },
       {
        "subject": "고급영어독해",
        "area": "영어",
        "category": "진로선택",
-       "credits": 2.0
+       "credits": 2
       },
       {
        "subject": "영어회화Ⅰ",
        "area": "영어",
        "category": "진로선택",
-       "credits": 1.0
+       "credits": 1
       },
       {
        "subject": "영어회화Ⅱ",
        "area": "영어",
        "category": "진로선택",
-       "credits": 1.0
+       "credits": 1
       },
       {
        "subject": "체육Ⅲ",
        "area": "체육",
        "category": "진로선택",
-       "credits": 1.0
+       "credits": 1
       },
       {
        "subject": "체육Ⅳ",
        "area": "체육",
        "category": "진로선택",
-       "credits": 1.0
-      },
-      {
-       "subject": "중국어",
-       "area": "제2외국어",
-       "category": "일반선택",
-       "credits": null
-      },
-      {
-       "subject": "일본어",
-       "area": "제2외국어",
-       "category": "일반선택",
-       "credits": null
-      },
-      {
-       "subject": "스페인어",
-       "area": "제2외국어",
-       "category": "일반선택",
-       "credits": null
+       "credits": 1
       },
       {
        "subject": "심화자율연구Ⅰ",
        "area": "기타",
        "category": "진로선택",
-       "credits": 5.0
+       "credits": 5
       },
       {
        "subject": "심화자율연구Ⅱ",
        "area": "기타",
        "category": "진로선택",
-       "credits": 5.0
+       "credits": 5
       },
       {
        "subject": "졸업논문연구",
        "area": "기타",
        "category": "진로선택",
-       "credits": 2.0
+       "credits": 2
       }
      ]
     },
@@ -168,78 +290,217 @@
        "subject": "독서와 개인",
        "area": "국어",
        "category": "진로선택",
-       "credits": 2.0
+       "credits": 2
       },
       {
        "subject": "독서와 사회",
        "area": "국어",
        "category": "진로선택",
-       "credits": 2.0
+       "credits": 2
       },
       {
        "subject": "세계사",
        "area": "사회",
        "category": "일반선택",
-       "credits": 2.0
+       "credits": 2
       },
       {
        "subject": "정치와 법",
        "area": "사회",
        "category": "일반선택",
-       "credits": 2.0
-      },
-      {
-       "subject": "심화 영어",
-       "area": "영어",
-       "category": "진로선택",
-       "credits": 2.0
+       "credits": 2
       },
       {
        "subject": "시사영어",
        "area": "영어",
        "category": "진로선택",
-       "credits": 2.0
+       "credits": 2
       },
       {
        "subject": "운동과 건강",
        "area": "체육",
        "category": "일반선택",
-       "credits": 1.0
-      },
-      {
-       "subject": "스포츠 문화",
-       "area": "체육",
-       "category": "진로선택",
-       "credits": 1.0
-      },
-      {
-       "subject": "중국어",
-       "area": "제2외국어",
-       "category": "일반선택",
-       "credits": null
-      },
-      {
-       "subject": "일본어",
-       "area": "제2외국어",
-       "category": "일반선택",
-       "credits": null
-      },
-      {
-       "subject": "스페인어",
-       "area": "제2외국어",
-       "category": "일반선택",
-       "credits": null
+       "credits": 1
       },
       {
        "subject": "졸업논문연구",
        "area": "기타",
        "category": "진로선택",
-       "credits": 2.0
+       "credits": 2
+      },
+      {
+       "subject": "미분 방정식",
+       "area": "기타",
+       "category": "일반선택",
+       "credits": 3,
+       "from": "성적공시"
+      },
+      {
+       "subject": "정수론",
+       "area": "기타",
+       "category": "진로선택",
+       "credits": 3,
+       "from": "성적공시"
+      },
+      {
+       "subject": "식물 생리학",
+       "area": "기타",
+       "category": "일반선택",
+       "credits": 3,
+       "from": "성적공시"
+      },
+      {
+       "subject": "일반물리학Ⅱ",
+       "area": "과학",
+       "category": "일반선택",
+       "credits": 3,
+       "from": "성적공시"
+      },
+      {
+       "subject": "일반물리학실험Ⅱ",
+       "area": "과학",
+       "category": "일반선택",
+       "credits": 1,
+       "from": "성적공시"
+      },
+      {
+       "subject": "일반화학Ⅱ",
+       "area": "과학",
+       "category": "진로선택",
+       "credits": 3,
+       "from": "성적공시"
+      },
+      {
+       "subject": "일반화학실험Ⅱ",
+       "area": "과학",
+       "category": "일반선택",
+       "credits": 1,
+       "from": "성적공시"
+      },
+      {
+       "subject": "미적분학Ⅱ",
+       "area": "수학",
+       "category": "일반선택",
+       "credits": 3,
+       "from": "성적공시"
+      },
+      {
+       "subject": "수학 세미나Ⅰ",
+       "area": "수학",
+       "category": "진로선택",
+       "credits": 4,
+       "from": "성적공시"
+      },
+      {
+       "subject": "일반생명과학Ⅱ",
+       "area": "과학",
+       "category": "일반선택",
+       "credits": 3,
+       "from": "성적공시"
+      },
+      {
+       "subject": "물리화학",
+       "area": "과학",
+       "category": "일반선택",
+       "credits": 3,
+       "from": "성적공시"
+      },
+      {
+       "subject": "일반생명과학실험Ⅱ",
+       "area": "과학",
+       "category": "일반선택",
+       "credits": 1,
+       "from": "성적공시"
+      },
+      {
+       "subject": "정보과학프로젝트",
+       "area": "정보",
+       "category": "일반선택",
+       "credits": 3,
+       "from": "성적공시"
+      },
+      {
+       "subject": "기업가정신 및 기술창업교육",
+       "area": "기술",
+       "category": "일반선택",
+       "credits": 2,
+       "from": "성적공시"
+      },
+      {
+       "subject": "동물생리학",
+       "area": "기타",
+       "category": "일반선택",
+       "credits": 3,
+       "from": "성적공시"
+      },
+      {
+       "subject": "자료구조와 알고리즘",
+       "area": "기타",
+       "category": "진로선택",
+       "credits": 3,
+       "from": "성적공시"
+      },
+      {
+       "subject": "해석역학의 이해",
+       "area": "과학",
+       "category": "일반선택",
+       "credits": 3,
+       "from": "성적공시"
+      },
+      {
+       "subject": "전통과학 프로젝트",
+       "area": "과학",
+       "category": "일반선택",
+       "credits": 2,
+       "from": "성적공시"
+      },
+      {
+       "subject": "생명과학 최신 연구 동향",
+       "area": "과학",
+       "category": "일반선택",
+       "credits": 2,
+       "from": "성적공시"
+      },
+      {
+       "subject": "환경융합탐구",
+       "area": "기타",
+       "category": "일반선택",
+       "credits": 2,
+       "from": "성적공시"
+      },
+      {
+       "subject": "집합론과 군론",
+       "area": "기타",
+       "category": "일반선택",
+       "credits": 3,
+       "from": "성적공시"
+      },
+      {
+       "subject": "공학물리 프로젝트",
+       "area": "과학",
+       "category": "일반선택",
+       "credits": 3,
+       "from": "성적공시"
+      },
+      {
+       "subject": "유기분석",
+       "area": "기타",
+       "category": "일반선택",
+       "credits": 3,
+       "from": "성적공시"
+      },
+      {
+       "subject": "그린 에너지 메이커",
+       "area": "과학",
+       "category": "일반선택",
+       "credits": 3,
+       "from": "성적공시"
       }
      ]
     }
    ],
-   "curriculum": "2015"
+   "curriculum": "2015",
+   "note": "편제표에서 읽지 못한 3학년 과목 24개를 2026학년도 1학기 성적 공시로 채웠습니다. 2학기에만 여는 과목은 빠져 있을 수 있습니다."
   }
  ],
  "achievement": {
@@ -345,7 +606,7 @@
     "subject": "지구과학Ⅰ",
     "credits": 3,
     "sem1": {
-     "avg": 83.0,
+     "avg": 83,
      "A": null,
      "B": null,
      "dist": {}
@@ -359,7 +620,7 @@
     "subject": "체육Ⅰ",
     "credits": 1,
     "sem1": {
-     "avg": 89.0,
+     "avg": 89,
      "A": null,
      "B": null,
      "dist": {}
@@ -401,7 +662,7 @@
     "subject": "정보과학Ⅰ",
     "credits": 2,
     "sem1": {
-     "avg": 84.0,
+     "avg": 84,
      "A": null,
      "B": null,
      "dist": {}
@@ -429,7 +690,7 @@
     "subject": "생명과학실험Ⅰ",
     "credits": 1,
     "sem1": {
-     "avg": 88.0,
+     "avg": 88,
      "A": null,
      "B": null,
      "dist": {}
@@ -541,7 +802,7 @@
     "subject": "체육Ⅲ",
     "credits": 1,
     "sem1": {
-     "avg": 88.0,
+     "avg": 88,
      "A": null,
      "B": null,
      "dist": {}
@@ -849,7 +1110,7 @@
     "subject": "정보과학프로젝트",
     "credits": 3,
     "sem1": {
-     "avg": 95.0,
+     "avg": 95,
      "A": null,
      "B": null,
      "dist": {}
@@ -919,7 +1180,7 @@
     "subject": "해석역학의 이해",
     "credits": 3,
     "sem1": {
-     "avg": 91.0,
+     "avg": 91,
      "A": null,
      "B": null,
      "dist": {}
@@ -933,7 +1194,7 @@
     "subject": "전통과학 프로젝트",
     "credits": 2,
     "sem1": {
-     "avg": 92.0,
+     "avg": 92,
      "A": null,
      "B": null,
      "dist": {}
@@ -1044,9 +1305,10 @@
   "byArea": {},
   "coreAvg": null,
   "coreArate": null,
-  "elective23": 27,
+  "elective23": 41,
   "source": "2026학년도 1학기 교과별 학업성취 사항에서 집계 (학점 가중 평균)",
-  "confidence": "학교알리미 공시 집계 — 수강자수가 공개되지 않아 학점으로 가중한 근사치"
+  "confidence": "학교알리미 공시 집계 — 수강자수가 공개되지 않아 학점으로 가중한 근사치",
+  "elective23Basis": "1학기"
  },
  "creditPlan": {
   "source": "학교알리미 교육과정 편성·운영(2-가) 첨부 학점배당표 · 2015 개정 (입학연도 미상)",
@@ -1078,13 +1340,13 @@
      "credits": "3"
     },
     {
-     "subject": "체육Ⅰ",
+     "subject": "체육1",
      "area": "체육",
      "category": "진로선택",
      "credits": "1"
     },
     {
-     "subject": "체육Ⅱ",
+     "subject": "체육2",
      "area": "체육",
      "category": "진로선택",
      "credits": "1"
@@ -1308,7 +1570,7 @@
      "credits": "1"
     },
     {
-     "subject": "미분과 적분",
+     "subject": "미분과적분",
      "area": "기타",
      "category": "전문교과",
      "credits": "4"
@@ -1344,7 +1606,7 @@
      "credits": "3"
     },
     {
-     "subject": "인공지능 프로그래밍",
+     "subject": "인공지능프로그래밍",
      "area": "정보",
      "category": "전문교과",
      "credits": "2"

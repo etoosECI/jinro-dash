@@ -273,85 +273,85 @@
        "subject": "스포츠 문화",
        "area": "체육",
        "category": "일반선택",
-       "credits": 1.0
+       "credits": 1
       },
       {
        "subject": "운동과 건강",
        "area": "체육",
        "category": "일반선택",
-       "credits": 3.0
+       "credits": 3
       },
       {
        "subject": "음악과 미디어",
        "area": "예술",
        "category": "융합선택",
-       "credits": 4.0
+       "credits": 4
       },
       {
        "subject": "정보",
        "area": "정보",
        "category": "일반선택",
-       "credits": 8.0
+       "credits": 8
       },
       {
        "subject": "소프트웨어와 생활",
        "area": "정보",
        "category": "융합선택",
-       "credits": 4.0
+       "credits": 4
       },
       {
        "subject": "보건",
        "area": "교양",
        "category": "진로선택",
-       "credits": 3.0
+       "credits": 3
       },
       {
        "subject": "중장비운영",
        "area": "기타",
        "category": "진로선택",
-       "credits": 4.0
+       "credits": 4
       },
       {
        "subject": "건설기계운전",
        "area": "기타",
        "category": "진로선택",
-       "credits": 2.0
+       "credits": 2
       },
       {
        "subject": "음악 감상과 비평",
        "area": "예술",
        "category": "진로선택",
-       "credits": 2.0
+       "credits": 2
       },
       {
        "subject": "심리학",
        "area": "교양",
        "category": "일반선택",
-       "credits": 2.0
+       "credits": 2
       },
       {
        "subject": "첨단농업용기계설치정비",
        "area": "기타",
        "category": "진로선택",
-       "credits": 2.0
+       "credits": 2
       },
       {
        "subject": "농업기계운전・작업",
        "area": "기타",
        "category": "진로선택",
-       "credits": 8.0
+       "credits": 8
       },
       {
        "subject": "농업용기계설치정비",
        "area": "기타",
        "category": "진로선택",
-       "credits": 4.0
+       "credits": 4
       },
       {
        "subject": "무인기운용",
        "area": "기타",
        "category": "진로선택",
-       "credits": 6.0
+       "credits": 6
       }
      ]
     },
@@ -366,19 +366,19 @@
        "subject": "스포츠 과학",
        "area": "체육",
        "category": "일반선택",
-       "credits": 1.0
+       "credits": 1
       },
       {
        "subject": "운동과 건강",
        "area": "체육",
        "category": "일반선택",
-       "credits": 1.0
+       "credits": 1
       },
       {
-       "subject": "성공적인직업생활",
+       "subject": "성공적인 직업 생활",
        "area": "기타",
        "category": "진로선택",
-       "credits": 4.0
+       "credits": 4
       },
       {
        "subject": "식품가공기술",
@@ -396,16 +396,16 @@
        "subject": "농산물유통관리",
        "area": "기타",
        "category": "진로선택",
-       "credits": 6.0
+       "credits": 6
       },
       {
        "subject": "농업용기계설치정비",
        "area": "기타",
        "category": "진로선택",
-       "credits": 8.0
+       "credits": 8
       },
       {
-       "subject": "전자회로",
+       "subject": "전자 회로",
        "area": "기타",
        "category": "진로선택",
        "credits": null
@@ -426,7 +426,7 @@
        "subject": "창구사무",
        "area": "기타",
        "category": "진로선택",
-       "credits": 7.0
+       "credits": 7
       },
       {
        "subject": "전자상거래실무",
@@ -480,7 +480,7 @@
      "credits": "3"
     },
     {
-     "subject": "한국사2",
+     "subject": "한국사Ⅱ",
      "area": "사회",
      "category": "공통과목",
      "credits": "3"
@@ -522,7 +522,7 @@
      "credits": "3"
     },
     {
-     "subject": "농업이해",
+     "subject": "농업 이해",
      "area": "기타",
      "category": "전문교과",
      "credits": "3"
@@ -552,57 +552,9 @@
      "credits": "6"
     },
     {
-     "subject": "수학",
-     "area": "수학",
-     "category": "공통과목",
-     "credits": "8"
-    },
-    {
-     "subject": "영어",
-     "area": "영어",
-     "category": "공통과목",
-     "credits": "8"
-    },
-    {
-     "subject": "한국사",
-     "area": "한국사",
-     "category": "공통과목",
-     "credits": "8"
-    },
-    {
-     "subject": "통합과학",
-     "area": "과학",
-     "category": "공통과목",
-     "credits": "8"
-    },
-    {
-     "subject": "체육",
-     "area": "체육",
-     "category": "일반선택",
-     "credits": "4"
-    },
-    {
-     "subject": "식품과학",
-     "area": "과학",
-     "category": "전문교과",
-     "credits": "4"
-    },
-    {
-     "subject": "농업기초기술",
-     "area": "기술",
-     "category": "일반선택",
-     "credits": "4"
-    },
-    {
      "subject": "식품가공기술",
      "area": "기술",
      "category": "진로선택",
-     "credits": "4"
-    },
-    {
-     "subject": "농업 이해",
-     "area": "기타",
-     "category": "전문교과",
      "credits": "4"
     },
     {
@@ -624,7 +576,7 @@
      "credits": "5"
     },
     {
-     "subject": "전기·전자일반",
+     "subject": "전기·전자 일반",
      "area": "기타",
      "category": "전문교과",
      "credits": "5"
@@ -685,24 +637,6 @@
     },
     {
      "subject": "기업과 경영",
-     "area": "기타",
-     "category": "전문교과",
-     "credits": "4"
-    },
-    {
-     "subject": "상업경제",
-     "area": "사회",
-     "category": "전문교과",
-     "credits": "6"
-    },
-    {
-     "subject": "회계원리",
-     "area": "기타",
-     "category": "전문교과",
-     "credits": "6"
-    },
-    {
-     "subject": "사무관리",
      "area": "기타",
      "category": "전문교과",
      "credits": "4"
@@ -776,7 +710,7 @@
      "credits": "5"
     },
     {
-     "subject": "식품 가공 기술",
+     "subject": "식품가공기술",
      "area": "기술",
      "category": "전문교과",
      "credits": "7"
@@ -818,18 +752,6 @@
      "credits": "-"
     },
     {
-     "subject": "국어",
-     "area": "국어",
-     "category": "공통과목",
-     "credits": "8"
-    },
-    {
-     "subject": "통합사회",
-     "area": "사회",
-     "category": "공통과목",
-     "credits": "8"
-    },
-    {
      "subject": "음악 감상과 비평",
      "area": "예술",
      "category": "진로선택",
@@ -842,31 +764,25 @@
      "credits": "2"
     },
     {
-     "subject": "식품위생",
-     "area": "기타",
-     "category": "전문교과",
-     "credits": "5"
-    },
-    {
      "subject": "제과",
      "area": "기타",
      "category": "전문교과",
      "credits": "7"
     },
     {
-     "subject": "한국조리",
+     "subject": "한국 조리",
      "area": "기타",
      "category": "전문교과",
      "credits": "-"
     },
     {
-     "subject": "농업 기계 운전 작업",
+     "subject": "농업기계운전작업",
      "area": "기타",
      "category": "전문교과",
      "credits": "5"
     },
     {
-     "subject": "농업용 기계 설치·정비",
+     "subject": "농업용 기계 설치ㆍ정비",
      "area": "기타",
      "category": "전문교과",
      "credits": "4"
@@ -878,7 +794,7 @@
      "credits": "-"
     },
     {
-     "subject": "음료·주류 가공",
+     "subject": "음료ㆍ주류 가공",
      "area": "기타",
      "category": "전문교과",
      "credits": "4"
@@ -888,12 +804,6 @@
      "area": "기타",
      "category": "진로선택",
      "credits": "2"
-    },
-    {
-     "subject": "스마트팜 운영",
-     "area": "기타",
-     "category": "전문교과",
-     "credits": "-"
     },
     {
      "subject": "농업기계운전・작업",
@@ -920,19 +830,7 @@
      "credits": "7"
     },
     {
-     "subject": "소형 무인기 정비",
-     "area": "기타",
-     "category": "전문교과",
-     "credits": "-"
-    },
-    {
-     "subject": "전기회로",
-     "area": "기타",
-     "category": "전문교과",
-     "credits": "6"
-    },
-    {
-     "subject": "소형무인기 정비",
+     "subject": "소형무인기정비",
      "area": "기타",
      "category": "전문교과",
      "credits": "-"
@@ -944,7 +842,7 @@
      "credits": "6"
     },
     {
-     "subject": "회계 정보 처리 시스템",
+     "subject": "회계정보처리 시스템",
      "area": "정보",
      "category": "전문교과",
      "credits": "6"
@@ -962,28 +860,10 @@
      "credits": "6"
     },
     {
-     "subject": "기업 자원 통합 관리",
+     "subject": "기업 자원 통합관리",
      "area": "기타",
      "category": "전문교과",
      "credits": "6"
-    },
-    {
-     "subject": "금융일반",
-     "area": "사회",
-     "category": "전문교과",
-     "credits": "5"
-    },
-    {
-     "subject": "회계정보처리시스템",
-     "area": "정보",
-     "category": "전문교과",
-     "credits": "-"
-    },
-    {
-     "subject": "사무행정",
-     "area": "기타",
-     "category": "전문교과",
-     "credits": "-"
     }
    ],
    "3": [
@@ -994,7 +874,7 @@
      "credits": "1"
     },
     {
-     "subject": "성공적인 직업생활",
+     "subject": "성공적인 직업 생활",
      "area": "기타",
      "category": "전문교과",
      "credits": "6"
@@ -1018,7 +898,7 @@
      "credits": "8"
     },
     {
-     "subject": "음료·주류 가공",
+     "subject": "음료ㆍ주류 가공",
      "area": "기타",
      "category": "전문교과",
      "credits": "3"
@@ -1030,13 +910,13 @@
      "credits": "8"
     },
     {
-     "subject": "김치·반찬 가공",
+     "subject": "김치ㆍ반찬 가공",
      "area": "기타",
      "category": "전문교과",
      "credits": "-"
     },
     {
-     "subject": "식품 가공 기술",
+     "subject": "식품가공기술",
      "area": "기술",
      "category": "전문교과",
      "credits": "7"
@@ -1048,31 +928,13 @@
      "credits": "1"
     },
     {
-     "subject": "성공적인직업생활",
-     "area": "기타",
-     "category": "진로선택",
-     "credits": "4"
-    },
-    {
-     "subject": "식품가공기술",
-     "area": "기술",
-     "category": "진로선택",
-     "credits": "-"
-    },
-    {
-     "subject": "떡제조",
-     "area": "기타",
-     "category": "전문교과",
-     "credits": "4"
-    },
-    {
      "subject": "생산 자재",
      "area": "기타",
      "category": "전문교과",
      "credits": "6"
     },
     {
-     "subject": "농업 기계 공작",
+     "subject": "농업기계공작",
      "area": "기타",
      "category": "전문교과",
      "credits": "6"
@@ -1096,7 +958,7 @@
      "credits": "-"
     },
     {
-     "subject": "농업용 기계 설치·정비",
+     "subject": "농업용 기계 설치ㆍ정비",
      "area": "기타",
      "category": "전문교과",
      "credits": "-"
@@ -1108,27 +970,15 @@
      "credits": "7"
     },
     {
-     "subject": "디지털과 직업생활",
+     "subject": "디지털과 직업 생활",
      "area": "기타",
      "category": "전문교과",
      "credits": "3"
     },
     {
-     "subject": "채소재배",
+     "subject": "중장비운영",
      "area": "기타",
      "category": "전문교과",
-     "credits": "-"
-    },
-    {
-     "subject": "중장비 운영",
-     "area": "기타",
-     "category": "전문교과",
-     "credits": "-"
-    },
-    {
-     "subject": "농업기계공작",
-     "area": "기타",
-     "category": "진로선택",
      "credits": "-"
     },
     {
@@ -1156,7 +1006,7 @@
      "credits": "-"
     },
     {
-     "subject": "전자회로",
+     "subject": "전자 회로",
      "area": "기타",
      "category": "진로선택",
      "credits": "-"
@@ -1198,42 +1048,71 @@
      "credits": "8"
     },
     {
-     "subject": "전자 상거래 실무",
+     "subject": "전자상거래실무",
      "area": "기타",
      "category": "전문교과",
      "credits": "7"
-    },
-    {
-     "subject": "창구 사무",
-     "area": "기타",
-     "category": "전문교과",
-     "credits": "7"
-    },
-    {
-     "subject": "전자상거래 실무",
-     "area": "기타",
-     "category": "전문교과",
-     "credits": "7"
-    },
-    {
-     "subject": "회계실무",
-     "area": "기타",
-     "category": "전문교과",
-     "credits": "-"
     },
     {
      "subject": "창구사무",
      "area": "기타",
-     "category": "진로선택",
+     "category": "전문교과",
      "credits": "7"
-    },
-    {
-     "subject": "전자상거래실무",
-     "area": "기타",
-     "category": "진로선택",
-     "credits": "-"
     }
    ]
+  },
+  "alt": {
+   "source": "학교알리미 교육과정 편성·운영(2-가) 첨부 학점배당표 · 2022 개정 (입학연도 미상)",
+   "label": "2015 개정 (입학연도 미상)",
+   "byGrade": {
+    "1": [
+     {
+      "subject": "수학",
+      "area": "수학",
+      "category": "공통과목",
+      "credits": "8"
+     },
+     {
+      "subject": "영어",
+      "area": "영어",
+      "category": "공통과목",
+      "credits": "8"
+     },
+     {
+      "subject": "한국사",
+      "area": "한국사",
+      "category": "공통과목",
+      "credits": "8"
+     },
+     {
+      "subject": "통합과학",
+      "area": "과학",
+      "category": "공통과목",
+      "credits": "8"
+     },
+     {
+      "subject": "체육",
+      "area": "체육",
+      "category": "일반선택",
+      "credits": "4"
+     }
+    ],
+    "2": [
+     {
+      "subject": "국어",
+      "area": "국어",
+      "category": "공통과목",
+      "credits": "8"
+     },
+     {
+      "subject": "통합사회",
+      "area": "사회",
+      "category": "공통과목",
+      "credits": "8"
+     }
+    ],
+    "3": []
+   }
   }
  }
 }

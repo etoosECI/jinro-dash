@@ -231,7 +231,7 @@ out = {
  ],
  'schools': schools,
 }
-json.dump(out, open('/home/claude/jinro-dash/data/snu-analysis.json', 'w'), ensure_ascii=False, indent=1)
+json.dump(out, open('./data/snu-analysis.json', 'w'), ensure_ascii=False, indent=1)
 for c in corr:
     if c['target'] == 'susiRate': print(c)
 print(len(schools), 'schools written')

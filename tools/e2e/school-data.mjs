@@ -1,0 +1,53 @@
+/* 학교 자료·검색 점검
+   ① 줄임말·지역 검색  ② 여러 학교를 열어 편제·성적·비교표가 그려지는지
+   ③ 3학년 편제가 없는 학교 안내  ④ 합쳐진 학교의 옛 주소  ⑤ 다른 교육과정 과목이 섞이지 않는지
+   실행: python3 -m http.server 8899  →  node tools/e2e/school-data.mjs */
+import { chromium } from '/tmp/node_modules/playwright/index.mjs';
+import fs from 'node:fs';
+const BASE = process.env.BASE || 'http://localhost:8899/';
+const browser = await chromium.launch({ executablePath: '/opt/pw-browsers/chromium' });
+const page = await browser.newPage({ viewport: { width: 1300, height: 1000 } });
+const errs = []; let fail = 0;
+page.on('console', m => { if (m.type() === 'error') errs.push(m.text()); });
+page.on('pageerror', e => errs.push(e.message));
+const ok = (name, cond, extra) => { if (!cond) fail++; console.log((cond ? '✅ ' : '❌ ') + name + (extra ? ' — ' + extra : '')); };
+
+await page.goto(BASE, { waitUntil: 'networkidle' });
+await page.check('#nameConsent'); await page.fill('#nameInput', '점검용'); await page.click('#toSchool');
+const search = async q => { await page.fill('#schoolSearch', q); await page.waitForTimeout(220); return page.locator('#acList button').allInnerTexts(); };
+for (const [q, want] of [['경기여고', '경기여자고등학교'], ['중대부고', '중앙대학교사범대학부속고등학교'], ['단대부고', '단국대사대부고'], ['외대부고', '용인한국외국어대학교부설고등학교'],
+  ['휘문고', '휘문고등학교'], ['숙명여고', '숙명여자고등학교'], ['영동고', '영동고등학교'], ['천안 북일고', '북일고등학교'], ['장성고', '장성고등학교'], ['서초구 청담고', '청담고등학교']]) {
+  const r = await search(q); ok(`검색 "${q}"`, r[0] && r[0].includes(want), r.slice(0, 3).map(x => x.replace(/\s+/g, ' ')).join(' | '));
+}
+ok('검색 결과가 많을 때 안내', (await search('여자고')).some(x => /외 \d+곳/.test(x)));
+ok('없는 학교', (await search('가나다라고')).some(x => x.includes('일치하는 학교가 없습니다')));
+
+const regions = JSON.parse(fs.readFileSync('data/regions.json', 'utf8'));
+const all = regions.sido.flatMap(s => s.sigungu.flatMap(g => g.schools));
+/* 모든 시·도에서 고르게 뽑아 연다 */
+const pick = regions.sido.flatMap(s => { const l = s.sigungu.flatMap(g => g.schools); return [0, .35, .7].map(f => l[Math.floor(l.length * f)]); });
+const open = async p => { await page.evaluate(q => {
+  const R = document.querySelector('#schoolSel'); const o = new Option('x', q); R.add(o); R.value = q; R.onchange(); }, p); await page.waitForTimeout(90); };
+let drawn = 0;
+for (const s of pick) {
+  await open(s.path);
+  const r = await page.evaluate(() => ({ t: document.querySelector('#hSchool').textContent, n: document.querySelectorAll('#currGrid .pill').length, c: document.querySelectorAll('#achBody .scard').length }));
+  if (r.t.includes(s.name) && r.n > 0 && (!s.hasAchievement || r.c > 0)) drawn++; else console.log('   그려지지 않음:', s.name, JSON.stringify(r));
+}
+ok('학교 화면', drawn === pick.length, `${drawn}/${pick.length}교`);
+
+const est = all.find(s => s.name === '북일고등학교');
+await open(est.path);
+ok('3학년 편제 미확보 안내', (await page.innerText('#currGrid')).includes('아직 확보하지 못했습니다'));
+ok('1학기만 센 과목 수는 판정하지 않음', (await page.innerText('#compareBoard')).includes('1학기만'));
+const [from, to] = Object.entries(regions.redirects)[0];
+await open(from);
+ok('합쳐진 학교의 옛 주소', (await page.innerText('#hSchool')).includes(all.find(s => s.path === to).name));
+await open(all.find(s => s.name === '부산강서고등학교').path);
+const chips = await page.locator('#currGrid .pill').allInnerTexts();
+ok('2022 과정에 2015 과목이 없음', !chips.some(x => ['수학Ⅰ', '물리학Ⅰ', '사회·문화', '언어와 매체'].includes(x)) && chips.includes('대수'), `${chips.length}과목`);
+await page.screenshot({ path: '/tmp/shots/sd-gangseo.png', fullPage: true });
+await open(est.path); await page.screenshot({ path: '/tmp/shots/sd-bukil.png', fullPage: true });
+ok('콘솔 오류 없음', !errs.length, errs.slice(0, 3).join(' / '));
+await browser.close();
+process.exit(fail ? 1 : 0);

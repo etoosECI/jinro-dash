@@ -103,31 +103,31 @@
        "subject": "운동과 건강",
        "area": "체육",
        "category": "일반선택",
-       "credits": 2.0
+       "credits": 2
       },
       {
        "subject": "강원의 역사와 문화",
        "area": "사회",
        "category": "진로선택",
-       "credits": 2.0
+       "credits": 2
       },
       {
        "subject": "반려동물관리",
        "area": "기타",
        "category": "진로선택",
-       "credits": 4.0
+       "credits": 4
       },
       {
-       "subject": "친환경농업",
+       "subject": "친환경 농업",
        "area": "기타",
        "category": "진로선택",
-       "credits": 4.0
+       "credits": 4
       },
       {
        "subject": "조경식물관리",
        "area": "기타",
        "category": "진로선택",
-       "credits": 4.0
+       "credits": 4
       },
       {
        "subject": "과수재배",
@@ -145,52 +145,52 @@
        "subject": "농업기계운전작업",
        "area": "기타",
        "category": "진로선택",
-       "credits": 8.0
+       "credits": 8
       },
       {
        "subject": "식품가공기술",
        "area": "기술",
        "category": "진로선택",
-       "credits": 8.0
+       "credits": 8
       },
       {
        "subject": "춘천공동실습소",
        "area": "기타",
        "category": "진로선택",
-       "credits": 4.0
+       "credits": 4
       },
       {
        "subject": "강릉공동실습소",
        "area": "기타",
        "category": "진로선택",
-       "credits": 4.0
+       "credits": 4
       },
       {
        "subject": "태백공동실습소",
        "area": "기타",
        "category": "진로선택",
-       "credits": 4.0
+       "credits": 4
       },
       {
        "subject": "홍천공동실습소",
        "area": "기타",
        "category": "진로선택",
-       "credits": 4.0
+       "credits": 4
       },
       {
-       "subject": "한우사육",
+       "subject": "한우 사육",
        "area": "기타",
        "category": "진로선택",
        "credits": null
       },
       {
-       "subject": "돼지사육",
+       "subject": "돼지 사육",
        "area": "기타",
        "category": "진로선택",
        "credits": null
       },
       {
-       "subject": "가금사육",
+       "subject": "가금 사육",
        "area": "기타",
        "category": "진로선택",
        "credits": null
@@ -199,25 +199,19 @@
        "subject": "스포츠 생활1",
        "area": "체육",
        "category": "융합선택",
-       "credits": 2.0
+       "credits": 2
       },
       {
        "subject": "음악",
        "area": "예술",
        "category": "일반선택",
-       "credits": 3.0
+       "credits": 3
       },
       {
        "subject": "음악 연주와 창작",
        "area": "예술",
        "category": "진로선택",
-       "credits": 3.0
-      },
-      {
-       "subject": "친환경 농업",
-       "area": "기타",
-       "category": "진로선택",
-       "credits": 4.0
+       "credits": 3
       },
       {
        "subject": "종축",
@@ -238,61 +232,55 @@
        "subject": "운동과 건강",
        "area": "체육",
        "category": "일반선택",
-       "credits": 2.0
+       "credits": 2
       },
       {
        "subject": "농창업일반(고시외)",
        "area": "기타",
        "category": "진로선택",
-       "credits": 4.0
+       "credits": 4
       },
       {
-       "subject": "한우사육",
+       "subject": "한우 사육",
        "area": "기타",
        "category": "진로선택",
-       "credits": 8.0
+       "credits": 8
       },
       {
-       "subject": "돼지사육",
+       "subject": "돼지 사육",
        "area": "기타",
        "category": "진로선택",
-       "credits": 8.0
+       "credits": 8
       },
       {
-       "subject": "가금사육",
+       "subject": "가금 사육",
        "area": "기타",
        "category": "진로선택",
-       "credits": 8.0
+       "credits": 8
       },
       {
        "subject": "과수재배",
        "area": "기타",
        "category": "진로선택",
-       "credits": 8.0
+       "credits": 8
       },
       {
        "subject": "화훼재배",
        "area": "기타",
        "category": "진로선택",
-       "credits": 8.0
+       "credits": 8
       },
       {
        "subject": "농업용기계설치정비",
        "area": "기타",
        "category": "진로선택",
-       "credits": 8.0
-      },
-      {
-       "subject": "축산식품가공",
-       "area": "기타",
-       "category": "진로선택",
-       "credits": 4.0
+       "credits": 8
       },
       {
        "subject": "축산 식품 가공",
        "area": "기타",
        "category": "진로선택",
-       "credits": null
+       "credits": 4
       },
       {
        "subject": "농업용 기계 설치ㆍ정비",
@@ -334,49 +322,13 @@
   "byGrade": {
    "1": [
     {
-     "subject": "국어",
-     "area": "국어",
-     "category": "공통과목",
-     "credits": "4"
-    },
-    {
-     "subject": "수학",
-     "area": "수학",
-     "category": "공통과목",
-     "credits": "4"
-    },
-    {
-     "subject": "영어",
-     "area": "영어",
-     "category": "공통과목",
-     "credits": "4"
-    },
-    {
-     "subject": "한국사",
-     "area": "한국사",
-     "category": "공통과목",
-     "credits": "6"
-    },
-    {
-     "subject": "통합과학",
-     "area": "과학",
-     "category": "공통과목",
-     "credits": "8"
-    },
-    {
-     "subject": "체육",
-     "area": "체육",
-     "category": "일반선택",
-     "credits": "4"
-    },
-    {
      "subject": "음악",
      "area": "예술",
      "category": "일반선택",
      "credits": "6"
     },
     {
-     "subject": "농업이해",
+     "subject": "농업 이해",
      "area": "기타",
      "category": "일반선택",
      "credits": "4"
@@ -388,7 +340,7 @@
      "credits": "6"
     },
     {
-     "subject": "성공적인 직업생활",
+     "subject": "성공적인 직업 생활",
      "area": "기타",
      "category": "공통과목",
      "credits": "2"
@@ -454,7 +406,7 @@
      "credits": "3"
     },
     {
-     "subject": "한국사2",
+     "subject": "한국사Ⅱ",
      "area": "사회",
      "category": "공통과목",
      "credits": "3"
@@ -484,25 +436,7 @@
      "credits": "2"
     },
     {
-     "subject": "농업 이해",
-     "area": "기타",
-     "category": "전문교과",
-     "credits": "4"
-    },
-    {
-     "subject": "농업 기초 기술",
-     "area": "기술",
-     "category": "전문교과",
-     "credits": "4"
-    },
-    {
      "subject": "재배",
-     "area": "기타",
-     "category": "전문교과",
-     "credits": "4"
-    },
-    {
-     "subject": "동물 자원",
      "area": "기타",
      "category": "전문교과",
      "credits": "4"
@@ -515,30 +449,6 @@
     }
    ],
    "2": [
-    {
-     "subject": "국어",
-     "area": "국어",
-     "category": "공통과목",
-     "credits": "4"
-    },
-    {
-     "subject": "수학",
-     "area": "수학",
-     "category": "공통과목",
-     "credits": "4"
-    },
-    {
-     "subject": "영어",
-     "area": "영어",
-     "category": "공통과목",
-     "credits": "4"
-    },
-    {
-     "subject": "통합사회",
-     "area": "사회",
-     "category": "공통과목",
-     "credits": "8"
-    },
     {
      "subject": "운동과 건강",
      "area": "체육",
@@ -564,7 +474,7 @@
      "credits": "4"
     },
     {
-     "subject": "친환경농업",
+     "subject": "친환경 농업",
      "area": "기타",
      "category": "진로선택",
      "credits": "4"
@@ -576,7 +486,7 @@
      "credits": "4"
     },
     {
-     "subject": "채소재배",
+     "subject": "채소 재배",
      "area": "기타",
      "category": "전문교과",
      "credits": "-"
@@ -630,19 +540,19 @@
      "credits": "4"
     },
     {
-     "subject": "한우사육",
+     "subject": "한우 사육",
      "area": "기타",
      "category": "진로선택",
      "credits": "-"
     },
     {
-     "subject": "돼지사육",
+     "subject": "돼지 사육",
      "area": "기타",
      "category": "진로선택",
      "credits": "-"
     },
     {
-     "subject": "가금사육",
+     "subject": "가금 사육",
      "area": "기타",
      "category": "진로선택",
      "credits": "-"
@@ -690,27 +600,9 @@
      "credits": "4"
     },
     {
-     "subject": "식품 가공 기술",
-     "area": "기술",
-     "category": "전문교과",
-     "credits": "4"
-    },
-    {
-     "subject": "농업 기계 운전 작업",
-     "area": "기타",
-     "category": "전문교과",
-     "credits": "4"
-    },
-    {
      "subject": "생산 자재",
      "area": "기타",
      "category": "전문교과",
-     "credits": "4"
-    },
-    {
-     "subject": "친환경 농업",
-     "area": "기타",
-     "category": "진로선택",
      "credits": "4"
     },
     {
@@ -746,19 +638,19 @@
      "credits": "4"
     },
     {
-     "subject": "한우사육",
+     "subject": "한우 사육",
      "area": "기타",
      "category": "진로선택",
      "credits": "8"
     },
     {
-     "subject": "돼지사육",
+     "subject": "돼지 사육",
      "area": "기타",
      "category": "진로선택",
      "credits": "8"
     },
     {
-     "subject": "가금사육",
+     "subject": "가금 사육",
      "area": "기타",
      "category": "진로선택",
      "credits": "8"
@@ -776,7 +668,7 @@
      "credits": "8"
     },
     {
-     "subject": "채소재배",
+     "subject": "채소 재배",
      "area": "기타",
      "category": "전문교과",
      "credits": "8"
@@ -794,7 +686,7 @@
      "credits": "-"
     },
     {
-     "subject": "축산식품가공",
+     "subject": "축산 식품 가공",
      "area": "기타",
      "category": "진로선택",
      "credits": "4"
@@ -816,12 +708,6 @@
      "area": "기타",
      "category": "전문교과",
      "credits": "3"
-    },
-    {
-     "subject": "축산 식품 가공",
-     "area": "기타",
-     "category": "진로선택",
-     "credits": "-"
     },
     {
      "subject": "농업용 기계 설치ㆍ정비",
@@ -854,6 +740,77 @@
      "credits": "-"
     }
    ]
+  },
+  "alt": {
+   "source": "학교알리미 교육과정 편성·운영(2-가) 첨부 학점배당표 · 2022 개정 (입학연도 미상)",
+   "label": "2015 개정 (입학연도 미상)",
+   "byGrade": {
+    "1": [
+     {
+      "subject": "국어",
+      "area": "국어",
+      "category": "공통과목",
+      "credits": "4"
+     },
+     {
+      "subject": "수학",
+      "area": "수학",
+      "category": "공통과목",
+      "credits": "4"
+     },
+     {
+      "subject": "영어",
+      "area": "영어",
+      "category": "공통과목",
+      "credits": "4"
+     },
+     {
+      "subject": "한국사",
+      "area": "한국사",
+      "category": "공통과목",
+      "credits": "6"
+     },
+     {
+      "subject": "통합과학",
+      "area": "과학",
+      "category": "공통과목",
+      "credits": "8"
+     },
+     {
+      "subject": "체육",
+      "area": "체육",
+      "category": "일반선택",
+      "credits": "4"
+     }
+    ],
+    "2": [
+     {
+      "subject": "국어",
+      "area": "국어",
+      "category": "공통과목",
+      "credits": "4"
+     },
+     {
+      "subject": "수학",
+      "area": "수학",
+      "category": "공통과목",
+      "credits": "4"
+     },
+     {
+      "subject": "영어",
+      "area": "영어",
+      "category": "공통과목",
+      "credits": "4"
+     },
+     {
+      "subject": "통합사회",
+      "area": "사회",
+      "category": "공통과목",
+      "credits": "8"
+     }
+    ],
+    "3": []
+   }
   }
  }
 }

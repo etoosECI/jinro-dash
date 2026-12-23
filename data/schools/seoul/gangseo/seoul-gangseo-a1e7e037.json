@@ -358,139 +358,121 @@
        "subject": "직무 의사소통",
        "area": "기타",
        "category": "진로선택",
-       "credits": 3.0
+       "credits": 3
       },
       {
        "subject": "직무 수학",
        "area": "수학",
        "category": "진로선택",
-       "credits": 3.0
+       "credits": 3
       },
       {
        "subject": "직무 영어",
        "area": "영어",
        "category": "진로선택",
-       "credits": 3.0
+       "credits": 3
       },
       {
        "subject": "기후변화와 환경생태",
        "area": "과학",
        "category": "융합선택",
-       "credits": 3.0
+       "credits": 3
       },
       {
        "subject": "스포츠 생활1",
        "area": "체육",
        "category": "융합선택",
-       "credits": 2.0
+       "credits": 2
       },
       {
        "subject": "미술",
        "area": "예술",
        "category": "일반선택",
-       "credits": 3.0
+       "credits": 3
       },
       {
        "subject": "음악",
        "area": "예술",
        "category": "일반선택",
-       "credits": 3.0
+       "credits": 3
       },
       {
        "subject": "자동화 설비",
        "area": "기타",
        "category": "진로선택",
-       "credits": 3.0
+       "credits": 3
       },
       {
        "subject": "사물인터넷과 자동화",
        "area": "기타",
        "category": "진로선택",
-       "credits": 4.0
+       "credits": 4
       },
       {
        "subject": "드론제작과 운용",
        "area": "기타",
        "category": "진로선택",
-       "credits": 4.0
+       "credits": 4
       },
       {
        "subject": "문학",
        "area": "국어",
        "category": "일반선택",
-       "credits": 3.0
+       "credits": 3
       },
       {
        "subject": "독서와 작문",
        "area": "국어",
        "category": "일반선택",
-       "credits": 3.0
+       "credits": 3
       },
       {
        "subject": "대수",
        "area": "수학",
        "category": "일반선택",
-       "credits": 3.0
+       "credits": 3
       },
       {
        "subject": "미적분Ⅰ",
        "area": "수학",
        "category": "일반선택",
-       "credits": 3.0
+       "credits": 3
       },
       {
        "subject": "영어Ⅰ",
        "area": "영어",
        "category": "일반선택",
-       "credits": 3.0
+       "credits": 3
       },
       {
        "subject": "영어Ⅱ",
        "area": "영어",
        "category": "일반선택",
-       "credits": 3.0
+       "credits": 3
       },
       {
        "subject": "스포츠 문화",
        "area": "체육",
        "category": "진로선택",
-       "credits": 1.0
+       "credits": 1
       },
       {
        "subject": "스포츠 과학",
        "area": "체육",
        "category": "진로선택",
-       "credits": 1.0
+       "credits": 1
       },
       {
        "subject": "성공적인 직업 생활",
        "area": "기타",
        "category": "진로선택",
-       "credits": 5.0
-      },
-      {
-       "subject": "독서",
-       "area": "국어",
-       "category": "일반선택",
-       "credits": 3.0
-      },
-      {
-       "subject": "수학Ⅰ",
-       "area": "수학",
-       "category": "일반선택",
-       "credits": 3.0
-      },
-      {
-       "subject": "수학Ⅱ",
-       "area": "수학",
-       "category": "일반선택",
-       "credits": 3.0
+       "credits": 5
       },
       {
        "subject": "운동과 건강",
        "area": "체육",
        "category": "일반선택",
-       "credits": 2.0
+       "credits": 2
       }
      ]
     },
@@ -505,78 +487,121 @@
        "subject": "전기 기기 제작",
        "area": "기타",
        "category": "진로선택",
-       "credits": 2.0
+       "credits": 2
       },
       {
        "subject": "전자 제품 생산",
        "area": "기타",
        "category": "진로선택",
-       "credits": 3.0
+       "credits": 3
       },
       {
        "subject": "화법과 언어",
        "area": "국어",
        "category": "일반선택",
-       "credits": 3.0
+       "credits": 3
       },
       {
        "subject": "확률과 통계",
        "area": "수학",
        "category": "일반선택",
-       "credits": 3.0
+       "credits": 3
       },
       {
        "subject": "영어 독해와 작문",
        "area": "영어",
        "category": "일반선택",
-       "credits": 3.0
+       "credits": 3
       },
       {
        "subject": "운동과 건강",
        "area": "체육",
        "category": "진로선택",
-       "credits": 3.0
+       "credits": 3
       },
       {
        "subject": "미술",
        "area": "예술",
        "category": "일반선택",
-       "credits": 2.0
+       "credits": 2
       },
       {
        "subject": "창업 일반",
        "area": "기타",
        "category": "진로선택",
-       "credits": 3.0
+       "credits": 3
       },
       {
        "subject": "비즈니스 커뮤니케이션",
        "area": "기타",
        "category": "진로선택",
-       "credits": 3.0
+       "credits": 3
       },
       {
-       "subject": "전시⋅컨벤션⋅이벤트 실무",
+       "subject": "전시·컨벤션·이벤트 실무",
        "area": "기타",
        "category": "진로선택",
-       "credits": 6.0
+       "credits": 6
       },
       {
-       "subject": "빅 데이터 분석",
+       "subject": "빅데이터 분석",
        "area": "정보",
        "category": "진로선택",
-       "credits": 6.0
-      },
-      {
-       "subject": "화법과 작문",
-       "area": "국어",
-       "category": "일반선택",
-       "credits": 3.0
+       "credits": 6
       }
      ]
     }
    ],
    "curriculum": "2022"
+  },
+  {
+   "trackId": "y2015",
+   "label": "2015 개정 (입학연도 미상)",
+   "phases": [
+    {
+     "phaseId": "g2",
+     "label": "2학년 선택 과목",
+     "grade": 2,
+     "requiredPickCount": null,
+     "totalCredits": null,
+     "options": [
+      {
+       "subject": "독서",
+       "area": "국어",
+       "category": "일반선택",
+       "credits": 3
+      },
+      {
+       "subject": "수학Ⅰ",
+       "area": "수학",
+       "category": "일반선택",
+       "credits": 3
+      },
+      {
+       "subject": "수학Ⅱ",
+       "area": "수학",
+       "category": "일반선택",
+       "credits": 3
+      }
+     ]
+    },
+    {
+     "phaseId": "g3",
+     "label": "3학년 선택 과목",
+     "grade": 3,
+     "requiredPickCount": null,
+     "totalCredits": null,
+     "options": [
+      {
+       "subject": "화법과 작문",
+       "area": "국어",
+       "category": "일반선택",
+       "credits": 3
+      }
+     ]
+    }
+   ],
+   "curriculum": "2015"
   }
  ],
  "achievement": null,
@@ -631,7 +656,7 @@
      "credits": "3"
     },
     {
-     "subject": "한국사2",
+     "subject": "한국사Ⅱ",
      "area": "사회",
      "category": "공통과목",
      "credits": "3"
@@ -733,7 +758,7 @@
      "credits": "6"
     },
     {
-     "subject": "회계 정보 처리 시스템",
+     "subject": "회계정보처리 시스템",
      "area": "정보",
      "category": "전문교과",
      "credits": "3"
@@ -769,7 +794,7 @@
      "credits": "1"
     },
     {
-     "subject": "인공지능 프로그래밍",
+     "subject": "인공지능프로그래밍",
      "area": "정보",
      "category": "전문교과",
      "credits": "4"
@@ -784,42 +809,6 @@
      "subject": "색채 일반",
      "area": "기타",
      "category": "전문교과",
-     "credits": "4"
-    },
-    {
-     "subject": "국어",
-     "area": "국어",
-     "category": "공통과목",
-     "credits": "6"
-    },
-    {
-     "subject": "수학",
-     "area": "수학",
-     "category": "공통과목",
-     "credits": "6"
-    },
-    {
-     "subject": "영어",
-     "area": "영어",
-     "category": "공통과목",
-     "credits": "6"
-    },
-    {
-     "subject": "한국사",
-     "area": "한국사",
-     "category": "공통과목",
-     "credits": "6"
-    },
-    {
-     "subject": "통합과학",
-     "area": "과학",
-     "category": "공통과목",
-     "credits": "6"
-    },
-    {
-     "subject": "체육",
-     "area": "체육",
-     "category": "일반선택",
      "credits": "4"
     },
     {
@@ -1065,7 +1054,7 @@
      "credits": "4"
     },
     {
-     "subject": "광고 콘텐츠 제작",
+     "subject": "광고콘텐츠제작",
      "area": "기타",
      "category": "전문교과",
      "credits": "6"
@@ -1089,34 +1078,10 @@
      "credits": "3"
     },
     {
-     "subject": "응용 프로그래밍 개발",
+     "subject": "응용프로그래밍 개발",
      "area": "정보",
      "category": "전문교과",
      "credits": "4"
-    },
-    {
-     "subject": "독서",
-     "area": "국어",
-     "category": "일반선택",
-     "credits": "3"
-    },
-    {
-     "subject": "수학Ⅰ",
-     "area": "수학",
-     "category": "일반선택",
-     "credits": "3"
-    },
-    {
-     "subject": "수학Ⅱ",
-     "area": "수학",
-     "category": "일반선택",
-     "credits": "3"
-    },
-    {
-     "subject": "통합사회",
-     "area": "사회",
-     "category": "공통과목",
-     "credits": "6"
     },
     {
      "subject": "운동과 건강",
@@ -1187,7 +1152,7 @@
      "credits": "2"
     },
     {
-     "subject": "내선 공사",
+     "subject": "내선공사",
      "area": "기타",
      "category": "전문교과",
      "credits": "4"
@@ -1325,7 +1290,7 @@
      "credits": "6"
     },
     {
-     "subject": "전시⋅컨벤션⋅이벤트 실무",
+     "subject": "전시·컨벤션·이벤트 실무",
      "area": "기타",
      "category": "진로선택",
      "credits": "6"
@@ -1337,7 +1302,7 @@
      "credits": "6"
     },
     {
-     "subject": "빅 데이터 분석",
+     "subject": "빅데이터 분석",
      "area": "정보",
      "category": "진로선택",
      "credits": "6"
@@ -1355,7 +1320,7 @@
      "credits": "6"
     },
     {
-     "subject": "수출입 관리",
+     "subject": "수출입관리",
      "area": "기타",
      "category": "전문교과",
      "credits": "8"
@@ -1373,7 +1338,7 @@
      "credits": "6"
     },
     {
-     "subject": "미디어 콘텐츠 일반",
+     "subject": "미디어콘텐츠일반",
      "area": "예술",
      "category": "전문교과",
      "credits": "2"
@@ -1403,12 +1368,6 @@
      "credits": "6"
     },
     {
-     "subject": "화법과 작문",
-     "area": "국어",
-     "category": "일반선택",
-     "credits": "3"
-    },
-    {
      "subject": "취업 실무 국어",
      "area": "국어",
      "category": "전문교과",
@@ -1427,7 +1386,7 @@
      "credits": "3"
     },
     {
-     "subject": "기업 자원 통합 관리",
+     "subject": "기업 자원 통합관리",
      "area": "기타",
      "category": "전문교과",
      "credits": "6"
@@ -1481,6 +1440,84 @@
      "credits": "8"
     }
    ]
+  },
+  "alt": {
+   "source": "학교알리미 교육과정 편성·운영(2-가) 첨부 학점배당표 · 2022 개정 (입학연도 미상)",
+   "label": "2015 개정 (입학연도 미상)",
+   "byGrade": {
+    "1": [
+     {
+      "subject": "국어",
+      "area": "국어",
+      "category": "공통과목",
+      "credits": "6"
+     },
+     {
+      "subject": "수학",
+      "area": "수학",
+      "category": "공통과목",
+      "credits": "6"
+     },
+     {
+      "subject": "영어",
+      "area": "영어",
+      "category": "공통과목",
+      "credits": "6"
+     },
+     {
+      "subject": "한국사",
+      "area": "한국사",
+      "category": "공통과목",
+      "credits": "6"
+     },
+     {
+      "subject": "통합과학",
+      "area": "과학",
+      "category": "공통과목",
+      "credits": "6"
+     },
+     {
+      "subject": "체육",
+      "area": "체육",
+      "category": "일반선택",
+      "credits": "4"
+     }
+    ],
+    "2": [
+     {
+      "subject": "독서",
+      "area": "국어",
+      "category": "일반선택",
+      "credits": "3"
+     },
+     {
+      "subject": "수학Ⅰ",
+      "area": "수학",
+      "category": "일반선택",
+      "credits": "3"
+     },
+     {
+      "subject": "수학Ⅱ",
+      "area": "수학",
+      "category": "일반선택",
+      "credits": "3"
+     },
+     {
+      "subject": "통합사회",
+      "area": "사회",
+      "category": "공통과목",
+      "credits": "6"
+     }
+    ],
+    "3": [
+     {
+      "subject": "화법과 작문",
+      "area": "국어",
+      "category": "일반선택",
+      "credits": "3"
+     }
+    ]
+   }
   }
  }
 }

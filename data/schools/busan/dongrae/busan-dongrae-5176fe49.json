@@ -32,37 +32,31 @@
        "subject": "문학",
        "area": "국어",
        "category": "일반선택",
-       "credits": 6.0
+       "credits": 6
       },
       {
        "subject": "대수",
        "area": "수학",
        "category": "일반선택",
-       "credits": 6.0
+       "credits": 6
       },
       {
        "subject": "실생활 영어 회화",
        "area": "영어",
        "category": "융합선택",
-       "credits": 6.0
+       "credits": 6
       },
       {
        "subject": "운동과 건강",
        "area": "체육",
        "category": "일반선택",
-       "credits": 2.0
+       "credits": 2
       },
       {
        "subject": "스포츠 생활1",
        "area": "체육",
        "category": "융합선택",
-       "credits": 2.0
-      },
-      {
-       "subject": "일본어Ⅰ",
-       "area": "제2외국어",
-       "category": "일반선택",
-       "credits": 6.0
+       "credits": 2
       },
       {
        "subject": "전기전자과",
@@ -74,7 +68,7 @@
        "subject": "일본어",
        "area": "제2외국어",
        "category": "일반선택",
-       "credits": 6.0
+       "credits": 6
       },
       {
        "subject": "반도체",
@@ -93,24 +87,151 @@
        "area": "기타",
        "category": "진로선택",
        "credits": null
+      }
+     ]
+    },
+    {
+     "phaseId": "g3",
+     "label": "3학년 선택 과목",
+     "grade": 3,
+     "requiredPickCount": null,
+     "totalCredits": null,
+     "options": [
+      {
+       "subject": "산업용 전자기기 하드웨어 개발(전기전자과)",
+       "area": "과학",
+       "category": "진로선택",
+       "credits": 8
+      },
+      {
+       "subject": "기계요소설계(기계자동차과)",
+       "area": "기타",
+       "category": "진로선택",
+       "credits": 8
+      },
+      {
+       "subject": "프로그래밍(전자통신과)",
+       "area": "정보",
+       "category": "진로선택",
+       "credits": 8
+      },
+      {
+       "subject": "전기전자과",
+       "area": "기타",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "스포츠 문화",
+       "area": "체육",
+       "category": "진로선택",
+       "credits": 2
+      },
+      {
+       "subject": "인공지능 기초",
+       "area": "정보",
+       "category": "진로선택",
+       "credits": 3
+      },
+      {
+       "subject": "인공지능 일반(전기전자과, 반도체과)",
+       "area": "정보",
+       "category": "진로선택",
+       "credits": 3
+      },
+      {
+       "subject": "유체 기계(기계자동차과)",
+       "area": "기타",
+       "category": "진로선택",
+       "credits": 3
+      },
+      {
+       "subject": "자동화 설비(기계자동차과)",
+       "area": "기타",
+       "category": "진로선택",
+       "credits": 3
+      },
+      {
+       "subject": "반도체",
+       "area": "기타",
+       "category": "진로선택",
+       "credits": 7
+      },
+      {
+       "subject": "기계자동차과",
+       "area": "기타",
+       "category": "진로선택",
+       "credits": 7
+      },
+      {
+       "subject": "인공지능 일반",
+       "area": "정보",
+       "category": "진로선택",
+       "credits": 3
+      },
+      {
+       "subject": "프로그래밍",
+       "area": "정보",
+       "category": "진로선택",
+       "credits": 3
+      },
+      {
+       "subject": "파이썬프로그래밍",
+       "area": "정보",
+       "category": "진로선택",
+       "credits": 3
+      },
+      {
+       "subject": "자동화 설비",
+       "area": "기타",
+       "category": "진로선택",
+       "credits": 3
+      },
+      {
+       "subject": "전자통신과",
+       "area": "기타",
+       "category": "진로선택",
+       "credits": 7
+      }
+     ]
+    }
+   ],
+   "curriculum": "2022"
+  },
+  {
+   "trackId": "y2015",
+   "label": "2015 개정 (입학연도 미상)",
+   "phases": [
+    {
+     "phaseId": "g2",
+     "label": "2학년 선택 과목",
+     "grade": 2,
+     "requiredPickCount": null,
+     "totalCredits": null,
+     "options": [
+      {
+       "subject": "일본어Ⅰ",
+       "area": "제2외국어",
+       "category": "일반선택",
+       "credits": 6
       },
       {
        "subject": "수학Ⅰ",
        "area": "수학",
        "category": "일반선택",
-       "credits": 3.0
+       "credits": 3
       },
       {
        "subject": "영어 회화",
        "area": "영어",
        "category": "일반선택",
-       "credits": 3.0
+       "credits": 3
       },
       {
        "subject": "체육 탐구",
        "area": "체육",
        "category": "진로선택",
-       "credits": 2.0
+       "credits": 2
       }
      ]
     },
@@ -125,108 +246,12 @@
        "subject": "스포츠 생활",
        "area": "체육",
        "category": "진로선택",
-       "credits": 2.0
-      },
-      {
-       "subject": "산업용 전자기기 하드웨어 개발(전기전자과)",
-       "area": "과학",
-       "category": "진로선택",
-       "credits": 8.0
-      },
-      {
-       "subject": "기계요소설계(기계자동차과)",
-       "area": "기타",
-       "category": "진로선택",
-       "credits": 8.0
-      },
-      {
-       "subject": "프로그래밍(전자통신과)",
-       "area": "정보",
-       "category": "진로선택",
-       "credits": 8.0
-      },
-      {
-       "subject": "전기전자과",
-       "area": "기타",
-       "category": "진로선택",
-       "credits": null
-      },
-      {
-       "subject": "스포츠 문화",
-       "area": "체육",
-       "category": "진로선택",
-       "credits": 2.0
-      },
-      {
-       "subject": "인공지능 기초",
-       "area": "정보",
-       "category": "진로선택",
-       "credits": 3.0
-      },
-      {
-       "subject": "인공지능 일반(전기전자과, 반도체과)",
-       "area": "정보",
-       "category": "진로선택",
-       "credits": 3.0
-      },
-      {
-       "subject": "유체 기계(기계자동차과)",
-       "area": "기타",
-       "category": "진로선택",
-       "credits": 3.0
-      },
-      {
-       "subject": "자동화 설비(기계자동차과)",
-       "area": "기타",
-       "category": "진로선택",
-       "credits": 3.0
-      },
-      {
-       "subject": "반도체",
-       "area": "기타",
-       "category": "진로선택",
-       "credits": 7.0
-      },
-      {
-       "subject": "기계자동차과",
-       "area": "기타",
-       "category": "진로선택",
-       "credits": 7.0
-      },
-      {
-       "subject": "인공지능일반",
-       "area": "정보",
-       "category": "진로선택",
-       "credits": 3.0
-      },
-      {
-       "subject": "프로그래밍",
-       "area": "정보",
-       "category": "진로선택",
-       "credits": 3.0
-      },
-      {
-       "subject": "파이썬프로그래밍",
-       "area": "정보",
-       "category": "진로선택",
-       "credits": 3.0
-      },
-      {
-       "subject": "자동화설비",
-       "area": "기타",
-       "category": "진로선택",
-       "credits": 3.0
-      },
-      {
-       "subject": "전자통신과",
-       "area": "기타",
-       "category": "진로선택",
-       "credits": 7.0
+       "credits": 2
       }
      ]
     }
    ],
-   "curriculum": "2022"
+   "curriculum": "2015"
   }
  ],
  "achievement": null,
@@ -281,7 +306,7 @@
      "credits": "3"
     },
     {
-     "subject": "한국사2",
+     "subject": "한국사Ⅱ",
      "area": "사회",
      "category": "공통과목",
      "credits": "3"
@@ -351,42 +376,6 @@
      "area": "기타",
      "category": "진로선택",
      "credits": "-"
-    },
-    {
-     "subject": "국어",
-     "area": "국어",
-     "category": "공통과목",
-     "credits": "6"
-    },
-    {
-     "subject": "수학",
-     "area": "수학",
-     "category": "공통과목",
-     "credits": "6"
-    },
-    {
-     "subject": "영어",
-     "area": "영어",
-     "category": "공통과목",
-     "credits": "6"
-    },
-    {
-     "subject": "한국사",
-     "area": "한국사",
-     "category": "공통과목",
-     "credits": "2"
-    },
-    {
-     "subject": "통합과학",
-     "area": "과학",
-     "category": "공통과목",
-     "credits": "6"
-    },
-    {
-     "subject": "체육",
-     "area": "체육",
-     "category": "일반선택",
-     "credits": "4"
     }
    ],
    "2": [
@@ -433,12 +422,6 @@
      "credits": "2"
     },
     {
-     "subject": "일본어Ⅰ",
-     "area": "제2외국어",
-     "category": "일반선택",
-     "credits": "6"
-    },
-    {
      "subject": "전기전자과",
      "area": "기타",
      "category": "진로선택",
@@ -467,45 +450,9 @@
      "area": "기타",
      "category": "진로선택",
      "credits": "-"
-    },
-    {
-     "subject": "수학Ⅰ",
-     "area": "수학",
-     "category": "일반선택",
-     "credits": "3"
-    },
-    {
-     "subject": "영어 회화",
-     "area": "영어",
-     "category": "일반선택",
-     "credits": "3"
-    },
-    {
-     "subject": "한국사",
-     "area": "한국사",
-     "category": "공통과목",
-     "credits": "4"
-    },
-    {
-     "subject": "통합사회",
-     "area": "사회",
-     "category": "공통과목",
-     "credits": "6"
-    },
-    {
-     "subject": "체육 탐구",
-     "area": "체육",
-     "category": "진로선택",
-     "credits": "2"
     }
    ],
    "3": [
-    {
-     "subject": "스포츠 생활",
-     "area": "체육",
-     "category": "진로선택",
-     "credits": "2"
-    },
     {
      "subject": "산업용 전자기기 하드웨어 개발(전기전자과)",
      "area": "과학",
@@ -573,7 +520,7 @@
      "credits": "7"
     },
     {
-     "subject": "인공지능일반",
+     "subject": "인공지능 일반",
      "area": "정보",
      "category": "진로선택",
      "credits": "3"
@@ -591,7 +538,7 @@
      "credits": "3"
     },
     {
-     "subject": "자동화설비",
+     "subject": "자동화 설비",
      "area": "기타",
      "category": "진로선택",
      "credits": "3"
@@ -603,6 +550,96 @@
      "credits": "7"
     }
    ]
+  },
+  "alt": {
+   "source": "학교알리미 교육과정 편성·운영(2-가) 첨부 학점배당표 · 2022 개정 (입학연도 미상)",
+   "label": "2015 개정 (입학연도 미상)",
+   "byGrade": {
+    "1": [
+     {
+      "subject": "국어",
+      "area": "국어",
+      "category": "공통과목",
+      "credits": "6"
+     },
+     {
+      "subject": "수학",
+      "area": "수학",
+      "category": "공통과목",
+      "credits": "6"
+     },
+     {
+      "subject": "영어",
+      "area": "영어",
+      "category": "공통과목",
+      "credits": "6"
+     },
+     {
+      "subject": "한국사",
+      "area": "한국사",
+      "category": "공통과목",
+      "credits": "2"
+     },
+     {
+      "subject": "통합과학",
+      "area": "과학",
+      "category": "공통과목",
+      "credits": "6"
+     },
+     {
+      "subject": "체육",
+      "area": "체육",
+      "category": "일반선택",
+      "credits": "4"
+     }
+    ],
+    "2": [
+     {
+      "subject": "일본어Ⅰ",
+      "area": "제2외국어",
+      "category": "일반선택",
+      "credits": "6"
+     },
+     {
+      "subject": "수학Ⅰ",
+      "area": "수학",
+      "category": "일반선택",
+      "credits": "3"
+     },
+     {
+      "subject": "영어 회화",
+      "area": "영어",
+      "category": "일반선택",
+      "credits": "3"
+     },
+     {
+      "subject": "한국사",
+      "area": "한국사",
+      "category": "공통과목",
+      "credits": "4"
+     },
+     {
+      "subject": "통합사회",
+      "area": "사회",
+      "category": "공통과목",
+      "credits": "6"
+     },
+     {
+      "subject": "체육 탐구",
+      "area": "체육",
+      "category": "진로선택",
+      "credits": "2"
+     }
+    ],
+    "3": [
+     {
+      "subject": "스포츠 생활",
+      "area": "체육",
+      "category": "진로선택",
+      "credits": "2"
+     }
+    ]
+   }
   }
  }
 }

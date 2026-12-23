@@ -342,9 +342,11 @@
   const SCI8 = ['역학과 에너지', '전자기와 양자', '물질과 에너지', '화학 반응의 세계', '세포와 물질대사', '생물의 유전', '지구시스템과학', '행성우주과학'];
   const nz = s => String(s || '').replace(/\s/g, '');
   const nk = s => nz(s).replace(/Ⅰ/g, '1').replace(/Ⅱ/g, '2').replace(/[·•ㆍ]/g, '');
-  const CORE2 = ['문학', '독서', '언어와매체', '화법과작문', '수학1', '수학2', '미적분', '확률과통계', '영어1', '영어2', '물리학1', '화학1', '생명과학1', '지구과학1'];
+  const CORE2 = ['문학', '독서', '언어와매체', '화법과작문', '수학1', '수학2', '미적분', '확률과통계', '영어1', '영어2', '물리학1', '화학1', '생명과학1', '지구과학1',
+    /* 2022 개정 2학년 — 2026학년도 공시부터 이 이름으로 나온다 */
+    '화법과언어', '독서와작문', '대수', '미적분1', '물리학', '화학', '생명과학', '지구과학'];
   const RX_SCI = /고급(물리|화학|생명|지구)|고전역학|유기화학|분자생물|AP(물리|화학|생물|환경)|전자기|양자|열역학|물리화학|생화학|세포/;
-  const RX_MATH = /심화수학|고급수학|미적분학|선형대수|이산수학|통계학|수학과제|경제수학|인공지능수학|기하와벡터|해석|정수론|수학연습|미적분2|대수/;
+  const RX_MATH = /심화수학|고급수학|미적분학|선형대수|이산수학|통계학|수학과제|경제수학|인공지능수학|기하와벡터|해석|정수론|수학연습|미적분2|고급대수/;
   const RX_DEEP = /^(고급|전문|심화)|과제 ?연구|과제 ?탐구|실험$|이산 수학/;
 
   /* jinro-dash 학과 → 서울대 2028 권장 유형 (유사 모집단위 기준 근사) */
@@ -357,7 +359,7 @@
   };
   const LV = {
     bad: { t: '불리', i: '▼' }, warn: { t: '주의', i: '!' }, neutral: { t: '중립', i: '–' },
-    good: { t: '강점', i: '▲' }, none: { t: '미입력', i: '?' },
+    good: { t: '강점', i: '▲' }, none: { t: '확인 필요', i: '?' },
   };
   function quart(arr) {
     const a = arr.filter(v => v != null).sort((x, y) => x - y), q = f => { const i = (a.length - 1) * f, lo = Math.floor(i); return a[lo] + (a[Math.ceil(i)] - a[lo]) * (i - lo); };
@@ -386,6 +388,8 @@
       g1A: mean(g1),
       names, N, cats, pro, explore: explore.size,
       sci: SCI8.filter(x => N.has(nz(x))), calc2: N.has('미적분Ⅱ'), geo: N.has('기하'),
+      oneTerm: rows.length > 0 && !rows.some(r => r.sem2),
+      noG3: (sc.tracks || []).some(t => t.curriculum === '2022') && !(sc.tracks || []).some(t => t.curriculum === '2022' && (t.phases || []).some(p => p.grade !== 2 && (p.options || []).length)),
       lang: [...names].some(x => /독일어|프랑스어|스페인어|중국어|일본어|러시아어|아랍어|베트남어|한문/.test(x)),
       op: rows.length ? op.size : null,
       adv: rows.length ? opK.filter(x => RX_SCI.test(x) || RX_MATH.test(x)).length : null,
@@ -418,28 +422,35 @@
     const tier = (v, q) => v == null ? 'none' : v < q.q1 ? 'bad' : v < q.med ? 'warn' : v >= q.q3 ? 'good' : 'neutral';
     const qtxt = q => `${peerLbl} 중앙값 ${q.med} (하위 25% ${q.q1} · 상위 25% ${q.q3})`;
 
+    /* 1학기만 공시된 학교의 과목 수는 1년 치인 비교군보다 적을 수밖에 없다 — 낮다고 '불리'로 판정하지 않는다 */
+    const cntTier = (v, q) => { const l = tier(v, q); return me.oneTerm && (l === 'bad' || l === 'warn') ? 'neutral' : l; };
+    const termNote = me.oneTerm ? ' · 내 학교는 1학기만 집계되어 낮게 나올 수 있음(판정 보류)' : '';
+    /* 3학년 편제를 확보하지 못한 학교는 '미개설'이라고 단정하지 않는다 */
+    const planTier = (v, q) => { const l = tier(v, q); return me.noG3 && (l === 'bad' || l === 'warn') ? 'none' : l; };
+    const g3Note = me.noG3 ? ' · 3학년 편제 미확보(확인 필요)' : '';
+
     /* ── 학교 구조 요인 (일반전형 기준) ── */
-    add({ owner: '학교', item: star('n23') + '운영 과목 폭', eval: '학업태도 · 교육환경 맥락', level: tier(me.op, B.op), value: me.op,
-      bench: qtxt(B.op) + ` · 18개교 중앙값 ${B.opAll.med}`,
+    add({ owner: '학교', item: star('n23') + '운영 과목 폭', eval: '학업태도 · 교육환경 맥락', level: cntTier(me.op, B.op), value: me.op,
+      bench: qtxt(B.op) + termNote + ` · 18개교 중앙값 ${B.opAll.med}`,
       why: `2·3학년에 실제 운영된 과목 수. ${peerLbl}에서 일반전형 합격률과의 순위상관 ρ=${rho('n23')}.`,
       fix: ['학교에 없는 과목은 공동교육과정·온라인학교로 이수 (서울대는 공동교육과정 이수 과목 인정)', 'STEP 5에서 “직접 추가”로 설계에 넣어 이수 경로를 확정'] });
-    add({ owner: '학교', item: star('advMath') + '고급·심화 수학·과학 운영', eval: '학업태도(도전) · 정성평가(이수자 수)', level: tier(me.adv, B.adv), value: me.adv,
-      bench: qtxt(B.adv),
+    add({ owner: '학교', item: star('advMath') + '고급·심화 수학·과학 운영', eval: '학업태도(도전) · 정성평가(이수자 수)', level: cntTier(me.adv, B.adv), value: me.adv,
+      bench: qtxt(B.adv) + termNote,
       why: `고급 과목·심화 수학·AP 등 운영 수. ${peerLbl}에서 고급·심화 수학과 일반전형 ρ=${rho('advMath')}.`,
       fix: ['공동교육과정의 고급 수학·고급 과학 수강', '정규 과목 안에서 한 단계 심화한 탐구를 세특에 남기기 (STEP 5 주제 카드)'] });
     /* 상위권 학업 두께 — 일반고에서 일반전형과 가장 크게 관련된 축 */
     let tl = tier(me.g1A, B.g1A);
     add({ owner: '학교', item: star('g1A') + '상위권 학업 두께 (1학년 공통과목 A비율)', eval: '학업역량 · 학생 풀', level: tl === 'good' ? 'good' : tl === 'none' ? 'none' : (tl === 'bad' ? 'warn' : 'neutral'), value: me.g1A != null ? me.g1A + '%' : null,
-      bench: qtxt(B.g1A).replace(/(\d)(\s|\))/g, '$1%$2'),
+      bench: `${peerLbl} 중앙값 ${B.g1A.med}% (하위 25% ${B.g1A.q1}% · 상위 25% ${B.g1A.q3}%)`,
       why: (isIlban ? `일반고 9개교에서 일반전형과 가장 크게 관련된 축입니다(ρ=${rho('g1A')}). ` : `자사고군에서는 관계가 약합니다(ρ=${rho('g1A')}). `) +
         '전원이 같은 과목을 듣는 1학년에서 A를 받는 학생이 얼마나 많은지, 즉 교내 상위권 층의 두께입니다. 학생 개인이 바꿀 수 없는 학교 조건이라 “불리”가 아니라 “주의”로 둡니다.',
       fix: tl === 'bad' || tl === 'warn' ? ['교내 상위권이 얇은 학교일수록 지역균형 추천권 확보가 현실적인 1순위 통로', '일반전형을 함께 노린다면 학업역량 근거(원점수·세특의 학업 수행 내용)를 교내 최상위 수준으로 준비'] : [] });
-    add({ owner: '학교', item: star('plan23') + '2022 개정 편제의 탐구 교과 폭', eval: '교육환경 맥락', level: tier(me.explore, B.ex), value: me.explore,
-      bench: qtxt(B.ex) + ' (2026 입학생 편제)',
+    add({ owner: '학교', item: star('plan23') + '2022 개정 편제의 탐구 교과 폭', eval: '교육환경 맥락', level: planTier(me.explore, B.ex), value: me.explore,
+      bench: qtxt(B.ex) + ' (2026 입학생 편제)' + g3Note,
       why: '과학·사회·제2외국어/한문 선택 과목 수. 2025 입학생부터 해당되는 편제 기준입니다.',
       fix: ['부족한 교과군은 공동교육과정 목록에서 먼저 확인'] });
-    add({ owner: '학교', item: star('planPro') + '고급·전문·실험·과제연구 편제', eval: '학업태도 · 교육환경 맥락', level: tier(me.pro.length, B.pro), value: me.pro.length,
-      bench: qtxt(B.pro) + (me.pro.length ? ` · 내 학교: ${me.pro.slice(0, 5).join(', ')}${me.pro.length > 5 ? ' 등' : ''}` : ''),
+    add({ owner: '학교', item: star('planPro') + '고급·전문·실험·과제연구 편제', eval: '학업태도 · 교육환경 맥락', level: planTier(me.pro.length, B.pro), value: me.pro.length,
+      bench: qtxt(B.pro) + g3Note + (me.pro.length ? ` · 내 학교: ${me.pro.slice(0, 5).join(', ')}${me.pro.length > 5 ? ' 등' : ''}` : ''),
       why: isIlban ? '일반고 9개교에서 2026 편제의 심화 과목 수는 일반전형 합격 인원과 ρ=+0.76으로 함께 움직였습니다(연도가 달라 참고용).' : '2028 이후 편제 격차가 줄면 이 축에서 차이가 남습니다.',
       fix: ['R&E·과제연구형 공동교육과정, 대학 연계 프로그램 활용'] });
     /* 성적 분포 구조 — 불리보다는 '해석'의 문제 */
@@ -452,7 +463,10 @@
     add({ owner: '학교', item: '성적 분포 구조', eval: '학업역량 (주어진 여건에서의 성취)', level: gl, value: me.g2A != null ? `A ${me.g2A}% · 평균 ${me.g2Avg}` : null,
       bench: `18개교 2학년 A비율 중앙값 ${B.g2A.med}% · ${peerLbl} 평균 중앙값 ${B.g2Avg.med}점`, why: gw, fix: gf });
     /* 전형 통로 */
-    add(jigyunOK
+    /* 학교알리미의 '자율고'에는 자율형사립고와 자율형공립고가 함께 들어 있어 이것만으로는 단정할 수 없다 */
+    if (/^자율고$/.test(me.type)) add({ owner: '학교', item: '전형 통로', eval: '전형 구조', level: 'none', value: '학교 유형 확인', bench: '자사고·외고·국제고·과학고·영재학교는 2028부터 지역균형 지원 불가(발표 기준)',
+      why: '학교알리미에는 “자율고”로만 나옵니다. 자율형공립고라면 지역균형 추천이 가능하고, 자율형사립고라면 2028부터 일반전형만 남습니다.', fix: [] });
+    else add(jigyunOK
       ? { owner: '학교', item: '전형 통로', eval: '전형 구조', level: 'good', value: '지역균형 가능', bench: '2027 추천 2명 → 2028 3명·수능최저 폐지(발표 기준)',
           why: '지역균형(학교당 최대 2명 합격)이 수시의 바닥을 받칩니다. 일반고 9개교는 수시 5~12명 중 약 2명이 지균, 나머지가 일반전형으로 추정됩니다.', fix: ['교내 추천 기준(학업·학생부 충실도)을 조기에 확인', '추천권 밖이라면 일반전형 기준(서류 100%, 2배수)으로 설계'] }
       : { owner: '학교', item: '전형 통로', eval: '전형 구조', level: 'warn', value: '2028 지역균형 불가', bench: '자사고·외고·국제고·과학고·영재학교는 2028부터 지역균형 지원 불가(발표 기준)',
@@ -471,13 +485,13 @@
       } else {
         recNeed.push('제2외국어/한문 1과목'); if (!me.lang) recMiss.push('제2외국어/한문 1과목');
       }
-      add({ owner: '학교', item: `서울대 2028 권장과목 개설 (${P.name}, 유형${pm ? pm[0] : '①'})`, eval: '교육환경 · 전공 연계 이수', level: recMiss.length ? 'bad' : 'good',
-        value: recMiss.length ? `미개설 ${recMiss.length}` : '충족 가능', bench: '권장: ' + recNeed.map(x => x.replace('|', ' 또는 ')).join(', '),
-        why: recMiss.length ? `교내 편제로 확인되지 않음: ${recMiss.map(x => x.replace('|', ' 또는 ')).join(', ')}` : '교내 편제로 권장 조건을 채울 수 있습니다.',
+      add({ owner: '학교', item: `서울대 2028 권장과목 개설 (${P.name}, 유형${pm ? pm[0] : '①'})`, eval: '교육환경 · 전공 연계 이수', level: recMiss.length ? (me.noG3 ? 'none' : 'bad') : 'good',
+        value: recMiss.length ? `${me.noG3 ? '확인 필요' : '미개설'} ${recMiss.length}` : '충족 가능', bench: '권장: ' + recNeed.map(x => x.replace('|', ' 또는 ')).join(', '),
+        why: recMiss.length ? `${me.noG3 ? '3학년 편제를 확보하지 못해 ' : ''}교내 편제로 확인되지 않음: ${recMiss.map(x => x.replace('|', ' 또는 ')).join(', ')}` : '교내 편제로 권장 조건을 채울 수 있습니다.',
         fix: recMiss.length ? ['공동교육과정·온라인학교로 1학년 때 이수 경로 확정', 'STEP 5 “직접 추가”로 설계에 반영'] : [] });
       const coreMiss = (P.coreSubjects || []).filter(x => !me.N.has(nz(x)));
-      if (coreMiss.length) add({ owner: '학교', item: `학과 핵심과목 개설 (${P.name})`, eval: '진로 연계 이수', level: coreMiss.length >= 2 ? 'bad' : 'warn', value: `미개설 ${coreMiss.length}`,
-        bench: '대시보드 학과 핵심: ' + (P.coreSubjects || []).join(', '), why: '학교 편제에 없음: ' + coreMiss.join(', '), fix: ['공동교육과정 개설 여부 확인 후 직접 추가'] });
+      if (coreMiss.length) add({ owner: '학교', item: `학과 핵심과목 개설 (${P.name})`, eval: '진로 연계 이수', level: me.noG3 ? 'none' : coreMiss.length >= 2 ? 'bad' : 'warn', value: `${me.noG3 ? '확인 필요' : '미개설'} ${coreMiss.length}`,
+        bench: '대시보드 학과 핵심: ' + (P.coreSubjects || []).join(', '), why: (me.noG3 ? '3학년 편제를 확보하지 못해 확인되지 않음: ' : '학교 편제에 없음: ') + coreMiss.join(', '), fix: ['공동교육과정 개설 여부 확인 후 직접 추가'] });
     }
 
     /* ── 학생 선택 요인 (바꿀 수 있음) ── */
@@ -494,7 +508,7 @@
       add({ owner: '학생 선택', item: '도전적 과목 이수', eval: '학업태도(도전) · 정성평가', level: deep.length >= 4 ? 'good' : deep.length >= 2 ? 'neutral' : 'warn', value: deep.length,
         bench: '진로선택·고급·심화·과제연구 과목 수', why: '서울대는 소수 수강·고난도 과목의 등급 불이익을 걱정해 피하지 말라고 안내합니다.', fix: deep.length < 4 ? ['학교 또는 공동교육과정의 진로선택·고급 과목을 추가'] : [] });
       const manual = (S.manual || []).length;
-      if (recMiss.length || tier(me.op, B.op) === 'bad') add({ owner: '학생 선택', item: '공동교육과정 보강 여부', eval: '교육환경 극복 노력', level: manual ? 'good' : 'bad', value: manual ? `${manual}과목 추가` : '없음',
+      if ((recMiss.length && !me.noG3) || cntTier(me.op, B.op) === 'bad') add({ owner: '학생 선택', item: '공동교육과정 보강 여부', eval: '교육환경 극복 노력', level: manual ? 'good' : 'bad', value: manual ? `${manual}과목 추가` : '없음',
         bench: '학교 구조가 불리한 경우 필요', why: manual ? '학교 밖 이수로 구조적 불리를 보완하고 있습니다.' : '학교 편제의 빈틈을 메우는 과목이 설계에 없습니다.', fix: manual ? [] : ['STEP 5 “직접 추가”에 공동교육과정 과목 입력'] });
     }
 

@@ -133,25 +133,25 @@
        "subject": "문학",
        "area": "국어",
        "category": "일반선택",
-       "credits": 1.0
+       "credits": 1
       },
       {
        "subject": "독서",
        "area": "국어",
        "category": "일반선택",
-       "credits": 3.0
+       "credits": 3
       },
       {
        "subject": "수학과제 탐구",
        "area": "수학",
        "category": "진로선택",
-       "credits": 3.0
+       "credits": 3
       },
       {
        "subject": "스포츠 생활",
        "area": "체육",
        "category": "진로선택",
-       "credits": 2.0
+       "credits": 2
       }
      ]
     }
@@ -205,7 +205,7 @@
      "credits": "2"
     },
     {
-     "subject": "성공적인 직업생활",
+     "subject": "성공적인 직업 생활",
      "area": "기타",
      "category": "전문교과",
      "credits": "6"
@@ -223,13 +223,13 @@
      "credits": "2"
     },
     {
-     "subject": "수출입 관리",
+     "subject": "수출입관리",
      "area": "기타",
      "category": "전문교과",
      "credits": "2"
     },
     {
-     "subject": "기업자원통합관리",
+     "subject": "기업 자원 통합관리",
      "area": "기타",
      "category": "전문교과",
      "credits": "2"
@@ -259,7 +259,7 @@
      "credits": "2"
     },
     {
-     "subject": "게임 콘텐츠 제작",
+     "subject": "게임콘텐츠제작",
      "area": "기타",
      "category": "전문교과",
      "credits": "6"

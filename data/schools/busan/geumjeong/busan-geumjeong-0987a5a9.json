@@ -193,37 +193,37 @@
        "subject": "관광 영어",
        "area": "영어",
        "category": "진로선택",
-       "credits": 3.0
+       "credits": 3
       },
       {
        "subject": "직무 영어",
        "area": "영어",
        "category": "진로선택",
-       "credits": 3.0
+       "credits": 3
       },
       {
        "subject": "운동과 건강",
        "area": "체육",
        "category": "진로선택",
-       "credits": 2.0
+       "credits": 2
       },
       {
        "subject": "스포츠 과학",
        "area": "체육",
        "category": "진로선택",
-       "credits": 2.0
+       "credits": 2
       },
       {
        "subject": "미술",
        "area": "예술",
        "category": "일반선택",
-       "credits": 2.0
+       "credits": 2
       },
       {
        "subject": "미술 창작",
        "area": "예술",
        "category": "진로선택",
-       "credits": 2.0
+       "credits": 2
       }
      ]
     },
@@ -238,7 +238,7 @@
        "subject": "운동과 건강",
        "area": "체육",
        "category": "진로선택",
-       "credits": 4.0
+       "credits": 4
       }
      ]
     }
@@ -386,18 +386,6 @@
      "area": "기타",
      "category": "전문교과",
      "credits": "4"
-    },
-    {
-     "subject": "식음료기초",
-     "area": "기타",
-     "category": "전문교과",
-     "credits": "4"
-    },
-    {
-     "subject": "기초조리",
-     "area": "기타",
-     "category": "전문교과",
-     "credits": "4"
     }
    ],
    "2": [
@@ -420,7 +408,7 @@
      "credits": "3"
     },
     {
-     "subject": "한국사2",
+     "subject": "한국사Ⅱ",
      "area": "사회",
      "category": "공통과목",
      "credits": "3"
@@ -510,19 +498,7 @@
      "credits": "8"
     },
     {
-     "subject": "관광일본어",
-     "area": "제2외국어",
-     "category": "전문교과",
-     "credits": "4"
-    },
-    {
-     "subject": "관광중국어",
-     "area": "제2외국어",
-     "category": "전문교과",
-     "credits": "4"
-    },
-    {
-     "subject": "한식조리",
+     "subject": "한식 조리",
      "area": "기타",
      "category": "전문교과",
      "credits": "6"
@@ -614,25 +590,7 @@
      "credits": "6"
     },
     {
-     "subject": "컴퓨터그래픽",
-     "area": "정보",
-     "category": "전문교과",
-     "credits": "4"
-    },
-    {
-     "subject": "사무행정",
-     "area": "기타",
-     "category": "전문교과",
-     "credits": "4"
-    },
-    {
-     "subject": "호텔식음료서비스실무",
-     "area": "기타",
-     "category": "전문교과",
-     "credits": "8"
-    },
-    {
-     "subject": "한국조리",
+     "subject": "한국 조리",
      "area": "기타",
      "category": "전문교과",
      "credits": "6"
@@ -650,7 +608,7 @@
      "credits": "4"
     },
     {
-     "subject": "떡제조",
+     "subject": "떡 제조",
      "area": "기타",
      "category": "전문교과",
      "credits": "6"

@@ -213,61 +213,61 @@
        "subject": "문학",
        "area": "국어",
        "category": "일반선택",
-       "credits": 3.0
+       "credits": 3
       },
       {
        "subject": "독서 토론과 글쓰기",
        "area": "국어",
        "category": "융합선택",
-       "credits": 3.0
+       "credits": 3
       },
       {
        "subject": "대수",
        "area": "수학",
        "category": "일반선택",
-       "credits": 3.0
+       "credits": 3
       },
       {
        "subject": "미적분Ⅰ",
        "area": "수학",
        "category": "일반선택",
-       "credits": 3.0
+       "credits": 3
       },
       {
        "subject": "영어Ⅰ",
        "area": "영어",
        "category": "일반선택",
-       "credits": 3.0
+       "credits": 3
       },
       {
        "subject": "영어Ⅱ",
        "area": "영어",
        "category": "일반선택",
-       "credits": 3.0
+       "credits": 3
       },
       {
        "subject": "스포츠 과학",
        "area": "체육",
        "category": "진로선택",
-       "credits": 2.0
+       "credits": 2
       },
       {
        "subject": "운동과 건강",
        "area": "체육",
        "category": "진로선택",
-       "credits": 2.0
+       "credits": 2
       },
       {
        "subject": "미술",
        "area": "예술",
        "category": "일반선택",
-       "credits": 2.0
+       "credits": 2
       },
       {
        "subject": "미술 창작",
        "area": "예술",
        "category": "진로선택",
-       "credits": 2.0
+       "credits": 2
       }
      ]
     },
@@ -310,43 +310,43 @@
        "subject": "문학",
        "area": "국어",
        "category": "일반선택",
-       "credits": 6.0
+       "credits": 6
       },
       {
        "subject": "영어Ⅰ",
        "area": "영어",
        "category": "일반선택",
-       "credits": 6.0
+       "credits": 6
       },
       {
        "subject": "스포츠 생활",
        "area": "체육",
        "category": "진로선택",
-       "credits": 4.0
+       "credits": 4
       },
       {
        "subject": "미술",
        "area": "예술",
        "category": "일반선택",
-       "credits": 4.0
+       "credits": 4
       },
       {
        "subject": "급식 관리",
        "area": "기타",
        "category": "일반선택",
-       "credits": 4.0
+       "credits": 4
       },
       {
        "subject": "패션 마케팅",
        "area": "기타",
        "category": "일반선택",
-       "credits": 4.0
+       "credits": 4
       },
       {
        "subject": "미용 안전 · 보건",
        "area": "기타",
        "category": "일반선택",
-       "credits": 4.0
+       "credits": 4
       }
      ]
     }
@@ -496,7 +496,7 @@
      "credits": "1"
     },
     {
-     "subject": "미용 안전·보건",
+     "subject": "미용 안전 · 보건",
      "area": "기타",
      "category": "일반선택",
      "credits": "4"
@@ -558,7 +558,7 @@
      "credits": "3"
     },
     {
-     "subject": "한국사2",
+     "subject": "한국사Ⅱ",
      "area": "사회",
      "category": "공통과목",
      "credits": "3"
@@ -674,7 +674,7 @@
      "credits": "2"
     },
     {
-     "subject": "중식 조리",
+     "subject": "중식조리",
      "area": "기타",
      "category": "전문교과",
      "credits": "2"
@@ -985,7 +985,7 @@
     ],
     "3": [
      {
-      "subject": "성공적인 직업생활",
+      "subject": "성공적인 직업 생활",
       "area": "기타",
       "category": "공통과목",
       "credits": "4"
@@ -1015,7 +1015,7 @@
       "credits": "2"
      },
      {
-      "subject": "중식 조리",
+      "subject": "중식조리",
       "area": "기타",
       "category": "전문교과",
       "credits": "2"

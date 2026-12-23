@@ -23,7 +23,7 @@
  "tracks": [
   {
    "trackId": "y2022",
-   "label": "2022 개정 (2025 입학생 · 1학기 개설 과목 기준)",
+   "label": "2022 개정 (무학년제 · 선택 가능한 과목)",
    "phases": [
     {
      "phaseId": "g2",
@@ -36,326 +36,1808 @@
        "subject": "문학",
        "area": "국어",
        "category": "일반선택",
-       "credits": 3,
-       "from": "성적공시"
+       "credits": 3
       },
       {
        "subject": "문학과 영상",
        "area": "국어",
        "category": "진로선택",
-       "credits": 3,
-       "from": "성적공시"
+       "credits": 3
       },
       {
        "subject": "언어생활 탐구",
        "area": "국어",
        "category": "융합선택",
-       "credits": 3,
-       "from": "성적공시"
+       "credits": 3
       },
       {
        "subject": "현대 국어 문법의 이해",
        "area": "국어",
-       "category": "일반선택",
-       "credits": 3,
-       "from": "성적공시"
+       "category": "진로선택",
+       "credits": 3
       },
       {
        "subject": "현대 문학의 감상과 이해",
        "area": "국어",
        "category": "진로선택",
-       "credits": 3,
-       "from": "성적공시"
+       "credits": 3
+      },
+      {
+       "subject": "고전문학 감상",
+       "area": "국어",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "고전문학의 감상과 비평",
+       "area": "국어",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "문학 수용과 창작",
+       "area": "국어",
+       "category": "진로선택",
+       "credits": 3
+      },
+      {
+       "subject": "소설 창작",
+       "area": "국어",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "토론과 논술",
+       "area": "국어",
+       "category": "진로선택",
+       "credits": 3
+      },
+      {
+       "subject": "한국 문학과 세계 문학",
+       "area": "국어",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "현대 희곡",
+       "area": "국어",
+       "category": "진로선택",
+       "credits": 3
+      },
+      {
+       "subject": "생각하는 삶",
+       "area": "국어",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "AP 미적분학 BC-Ⅰ",
+       "area": "수학",
+       "category": "진로선택",
+       "credits": 3
       },
       {
        "subject": "대수",
        "area": "수학",
        "category": "일반선택",
-       "credits": 3,
-       "from": "성적공시"
+       "credits": 3
       },
       {
        "subject": "미적분Ⅰ",
        "area": "수학",
        "category": "일반선택",
-       "credits": 3,
-       "from": "성적공시"
+       "credits": 3
       },
       {
-       "subject": "AP 미적분학 BC-Ⅰ",
+       "subject": "기하",
+       "area": "수학",
+       "category": "진로선택",
+       "credits": 3
+      },
+      {
+       "subject": "확률과 통계",
        "area": "수학",
        "category": "일반선택",
-       "credits": 3,
-       "from": "성적공시"
+       "credits": 3
       },
       {
-       "subject": "영어 독해와 작문",
-       "area": "영어",
-       "category": "일반선택",
-       "credits": 3,
-       "from": "성적공시"
-      },
-      {
-       "subject": "영미 문학 읽기",
-       "area": "영어",
+       "subject": "AP 통계학Ⅰ",
+       "area": "수학",
        "category": "진로선택",
-       "credits": 3,
-       "from": "성적공시"
+       "credits": null
+      },
+      {
+       "subject": "수학적 사고와 통계",
+       "area": "수학",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "AP 미적분학 BC-Ⅱ",
+       "area": "수학",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "선형대수학",
+       "area": "수학",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "인공지능 수학",
+       "area": "수학",
+       "category": "진로선택",
+       "credits": null
       },
       {
        "subject": "심화 영어",
        "area": "영어",
        "category": "진로선택",
-       "credits": 3,
-       "from": "성적공시"
+       "credits": 3
+      },
+      {
+       "subject": "영미 문학 읽기",
+       "area": "영어",
+       "category": "진로선택",
+       "credits": 3
+      },
+      {
+       "subject": "영어 독해와 작문",
+       "area": "영어",
+       "category": "일반선택",
+       "credits": 3
       },
       {
        "subject": "영어 비평적 읽기와 쓰기",
        "area": "영어",
        "category": "진로선택",
-       "credits": 3,
-       "from": "성적공시"
+       "credits": 3
       },
       {
-       "subject": "세계시민과 지리",
+       "subject": "Public Speaking and Presentation",
+       "area": "영어",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "미국 문학Ⅰ",
+       "area": "영어",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "세계 문학Ⅰ",
+       "area": "영어",
+       "category": "진로선택",
+       "credits": 3
+      },
+      {
+       "subject": "AP 영문학Ⅱ",
+       "area": "영어",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "AP 영어학Ⅱ",
+       "area": "영어",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "미국 문학Ⅱ",
+       "area": "영어",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "세계 문학Ⅱ",
+       "area": "영어",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "영국 문학Ⅱ",
+       "area": "영어",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "영미문학Ⅱ",
+       "area": "영어",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "영어 토론Ⅱ",
+       "area": "영어",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "영어 강독",
+       "area": "영어",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "사회와 문화",
        "area": "사회",
        "category": "일반선택",
-       "credits": 3,
-       "from": "성적공시"
+       "credits": 3
       },
       {
-       "subject": "법과 사회",
+       "subject": "경제",
        "area": "사회",
        "category": "진로선택",
-       "credits": 3,
-       "from": "성적공시"
+       "credits": 3
       },
       {
-       "subject": "국제 정치",
+       "subject": "세계사",
        "area": "사회",
-       "category": "진로선택",
-       "credits": 3,
-       "from": "성적공시"
+       "category": "일반선택",
+       "credits": 3
       },
       {
-       "subject": "국제법",
+       "subject": "역사연구 방법",
        "area": "사회",
        "category": "진로선택",
-       "credits": 3,
-       "from": "성적공시"
+       "credits": 3
+      },
+      {
+       "subject": "정치",
+       "area": "사회",
+       "category": "진로선택",
+       "credits": 3
       },
       {
        "subject": "AP 거시경제",
        "area": "사회",
-       "category": "일반선택",
-       "credits": 4,
-       "from": "성적공시"
-      },
-      {
-       "subject": "AP 미국사Ⅰ",
-       "area": "기타",
-       "category": "일반선택",
-       "credits": 4,
-       "from": "성적공시"
-      },
-      {
-       "subject": "AP 미국사Ⅱ",
-       "area": "기타",
-       "category": "일반선택",
-       "credits": 4,
-       "from": "성적공시"
+       "category": "진로선택",
+       "credits": 4
       },
       {
        "subject": "AP 미시경제",
        "area": "사회",
        "category": "진로선택",
-       "credits": 4,
-       "from": "성적공시"
+       "credits": 4
+      },
+      {
+       "subject": "AP 미국사Ⅰ",
+       "area": "사회",
+       "category": "진로선택",
+       "credits": 4
+      },
+      {
+       "subject": "AP 미국사Ⅱ",
+       "area": "사회",
+       "category": "진로선택",
+       "credits": 4
       },
       {
        "subject": "AP 심리학Ⅱ",
-       "area": "기타",
-       "category": "일반선택",
-       "credits": 4,
-       "from": "성적공시"
+       "area": "사회",
+       "category": "진로선택",
+       "credits": 4
       },
       {
        "subject": "AP 유럽사Ⅱ",
-       "area": "기타",
-       "category": "일반선택",
-       "credits": 4,
-       "from": "성적공시"
+       "area": "사회",
+       "category": "진로선택",
+       "credits": 4
+      },
+      {
+       "subject": "국제 정치",
+       "area": "사회",
+       "category": "진로선택",
+       "credits": 3
+      },
+      {
+       "subject": "국제법",
+       "area": "사회",
+       "category": "진로선택",
+       "credits": 3
       },
       {
        "subject": "다산 연구",
-       "area": "기타",
-       "category": "일반선택",
-       "credits": 3,
-       "from": "성적공시"
+       "area": "사회",
+       "category": "진로선택",
+       "credits": 3
+      },
+      {
+       "subject": "법과 사회",
+       "area": "사회",
+       "category": "진로선택",
+       "credits": 3
       },
       {
        "subject": "서양근대철학의 이해",
-       "area": "기타",
+       "area": "사회",
        "category": "진로선택",
-       "credits": 3,
-       "from": "성적공시"
+       "credits": 3
+      },
+      {
+       "subject": "세계시민과 지리",
+       "area": "사회",
+       "category": "일반선택",
+       "credits": 3
+      },
+      {
+       "subject": "U.S. History",
+       "area": "사회",
+       "category": "진로선택",
+       "credits": 3
+      },
+      {
+       "subject": "비교 정치",
+       "area": "사회",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "사회과학 방법론",
+       "area": "사회",
+       "category": "진로선택",
+       "credits": 3
+      },
+      {
+       "subject": "윤리와 사상",
+       "area": "사회",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "윤리학",
+       "area": "사회",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "임진왜란 연구",
+       "area": "사회",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "AP 심리학Ⅰ",
+       "area": "사회",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "AP 유럽사Ⅰ",
+       "area": "사회",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "국제 관계의 이해",
+       "area": "사회",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "AP 세계사Ⅰ",
+       "area": "사회",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "정치학개론",
+       "area": "사회",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "철학Ⅰ",
+       "area": "사회",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "BiologyⅠ",
+       "area": "과학",
+       "category": "진로선택",
+       "credits": 3
+      },
+      {
+       "subject": "ChemistryⅠ",
+       "area": "과학",
+       "category": "진로선택",
+       "credits": 3
+      },
+      {
+       "subject": "PhysicsⅠ",
+       "area": "과학",
+       "category": "진로선택",
+       "credits": 3
       },
       {
        "subject": "물리학",
        "area": "과학",
        "category": "일반선택",
-       "credits": 3,
-       "from": "성적공시"
-      },
-      {
-       "subject": "화학",
-       "area": "과학",
-       "category": "일반선택",
-       "credits": 3,
-       "from": "성적공시"
+       "credits": 3
       },
       {
        "subject": "생명과학",
        "area": "과학",
        "category": "일반선택",
-       "credits": 3,
-       "from": "성적공시"
+       "credits": 3
       },
       {
-       "subject": "전자기와 양자",
+       "subject": "화학",
        "area": "과학",
-       "category": "진로선택",
-       "credits": 4,
-       "from": "성적공시"
+       "category": "일반선택",
+       "credits": 3
       },
       {
-       "subject": "화학 반응의 세계",
+       "subject": "지구과학",
+       "area": "과학",
+       "category": "일반선택",
+       "credits": 3
+      },
+      {
+       "subject": "AP 물리학Ⅱ",
        "area": "과학",
        "category": "진로선택",
-       "credits": 4,
-       "from": "성적공시"
+       "credits": 4
+      },
+      {
+       "subject": "AP 화학Ⅱ",
+       "area": "과학",
+       "category": "진로선택",
+       "credits": 4
+      },
+      {
+       "subject": "AP 환경과학",
+       "area": "과학",
+       "category": "진로선택",
+       "credits": 4
+      },
+      {
+       "subject": "관측 천문학",
+       "area": "과학",
+       "category": "진로선택",
+       "credits": 3
       },
       {
        "subject": "세포와 물질대사",
        "area": "과학",
        "category": "진로선택",
-       "credits": 4,
-       "from": "성적공시"
+       "credits": 4
       },
       {
-       "subject": "AP 화학Ⅱ",
+       "subject": "전자기와 양자",
        "area": "과학",
-       "category": "일반선택",
-       "credits": 4,
-       "from": "성적공시"
+       "category": "진로선택",
+       "credits": 4
       },
       {
-       "subject": "AP 물리학Ⅱ",
+       "subject": "화학 반응의 세계",
        "area": "과학",
-       "category": "일반선택",
-       "credits": 4,
-       "from": "성적공시"
+       "category": "진로선택",
+       "credits": 4
+      },
+      {
+       "subject": "AP 물리학 C: 전자기학",
+       "area": "과학",
+       "category": "진로선택",
+       "credits": 4
+      },
+      {
+       "subject": "AP 물리학 Ⅰ-2",
+       "area": "과학",
+       "category": "진로선택",
+       "credits": 4
       },
       {
        "subject": "AP 생물학Ⅱ",
-       "area": "기타",
-       "category": "일반선택",
-       "credits": 4,
-       "from": "성적공시"
-      },
-      {
-       "subject": "AP 환경과학",
        "area": "과학",
-       "category": "일반선택",
-       "credits": 4,
-       "from": "성적공시"
-      },
-      {
-       "subject": "BiologyⅠ",
-       "area": "기타",
-       "category": "일반선택",
-       "credits": 3,
-       "from": "성적공시"
-      },
-      {
-       "subject": "ChemistryⅠ",
-       "area": "기타",
-       "category": "일반선택",
-       "credits": 3,
-       "from": "성적공시"
-      },
-      {
-       "subject": "관측 천문학",
-       "area": "국어",
-       "category": "일반선택",
-       "credits": 3,
-       "from": "성적공시"
-      },
-      {
-       "subject": "스포츠 생활1",
-       "area": "체육",
-       "category": "융합선택",
-       "credits": 2,
-       "from": "성적공시"
-      },
-      {
-       "subject": "미술 창작",
-       "area": "예술",
        "category": "진로선택",
-       "credits": 2,
-       "from": "성적공시"
+       "credits": 4
       },
       {
-       "subject": "대금1",
-       "area": "기타",
-       "category": "일반선택",
-       "credits": 2,
-       "from": "성적공시"
+       "subject": "고급 물리학",
+       "area": "과학",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "고급 생명과학",
+       "area": "과학",
+       "category": "진로선택",
+       "credits": 3
+      },
+      {
+       "subject": "고급 화학",
+       "area": "과학",
+       "category": "진로선택",
+       "credits": 3
+      },
+      {
+       "subject": "천문학 및 실험",
+       "area": "과학",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "세포생물학의 이해",
+       "area": "과학",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "AP 생물학Ⅰ",
+       "area": "과학",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "AP 화학Ⅰ",
+       "area": "과학",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "AP 물리학Ⅰ",
+       "area": "과학",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "역학과 에너지",
+       "area": "과학",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "생물의 유전",
+       "area": "과학",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "물질과 에너지",
+       "area": "과학",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "행성우주과학",
+       "area": "과학",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "AP 물리학 C: 역학",
+       "area": "과학",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "AP 물리학Ⅰ-1",
+       "area": "과학",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "유기화학Ⅰ",
+       "area": "과학",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "일반물리학",
+       "area": "과학",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "컴퓨터 시스템 일반",
+       "area": "정보",
+       "category": "진로선택",
+       "credits": 3
+      },
+      {
+       "subject": "프로그래밍 기초",
+       "area": "정보",
+       "category": "진로선택",
+       "credits": 3
+      },
+      {
+       "subject": "소프트웨어와 생활",
+       "area": "정보",
+       "category": "융합선택",
+       "credits": 3
       },
       {
        "subject": "프로그래밍",
        "area": "정보",
        "category": "진로선택",
-       "credits": 3,
-       "from": "성적공시"
+       "credits": 3
       },
       {
-       "subject": "한문 고전 읽기",
-       "area": "한문",
+       "subject": "AP 컴퓨터과학 A",
+       "area": "정보",
        "category": "진로선택",
-       "credits": 3,
-       "from": "성적공시"
+       "credits": null
+      },
+      {
+       "subject": "스페인어",
+       "area": "제2외국어",
+       "category": "일반선택",
+       "credits": 3
+      },
+      {
+       "subject": "프랑스어",
+       "area": "제2외국어",
+       "category": "일반선택",
+       "credits": 3
+      },
+      {
+       "subject": "중국어",
+       "area": "제2외국어",
+       "category": "일반선택",
+       "credits": 3
       },
       {
        "subject": "프랑스어 독해와 작문Ⅰ",
        "area": "제2외국어",
        "category": "진로선택",
-       "credits": 4,
-       "from": "성적공시"
+       "credits": 4
       },
       {
        "subject": "스페인어 독해와 작문Ⅰ",
        "area": "제2외국어",
        "category": "진로선택",
-       "credits": 4,
-       "from": "성적공시"
+       "credits": 4
       },
       {
        "subject": "중국어 독해와 작문Ⅰ",
        "area": "제2외국어",
        "category": "진로선택",
-       "credits": 4,
-       "from": "성적공시"
+       "credits": 4
+      },
+      {
+       "subject": "한문",
+       "area": "한문",
+       "category": "일반선택",
+       "credits": 3
+      },
+      {
+       "subject": "한문 고전 읽기",
+       "area": "한문",
+       "category": "진로선택",
+       "credits": 3
+      },
+      {
+       "subject": "음악 연주와 창작",
+       "area": "예술",
+       "category": "진로선택",
+       "credits": 2
+      },
+      {
+       "subject": "대금1",
+       "area": "예술",
+       "category": "진로선택",
+       "credits": 2
+      },
+      {
+       "subject": "미술 창작",
+       "area": "예술",
+       "category": "진로선택",
+       "credits": 2
+      },
+      {
+       "subject": "음악",
+       "area": "예술",
+       "category": "일반선택",
+       "credits": null
+      },
+      {
+       "subject": "음악과 문화",
+       "area": "예술",
+       "category": "융합선택",
+       "credits": null
+      },
+      {
+       "subject": "미술",
+       "area": "예술",
+       "category": "일반선택",
+       "credits": null
+      },
+      {
+       "subject": "AP 스튜디오 아트: 드로잉Ⅰ",
+       "area": "예술",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "스포츠 생활1",
+       "area": "체육",
+       "category": "융합선택",
+       "credits": 2
+      },
+      {
+       "subject": "진로와 직업",
+       "area": "교양",
+       "category": "일반선택",
+       "credits": null
+      }
+     ]
+    },
+    {
+     "phaseId": "g3",
+     "label": "3학년 선택 과목",
+     "grade": 3,
+     "requiredPickCount": null,
+     "totalCredits": null,
+     "options": [
+      {
+       "subject": "문학",
+       "area": "국어",
+       "category": "일반선택",
+       "credits": 3
+      },
+      {
+       "subject": "문학과 영상",
+       "area": "국어",
+       "category": "진로선택",
+       "credits": 3
+      },
+      {
+       "subject": "언어생활 탐구",
+       "area": "국어",
+       "category": "융합선택",
+       "credits": 3
+      },
+      {
+       "subject": "현대 국어 문법의 이해",
+       "area": "국어",
+       "category": "진로선택",
+       "credits": 3
+      },
+      {
+       "subject": "현대 문학의 감상과 이해",
+       "area": "국어",
+       "category": "진로선택",
+       "credits": 3
+      },
+      {
+       "subject": "고전문학 감상",
+       "area": "국어",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "고전문학의 감상과 비평",
+       "area": "국어",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "문학 수용과 창작",
+       "area": "국어",
+       "category": "진로선택",
+       "credits": 3
+      },
+      {
+       "subject": "소설 창작",
+       "area": "국어",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "토론과 논술",
+       "area": "국어",
+       "category": "진로선택",
+       "credits": 3
+      },
+      {
+       "subject": "한국 문학과 세계 문학",
+       "area": "국어",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "현대 희곡",
+       "area": "국어",
+       "category": "진로선택",
+       "credits": 3
+      },
+      {
+       "subject": "생각하는 삶",
+       "area": "국어",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "시 창작",
+       "area": "국어",
+       "category": "진로선택",
+       "credits": 3
+      },
+      {
+       "subject": "문학의 이해와 감상",
+       "area": "국어",
+       "category": "진로선택",
+       "credits": 3
+      },
+      {
+       "subject": "AP 미적분학 BC-Ⅰ",
+       "area": "수학",
+       "category": "진로선택",
+       "credits": 3
+      },
+      {
+       "subject": "대수",
+       "area": "수학",
+       "category": "일반선택",
+       "credits": 3
+      },
+      {
+       "subject": "미적분Ⅰ",
+       "area": "수학",
+       "category": "일반선택",
+       "credits": 3
+      },
+      {
+       "subject": "기하",
+       "area": "수학",
+       "category": "진로선택",
+       "credits": 3
+      },
+      {
+       "subject": "확률과 통계",
+       "area": "수학",
+       "category": "일반선택",
+       "credits": 3
+      },
+      {
+       "subject": "AP 미적분학 BCⅢ",
+       "area": "수학",
+       "category": "진로선택",
+       "credits": 3
+      },
+      {
+       "subject": "미분 방정식",
+       "area": "수학",
+       "category": "진로선택",
+       "credits": 3
+      },
+      {
+       "subject": "벡터 미적분학",
+       "area": "수학",
+       "category": "진로선택",
+       "credits": 3
+      },
+      {
+       "subject": "AP 통계학Ⅰ",
+       "area": "수학",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "수학적 사고와 통계",
+       "area": "수학",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "AP 미적분학 BC-Ⅱ",
+       "area": "수학",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "선형대수학",
+       "area": "수학",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "인공지능 수학",
+       "area": "수학",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "경제 수학",
+       "area": "수학",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "응용수학탐구",
+       "area": "수학",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "이산 수학",
+       "area": "수학",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "심화 영어",
+       "area": "영어",
+       "category": "진로선택",
+       "credits": 3
+      },
+      {
+       "subject": "영미 문학 읽기",
+       "area": "영어",
+       "category": "진로선택",
+       "credits": 3
+      },
+      {
+       "subject": "영어 독해와 작문",
+       "area": "영어",
+       "category": "일반선택",
+       "credits": 3
+      },
+      {
+       "subject": "영어 비평적 읽기와 쓰기",
+       "area": "영어",
+       "category": "진로선택",
+       "credits": 3
+      },
+      {
+       "subject": "Public Speaking and Presentation",
+       "area": "영어",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "미국 문학Ⅰ",
+       "area": "영어",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "세계 문학Ⅰ",
+       "area": "영어",
+       "category": "진로선택",
+       "credits": 3
+      },
+      {
+       "subject": "AP 영문학Ⅲ",
+       "area": "영어",
+       "category": "진로선택",
+       "credits": 3
+      },
+      {
+       "subject": "AP 영어학Ⅲ",
+       "area": "영어",
+       "category": "진로선택",
+       "credits": 3
+      },
+      {
+       "subject": "고급 영어 독해",
+       "area": "영어",
+       "category": "진로선택",
+       "credits": 3
+      },
+      {
+       "subject": "심화 영어 토론",
+       "area": "영어",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "에세이 프리젠테이션",
+       "area": "영어",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "영미문학Ⅰ",
+       "area": "영어",
+       "category": "진로선택",
+       "credits": 3
+      },
+      {
+       "subject": "AP 영문학Ⅱ",
+       "area": "영어",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "AP 영어학Ⅱ",
+       "area": "영어",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "미국 문학Ⅱ",
+       "area": "영어",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "세계 문학Ⅱ",
+       "area": "영어",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "영국 문학Ⅱ",
+       "area": "영어",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "영미문학Ⅱ",
+       "area": "영어",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "영어 토론Ⅱ",
+       "area": "영어",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "영어 강독",
+       "area": "영어",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "Writing an Essay",
+       "area": "영어",
+       "category": "진로선택",
+       "credits": 3
+      },
+      {
+       "subject": "고급 영어와 작문",
+       "area": "영어",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "고급 영어 토론과 작문",
+       "area": "영어",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "영국 문학Ⅰ",
+       "area": "영어",
+       "category": "진로선택",
+       "credits": 3
+      },
+      {
+       "subject": "사회와 문화",
+       "area": "사회",
+       "category": "일반선택",
+       "credits": 3
+      },
+      {
+       "subject": "경제",
+       "area": "사회",
+       "category": "진로선택",
+       "credits": 3
+      },
+      {
+       "subject": "세계사",
+       "area": "사회",
+       "category": "일반선택",
+       "credits": 3
+      },
+      {
+       "subject": "역사연구 방법",
+       "area": "사회",
+       "category": "진로선택",
+       "credits": 3
+      },
+      {
+       "subject": "정치",
+       "area": "사회",
+       "category": "진로선택",
+       "credits": 3
+      },
+      {
+       "subject": "AP 거시경제",
+       "area": "사회",
+       "category": "진로선택",
+       "credits": 4
+      },
+      {
+       "subject": "AP 미시경제",
+       "area": "사회",
+       "category": "진로선택",
+       "credits": 4
+      },
+      {
+       "subject": "AP 미국사Ⅰ",
+       "area": "사회",
+       "category": "진로선택",
+       "credits": 4
+      },
+      {
+       "subject": "AP 미국사Ⅱ",
+       "area": "사회",
+       "category": "진로선택",
+       "credits": 4
+      },
+      {
+       "subject": "AP 심리학Ⅱ",
+       "area": "사회",
+       "category": "진로선택",
+       "credits": 4
+      },
+      {
+       "subject": "AP 유럽사Ⅱ",
+       "area": "사회",
+       "category": "진로선택",
+       "credits": 4
+      },
+      {
+       "subject": "국제 정치",
+       "area": "사회",
+       "category": "진로선택",
+       "credits": 3
+      },
+      {
+       "subject": "국제법",
+       "area": "사회",
+       "category": "진로선택",
+       "credits": 3
+      },
+      {
+       "subject": "다산 연구",
+       "area": "사회",
+       "category": "진로선택",
+       "credits": 3
+      },
+      {
+       "subject": "법과 사회",
+       "area": "사회",
+       "category": "진로선택",
+       "credits": 3
+      },
+      {
+       "subject": "서양근대철학의 이해",
+       "area": "사회",
+       "category": "진로선택",
+       "credits": 3
+      },
+      {
+       "subject": "세계시민과 지리",
+       "area": "사회",
+       "category": "일반선택",
+       "credits": 3
+      },
+      {
+       "subject": "U.S. History",
+       "area": "사회",
+       "category": "진로선택",
+       "credits": 3
+      },
+      {
+       "subject": "비교 정치",
+       "area": "사회",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "사회과학 방법론",
+       "area": "사회",
+       "category": "진로선택",
+       "credits": 3
+      },
+      {
+       "subject": "윤리와 사상",
+       "area": "사회",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "윤리학",
+       "area": "사회",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "임진왜란 연구",
+       "area": "사회",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "AP 미국정치",
+       "area": "사회",
+       "category": "진로선택",
+       "credits": 4
+      },
+      {
+       "subject": "AP 비교정치",
+       "area": "사회",
+       "category": "진로선택",
+       "credits": 4
+      },
+      {
+       "subject": "AP 세계사Ⅱ",
+       "area": "사회",
+       "category": "진로선택",
+       "credits": 4
+      },
+      {
+       "subject": "긍정 심리학",
+       "area": "사회",
+       "category": "진로선택",
+       "credits": 3
+      },
+      {
+       "subject": "중급 미시 경제학",
+       "area": "사회",
+       "category": "진로선택",
+       "credits": 3
+      },
+      {
+       "subject": "현대정치철학의 이해",
+       "area": "사회",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "AP 심리학Ⅰ",
+       "area": "사회",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "AP 유럽사Ⅰ",
+       "area": "사회",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "국제 관계의 이해",
+       "area": "사회",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "AP 세계사Ⅰ",
+       "area": "사회",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "정치학개론",
+       "area": "사회",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "철학Ⅰ",
+       "area": "사회",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "경제학고전 강독",
+       "area": "사회",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "고고학",
+       "area": "사회",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "서양 철학사",
+       "area": "사회",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "여행지리",
+       "area": "사회",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "한국 문화사",
+       "area": "사회",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "생활과 헌법",
+       "area": "사회",
+       "category": "진로선택",
+       "credits": 3
+      },
+      {
+       "subject": "서양철학 개론",
+       "area": "사회",
+       "category": "진로선택",
+       "credits": 3
+      },
+      {
+       "subject": "BiologyⅠ",
+       "area": "과학",
+       "category": "진로선택",
+       "credits": 3
+      },
+      {
+       "subject": "ChemistryⅠ",
+       "area": "과학",
+       "category": "진로선택",
+       "credits": 3
+      },
+      {
+       "subject": "PhysicsⅠ",
+       "area": "과학",
+       "category": "진로선택",
+       "credits": 3
+      },
+      {
+       "subject": "물리학",
+       "area": "과학",
+       "category": "일반선택",
+       "credits": 3
+      },
+      {
+       "subject": "생명과학",
+       "area": "과학",
+       "category": "일반선택",
+       "credits": 3
+      },
+      {
+       "subject": "화학",
+       "area": "과학",
+       "category": "일반선택",
+       "credits": 3
+      },
+      {
+       "subject": "지구과학",
+       "area": "과학",
+       "category": "일반선택",
+       "credits": 3
+      },
+      {
+       "subject": "AP 물리학Ⅱ",
+       "area": "과학",
+       "category": "진로선택",
+       "credits": 4
+      },
+      {
+       "subject": "AP 화학Ⅱ",
+       "area": "과학",
+       "category": "진로선택",
+       "credits": 4
+      },
+      {
+       "subject": "AP 환경과학",
+       "area": "과학",
+       "category": "진로선택",
+       "credits": 4
+      },
+      {
+       "subject": "관측 천문학",
+       "area": "과학",
+       "category": "진로선택",
+       "credits": 3
+      },
+      {
+       "subject": "세포와 물질대사",
+       "area": "과학",
+       "category": "진로선택",
+       "credits": 4
+      },
+      {
+       "subject": "전자기와 양자",
+       "area": "과학",
+       "category": "진로선택",
+       "credits": 4
+      },
+      {
+       "subject": "화학 반응의 세계",
+       "area": "과학",
+       "category": "진로선택",
+       "credits": 4
+      },
+      {
+       "subject": "AP 물리학 C: 전자기학",
+       "area": "과학",
+       "category": "진로선택",
+       "credits": 4
+      },
+      {
+       "subject": "AP 물리학 Ⅰ-2",
+       "area": "과학",
+       "category": "진로선택",
+       "credits": 4
+      },
+      {
+       "subject": "AP 생물학Ⅱ",
+       "area": "과학",
+       "category": "진로선택",
+       "credits": 4
+      },
+      {
+       "subject": "고급 물리학",
+       "area": "과학",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "고급 생명과학",
+       "area": "과학",
+       "category": "진로선택",
+       "credits": 3
+      },
+      {
+       "subject": "고급 화학",
+       "area": "과학",
+       "category": "진로선택",
+       "credits": 3
+      },
+      {
+       "subject": "천문학 및 실험",
+       "area": "과학",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "분자 생물학의 이해",
+       "area": "과학",
+       "category": "진로선택",
+       "credits": 3
+      },
+      {
+       "subject": "세포생물학의 이해",
+       "area": "과학",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "유기화학Ⅱ",
+       "area": "과학",
+       "category": "진로선택",
+       "credits": 3
+      },
+      {
+       "subject": "해석역학Ⅰ",
+       "area": "과학",
+       "category": "진로선택",
+       "credits": 3
+      },
+      {
+       "subject": "현대 물리학Ⅰ",
+       "area": "과학",
+       "category": "진로선택",
+       "credits": 3
+      },
+      {
+       "subject": "화학 세미나",
+       "area": "과학",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "AP 생물학Ⅰ",
+       "area": "과학",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "AP 화학Ⅰ",
+       "area": "과학",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "AP 물리학Ⅰ",
+       "area": "과학",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "역학과 에너지",
+       "area": "과학",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "생물의 유전",
+       "area": "과학",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "물질과 에너지",
+       "area": "과학",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "행성우주과학",
+       "area": "과학",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "AP 물리학 C: 역학",
+       "area": "과학",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "AP 물리학Ⅰ-1",
+       "area": "과학",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "유기화학Ⅰ",
+       "area": "과학",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "일반물리학",
+       "area": "과학",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "기초 생태학",
+       "area": "과학",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "생명과학세미나",
+       "area": "과학",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "응용화학탐구",
+       "area": "과학",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "해석역학Ⅱ",
+       "area": "과학",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "화학 실험",
+       "area": "과학",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "천체 물리학Ⅰ",
+       "area": "과학",
+       "category": "진로선택",
+       "credits": 3
+      },
+      {
+       "subject": "컴퓨터 시스템 일반",
+       "area": "정보",
+       "category": "진로선택",
+       "credits": 3
+      },
+      {
+       "subject": "프로그래밍 기초",
+       "area": "정보",
+       "category": "진로선택",
+       "credits": 3
+      },
+      {
+       "subject": "소프트웨어와 생활",
+       "area": "정보",
+       "category": "융합선택",
+       "credits": 3
+      },
+      {
+       "subject": "프로그래밍",
+       "area": "정보",
+       "category": "진로선택",
+       "credits": 3
+      },
+      {
+       "subject": "머신 러닝",
+       "area": "정보",
+       "category": "진로선택",
+       "credits": 3
+      },
+      {
+       "subject": "AP 컴퓨터과학 A",
+       "area": "정보",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "스페인어",
+       "area": "제2외국어",
+       "category": "일반선택",
+       "credits": 3
+      },
+      {
+       "subject": "프랑스어",
+       "area": "제2외국어",
+       "category": "일반선택",
+       "credits": 3
+      },
+      {
+       "subject": "중국어",
+       "area": "제2외국어",
+       "category": "일반선택",
+       "credits": 3
+      },
+      {
+       "subject": "프랑스어 독해와 작문Ⅰ",
+       "area": "제2외국어",
+       "category": "진로선택",
+       "credits": 4
+      },
+      {
+       "subject": "스페인어 독해와 작문Ⅰ",
+       "area": "제2외국어",
+       "category": "진로선택",
+       "credits": 4
+      },
+      {
+       "subject": "중국어 독해와 작문Ⅰ",
+       "area": "제2외국어",
+       "category": "진로선택",
+       "credits": 4
+      },
+      {
+       "subject": "스페인어 독해와 작문Ⅱ",
+       "area": "제2외국어",
+       "category": "진로선택",
+       "credits": 3
+      },
+      {
+       "subject": "중국어 독해와 작문Ⅱ",
+       "area": "제2외국어",
+       "category": "진로선택",
+       "credits": 3
+      },
+      {
+       "subject": "프랑스어 독해와 작문Ⅱ",
+       "area": "제2외국어",
+       "category": "진로선택",
+       "credits": 3
+      },
+      {
+       "subject": "스페인어권 문화",
+       "area": "제2외국어",
+       "category": "융합선택",
+       "credits": null
+      },
+      {
+       "subject": "중국 문화",
+       "area": "제2외국어",
+       "category": "융합선택",
+       "credits": null
+      },
+      {
+       "subject": "프랑스어권 문화",
+       "area": "제2외국어",
+       "category": "융합선택",
+       "credits": null
+      },
+      {
+       "subject": "한문",
+       "area": "한문",
+       "category": "일반선택",
+       "credits": 3
+      },
+      {
+       "subject": "한문 고전 읽기",
+       "area": "한문",
+       "category": "진로선택",
+       "credits": 3
+      },
+      {
+       "subject": "음악 연주와 창작",
+       "area": "예술",
+       "category": "진로선택",
+       "credits": 2
+      },
+      {
+       "subject": "대금1",
+       "area": "예술",
+       "category": "진로선택",
+       "credits": 2
+      },
+      {
+       "subject": "미술 창작",
+       "area": "예술",
+       "category": "진로선택",
+       "credits": 2
+      },
+      {
+       "subject": "음악",
+       "area": "예술",
+       "category": "일반선택",
+       "credits": null
+      },
+      {
+       "subject": "한국화Ⅰ",
+       "area": "예술",
+       "category": "진로선택",
+       "credits": 3
+      },
+      {
+       "subject": "AP 스튜디오 아트: 드로잉Ⅱ",
+       "area": "예술",
+       "category": "진로선택",
+       "credits": 4
+      },
+      {
+       "subject": "음악과 문화",
+       "area": "예술",
+       "category": "융합선택",
+       "credits": null
+      },
+      {
+       "subject": "미술",
+       "area": "예술",
+       "category": "일반선택",
+       "credits": null
+      },
+      {
+       "subject": "AP 스튜디오 아트: 드로잉Ⅰ",
+       "area": "예술",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "미술사",
+       "area": "예술",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "한국화Ⅱ",
+       "area": "예술",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "스포츠 생활1",
+       "area": "체육",
+       "category": "융합선택",
+       "credits": 2
+      },
+      {
+       "subject": "운동과 건강",
+       "area": "체육",
+       "category": "일반선택",
+       "credits": 2
+      },
+      {
+       "subject": "진로와 직업",
+       "area": "교양",
+       "category": "일반선택",
+       "credits": null
       }
      ]
     }
    ],
    "curriculum": "2022",
-   "note": "편제표에서 2022 개정 과정을 찾지 못해 2026학년도 1학기 2학년 성적 공시 과목으로 만들었습니다. 2학기 과목과 3학년 과목은 빠져 있습니다."
+   "note": "학년 구분 없이 과목을 고르는 무학년제 학교라 학년별 편제표가 없습니다. 학교 문서의 학기별 개설 과목과 2026학년도 1학기 성적 공시 과목을 모아 선택할 수 있는 과목으로 정리했습니다. 2022 개정에 없는 옛 과목은 뺐습니다. 3학년 과목은 지금 개설된 과목을 기준으로 한 예상이라 2027학년도에 달라질 수 있습니다."
   },
   {
    "trackId": "y2015",
-   "label": "2015 개정 (입학연도 미상)",
+   "label": "2015 개정 (입학연도 미상) · 비교용",
    "phases": [
     {
      "phaseId": "g2",
@@ -497,7 +1979,7 @@
        "from": "성적공시"
       },
       {
-       "subject": "문학수용과 창작",
+       "subject": "문학 수용과 창작",
        "area": "국어",
        "category": "진로선택",
        "credits": 3,
@@ -630,7 +2112,7 @@
        "from": "성적공시"
       },
       {
-       "subject": "고급영어독해",
+       "subject": "고급 영어 독해",
        "area": "영어",
        "category": "진로선택",
        "credits": 3,
@@ -882,7 +2364,7 @@
        "from": "성적공시"
       },
       {
-       "subject": "한국화1",
+       "subject": "한국화Ⅰ",
        "area": "기타",
        "category": "일반선택",
        "credits": 3,
@@ -3794,8 +5276,8 @@
   "elective23Basis": "1학기"
  },
  "creditPlan": {
-  "source": "학교알리미 교과별 학업성취 사항(4-나) 2026학년도 1학기 개설 과목",
-  "note": "2022 개정 편제표를 찾지 못해 성적 공시에 나온 과목으로 대신 만들었습니다. 2학기 과목과 선택 묶음은 빠져 있습니다.",
+  "source": "학교알리미 교육과정 편성·운영(2-가) 첨부 학기별 수업 편성 · 2026학년도",
+  "note": "학년 구분 없이 과목을 고르는 무학년제 학교라 학년별 편제표가 없습니다. 학교 문서의 학기별 개설 과목과 2026학년도 1학기 성적 공시 과목을 모아 선택할 수 있는 과목으로 정리했습니다. 2022 개정에 없는 옛 과목은 뺐습니다. 3학년 과목은 지금 개설된 과목을 기준으로 한 예상이라 2027학년도에 달라질 수 있습니다.",
   "byGrade": {
    "1": [
     {
@@ -3853,7 +5335,7 @@
      "credits": "3"
     },
     {
-     "subject": "역사연구방법",
+     "subject": "역사연구 방법",
      "area": "사회",
      "category": "일반선택",
      "credits": "3"
@@ -3937,7 +5419,7 @@
      "credits": "3"
     },
     {
-     "subject": "프로그래밍기초",
+     "subject": "프로그래밍 기초",
      "area": "정보",
      "category": "일반선택",
      "credits": "3"
@@ -3965,6 +5447,144 @@
      "area": "한문",
      "category": "일반선택",
      "credits": "3"
+    },
+    {
+     "subject": "공통국어2",
+     "area": "기타",
+     "category": "공통과목",
+     "credits": "3"
+    },
+    {
+     "subject": "공통수학2",
+     "area": "기타",
+     "category": "공통과목",
+     "credits": "3"
+    },
+    {
+     "subject": "공통영어2",
+     "area": "기타",
+     "category": "공통과목",
+     "credits": "3"
+    },
+    {
+     "subject": "통합사회2",
+     "area": "기타",
+     "category": "공통과목",
+     "credits": "3"
+    },
+    {
+     "subject": "통합과학2",
+     "area": "기타",
+     "category": "공통과목",
+     "credits": "3"
+    },
+    {
+     "subject": "과학탐구실험2",
+     "area": "기타",
+     "category": "공통과목",
+     "credits": "1"
+    },
+    {
+     "subject": "AP 통계학Ⅰ",
+     "area": "수학",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "AP 미시경제",
+     "area": "사회",
+     "category": "진로선택",
+     "credits": "4"
+    },
+    {
+     "subject": "AP 미국사Ⅰ",
+     "area": "사회",
+     "category": "진로선택",
+     "credits": "4"
+    },
+    {
+     "subject": "윤리와 사상",
+     "area": "사회",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "AP 심리학Ⅰ",
+     "area": "사회",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "AP 유럽사Ⅰ",
+     "area": "사회",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "국제 관계의 이해",
+     "area": "사회",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "AP 생물학Ⅰ",
+     "area": "과학",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "AP 화학Ⅰ",
+     "area": "과학",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "AP 물리학Ⅰ",
+     "area": "과학",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "역학과 에너지",
+     "area": "과학",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "생물의 유전",
+     "area": "과학",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "물질과 에너지",
+     "area": "과학",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "행성우주과학",
+     "area": "과학",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "음악과 문화",
+     "area": "예술",
+     "category": "융합선택",
+     "credits": "-"
+    },
+    {
+     "subject": "체육2",
+     "area": "체육",
+     "category": "일반선택",
+     "credits": "-"
+    },
+    {
+     "subject": "진로와 직업",
+     "area": "교양",
+     "category": "일반선택",
+     "credits": "-"
     }
    ],
    "2": [
@@ -3989,12 +5609,66 @@
     {
      "subject": "현대 국어 문법의 이해",
      "area": "국어",
-     "category": "일반선택",
+     "category": "진로선택",
      "credits": "3"
     },
     {
      "subject": "현대 문학의 감상과 이해",
      "area": "국어",
+     "category": "진로선택",
+     "credits": "3"
+    },
+    {
+     "subject": "고전문학 감상",
+     "area": "국어",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "고전문학의 감상과 비평",
+     "area": "국어",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "문학 수용과 창작",
+     "area": "국어",
+     "category": "진로선택",
+     "credits": "3"
+    },
+    {
+     "subject": "소설 창작",
+     "area": "국어",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "토론과 논술",
+     "area": "국어",
+     "category": "진로선택",
+     "credits": "3"
+    },
+    {
+     "subject": "한국 문학과 세계 문학",
+     "area": "국어",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "현대 희곡",
+     "area": "국어",
+     "category": "진로선택",
+     "credits": "3"
+    },
+    {
+     "subject": "생각하는 삶",
+     "area": "국어",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "AP 미적분학 BC-Ⅰ",
+     "area": "수학",
      "category": "진로선택",
      "credits": "3"
     },
@@ -4011,15 +5685,51 @@
      "credits": "3"
     },
     {
-     "subject": "AP 미적분학 BC-Ⅰ",
+     "subject": "기하",
+     "area": "수학",
+     "category": "진로선택",
+     "credits": "3"
+    },
+    {
+     "subject": "확률과 통계",
      "area": "수학",
      "category": "일반선택",
      "credits": "3"
     },
     {
-     "subject": "영어 독해와 작문",
+     "subject": "AP 통계학Ⅰ",
+     "area": "수학",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "수학적 사고와 통계",
+     "area": "수학",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "AP 미적분학 BC-Ⅱ",
+     "area": "수학",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "선형대수학",
+     "area": "수학",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "인공지능 수학",
+     "area": "수학",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "심화 영어",
      "area": "영어",
-     "category": "일반선택",
+     "category": "진로선택",
      "credits": "3"
     },
     {
@@ -4029,9 +5739,9 @@
      "credits": "3"
     },
     {
-     "subject": "심화 영어",
+     "subject": "영어 독해와 작문",
      "area": "영어",
-     "category": "진로선택",
+     "category": "일반선택",
      "credits": "3"
     },
     {
@@ -4041,16 +5751,136 @@
      "credits": "3"
     },
     {
-     "subject": "세계시민과 지리",
+     "subject": "Public Speaking and Presentation",
+     "area": "영어",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "미국 문학Ⅰ",
+     "area": "영어",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "세계 문학Ⅰ",
+     "area": "영어",
+     "category": "진로선택",
+     "credits": "3"
+    },
+    {
+     "subject": "AP 영문학Ⅱ",
+     "area": "영어",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "AP 영어학Ⅱ",
+     "area": "영어",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "미국 문학Ⅱ",
+     "area": "영어",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "세계 문학Ⅱ",
+     "area": "영어",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "영국 문학Ⅱ",
+     "area": "영어",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "영미문학Ⅱ",
+     "area": "영어",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "영어 토론Ⅱ",
+     "area": "영어",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "영어 강독",
+     "area": "영어",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "사회와 문화",
      "area": "사회",
      "category": "일반선택",
      "credits": "3"
     },
     {
-     "subject": "법과 사회",
+     "subject": "경제",
      "area": "사회",
      "category": "진로선택",
      "credits": "3"
+    },
+    {
+     "subject": "세계사",
+     "area": "사회",
+     "category": "일반선택",
+     "credits": "3"
+    },
+    {
+     "subject": "역사연구 방법",
+     "area": "사회",
+     "category": "진로선택",
+     "credits": "3"
+    },
+    {
+     "subject": "정치",
+     "area": "사회",
+     "category": "진로선택",
+     "credits": "3"
+    },
+    {
+     "subject": "AP 거시경제",
+     "area": "사회",
+     "category": "진로선택",
+     "credits": "4"
+    },
+    {
+     "subject": "AP 미시경제",
+     "area": "사회",
+     "category": "진로선택",
+     "credits": "4"
+    },
+    {
+     "subject": "AP 미국사Ⅰ",
+     "area": "사회",
+     "category": "진로선택",
+     "credits": "4"
+    },
+    {
+     "subject": "AP 미국사Ⅱ",
+     "area": "사회",
+     "category": "진로선택",
+     "credits": "4"
+    },
+    {
+     "subject": "AP 심리학Ⅱ",
+     "area": "사회",
+     "category": "진로선택",
+     "credits": "4"
+    },
+    {
+     "subject": "AP 유럽사Ⅱ",
+     "area": "사회",
+     "category": "진로선택",
+     "credits": "4"
     },
     {
      "subject": "국제 정치",
@@ -4065,55 +5895,127 @@
      "credits": "3"
     },
     {
-     "subject": "AP 거시경제",
-     "area": "사회",
-     "category": "일반선택",
-     "credits": "4"
-    },
-    {
-     "subject": "AP 미국사Ⅰ",
-     "area": "기타",
-     "category": "일반선택",
-     "credits": "4"
-    },
-    {
-     "subject": "AP 미국사Ⅱ",
-     "area": "기타",
-     "category": "일반선택",
-     "credits": "4"
-    },
-    {
-     "subject": "AP 미시경제",
+     "subject": "다산 연구",
      "area": "사회",
      "category": "진로선택",
-     "credits": "4"
+     "credits": "3"
     },
     {
-     "subject": "AP 심리학Ⅱ",
-     "area": "기타",
-     "category": "일반선택",
-     "credits": "4"
-    },
-    {
-     "subject": "AP 유럽사Ⅱ",
-     "area": "기타",
-     "category": "일반선택",
-     "credits": "4"
-    },
-    {
-     "subject": "다산 연구",
-     "area": "기타",
-     "category": "일반선택",
+     "subject": "법과 사회",
+     "area": "사회",
+     "category": "진로선택",
      "credits": "3"
     },
     {
      "subject": "서양근대철학의 이해",
-     "area": "기타",
+     "area": "사회",
+     "category": "진로선택",
+     "credits": "3"
+    },
+    {
+     "subject": "세계시민과 지리",
+     "area": "사회",
+     "category": "일반선택",
+     "credits": "3"
+    },
+    {
+     "subject": "U.S. History",
+     "area": "사회",
+     "category": "진로선택",
+     "credits": "3"
+    },
+    {
+     "subject": "비교 정치",
+     "area": "사회",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "사회과학 방법론",
+     "area": "사회",
+     "category": "진로선택",
+     "credits": "3"
+    },
+    {
+     "subject": "윤리와 사상",
+     "area": "사회",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "윤리학",
+     "area": "사회",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "임진왜란 연구",
+     "area": "사회",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "AP 심리학Ⅰ",
+     "area": "사회",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "AP 유럽사Ⅰ",
+     "area": "사회",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "국제 관계의 이해",
+     "area": "사회",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "AP 세계사Ⅰ",
+     "area": "사회",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "정치학개론",
+     "area": "사회",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "철학Ⅰ",
+     "area": "사회",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "BiologyⅠ",
+     "area": "과학",
+     "category": "진로선택",
+     "credits": "3"
+    },
+    {
+     "subject": "ChemistryⅠ",
+     "area": "과학",
+     "category": "진로선택",
+     "credits": "3"
+    },
+    {
+     "subject": "PhysicsⅠ",
+     "area": "과학",
      "category": "진로선택",
      "credits": "3"
     },
     {
      "subject": "물리학",
+     "area": "과학",
+     "category": "일반선택",
+     "credits": "3"
+    },
+    {
+     "subject": "생명과학",
      "area": "과학",
      "category": "일반선택",
      "credits": "3"
@@ -4125,10 +6027,40 @@
      "credits": "3"
     },
     {
-     "subject": "생명과학",
+     "subject": "지구과학",
      "area": "과학",
      "category": "일반선택",
      "credits": "3"
+    },
+    {
+     "subject": "AP 물리학Ⅱ",
+     "area": "과학",
+     "category": "진로선택",
+     "credits": "4"
+    },
+    {
+     "subject": "AP 화학Ⅱ",
+     "area": "과학",
+     "category": "진로선택",
+     "credits": "4"
+    },
+    {
+     "subject": "AP 환경과학",
+     "area": "과학",
+     "category": "진로선택",
+     "credits": "4"
+    },
+    {
+     "subject": "관측 천문학",
+     "area": "과학",
+     "category": "진로선택",
+     "credits": "3"
+    },
+    {
+     "subject": "세포와 물질대사",
+     "area": "과학",
+     "category": "진로선택",
+     "credits": "4"
     },
     {
      "subject": "전자기와 양자",
@@ -4143,70 +6075,136 @@
      "credits": "4"
     },
     {
-     "subject": "세포와 물질대사",
+     "subject": "AP 물리학 C: 전자기학",
      "area": "과학",
      "category": "진로선택",
      "credits": "4"
     },
     {
-     "subject": "AP 화학Ⅱ",
+     "subject": "AP 물리학 Ⅰ-2",
      "area": "과학",
-     "category": "일반선택",
-     "credits": "4"
-    },
-    {
-     "subject": "AP 물리학Ⅱ",
-     "area": "과학",
-     "category": "일반선택",
+     "category": "진로선택",
      "credits": "4"
     },
     {
      "subject": "AP 생물학Ⅱ",
-     "area": "기타",
-     "category": "일반선택",
-     "credits": "4"
-    },
-    {
-     "subject": "AP 환경과학",
      "area": "과학",
-     "category": "일반선택",
+     "category": "진로선택",
      "credits": "4"
     },
     {
-     "subject": "BiologyⅠ",
-     "area": "기타",
-     "category": "일반선택",
-     "credits": "3"
-    },
-    {
-     "subject": "ChemistryⅠ",
-     "area": "기타",
-     "category": "일반선택",
-     "credits": "3"
-    },
-    {
-     "subject": "관측 천문학",
-     "area": "국어",
-     "category": "일반선택",
-     "credits": "3"
-    },
-    {
-     "subject": "스포츠 생활1",
-     "area": "체육",
-     "category": "융합선택",
-     "credits": "2"
-    },
-    {
-     "subject": "미술 창작",
-     "area": "예술",
+     "subject": "고급 물리학",
+     "area": "과학",
      "category": "진로선택",
-     "credits": "2"
+     "credits": "-"
     },
     {
-     "subject": "대금1",
-     "area": "기타",
-     "category": "일반선택",
-     "credits": "2"
+     "subject": "고급 생명과학",
+     "area": "과학",
+     "category": "진로선택",
+     "credits": "3"
+    },
+    {
+     "subject": "고급 화학",
+     "area": "과학",
+     "category": "진로선택",
+     "credits": "3"
+    },
+    {
+     "subject": "천문학 및 실험",
+     "area": "과학",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "세포생물학의 이해",
+     "area": "과학",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "AP 생물학Ⅰ",
+     "area": "과학",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "AP 화학Ⅰ",
+     "area": "과학",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "AP 물리학Ⅰ",
+     "area": "과학",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "역학과 에너지",
+     "area": "과학",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "생물의 유전",
+     "area": "과학",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "물질과 에너지",
+     "area": "과학",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "행성우주과학",
+     "area": "과학",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "AP 물리학 C: 역학",
+     "area": "과학",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "AP 물리학Ⅰ-1",
+     "area": "과학",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "유기화학Ⅰ",
+     "area": "과학",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "일반물리학",
+     "area": "과학",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "컴퓨터 시스템 일반",
+     "area": "정보",
+     "category": "진로선택",
+     "credits": "3"
+    },
+    {
+     "subject": "프로그래밍 기초",
+     "area": "정보",
+     "category": "진로선택",
+     "credits": "3"
+    },
+    {
+     "subject": "소프트웨어와 생활",
+     "area": "정보",
+     "category": "융합선택",
+     "credits": "3"
     },
     {
      "subject": "프로그래밍",
@@ -4215,9 +6213,27 @@
      "credits": "3"
     },
     {
-     "subject": "한문 고전 읽기",
-     "area": "한문",
+     "subject": "AP 컴퓨터과학 A",
+     "area": "정보",
      "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "스페인어",
+     "area": "제2외국어",
+     "category": "일반선택",
+     "credits": "3"
+    },
+    {
+     "subject": "프랑스어",
+     "area": "제2외국어",
+     "category": "일반선택",
+     "credits": "3"
+    },
+    {
+     "subject": "중국어",
+     "area": "제2외국어",
+     "category": "일반선택",
      "credits": "3"
     },
     {
@@ -4237,6 +6253,1130 @@
      "area": "제2외국어",
      "category": "진로선택",
      "credits": "4"
+    },
+    {
+     "subject": "한문",
+     "area": "한문",
+     "category": "일반선택",
+     "credits": "3"
+    },
+    {
+     "subject": "한문 고전 읽기",
+     "area": "한문",
+     "category": "진로선택",
+     "credits": "3"
+    },
+    {
+     "subject": "음악 연주와 창작",
+     "area": "예술",
+     "category": "진로선택",
+     "credits": "2"
+    },
+    {
+     "subject": "대금1",
+     "area": "예술",
+     "category": "진로선택",
+     "credits": "2"
+    },
+    {
+     "subject": "미술 창작",
+     "area": "예술",
+     "category": "진로선택",
+     "credits": "2"
+    },
+    {
+     "subject": "음악",
+     "area": "예술",
+     "category": "일반선택",
+     "credits": "-"
+    },
+    {
+     "subject": "음악과 문화",
+     "area": "예술",
+     "category": "융합선택",
+     "credits": "-"
+    },
+    {
+     "subject": "미술",
+     "area": "예술",
+     "category": "일반선택",
+     "credits": "-"
+    },
+    {
+     "subject": "AP 스튜디오 아트: 드로잉Ⅰ",
+     "area": "예술",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "스포츠 생활1",
+     "area": "체육",
+     "category": "융합선택",
+     "credits": "2"
+    },
+    {
+     "subject": "진로와 직업",
+     "area": "교양",
+     "category": "일반선택",
+     "credits": "-"
+    }
+   ],
+   "3": [
+    {
+     "subject": "문학",
+     "area": "국어",
+     "category": "일반선택",
+     "credits": "3"
+    },
+    {
+     "subject": "문학과 영상",
+     "area": "국어",
+     "category": "진로선택",
+     "credits": "3"
+    },
+    {
+     "subject": "언어생활 탐구",
+     "area": "국어",
+     "category": "융합선택",
+     "credits": "3"
+    },
+    {
+     "subject": "현대 국어 문법의 이해",
+     "area": "국어",
+     "category": "진로선택",
+     "credits": "3"
+    },
+    {
+     "subject": "현대 문학의 감상과 이해",
+     "area": "국어",
+     "category": "진로선택",
+     "credits": "3"
+    },
+    {
+     "subject": "고전문학 감상",
+     "area": "국어",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "고전문학의 감상과 비평",
+     "area": "국어",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "문학 수용과 창작",
+     "area": "국어",
+     "category": "진로선택",
+     "credits": "3"
+    },
+    {
+     "subject": "소설 창작",
+     "area": "국어",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "토론과 논술",
+     "area": "국어",
+     "category": "진로선택",
+     "credits": "3"
+    },
+    {
+     "subject": "한국 문학과 세계 문학",
+     "area": "국어",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "현대 희곡",
+     "area": "국어",
+     "category": "진로선택",
+     "credits": "3"
+    },
+    {
+     "subject": "생각하는 삶",
+     "area": "국어",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "시 창작",
+     "area": "국어",
+     "category": "진로선택",
+     "credits": "3"
+    },
+    {
+     "subject": "문학의 이해와 감상",
+     "area": "국어",
+     "category": "진로선택",
+     "credits": "3"
+    },
+    {
+     "subject": "AP 미적분학 BC-Ⅰ",
+     "area": "수학",
+     "category": "진로선택",
+     "credits": "3"
+    },
+    {
+     "subject": "대수",
+     "area": "수학",
+     "category": "일반선택",
+     "credits": "3"
+    },
+    {
+     "subject": "미적분Ⅰ",
+     "area": "수학",
+     "category": "일반선택",
+     "credits": "3"
+    },
+    {
+     "subject": "기하",
+     "area": "수학",
+     "category": "진로선택",
+     "credits": "3"
+    },
+    {
+     "subject": "확률과 통계",
+     "area": "수학",
+     "category": "일반선택",
+     "credits": "3"
+    },
+    {
+     "subject": "AP 미적분학 BCⅢ",
+     "area": "수학",
+     "category": "진로선택",
+     "credits": "3"
+    },
+    {
+     "subject": "미분 방정식",
+     "area": "수학",
+     "category": "진로선택",
+     "credits": "3"
+    },
+    {
+     "subject": "벡터 미적분학",
+     "area": "수학",
+     "category": "진로선택",
+     "credits": "3"
+    },
+    {
+     "subject": "AP 통계학Ⅰ",
+     "area": "수학",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "수학적 사고와 통계",
+     "area": "수학",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "AP 미적분학 BC-Ⅱ",
+     "area": "수학",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "선형대수학",
+     "area": "수학",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "인공지능 수학",
+     "area": "수학",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "경제 수학",
+     "area": "수학",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "응용수학탐구",
+     "area": "수학",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "이산 수학",
+     "area": "수학",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "심화 영어",
+     "area": "영어",
+     "category": "진로선택",
+     "credits": "3"
+    },
+    {
+     "subject": "영미 문학 읽기",
+     "area": "영어",
+     "category": "진로선택",
+     "credits": "3"
+    },
+    {
+     "subject": "영어 독해와 작문",
+     "area": "영어",
+     "category": "일반선택",
+     "credits": "3"
+    },
+    {
+     "subject": "영어 비평적 읽기와 쓰기",
+     "area": "영어",
+     "category": "진로선택",
+     "credits": "3"
+    },
+    {
+     "subject": "Public Speaking and Presentation",
+     "area": "영어",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "미국 문학Ⅰ",
+     "area": "영어",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "세계 문학Ⅰ",
+     "area": "영어",
+     "category": "진로선택",
+     "credits": "3"
+    },
+    {
+     "subject": "AP 영문학Ⅲ",
+     "area": "영어",
+     "category": "진로선택",
+     "credits": "3"
+    },
+    {
+     "subject": "AP 영어학Ⅲ",
+     "area": "영어",
+     "category": "진로선택",
+     "credits": "3"
+    },
+    {
+     "subject": "고급 영어 독해",
+     "area": "영어",
+     "category": "진로선택",
+     "credits": "3"
+    },
+    {
+     "subject": "심화 영어 토론",
+     "area": "영어",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "에세이 프리젠테이션",
+     "area": "영어",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "영미문학Ⅰ",
+     "area": "영어",
+     "category": "진로선택",
+     "credits": "3"
+    },
+    {
+     "subject": "AP 영문학Ⅱ",
+     "area": "영어",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "AP 영어학Ⅱ",
+     "area": "영어",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "미국 문학Ⅱ",
+     "area": "영어",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "세계 문학Ⅱ",
+     "area": "영어",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "영국 문학Ⅱ",
+     "area": "영어",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "영미문학Ⅱ",
+     "area": "영어",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "영어 토론Ⅱ",
+     "area": "영어",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "영어 강독",
+     "area": "영어",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "Writing an Essay",
+     "area": "영어",
+     "category": "진로선택",
+     "credits": "3"
+    },
+    {
+     "subject": "고급 영어와 작문",
+     "area": "영어",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "고급 영어 토론과 작문",
+     "area": "영어",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "영국 문학Ⅰ",
+     "area": "영어",
+     "category": "진로선택",
+     "credits": "3"
+    },
+    {
+     "subject": "사회와 문화",
+     "area": "사회",
+     "category": "일반선택",
+     "credits": "3"
+    },
+    {
+     "subject": "경제",
+     "area": "사회",
+     "category": "진로선택",
+     "credits": "3"
+    },
+    {
+     "subject": "세계사",
+     "area": "사회",
+     "category": "일반선택",
+     "credits": "3"
+    },
+    {
+     "subject": "역사연구 방법",
+     "area": "사회",
+     "category": "진로선택",
+     "credits": "3"
+    },
+    {
+     "subject": "정치",
+     "area": "사회",
+     "category": "진로선택",
+     "credits": "3"
+    },
+    {
+     "subject": "AP 거시경제",
+     "area": "사회",
+     "category": "진로선택",
+     "credits": "4"
+    },
+    {
+     "subject": "AP 미시경제",
+     "area": "사회",
+     "category": "진로선택",
+     "credits": "4"
+    },
+    {
+     "subject": "AP 미국사Ⅰ",
+     "area": "사회",
+     "category": "진로선택",
+     "credits": "4"
+    },
+    {
+     "subject": "AP 미국사Ⅱ",
+     "area": "사회",
+     "category": "진로선택",
+     "credits": "4"
+    },
+    {
+     "subject": "AP 심리학Ⅱ",
+     "area": "사회",
+     "category": "진로선택",
+     "credits": "4"
+    },
+    {
+     "subject": "AP 유럽사Ⅱ",
+     "area": "사회",
+     "category": "진로선택",
+     "credits": "4"
+    },
+    {
+     "subject": "국제 정치",
+     "area": "사회",
+     "category": "진로선택",
+     "credits": "3"
+    },
+    {
+     "subject": "국제법",
+     "area": "사회",
+     "category": "진로선택",
+     "credits": "3"
+    },
+    {
+     "subject": "다산 연구",
+     "area": "사회",
+     "category": "진로선택",
+     "credits": "3"
+    },
+    {
+     "subject": "법과 사회",
+     "area": "사회",
+     "category": "진로선택",
+     "credits": "3"
+    },
+    {
+     "subject": "서양근대철학의 이해",
+     "area": "사회",
+     "category": "진로선택",
+     "credits": "3"
+    },
+    {
+     "subject": "세계시민과 지리",
+     "area": "사회",
+     "category": "일반선택",
+     "credits": "3"
+    },
+    {
+     "subject": "U.S. History",
+     "area": "사회",
+     "category": "진로선택",
+     "credits": "3"
+    },
+    {
+     "subject": "비교 정치",
+     "area": "사회",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "사회과학 방법론",
+     "area": "사회",
+     "category": "진로선택",
+     "credits": "3"
+    },
+    {
+     "subject": "윤리와 사상",
+     "area": "사회",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "윤리학",
+     "area": "사회",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "임진왜란 연구",
+     "area": "사회",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "AP 미국정치",
+     "area": "사회",
+     "category": "진로선택",
+     "credits": "4"
+    },
+    {
+     "subject": "AP 비교정치",
+     "area": "사회",
+     "category": "진로선택",
+     "credits": "4"
+    },
+    {
+     "subject": "AP 세계사Ⅱ",
+     "area": "사회",
+     "category": "진로선택",
+     "credits": "4"
+    },
+    {
+     "subject": "긍정 심리학",
+     "area": "사회",
+     "category": "진로선택",
+     "credits": "3"
+    },
+    {
+     "subject": "중급 미시 경제학",
+     "area": "사회",
+     "category": "진로선택",
+     "credits": "3"
+    },
+    {
+     "subject": "현대정치철학의 이해",
+     "area": "사회",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "AP 심리학Ⅰ",
+     "area": "사회",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "AP 유럽사Ⅰ",
+     "area": "사회",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "국제 관계의 이해",
+     "area": "사회",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "AP 세계사Ⅰ",
+     "area": "사회",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "정치학개론",
+     "area": "사회",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "철학Ⅰ",
+     "area": "사회",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "경제학고전 강독",
+     "area": "사회",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "고고학",
+     "area": "사회",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "서양 철학사",
+     "area": "사회",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "여행지리",
+     "area": "사회",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "한국 문화사",
+     "area": "사회",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "생활과 헌법",
+     "area": "사회",
+     "category": "진로선택",
+     "credits": "3"
+    },
+    {
+     "subject": "서양철학 개론",
+     "area": "사회",
+     "category": "진로선택",
+     "credits": "3"
+    },
+    {
+     "subject": "BiologyⅠ",
+     "area": "과학",
+     "category": "진로선택",
+     "credits": "3"
+    },
+    {
+     "subject": "ChemistryⅠ",
+     "area": "과학",
+     "category": "진로선택",
+     "credits": "3"
+    },
+    {
+     "subject": "PhysicsⅠ",
+     "area": "과학",
+     "category": "진로선택",
+     "credits": "3"
+    },
+    {
+     "subject": "물리학",
+     "area": "과학",
+     "category": "일반선택",
+     "credits": "3"
+    },
+    {
+     "subject": "생명과학",
+     "area": "과학",
+     "category": "일반선택",
+     "credits": "3"
+    },
+    {
+     "subject": "화학",
+     "area": "과학",
+     "category": "일반선택",
+     "credits": "3"
+    },
+    {
+     "subject": "지구과학",
+     "area": "과학",
+     "category": "일반선택",
+     "credits": "3"
+    },
+    {
+     "subject": "AP 물리학Ⅱ",
+     "area": "과학",
+     "category": "진로선택",
+     "credits": "4"
+    },
+    {
+     "subject": "AP 화학Ⅱ",
+     "area": "과학",
+     "category": "진로선택",
+     "credits": "4"
+    },
+    {
+     "subject": "AP 환경과학",
+     "area": "과학",
+     "category": "진로선택",
+     "credits": "4"
+    },
+    {
+     "subject": "관측 천문학",
+     "area": "과학",
+     "category": "진로선택",
+     "credits": "3"
+    },
+    {
+     "subject": "세포와 물질대사",
+     "area": "과학",
+     "category": "진로선택",
+     "credits": "4"
+    },
+    {
+     "subject": "전자기와 양자",
+     "area": "과학",
+     "category": "진로선택",
+     "credits": "4"
+    },
+    {
+     "subject": "화학 반응의 세계",
+     "area": "과학",
+     "category": "진로선택",
+     "credits": "4"
+    },
+    {
+     "subject": "AP 물리학 C: 전자기학",
+     "area": "과학",
+     "category": "진로선택",
+     "credits": "4"
+    },
+    {
+     "subject": "AP 물리학 Ⅰ-2",
+     "area": "과학",
+     "category": "진로선택",
+     "credits": "4"
+    },
+    {
+     "subject": "AP 생물학Ⅱ",
+     "area": "과학",
+     "category": "진로선택",
+     "credits": "4"
+    },
+    {
+     "subject": "고급 물리학",
+     "area": "과학",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "고급 생명과학",
+     "area": "과학",
+     "category": "진로선택",
+     "credits": "3"
+    },
+    {
+     "subject": "고급 화학",
+     "area": "과학",
+     "category": "진로선택",
+     "credits": "3"
+    },
+    {
+     "subject": "천문학 및 실험",
+     "area": "과학",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "분자 생물학의 이해",
+     "area": "과학",
+     "category": "진로선택",
+     "credits": "3"
+    },
+    {
+     "subject": "세포생물학의 이해",
+     "area": "과학",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "유기화학Ⅱ",
+     "area": "과학",
+     "category": "진로선택",
+     "credits": "3"
+    },
+    {
+     "subject": "해석역학Ⅰ",
+     "area": "과학",
+     "category": "진로선택",
+     "credits": "3"
+    },
+    {
+     "subject": "현대 물리학Ⅰ",
+     "area": "과학",
+     "category": "진로선택",
+     "credits": "3"
+    },
+    {
+     "subject": "화학 세미나",
+     "area": "과학",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "AP 생물학Ⅰ",
+     "area": "과학",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "AP 화학Ⅰ",
+     "area": "과학",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "AP 물리학Ⅰ",
+     "area": "과학",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "역학과 에너지",
+     "area": "과학",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "생물의 유전",
+     "area": "과학",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "물질과 에너지",
+     "area": "과학",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "행성우주과학",
+     "area": "과학",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "AP 물리학 C: 역학",
+     "area": "과학",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "AP 물리학Ⅰ-1",
+     "area": "과학",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "유기화학Ⅰ",
+     "area": "과학",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "일반물리학",
+     "area": "과학",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "기초 생태학",
+     "area": "과학",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "생명과학세미나",
+     "area": "과학",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "응용화학탐구",
+     "area": "과학",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "해석역학Ⅱ",
+     "area": "과학",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "화학 실험",
+     "area": "과학",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "천체 물리학Ⅰ",
+     "area": "과학",
+     "category": "진로선택",
+     "credits": "3"
+    },
+    {
+     "subject": "컴퓨터 시스템 일반",
+     "area": "정보",
+     "category": "진로선택",
+     "credits": "3"
+    },
+    {
+     "subject": "프로그래밍 기초",
+     "area": "정보",
+     "category": "진로선택",
+     "credits": "3"
+    },
+    {
+     "subject": "소프트웨어와 생활",
+     "area": "정보",
+     "category": "융합선택",
+     "credits": "3"
+    },
+    {
+     "subject": "프로그래밍",
+     "area": "정보",
+     "category": "진로선택",
+     "credits": "3"
+    },
+    {
+     "subject": "머신 러닝",
+     "area": "정보",
+     "category": "진로선택",
+     "credits": "3"
+    },
+    {
+     "subject": "AP 컴퓨터과학 A",
+     "area": "정보",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "스페인어",
+     "area": "제2외국어",
+     "category": "일반선택",
+     "credits": "3"
+    },
+    {
+     "subject": "프랑스어",
+     "area": "제2외국어",
+     "category": "일반선택",
+     "credits": "3"
+    },
+    {
+     "subject": "중국어",
+     "area": "제2외국어",
+     "category": "일반선택",
+     "credits": "3"
+    },
+    {
+     "subject": "프랑스어 독해와 작문Ⅰ",
+     "area": "제2외국어",
+     "category": "진로선택",
+     "credits": "4"
+    },
+    {
+     "subject": "스페인어 독해와 작문Ⅰ",
+     "area": "제2외국어",
+     "category": "진로선택",
+     "credits": "4"
+    },
+    {
+     "subject": "중국어 독해와 작문Ⅰ",
+     "area": "제2외국어",
+     "category": "진로선택",
+     "credits": "4"
+    },
+    {
+     "subject": "스페인어 독해와 작문Ⅱ",
+     "area": "제2외국어",
+     "category": "진로선택",
+     "credits": "3"
+    },
+    {
+     "subject": "중국어 독해와 작문Ⅱ",
+     "area": "제2외국어",
+     "category": "진로선택",
+     "credits": "3"
+    },
+    {
+     "subject": "프랑스어 독해와 작문Ⅱ",
+     "area": "제2외국어",
+     "category": "진로선택",
+     "credits": "3"
+    },
+    {
+     "subject": "스페인어권 문화",
+     "area": "제2외국어",
+     "category": "융합선택",
+     "credits": "-"
+    },
+    {
+     "subject": "중국 문화",
+     "area": "제2외국어",
+     "category": "융합선택",
+     "credits": "-"
+    },
+    {
+     "subject": "프랑스어권 문화",
+     "area": "제2외국어",
+     "category": "융합선택",
+     "credits": "-"
+    },
+    {
+     "subject": "한문",
+     "area": "한문",
+     "category": "일반선택",
+     "credits": "3"
+    },
+    {
+     "subject": "한문 고전 읽기",
+     "area": "한문",
+     "category": "진로선택",
+     "credits": "3"
+    },
+    {
+     "subject": "음악 연주와 창작",
+     "area": "예술",
+     "category": "진로선택",
+     "credits": "2"
+    },
+    {
+     "subject": "대금1",
+     "area": "예술",
+     "category": "진로선택",
+     "credits": "2"
+    },
+    {
+     "subject": "미술 창작",
+     "area": "예술",
+     "category": "진로선택",
+     "credits": "2"
+    },
+    {
+     "subject": "음악",
+     "area": "예술",
+     "category": "일반선택",
+     "credits": "-"
+    },
+    {
+     "subject": "한국화Ⅰ",
+     "area": "예술",
+     "category": "진로선택",
+     "credits": "3"
+    },
+    {
+     "subject": "AP 스튜디오 아트: 드로잉Ⅱ",
+     "area": "예술",
+     "category": "진로선택",
+     "credits": "4"
+    },
+    {
+     "subject": "음악과 문화",
+     "area": "예술",
+     "category": "융합선택",
+     "credits": "-"
+    },
+    {
+     "subject": "미술",
+     "area": "예술",
+     "category": "일반선택",
+     "credits": "-"
+    },
+    {
+     "subject": "AP 스튜디오 아트: 드로잉Ⅰ",
+     "area": "예술",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "미술사",
+     "area": "예술",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "한국화Ⅱ",
+     "area": "예술",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "스포츠 생활1",
+     "area": "체육",
+     "category": "융합선택",
+     "credits": "2"
+    },
+    {
+     "subject": "운동과 건강",
+     "area": "체육",
+     "category": "일반선택",
+     "credits": "2"
+    },
+    {
+     "subject": "진로와 직업",
+     "area": "교양",
+     "category": "일반선택",
+     "credits": "-"
     }
    ]
   },

@@ -21,7 +21,7 @@
  "tracks": [
   {
    "trackId": "y2022",
-   "label": "2022 개정 (2025 입학생 · 1학기 개설 과목 기준)",
+   "label": "2022 개정 (2025 입학생)",
    "phases": [
     {
      "phaseId": "g2",
@@ -31,119 +31,826 @@
      "totalCredits": null,
      "options": [
       {
-       "subject": "미술",
-       "area": "예술",
-       "category": "일반선택",
-       "credits": 2,
-       "from": "성적공시"
-      },
-      {
-       "subject": "수학Ⅲ",
-       "area": "수학",
-       "category": "일반선택",
-       "credits": 5,
-       "from": "성적공시"
-      },
-      {
-       "subject": "음악",
-       "area": "예술",
-       "category": "일반선택",
-       "credits": 2,
-       "from": "성적공시"
-      },
-      {
-       "subject": "분자생물학",
-       "area": "기타",
-       "category": "일반선택",
-       "credits": 3,
-       "from": "성적공시"
+       "subject": "문학수용과 창작",
+       "area": "국어",
+       "category": "진로선택",
+       "credits": 2
       },
       {
        "subject": "영어 독해와 작문",
        "area": "영어",
        "category": "일반선택",
-       "credits": 3,
-       "from": "성적공시"
+       "credits": 3
       },
       {
        "subject": "체육Ⅲ",
        "area": "체육",
        "category": "진로선택",
-       "credits": 1,
-       "from": "성적공시"
+       "credits": 1
       },
       {
-       "subject": "일반물리학Ⅰ",
-       "area": "과학",
+       "subject": "음악",
+       "area": "예술",
        "category": "일반선택",
-       "credits": 4,
-       "from": "성적공시"
+       "credits": 2
+      },
+      {
+       "subject": "미술",
+       "area": "예술",
+       "category": "일반선택",
+       "credits": 2
+      },
+      {
+       "subject": "기초미적분학",
+       "area": "수학",
+       "category": "일반선택",
+       "credits": 5
+      },
+      {
+       "subject": "선형대수학",
+       "area": "수학",
+       "category": "진로선택",
+       "credits": 4
+      },
+      {
+       "subject": "확률과 통계",
+       "area": "수학",
+       "category": "일반선택",
+       "credits": 4
       },
       {
        "subject": "일반물리학실험Ⅰ",
        "area": "과학",
        "category": "일반선택",
-       "credits": 1,
-       "from": "성적공시"
+       "credits": 1
       },
       {
-       "subject": "일반화학Ⅰ",
-       "area": "과학",
+       "subject": "물리학과 첨단기술",
+       "area": "기타",
        "category": "일반선택",
-       "credits": 4,
-       "from": "성적공시"
+       "credits": 3
       },
       {
        "subject": "일반화학실험Ⅰ",
        "area": "과학",
        "category": "일반선택",
-       "credits": 1,
-       "from": "성적공시"
+       "credits": 1
       },
       {
-       "subject": "일반지구과학실험Ⅰ",
+       "subject": "현대물리학개론",
+       "area": "기타",
+       "category": "일반선택",
+       "credits": 3
+      },
+      {
+       "subject": "일반생명과학실험Ⅰ",
        "area": "과학",
        "category": "일반선택",
-       "credits": 1,
-       "from": "성적공시"
-      },
-      {
-       "subject": "프로그래밍실습Ⅰ",
-       "area": "정보",
-       "category": "일반선택",
-       "credits": 1,
-       "from": "성적공시"
-      },
-      {
-       "subject": "일반생명과학Ⅰ",
-       "area": "과학",
-       "category": "일반선택",
-       "credits": 3,
-       "from": "성적공시"
-      },
-      {
-       "subject": "문학수용과 창작",
-       "area": "국어",
-       "category": "진로선택",
-       "credits": 2,
-       "from": "성적공시"
+       "credits": 1
       },
       {
        "subject": "기초유기화학",
        "area": "과학",
        "category": "일반선택",
-       "credits": 3,
-       "from": "성적공시"
+       "credits": 3
+      },
+      {
+       "subject": "일반지구과학실험Ⅰ",
+       "area": "과학",
+       "category": "일반선택",
+       "credits": 1
+      },
+      {
+       "subject": "첨단기기분석",
+       "area": "기타",
+       "category": "일반선택",
+       "credits": 3
+      },
+      {
+       "subject": "일반지구과학실험Ⅱ",
+       "area": "기타",
+       "category": "일반선택",
+       "credits": 1
+      },
+      {
+       "subject": "분자생물학",
+       "area": "기타",
+       "category": "일반선택",
+       "credits": 3
+      },
+      {
+       "subject": "일반물리학Ⅰ",
+       "area": "과학",
+       "category": "일반선택",
+       "credits": 4
+      },
+      {
+       "subject": "유전학의 이해",
+       "area": "기타",
+       "category": "일반선택",
+       "credits": 3
+      },
+      {
+       "subject": "일반화학Ⅰ",
+       "area": "과학",
+       "category": "일반선택",
+       "credits": 4
+      },
+      {
+       "subject": "천체 관측",
+       "area": "기타",
+       "category": "일반선택",
+       "credits": 3
+      },
+      {
+       "subject": "일반생명과학Ⅰ",
+       "area": "과학",
+       "category": "일반선택",
+       "credits": 3
+      },
+      {
+       "subject": "지질학",
+       "area": "기타",
+       "category": "일반선택",
+       "credits": 3
+      },
+      {
+       "subject": "일반지구과학Ⅰ",
+       "area": "기타",
+       "category": "일반선택",
+       "credits": 3
+      },
+      {
+       "subject": "일반지구과학Ⅱ",
+       "area": "기타",
+       "category": "일반선택",
+       "credits": 3
+      },
+      {
+       "subject": "정보과학프로그래밍실습Ⅰ",
+       "area": "기타",
+       "category": "일반선택",
+       "credits": 1
+      },
+      {
+       "subject": "자료 구조",
+       "area": "기타",
+       "category": "진로선택",
+       "credits": 3
+      },
+      {
+       "subject": "과학사및과학철학",
+       "area": "과학",
+       "category": "진로선택",
+       "credits": 2
+      },
+      {
+       "subject": "뇌과학",
+       "area": "기타",
+       "category": "일반선택",
+       "credits": 2
+      },
+      {
+       "subject": "로보프로젝트",
+       "area": "기타",
+       "category": "일반선택",
+       "credits": 2
+      },
+      {
+       "subject": "인공지능",
+       "area": "정보",
+       "category": "일반선택",
+       "credits": 2
+      },
+      {
+       "subject": "자율연구Ⅲ",
+       "area": "기타",
+       "category": "일반선택",
+       "credits": 3
+      },
+      {
+       "subject": "국외현장연구",
+       "area": "기타",
+       "category": "일반선택",
+       "credits": 2
+      },
+      {
+       "subject": "독서 토론",
+       "area": "국어",
+       "category": "진로선택",
+       "credits": 2
+      },
+      {
+       "subject": "심화 영어",
+       "area": "영어",
+       "category": "진로선택",
+       "credits": 3
+      },
+      {
+       "subject": "체육Ⅳ",
+       "area": "체육",
+       "category": "진로선택",
+       "credits": 1
+      },
+      {
+       "subject": "미적분학Ⅰ",
+       "area": "수학",
+       "category": "진로선택",
+       "credits": 4
+      },
+      {
+       "subject": "미분 방정식",
+       "area": "기타",
+       "category": "일반선택",
+       "credits": 3
+      },
+      {
+       "subject": "일반물리학실험Ⅱ",
+       "area": "과학",
+       "category": "일반선택",
+       "credits": 1
+      },
+      {
+       "subject": "일반화학실험Ⅱ",
+       "area": "과학",
+       "category": "일반선택",
+       "credits": 1
+      },
+      {
+       "subject": "일반생명과학실험Ⅱ",
+       "area": "과학",
+       "category": "일반선택",
+       "credits": 1
+      },
+      {
+       "subject": "일반물리학Ⅱ",
+       "area": "과학",
+       "category": "일반선택",
+       "credits": 4
+      },
+      {
+       "subject": "일반화학Ⅱ",
+       "area": "과학",
+       "category": "진로선택",
+       "credits": 4
+      },
+      {
+       "subject": "일반생명과학Ⅱ",
+       "area": "과학",
+       "category": "일반선택",
+       "credits": 3
+      },
+      {
+       "subject": "프로그래밍실습Ⅱ",
+       "area": "기타",
+       "category": "일반선택",
+       "credits": 1
+      },
+      {
+       "subject": "데이터 과학",
+       "area": "정보",
+       "category": "진로선택",
+       "credits": 3
+      },
+      {
+       "subject": "객체지향프로그래밍",
+       "area": "정보",
+       "category": "진로선택",
+       "credits": 3
+      },
+      {
+       "subject": "현대대수학",
+       "area": "기타",
+       "category": "일반선택",
+       "credits": 2
+      },
+      {
+       "subject": "위상수학",
+       "area": "기타",
+       "category": "일반선택",
+       "credits": 2
+      },
+      {
+       "subject": "전기‧전자 회로",
+       "area": "기타",
+       "category": "일반선택",
+       "credits": 2
+      },
+      {
+       "subject": "전자기학",
+       "area": "기타",
+       "category": "일반선택",
+       "credits": 2
+      },
+      {
+       "subject": "나노 소재학",
+       "area": "기타",
+       "category": "일반선택",
+       "credits": 2
+      },
+      {
+       "subject": "유기 반응",
+       "area": "기타",
+       "category": "일반선택",
+       "credits": 2
+      },
+      {
+       "subject": "생명정보학",
+       "area": "기타",
+       "category": "일반선택",
+       "credits": 2
+      },
+      {
+       "subject": "생화학",
+       "area": "기타",
+       "category": "일반선택",
+       "credits": 2
+      },
+      {
+       "subject": "환경과학",
+       "area": "과학",
+       "category": "일반선택",
+       "credits": 2
+      },
+      {
+       "subject": "컴퓨터 그래픽스",
+       "area": "기타",
+       "category": "일반선택",
+       "credits": 2
+      },
+      {
+       "subject": "드론 프로그래밍",
+       "area": "기타",
+       "category": "일반선택",
+       "credits": 2
+      },
+      {
+       "subject": "자율연구Ⅳ",
+       "area": "기타",
+       "category": "일반선택",
+       "credits": 3
+      }
+     ]
+    },
+    {
+     "phaseId": "g3",
+     "label": "3학년 선택 과목",
+     "grade": 3,
+     "requiredPickCount": null,
+     "totalCredits": null,
+     "options": [
+      {
+       "subject": "고급글쓰기",
+       "area": "기타",
+       "category": "일반선택",
+       "credits": 3
+      },
+      {
+       "subject": "의사소통",
+       "area": "기타",
+       "category": "일반선택",
+       "credits": 3
+      },
+      {
+       "subject": "세계사",
+       "area": "사회",
+       "category": "일반선택",
+       "credits": 3
+      },
+      {
+       "subject": "현대경제의 이해",
+       "area": "사회",
+       "category": "일반선택",
+       "credits": 3
+      },
+      {
+       "subject": "국제 관계의 이해",
+       "area": "사회",
+       "category": "진로선택",
+       "credits": 3
+      },
+      {
+       "subject": "시사영어",
+       "area": "영어",
+       "category": "진로선택",
+       "credits": 2
+      },
+      {
+       "subject": "영미문학이해",
+       "area": "기타",
+       "category": "일반선택",
+       "credits": 2
+      },
+      {
+       "subject": "운동과건강생활",
+       "area": "체육",
+       "category": "일반선택",
+       "credits": 1
+      },
+      {
+       "subject": "미적분학Ⅱ",
+       "area": "수학",
+       "category": "일반선택",
+       "credits": 4
+      },
+      {
+       "subject": "수학 세미나Ⅰ",
+       "area": "수학",
+       "category": "진로선택",
+       "credits": 3
+      },
+      {
+       "subject": "선형대수학",
+       "area": "수학",
+       "category": "진로선택",
+       "credits": 4
+      },
+      {
+       "subject": "확률과 통계",
+       "area": "수학",
+       "category": "일반선택",
+       "credits": 4
+      },
+      {
+       "subject": "미분 방정식",
+       "area": "기타",
+       "category": "일반선택",
+       "credits": 3
+      },
+      {
+       "subject": "일반물리학실험Ⅰ",
+       "area": "과학",
+       "category": "일반선택",
+       "credits": 1
+      },
+      {
+       "subject": "물리학세미나Ⅰ",
+       "area": "과학",
+       "category": "일반선택",
+       "credits": 3
+      },
+      {
+       "subject": "일반화학실험Ⅰ",
+       "area": "과학",
+       "category": "일반선택",
+       "credits": 1
+      },
+      {
+       "subject": "물리학과 첨단기술",
+       "area": "기타",
+       "category": "일반선택",
+       "credits": 3
+      },
+      {
+       "subject": "일반생명과학실험Ⅰ",
+       "area": "과학",
+       "category": "일반선택",
+       "credits": 1
+      },
+      {
+       "subject": "현대물리학개론",
+       "area": "기타",
+       "category": "일반선택",
+       "credits": 3
+      },
+      {
+       "subject": "일반지구과학실험Ⅰ",
+       "area": "과학",
+       "category": "일반선택",
+       "credits": 1
+      },
+      {
+       "subject": "화학세미나Ⅰ",
+       "area": "기타",
+       "category": "일반선택",
+       "credits": 3
+      },
+      {
+       "subject": "일반지구과학실험Ⅱ",
+       "area": "기타",
+       "category": "일반선택",
+       "credits": 1
+      },
+      {
+       "subject": "기초유기화학",
+       "area": "과학",
+       "category": "일반선택",
+       "credits": 3
+      },
+      {
+       "subject": "일반물리학Ⅰ",
+       "area": "과학",
+       "category": "일반선택",
+       "credits": 4
+      },
+      {
+       "subject": "첨단기기분석",
+       "area": "기타",
+       "category": "일반선택",
+       "credits": 3
+      },
+      {
+       "subject": "일반화학Ⅰ",
+       "area": "과학",
+       "category": "일반선택",
+       "credits": 4
+      },
+      {
+       "subject": "생명과학세미나Ⅰ",
+       "area": "과학",
+       "category": "일반선택",
+       "credits": 3
+      },
+      {
+       "subject": "일반생명과학Ⅰ",
+       "area": "과학",
+       "category": "일반선택",
+       "credits": 3
+      },
+      {
+       "subject": "분자생물학",
+       "area": "기타",
+       "category": "일반선택",
+       "credits": 3
+      },
+      {
+       "subject": "일반지구과학Ⅰ",
+       "area": "기타",
+       "category": "일반선택",
+       "credits": 3
+      },
+      {
+       "subject": "유전학의 이해",
+       "area": "기타",
+       "category": "일반선택",
+       "credits": 3
+      },
+      {
+       "subject": "일반지구과학Ⅱ",
+       "area": "기타",
+       "category": "일반선택",
+       "credits": 3
+      },
+      {
+       "subject": "지구과학세미나Ⅰ",
+       "area": "기타",
+       "category": "일반선택",
+       "credits": 3
+      },
+      {
+       "subject": "천체 관측",
+       "area": "기타",
+       "category": "일반선택",
+       "credits": 3
+      },
+      {
+       "subject": "지질학",
+       "area": "기타",
+       "category": "일반선택",
+       "credits": 3
+      },
+      {
+       "subject": "자료 구조",
+       "area": "기타",
+       "category": "진로선택",
+       "credits": 3
+      },
+      {
+       "subject": "데이터 과학",
+       "area": "정보",
+       "category": "진로선택",
+       "credits": 3
+      },
+      {
+       "subject": "객체지향프로그래밍",
+       "area": "정보",
+       "category": "진로선택",
+       "credits": 3
+      },
+      {
+       "subject": "창의적문제해결기법",
+       "area": "기타",
+       "category": "일반선택",
+       "credits": 2
+      },
+      {
+       "subject": "인공지능프로그래밍",
+       "area": "정보",
+       "category": "일반선택",
+       "credits": 2
+      },
+      {
+       "subject": "졸업논문연구Ⅰ",
+       "area": "기타",
+       "category": "일반선택",
+       "credits": 3
+      },
+      {
+       "subject": "매체언어",
+       "area": "기타",
+       "category": "일반선택",
+       "credits": 3
+      },
+      {
+       "subject": "언어탐구",
+       "area": "기타",
+       "category": "일반선택",
+       "credits": 3
+      },
+      {
+       "subject": "사회학",
+       "area": "기타",
+       "category": "일반선택",
+       "credits": 2
+      },
+      {
+       "subject": "현대사회와 법",
+       "area": "기타",
+       "category": "일반선택",
+       "credits": 2
+      },
+      {
+       "subject": "역사 특강",
+       "area": "기타",
+       "category": "일반선택",
+       "credits": 2
+      },
+      {
+       "subject": "고급영어독해와작문",
+       "area": "기타",
+       "category": "일반선택",
+       "credits": 2
+      },
+      {
+       "subject": "영문법",
+       "area": "기타",
+       "category": "일반선택",
+       "credits": 2
+      },
+      {
+       "subject": "스포츠 과학",
+       "area": "체육",
+       "category": "진로선택",
+       "credits": 1
+      },
+      {
+       "subject": "수학세미나Ⅱ",
+       "area": "기타",
+       "category": "일반선택",
+       "credits": 3
+      },
+      {
+       "subject": "물리학세미나Ⅱ",
+       "area": "기타",
+       "category": "일반선택",
+       "credits": 3
+      },
+      {
+       "subject": "일반물리학실험Ⅱ",
+       "area": "과학",
+       "category": "일반선택",
+       "credits": 1
+      },
+      {
+       "subject": "일반화학실험Ⅱ",
+       "area": "과학",
+       "category": "일반선택",
+       "credits": 1
+      },
+      {
+       "subject": "화학세미나Ⅱ",
+       "area": "기타",
+       "category": "일반선택",
+       "credits": 3
+      },
+      {
+       "subject": "일반생명과학실험Ⅱ",
+       "area": "과학",
+       "category": "일반선택",
+       "credits": 1
+      },
+      {
+       "subject": "생명과학세미나Ⅱ",
+       "area": "기타",
+       "category": "일반선택",
+       "credits": 3
+      },
+      {
+       "subject": "일반물리학Ⅱ",
+       "area": "과학",
+       "category": "일반선택",
+       "credits": 4
+      },
+      {
+       "subject": "일반화학Ⅱ",
+       "area": "과학",
+       "category": "진로선택",
+       "credits": 4
+      },
+      {
+       "subject": "지구과학세미나Ⅱ",
+       "area": "기타",
+       "category": "일반선택",
+       "credits": 3
+      },
+      {
+       "subject": "일반생명과학Ⅱ",
+       "area": "과학",
+       "category": "일반선택",
+       "credits": 3
+      },
+      {
+       "subject": "정보과학프로젝트",
+       "area": "정보",
+       "category": "일반선택",
+       "credits": 3
+      },
+      {
+       "subject": "현대대수학",
+       "area": "기타",
+       "category": "일반선택",
+       "credits": 2
+      },
+      {
+       "subject": "위상수학",
+       "area": "기타",
+       "category": "일반선택",
+       "credits": 2
+      },
+      {
+       "subject": "전기‧전자 회로",
+       "area": "기타",
+       "category": "일반선택",
+       "credits": 2
+      },
+      {
+       "subject": "전자기학",
+       "area": "기타",
+       "category": "일반선택",
+       "credits": 2
+      },
+      {
+       "subject": "나노 소재학",
+       "area": "기타",
+       "category": "일반선택",
+       "credits": 2
+      },
+      {
+       "subject": "유기 반응",
+       "area": "기타",
+       "category": "일반선택",
+       "credits": 2
+      },
+      {
+       "subject": "생명정보학",
+       "area": "기타",
+       "category": "일반선택",
+       "credits": 2
+      },
+      {
+       "subject": "생화학",
+       "area": "기타",
+       "category": "일반선택",
+       "credits": 2
+      },
+      {
+       "subject": "환경과학",
+       "area": "과학",
+       "category": "일반선택",
+       "credits": 2
+      },
+      {
+       "subject": "컴퓨터 그래픽스",
+       "area": "기타",
+       "category": "일반선택",
+       "credits": 2
+      },
+      {
+       "subject": "드론 프로그래밍",
+       "area": "기타",
+       "category": "일반선택",
+       "credits": 2
+      },
+      {
+       "subject": "졸업논문연구Ⅱ",
+       "area": "기타",
+       "category": "일반선택",
+       "credits": 3
+      },
+      {
+       "subject": "과제연구",
+       "area": "기타",
+       "category": "일반선택",
+       "credits": 2
       }
      ]
     }
    ],
-   "curriculum": "2022",
-   "note": "편제표에서 2022 개정 과정을 찾지 못해 2026학년도 1학기 2학년 성적 공시 과목으로 만들었습니다. 2학기 과목과 3학년 과목은 빠져 있습니다."
+   "curriculum": "2022"
   },
   {
    "trackId": "y2015",
-   "label": "2015 개정 (입학연도 미상)",
+   "label": "2015 개정 (입학연도 미상) · 비교용",
    "phases": [
     {
      "phaseId": "g3",
@@ -235,6 +942,18 @@
        "category": "일반선택",
        "credits": 3,
        "from": "성적공시"
+      },
+      {
+       "subject": "일본어Ⅱ",
+       "area": "제2외국어",
+       "category": "진로선택",
+       "credits": 2
+      },
+      {
+       "subject": "중국어Ⅱ",
+       "area": "제2외국어",
+       "category": "진로선택",
+       "credits": 2
       }
      ]
     },
@@ -820,8 +1539,8 @@
   "elective23Basis": "1학기"
  },
  "creditPlan": {
-  "source": "학교알리미 교과별 학업성취 사항(4-나) 2026학년도 1학기 개설 과목",
-  "note": "2022 개정 편제표를 찾지 못해 성적 공시에 나온 과목으로 대신 만들었습니다. 2학기 과목과 선택 묶음은 빠져 있습니다.",
+  "source": "학교알리미 교육과정 편성·운영(2-가) 첨부 학점배당표 · 2022 개정 (2025 입학생)",
+  "note": "첨부 문서에서 자동으로 읽어 정리했습니다. 학년·학기 배치와 학점은 원본과 대조해 주세요. 묶음 선택(택N)은 표시하지 않았습니다.",
   "byGrade": {
    "1": [
     {
@@ -857,28 +1576,10 @@
    ],
    "2": [
     {
-     "subject": "미술",
-     "area": "예술",
-     "category": "일반선택",
+     "subject": "문학수용과 창작",
+     "area": "국어",
+     "category": "진로선택",
      "credits": "2"
-    },
-    {
-     "subject": "수학Ⅲ",
-     "area": "수학",
-     "category": "일반선택",
-     "credits": "5"
-    },
-    {
-     "subject": "음악",
-     "area": "예술",
-     "category": "일반선택",
-     "credits": "2"
-    },
-    {
-     "subject": "분자생물학",
-     "area": "기타",
-     "category": "일반선택",
-     "credits": "3"
     },
     {
      "subject": "영어 독해와 작문",
@@ -893,8 +1594,32 @@
      "credits": "1"
     },
     {
-     "subject": "일반물리학Ⅰ",
-     "area": "과학",
+     "subject": "음악",
+     "area": "예술",
+     "category": "일반선택",
+     "credits": "2"
+    },
+    {
+     "subject": "미술",
+     "area": "예술",
+     "category": "일반선택",
+     "credits": "2"
+    },
+    {
+     "subject": "기초미적분학",
+     "area": "수학",
+     "category": "일반선택",
+     "credits": "5"
+    },
+    {
+     "subject": "선형대수학",
+     "area": "수학",
+     "category": "진로선택",
+     "credits": "4"
+    },
+    {
+     "subject": "확률과 통계",
+     "area": "수학",
      "category": "일반선택",
      "credits": "4"
     },
@@ -905,10 +1630,10 @@
      "credits": "1"
     },
     {
-     "subject": "일반화학Ⅰ",
-     "area": "과학",
+     "subject": "물리학과 첨단기술",
+     "area": "기타",
      "category": "일반선택",
-     "credits": "4"
+     "credits": "3"
     },
     {
      "subject": "일반화학실험Ⅰ",
@@ -917,16 +1642,70 @@
      "credits": "1"
     },
     {
+     "subject": "현대물리학개론",
+     "area": "기타",
+     "category": "일반선택",
+     "credits": "3"
+    },
+    {
+     "subject": "일반생명과학실험Ⅰ",
+     "area": "과학",
+     "category": "일반선택",
+     "credits": "1"
+    },
+    {
+     "subject": "기초유기화학",
+     "area": "과학",
+     "category": "일반선택",
+     "credits": "3"
+    },
+    {
      "subject": "일반지구과학실험Ⅰ",
      "area": "과학",
      "category": "일반선택",
      "credits": "1"
     },
     {
-     "subject": "프로그래밍실습Ⅰ",
-     "area": "정보",
+     "subject": "첨단기기분석",
+     "area": "기타",
+     "category": "일반선택",
+     "credits": "3"
+    },
+    {
+     "subject": "일반지구과학실험Ⅱ",
+     "area": "기타",
      "category": "일반선택",
      "credits": "1"
+    },
+    {
+     "subject": "분자생물학",
+     "area": "기타",
+     "category": "일반선택",
+     "credits": "3"
+    },
+    {
+     "subject": "일반물리학Ⅰ",
+     "area": "과학",
+     "category": "일반선택",
+     "credits": "4"
+    },
+    {
+     "subject": "유전학의 이해",
+     "area": "기타",
+     "category": "일반선택",
+     "credits": "3"
+    },
+    {
+     "subject": "일반화학Ⅰ",
+     "area": "과학",
+     "category": "일반선택",
+     "credits": "4"
+    },
+    {
+     "subject": "천체 관측",
+     "area": "기타",
+     "category": "일반선택",
+     "credits": "3"
     },
     {
      "subject": "일반생명과학Ⅰ",
@@ -935,16 +1714,672 @@
      "credits": "3"
     },
     {
-     "subject": "문학수용과 창작",
+     "subject": "지질학",
+     "area": "기타",
+     "category": "일반선택",
+     "credits": "3"
+    },
+    {
+     "subject": "일반지구과학Ⅰ",
+     "area": "기타",
+     "category": "일반선택",
+     "credits": "3"
+    },
+    {
+     "subject": "일반지구과학Ⅱ",
+     "area": "기타",
+     "category": "일반선택",
+     "credits": "3"
+    },
+    {
+     "subject": "정보과학프로그래밍실습Ⅰ",
+     "area": "기타",
+     "category": "일반선택",
+     "credits": "1"
+    },
+    {
+     "subject": "자료 구조",
+     "area": "기타",
+     "category": "진로선택",
+     "credits": "3"
+    },
+    {
+     "subject": "과학사및과학철학",
+     "area": "과학",
+     "category": "진로선택",
+     "credits": "2"
+    },
+    {
+     "subject": "뇌과학",
+     "area": "기타",
+     "category": "일반선택",
+     "credits": "2"
+    },
+    {
+     "subject": "로보프로젝트",
+     "area": "기타",
+     "category": "일반선택",
+     "credits": "2"
+    },
+    {
+     "subject": "인공지능",
+     "area": "정보",
+     "category": "일반선택",
+     "credits": "2"
+    },
+    {
+     "subject": "자율연구Ⅲ",
+     "area": "기타",
+     "category": "일반선택",
+     "credits": "3"
+    },
+    {
+     "subject": "국외현장연구",
+     "area": "기타",
+     "category": "일반선택",
+     "credits": "2"
+    },
+    {
+     "subject": "독서 토론",
      "area": "국어",
      "category": "진로선택",
      "credits": "2"
+    },
+    {
+     "subject": "심화 영어",
+     "area": "영어",
+     "category": "진로선택",
+     "credits": "3"
+    },
+    {
+     "subject": "체육Ⅳ",
+     "area": "체육",
+     "category": "진로선택",
+     "credits": "1"
+    },
+    {
+     "subject": "미적분학Ⅰ",
+     "area": "수학",
+     "category": "진로선택",
+     "credits": "4"
+    },
+    {
+     "subject": "미분 방정식",
+     "area": "기타",
+     "category": "일반선택",
+     "credits": "3"
+    },
+    {
+     "subject": "일반물리학실험Ⅱ",
+     "area": "과학",
+     "category": "일반선택",
+     "credits": "1"
+    },
+    {
+     "subject": "일반화학실험Ⅱ",
+     "area": "과학",
+     "category": "일반선택",
+     "credits": "1"
+    },
+    {
+     "subject": "일반생명과학실험Ⅱ",
+     "area": "과학",
+     "category": "일반선택",
+     "credits": "1"
+    },
+    {
+     "subject": "일반물리학Ⅱ",
+     "area": "과학",
+     "category": "일반선택",
+     "credits": "4"
+    },
+    {
+     "subject": "일반화학Ⅱ",
+     "area": "과학",
+     "category": "진로선택",
+     "credits": "4"
+    },
+    {
+     "subject": "일반생명과학Ⅱ",
+     "area": "과학",
+     "category": "일반선택",
+     "credits": "3"
+    },
+    {
+     "subject": "프로그래밍실습Ⅱ",
+     "area": "기타",
+     "category": "일반선택",
+     "credits": "1"
+    },
+    {
+     "subject": "데이터 과학",
+     "area": "정보",
+     "category": "진로선택",
+     "credits": "3"
+    },
+    {
+     "subject": "객체지향프로그래밍",
+     "area": "정보",
+     "category": "진로선택",
+     "credits": "3"
+    },
+    {
+     "subject": "현대대수학",
+     "area": "기타",
+     "category": "일반선택",
+     "credits": "2"
+    },
+    {
+     "subject": "위상수학",
+     "area": "기타",
+     "category": "일반선택",
+     "credits": "2"
+    },
+    {
+     "subject": "전기‧전자 회로",
+     "area": "기타",
+     "category": "일반선택",
+     "credits": "2"
+    },
+    {
+     "subject": "전자기학",
+     "area": "기타",
+     "category": "일반선택",
+     "credits": "2"
+    },
+    {
+     "subject": "나노 소재학",
+     "area": "기타",
+     "category": "일반선택",
+     "credits": "2"
+    },
+    {
+     "subject": "유기 반응",
+     "area": "기타",
+     "category": "일반선택",
+     "credits": "2"
+    },
+    {
+     "subject": "생명정보학",
+     "area": "기타",
+     "category": "일반선택",
+     "credits": "2"
+    },
+    {
+     "subject": "생화학",
+     "area": "기타",
+     "category": "일반선택",
+     "credits": "2"
+    },
+    {
+     "subject": "환경과학",
+     "area": "과학",
+     "category": "일반선택",
+     "credits": "2"
+    },
+    {
+     "subject": "컴퓨터 그래픽스",
+     "area": "기타",
+     "category": "일반선택",
+     "credits": "2"
+    },
+    {
+     "subject": "드론 프로그래밍",
+     "area": "기타",
+     "category": "일반선택",
+     "credits": "2"
+    },
+    {
+     "subject": "자율연구Ⅳ",
+     "area": "기타",
+     "category": "일반선택",
+     "credits": "3"
+    }
+   ],
+   "3": [
+    {
+     "subject": "고급글쓰기",
+     "area": "기타",
+     "category": "일반선택",
+     "credits": "3"
+    },
+    {
+     "subject": "의사소통",
+     "area": "기타",
+     "category": "일반선택",
+     "credits": "3"
+    },
+    {
+     "subject": "세계사",
+     "area": "사회",
+     "category": "일반선택",
+     "credits": "3"
+    },
+    {
+     "subject": "현대경제의 이해",
+     "area": "사회",
+     "category": "일반선택",
+     "credits": "3"
+    },
+    {
+     "subject": "국제 관계의 이해",
+     "area": "사회",
+     "category": "진로선택",
+     "credits": "3"
+    },
+    {
+     "subject": "시사영어",
+     "area": "영어",
+     "category": "진로선택",
+     "credits": "2"
+    },
+    {
+     "subject": "영미문학이해",
+     "area": "기타",
+     "category": "일반선택",
+     "credits": "2"
+    },
+    {
+     "subject": "운동과건강생활",
+     "area": "체육",
+     "category": "일반선택",
+     "credits": "1"
+    },
+    {
+     "subject": "미적분학Ⅱ",
+     "area": "수학",
+     "category": "일반선택",
+     "credits": "4"
+    },
+    {
+     "subject": "수학 세미나Ⅰ",
+     "area": "수학",
+     "category": "진로선택",
+     "credits": "3"
+    },
+    {
+     "subject": "선형대수학",
+     "area": "수학",
+     "category": "진로선택",
+     "credits": "4"
+    },
+    {
+     "subject": "확률과 통계",
+     "area": "수학",
+     "category": "일반선택",
+     "credits": "4"
+    },
+    {
+     "subject": "미분 방정식",
+     "area": "기타",
+     "category": "일반선택",
+     "credits": "3"
+    },
+    {
+     "subject": "일반물리학실험Ⅰ",
+     "area": "과학",
+     "category": "일반선택",
+     "credits": "1"
+    },
+    {
+     "subject": "물리학세미나Ⅰ",
+     "area": "과학",
+     "category": "일반선택",
+     "credits": "3"
+    },
+    {
+     "subject": "일반화학실험Ⅰ",
+     "area": "과학",
+     "category": "일반선택",
+     "credits": "1"
+    },
+    {
+     "subject": "물리학과 첨단기술",
+     "area": "기타",
+     "category": "일반선택",
+     "credits": "3"
+    },
+    {
+     "subject": "일반생명과학실험Ⅰ",
+     "area": "과학",
+     "category": "일반선택",
+     "credits": "1"
+    },
+    {
+     "subject": "현대물리학개론",
+     "area": "기타",
+     "category": "일반선택",
+     "credits": "3"
+    },
+    {
+     "subject": "일반지구과학실험Ⅰ",
+     "area": "과학",
+     "category": "일반선택",
+     "credits": "1"
+    },
+    {
+     "subject": "화학세미나Ⅰ",
+     "area": "기타",
+     "category": "일반선택",
+     "credits": "3"
+    },
+    {
+     "subject": "일반지구과학실험Ⅱ",
+     "area": "기타",
+     "category": "일반선택",
+     "credits": "1"
     },
     {
      "subject": "기초유기화학",
      "area": "과학",
      "category": "일반선택",
      "credits": "3"
+    },
+    {
+     "subject": "일반물리학Ⅰ",
+     "area": "과학",
+     "category": "일반선택",
+     "credits": "4"
+    },
+    {
+     "subject": "첨단기기분석",
+     "area": "기타",
+     "category": "일반선택",
+     "credits": "3"
+    },
+    {
+     "subject": "일반화학Ⅰ",
+     "area": "과학",
+     "category": "일반선택",
+     "credits": "4"
+    },
+    {
+     "subject": "생명과학세미나Ⅰ",
+     "area": "과학",
+     "category": "일반선택",
+     "credits": "3"
+    },
+    {
+     "subject": "일반생명과학Ⅰ",
+     "area": "과학",
+     "category": "일반선택",
+     "credits": "3"
+    },
+    {
+     "subject": "분자생물학",
+     "area": "기타",
+     "category": "일반선택",
+     "credits": "3"
+    },
+    {
+     "subject": "일반지구과학Ⅰ",
+     "area": "기타",
+     "category": "일반선택",
+     "credits": "3"
+    },
+    {
+     "subject": "유전학의 이해",
+     "area": "기타",
+     "category": "일반선택",
+     "credits": "3"
+    },
+    {
+     "subject": "일반지구과학Ⅱ",
+     "area": "기타",
+     "category": "일반선택",
+     "credits": "3"
+    },
+    {
+     "subject": "지구과학세미나Ⅰ",
+     "area": "기타",
+     "category": "일반선택",
+     "credits": "3"
+    },
+    {
+     "subject": "천체 관측",
+     "area": "기타",
+     "category": "일반선택",
+     "credits": "3"
+    },
+    {
+     "subject": "지질학",
+     "area": "기타",
+     "category": "일반선택",
+     "credits": "3"
+    },
+    {
+     "subject": "자료 구조",
+     "area": "기타",
+     "category": "진로선택",
+     "credits": "3"
+    },
+    {
+     "subject": "데이터 과학",
+     "area": "정보",
+     "category": "진로선택",
+     "credits": "3"
+    },
+    {
+     "subject": "객체지향프로그래밍",
+     "area": "정보",
+     "category": "진로선택",
+     "credits": "3"
+    },
+    {
+     "subject": "창의적문제해결기법",
+     "area": "기타",
+     "category": "일반선택",
+     "credits": "2"
+    },
+    {
+     "subject": "인공지능프로그래밍",
+     "area": "정보",
+     "category": "일반선택",
+     "credits": "2"
+    },
+    {
+     "subject": "졸업논문연구Ⅰ",
+     "area": "기타",
+     "category": "일반선택",
+     "credits": "3"
+    },
+    {
+     "subject": "매체언어",
+     "area": "기타",
+     "category": "일반선택",
+     "credits": "3"
+    },
+    {
+     "subject": "언어탐구",
+     "area": "기타",
+     "category": "일반선택",
+     "credits": "3"
+    },
+    {
+     "subject": "사회학",
+     "area": "기타",
+     "category": "일반선택",
+     "credits": "2"
+    },
+    {
+     "subject": "현대사회와 법",
+     "area": "기타",
+     "category": "일반선택",
+     "credits": "2"
+    },
+    {
+     "subject": "역사 특강",
+     "area": "기타",
+     "category": "일반선택",
+     "credits": "2"
+    },
+    {
+     "subject": "고급영어독해와작문",
+     "area": "기타",
+     "category": "일반선택",
+     "credits": "2"
+    },
+    {
+     "subject": "영문법",
+     "area": "기타",
+     "category": "일반선택",
+     "credits": "2"
+    },
+    {
+     "subject": "스포츠 과학",
+     "area": "체육",
+     "category": "진로선택",
+     "credits": "1"
+    },
+    {
+     "subject": "수학세미나Ⅱ",
+     "area": "기타",
+     "category": "일반선택",
+     "credits": "3"
+    },
+    {
+     "subject": "물리학세미나Ⅱ",
+     "area": "기타",
+     "category": "일반선택",
+     "credits": "3"
+    },
+    {
+     "subject": "일반물리학실험Ⅱ",
+     "area": "과학",
+     "category": "일반선택",
+     "credits": "1"
+    },
+    {
+     "subject": "일반화학실험Ⅱ",
+     "area": "과학",
+     "category": "일반선택",
+     "credits": "1"
+    },
+    {
+     "subject": "화학세미나Ⅱ",
+     "area": "기타",
+     "category": "일반선택",
+     "credits": "3"
+    },
+    {
+     "subject": "일반생명과학실험Ⅱ",
+     "area": "과학",
+     "category": "일반선택",
+     "credits": "1"
+    },
+    {
+     "subject": "생명과학세미나Ⅱ",
+     "area": "기타",
+     "category": "일반선택",
+     "credits": "3"
+    },
+    {
+     "subject": "일반물리학Ⅱ",
+     "area": "과학",
+     "category": "일반선택",
+     "credits": "4"
+    },
+    {
+     "subject": "일반화학Ⅱ",
+     "area": "과학",
+     "category": "진로선택",
+     "credits": "4"
+    },
+    {
+     "subject": "지구과학세미나Ⅱ",
+     "area": "기타",
+     "category": "일반선택",
+     "credits": "3"
+    },
+    {
+     "subject": "일반생명과학Ⅱ",
+     "area": "과학",
+     "category": "일반선택",
+     "credits": "3"
+    },
+    {
+     "subject": "정보과학프로젝트",
+     "area": "정보",
+     "category": "일반선택",
+     "credits": "3"
+    },
+    {
+     "subject": "현대대수학",
+     "area": "기타",
+     "category": "일반선택",
+     "credits": "2"
+    },
+    {
+     "subject": "위상수학",
+     "area": "기타",
+     "category": "일반선택",
+     "credits": "2"
+    },
+    {
+     "subject": "전기‧전자 회로",
+     "area": "기타",
+     "category": "일반선택",
+     "credits": "2"
+    },
+    {
+     "subject": "전자기학",
+     "area": "기타",
+     "category": "일반선택",
+     "credits": "2"
+    },
+    {
+     "subject": "나노 소재학",
+     "area": "기타",
+     "category": "일반선택",
+     "credits": "2"
+    },
+    {
+     "subject": "유기 반응",
+     "area": "기타",
+     "category": "일반선택",
+     "credits": "2"
+    },
+    {
+     "subject": "생명정보학",
+     "area": "기타",
+     "category": "일반선택",
+     "credits": "2"
+    },
+    {
+     "subject": "생화학",
+     "area": "기타",
+     "category": "일반선택",
+     "credits": "2"
+    },
+    {
+     "subject": "환경과학",
+     "area": "과학",
+     "category": "일반선택",
+     "credits": "2"
+    },
+    {
+     "subject": "컴퓨터 그래픽스",
+     "area": "기타",
+     "category": "일반선택",
+     "credits": "2"
+    },
+    {
+     "subject": "드론 프로그래밍",
+     "area": "기타",
+     "category": "일반선택",
+     "credits": "2"
+    },
+    {
+     "subject": "졸업논문연구Ⅱ",
+     "area": "기타",
+     "category": "일반선택",
+     "credits": "3"
+    },
+    {
+     "subject": "과제연구",
+     "area": "기타",
+     "category": "일반선택",
+     "credits": "2"
     }
    ]
   },

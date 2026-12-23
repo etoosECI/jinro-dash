@@ -371,7 +371,8 @@
     S.curriculum = v;
     if (S.profile) S.profile.curriculum = v;
     /* 학교에 그 교육과정 과정(track)이 따로 있으면 그쪽으로 옮긴다 */
-    const t = ((S.school && S.school.tracks) || []).find(x => x.curriculum === v);
+    const t = S.track && S.track.curriculum === v ? S.track   // 학과별 과정이 여럿이면 지금 고른 학과를 유지한다
+      : ((S.school && S.school.tracks) || []).find(x => x.curriculum === v);
     if (t && S.track !== t) {
       S.track = t; if (S.profile) S.profile.trackId = t.trackId;
       renderTracks(t.trackId);
@@ -497,6 +498,8 @@
     /* 교육과정이 두 벌인 학교(2022·2015)는 지금 고른 과정에 맞는 배당표를 보여 준다 */
     if (cp && cp.alt && S.track && S.track.curriculum && S.track.curriculum !== '2022') {
       cp = { ...cp, source: cp.alt.source || cp.source, byGrade: cp.alt.byGrade, note: cp.alt.label };
+    } else if (cp && cp.byTrack && S.track && cp.byTrack[S.track.trackId]) {
+      cp = { ...cp, ...cp.byTrack[S.track.trackId] };   // 학과마다 배당표가 다른 학교
     }
     if (!cp || !cp.byGrade) {
       host.appendChild(el('p', { class: 'note', html: '이 학교의 <b>학점배당표</b> 데이터가 <span class="badge none">미입력</span>입니다. 위의 학년·학기별 선택과목 편제만 표시합니다.' }));
@@ -1920,7 +1923,8 @@
     const set = new Set();
     (track.phases || []).forEach(p => (p.options || []).forEach(o => set.add(normSub(o.subject))));
     const cp = S.school && S.school.creditPlan;
-    const plan = (track.curriculum && track.curriculum !== '2022' && cp && cp.alt) ? cp.alt.byGrade : (cp && cp.byGrade);
+    const plan = (track.curriculum && track.curriculum !== '2022' && cp && cp.alt) ? cp.alt.byGrade
+      : (cp && (((cp.byTrack || {})[track.trackId] || {}).byGrade || cp.byGrade));
     Object.values(plan || {}).forEach(arr => (arr || []).forEach(x => set.add(normSub(x.subject))));
     return set;
   }

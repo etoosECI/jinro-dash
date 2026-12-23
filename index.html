@@ -9,7 +9,7 @@
      새 학교를 넣으려면 data/schools/... 에 JSON을 추가하고 data/regions.json에 한 줄 등록하세요.
      이 파일은 건드리지 않아도 됩니다. -->
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ctext y='52' font-size='52'%3E%F0%9F%8E%93%3C/text%3E%3C/svg%3E">
-<link rel="stylesheet" href="assets/css/app.css?v=7.4">
+<link rel="stylesheet" href="assets/css/app.css?v=7.5">
 </head>
 <body>
 <div class="wrap">
@@ -104,10 +104,11 @@
       <div class="catlegend" style="margin-bottom:8px">
         <span><i class="cat-공통과목"></i>공통과목</span><span><i class="cat-일반선택"></i>일반선택</span>
         <span><i class="cat-진로선택"></i>진로선택</span><span><i class="cat-융합선택"></i>융합선택</span>
+        <span>과목명 옆 ( ) 숫자 = 학점</span>
       </div>
       <div class="curr-grid" id="currGrid"></div>
 
-      <div class="sec-title" style="margin-top:22px">전문교과·심화과목 편제</div>
+      <div class="sec-title" style="margin-top:22px">고급·심화과목 편제</div>
       <div id="proSubj"></div>
 
       <div class="sec-title" style="margin-top:22px">학점배당표 편제 (공통과목 포함 전체)</div>
@@ -174,6 +175,8 @@
           <button class="btn ghost sm" id="addManual" type="button">＋ 과목 추가</button>
         </div>
         <p class="note" style="margin-top:6px">학교 편제에 없어도 공동교육과정·온라인학교로 이수했거나 이수 예정이면 여기에 넣으세요. 설계와 리포트에 함께 반영됩니다.</p>
+
+        <div id="advRec"></div>
 
         <div class="sec-title" style="margin-top:24px">선택 과목별 탐구 설계</div>
         <div class="btnrow" style="margin-top:0"><button class="btn sm" id="genDesign" type="button">선택 과목으로 탐구 설계 생성</button></div>
@@ -279,13 +282,14 @@
   </div>
 </div>
 
-<script src="assets/js/core.js?v=7.4"></script>
-<script src="assets/js/store.js?v=7.4"></script>
-<script src="assets/js/record.js?v=7.4"></script>
-<script src="assets/js/link.js?v=7.4"></script>
-<script src="assets/js/bridge.js?v=7.4"></script>
-<script src="assets/js/snu.js?v=7.4"></script>
-<script src="assets/js/pdfsave.js?v=7.4"></script>
-<script src="assets/js/app.js?v=7.4"></script>
+<script src="assets/js/core.js?v=7.5"></script>
+<script src="assets/js/store.js?v=7.5"></script>
+<script src="assets/js/record.js?v=7.5"></script>
+<script src="assets/js/link.js?v=7.5"></script>
+<script src="assets/js/bridge.js?v=7.5"></script>
+<script src="assets/js/snu.js?v=7.5"></script>
+<script src="assets/js/pdfsave.js?v=7.5"></script>
+<script src="assets/js/advanced.js?v=7.5"></script>
+<script src="assets/js/app.js?v=7.5"></script>
 </body>
 </html>

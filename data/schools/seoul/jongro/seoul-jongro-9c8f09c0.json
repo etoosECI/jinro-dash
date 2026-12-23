@@ -238,10 +238,966 @@
    "curriculum": "2015"
   }
  ],
- "achievement": null,
+ "achievement": {
+  "source": "학교알리미 교과별 학업성취 사항 2026학년도 1학기",
+  "confidence": "과목 자료에서 학점 가중 집계",
+  "note": "원본은 과목 단위입니다. 교과군 값은 학점 가중 평균이며 수강자수 보정은 하지 않았습니다.",
+  "byGrade": {}
+ },
  "gradeStats": {},
- "subjectAchievement": null,
- "metrics": null,
+ "subjectAchievement": {
+  "source": "학교알리미 교과별 학업성취 사항(4-나) 2026학년도 1학기",
+  "confidence": "학교알리미 공시 원자료(화면 수집)",
+  "note": "2026학년도 1학기 1~3학년 전 과목입니다. 표준편차는 공시되지 않습니다.",
+  "rows": [
+   {
+    "grade": "1",
+    "area": "국어",
+    "areaGroup": "국어",
+    "subject": "국어1",
+    "credits": 3,
+    "sem1": {
+     "avg": 92.3,
+     "A": null,
+     "B": null,
+     "dist": {}
+    },
+    "sem2": null
+   },
+   {
+    "grade": "1",
+    "area": "과학",
+    "areaGroup": "과학",
+    "subject": "물리학",
+    "credits": 3,
+    "sem1": {
+     "avg": 94.4,
+     "A": null,
+     "B": null,
+     "dist": {}
+    },
+    "sem2": null
+   },
+   {
+    "grade": "1",
+    "area": "과학",
+    "areaGroup": "과학",
+    "subject": "생명과학1",
+    "credits": 3,
+    "sem1": {
+     "avg": 92.7,
+     "A": null,
+     "B": null,
+     "dist": {}
+    },
+    "sem2": null
+   },
+   {
+    "grade": "1",
+    "area": "수학",
+    "areaGroup": "수학",
+    "subject": "수학1",
+    "credits": 4,
+    "sem1": {
+     "avg": 83.0,
+     "A": null,
+     "B": null,
+     "dist": {}
+    },
+    "sem2": null
+   },
+   {
+    "grade": "1",
+    "area": "체육",
+    "areaGroup": "체육",
+    "subject": "건강과 체육1",
+    "credits": 1,
+    "sem1": {
+     "avg": 94.2,
+     "A": null,
+     "B": null,
+     "dist": {}
+    },
+    "sem2": null
+   },
+   {
+    "grade": "1",
+    "area": "영어",
+    "areaGroup": "영어",
+    "subject": "영어1",
+    "credits": 3,
+    "sem1": {
+     "avg": 93.7,
+     "A": null,
+     "B": null,
+     "dist": {}
+    },
+    "sem2": null
+   },
+   {
+    "grade": "1",
+    "area": "정보",
+    "areaGroup": "정보",
+    "subject": "컴퓨터과학1",
+    "credits": 3,
+    "sem1": {
+     "avg": 92.1,
+     "A": null,
+     "B": null,
+     "dist": {}
+    },
+    "sem2": null
+   },
+   {
+    "grade": "1",
+    "area": "과학",
+    "areaGroup": "과학",
+    "subject": "지구과학1",
+    "credits": 3,
+    "sem1": {
+     "avg": 88.8,
+     "A": null,
+     "B": null,
+     "dist": {}
+    },
+    "sem2": null
+   },
+   {
+    "grade": "1",
+    "area": "과학",
+    "areaGroup": "과학",
+    "subject": "화학1",
+    "credits": 3,
+    "sem1": {
+     "avg": 88.5,
+     "A": null,
+     "B": null,
+     "dist": {}
+    },
+    "sem2": null
+   },
+   {
+    "grade": "2",
+    "area": "국어",
+    "areaGroup": "국어",
+    "subject": "독서Ⅰ",
+    "credits": 2,
+    "sem1": {
+     "avg": 94.5,
+     "A": null,
+     "B": null,
+     "dist": {}
+    },
+    "sem2": null
+   },
+   {
+    "grade": "2",
+    "area": "수학",
+    "areaGroup": "수학",
+    "subject": "수학Ⅲ",
+    "credits": 3,
+    "sem1": {
+     "avg": 83.5,
+     "A": null,
+     "B": null,
+     "dist": {}
+    },
+    "sem2": null
+   },
+   {
+    "grade": "2",
+    "area": "예술",
+    "areaGroup": "예술",
+    "subject": "음악Ⅰ",
+    "credits": 1,
+    "sem1": {
+     "avg": 89.9,
+     "A": null,
+     "B": null,
+     "dist": {}
+    },
+    "sem2": null
+   },
+   {
+    "grade": "2",
+    "area": "제2외국어",
+    "areaGroup": "제2외국어",
+    "subject": "중국어",
+    "credits": 3,
+    "sem1": {
+     "avg": 92.6,
+     "A": null,
+     "B": null,
+     "dist": {}
+    },
+    "sem2": null
+   },
+   {
+    "grade": "2",
+    "area": "과학",
+    "areaGroup": "과학",
+    "subject": "지구과학Ⅱ",
+    "credits": 3,
+    "sem1": {
+     "avg": 89.8,
+     "A": null,
+     "B": null,
+     "dist": {}
+    },
+    "sem2": null
+   },
+   {
+    "grade": "2",
+    "area": "제2외국어",
+    "areaGroup": "제2외국어",
+    "subject": "철학",
+    "credits": 3,
+    "sem1": {
+     "avg": 91.9,
+     "A": null,
+     "B": null,
+     "dist": {}
+    },
+    "sem2": null
+   },
+   {
+    "grade": "2",
+    "area": "수학",
+    "areaGroup": "수학",
+    "subject": "확률과통계",
+    "credits": 4,
+    "sem1": {
+     "avg": 92.1,
+     "A": null,
+     "B": null,
+     "dist": {}
+    },
+    "sem2": null
+   },
+   {
+    "grade": "2",
+    "area": "기타",
+    "areaGroup": "기타",
+    "subject": "커뮤니케이션",
+    "credits": 2,
+    "sem1": {
+     "avg": 95.3,
+     "A": null,
+     "B": null,
+     "dist": {}
+    },
+    "sem2": null
+   },
+   {
+    "grade": "2",
+    "area": "체육",
+    "areaGroup": "체육",
+    "subject": "여가와 체육Ⅰ",
+    "credits": 1,
+    "sem1": {
+     "avg": 96.9,
+     "A": null,
+     "B": null,
+     "dist": {}
+    },
+    "sem2": null
+   },
+   {
+    "grade": "2",
+    "area": "과학",
+    "areaGroup": "과학",
+    "subject": "물리학Ⅲ",
+    "credits": 4,
+    "sem1": {
+     "avg": 88.8,
+     "A": null,
+     "B": null,
+     "dist": {}
+    },
+    "sem2": null
+   },
+   {
+    "grade": "2",
+    "area": "과학",
+    "areaGroup": "과학",
+    "subject": "화학Ⅲ",
+    "credits": 4,
+    "sem1": {
+     "avg": 86.2,
+     "A": null,
+     "B": null,
+     "dist": {}
+    },
+    "sem2": null
+   },
+   {
+    "grade": "2",
+    "area": "정보",
+    "areaGroup": "정보",
+    "subject": "고급프로그래밍",
+    "credits": 3,
+    "sem1": {
+     "avg": 89.8,
+     "A": null,
+     "B": null,
+     "dist": {}
+    },
+    "sem2": null
+   },
+   {
+    "grade": "2",
+    "area": "과학",
+    "areaGroup": "과학",
+    "subject": "물리학실험",
+    "credits": 2,
+    "sem1": {
+     "avg": 88.7,
+     "A": null,
+     "B": null,
+     "dist": {}
+    },
+    "sem2": null
+   },
+   {
+    "grade": "2",
+    "area": "사회",
+    "areaGroup": "사회",
+    "subject": "정치와 법",
+    "credits": 3,
+    "sem1": {
+     "avg": 89.3,
+     "A": null,
+     "B": null,
+     "dist": {}
+    },
+    "sem2": null
+   },
+   {
+    "grade": "2",
+    "area": "정보",
+    "areaGroup": "정보",
+    "subject": "데이터과학",
+    "credits": 2,
+    "sem1": {
+     "avg": 92.3,
+     "A": null,
+     "B": null,
+     "dist": {}
+    },
+    "sem2": null
+   },
+   {
+    "grade": "3",
+    "area": "예술",
+    "areaGroup": "예술",
+    "subject": "디자인",
+    "credits": 2,
+    "sem1": {
+     "avg": 97.0,
+     "A": null,
+     "B": null,
+     "dist": {}
+    },
+    "sem2": null
+   },
+   {
+    "grade": "3",
+    "area": "국어",
+    "areaGroup": "국어",
+    "subject": "문학",
+    "credits": 3,
+    "sem1": {
+     "avg": 90.9,
+     "A": null,
+     "B": null,
+     "dist": {}
+    },
+    "sem2": null
+   },
+   {
+    "grade": "3",
+    "area": "예술",
+    "areaGroup": "예술",
+    "subject": "생활음악",
+    "credits": 2,
+    "sem1": {
+     "avg": 90.7,
+     "A": null,
+     "B": null,
+     "dist": {}
+    },
+    "sem2": null
+   },
+   {
+    "grade": "3",
+    "area": "사회",
+    "areaGroup": "사회",
+    "subject": "세계사",
+    "credits": 3,
+    "sem1": {
+     "avg": 91.0,
+     "A": null,
+     "B": null,
+     "dist": {}
+    },
+    "sem2": null
+   },
+   {
+    "grade": "3",
+    "area": "영어",
+    "areaGroup": "영어",
+    "subject": "영어독해",
+    "credits": 3,
+    "sem1": {
+     "avg": 92.5,
+     "A": null,
+     "B": null,
+     "dist": {}
+    },
+    "sem2": null
+   },
+   {
+    "grade": "3",
+    "area": "기타",
+    "areaGroup": "기타",
+    "subject": "자료구조",
+    "credits": 3,
+    "sem1": {
+     "avg": 95.8,
+     "A": null,
+     "B": null,
+     "dist": {}
+    },
+    "sem2": null
+   },
+   {
+    "grade": "3",
+    "area": "국어",
+    "areaGroup": "국어",
+    "subject": "작문",
+    "credits": 3,
+    "sem1": {
+     "avg": 93.3,
+     "A": null,
+     "B": null,
+     "dist": {}
+    },
+    "sem2": null
+   },
+   {
+    "grade": "3",
+    "area": "과학",
+    "areaGroup": "과학",
+    "subject": "지구과학실험",
+    "credits": 2,
+    "sem1": {
+     "avg": 95.4,
+     "A": null,
+     "B": null,
+     "dist": {}
+    },
+    "sem2": null
+   },
+   {
+    "grade": "3",
+    "area": "과학",
+    "areaGroup": "과학",
+    "subject": "화학실험",
+    "credits": 2,
+    "sem1": {
+     "avg": 90.8,
+     "A": null,
+     "B": null,
+     "dist": {}
+    },
+    "sem2": null
+   },
+   {
+    "grade": "3",
+    "area": "국어",
+    "areaGroup": "국어",
+    "subject": "천문학실습",
+    "credits": 2,
+    "sem1": {
+     "avg": 92.4,
+     "A": null,
+     "B": null,
+     "dist": {}
+    },
+    "sem2": null
+   },
+   {
+    "grade": "3",
+    "area": "기타",
+    "areaGroup": "기타",
+    "subject": "정수론",
+    "credits": 3,
+    "sem1": {
+     "avg": 91.8,
+     "A": null,
+     "B": null,
+     "dist": {}
+    },
+    "sem2": null
+   },
+   {
+    "grade": "3",
+    "area": "과학",
+    "areaGroup": "과학",
+    "subject": "양자역학",
+    "credits": 3,
+    "sem1": {
+     "avg": 92.5,
+     "A": null,
+     "B": null,
+     "dist": {}
+    },
+    "sem2": null
+   },
+   {
+    "grade": "3",
+    "area": "과학",
+    "areaGroup": "과학",
+    "subject": "생명과학실험",
+    "credits": 2,
+    "sem1": {
+     "avg": 92.0,
+     "A": null,
+     "B": null,
+     "dist": {}
+    },
+    "sem2": null
+   },
+   {
+    "grade": "3",
+    "area": "한국사",
+    "areaGroup": "사회",
+    "subject": "한국사",
+    "credits": 3,
+    "sem1": {
+     "avg": 86.8,
+     "A": null,
+     "B": null,
+     "dist": {}
+    },
+    "sem2": null
+   },
+   {
+    "grade": "3",
+    "area": "정보",
+    "areaGroup": "정보",
+    "subject": "인공지능",
+    "credits": 3,
+    "sem1": {
+     "avg": 91.9,
+     "A": null,
+     "B": null,
+     "dist": {}
+    },
+    "sem2": null
+   },
+   {
+    "grade": "3",
+    "area": "국어",
+    "areaGroup": "국어",
+    "subject": "영작문",
+    "credits": 3,
+    "sem1": {
+     "avg": 91.1,
+     "A": null,
+     "B": null,
+     "dist": {}
+    },
+    "sem2": null
+   },
+   {
+    "grade": "3",
+    "area": "수학",
+    "areaGroup": "수학",
+    "subject": "미적분학Ⅰ",
+    "credits": 4,
+    "sem1": {
+     "avg": 78.2,
+     "A": null,
+     "B": null,
+     "dist": {}
+    },
+    "sem2": null
+   },
+   {
+    "grade": "3",
+    "area": "수학",
+    "areaGroup": "수학",
+    "subject": "미적분학Ⅱ",
+    "credits": 4,
+    "sem1": {
+     "avg": 94.7,
+     "A": null,
+     "B": null,
+     "dist": {}
+    },
+    "sem2": null
+   },
+   {
+    "grade": "3",
+    "area": "과학",
+    "areaGroup": "과학",
+    "subject": "고급물리학Ⅰ",
+    "credits": 3,
+    "sem1": {
+     "avg": 91.1,
+     "A": null,
+     "B": null,
+     "dist": {}
+    },
+    "sem2": null
+   },
+   {
+    "grade": "3",
+    "area": "과학",
+    "areaGroup": "과학",
+    "subject": "고급물리학Ⅱ",
+    "credits": 3,
+    "sem1": {
+     "avg": 91.2,
+     "A": null,
+     "B": null,
+     "dist": {}
+    },
+    "sem2": null
+   },
+   {
+    "grade": "3",
+    "area": "국어",
+    "areaGroup": "국어",
+    "subject": "매체 언어 비평",
+    "credits": 2,
+    "sem1": {
+     "avg": 89.1,
+     "A": null,
+     "B": null,
+     "dist": {}
+    },
+    "sem2": null
+   },
+   {
+    "grade": "3",
+    "area": "사회",
+    "areaGroup": "사회",
+    "subject": "세계문화지리",
+    "credits": 3,
+    "sem1": {
+     "avg": 92.1,
+     "A": null,
+     "B": null,
+     "dist": {}
+    },
+    "sem2": null
+   },
+   {
+    "grade": "3",
+    "area": "수학",
+    "areaGroup": "수학",
+    "subject": "선형대수학",
+    "credits": 3,
+    "sem1": {
+     "avg": 87.6,
+     "A": null,
+     "B": null,
+     "dist": {}
+    },
+    "sem2": null
+   },
+   {
+    "grade": "3",
+    "area": "과학",
+    "areaGroup": "과학",
+    "subject": "생명과학Ⅲ",
+    "credits": 4,
+    "sem1": {
+     "avg": 87.2,
+     "A": null,
+     "B": null,
+     "dist": {}
+    },
+    "sem2": null
+   },
+   {
+    "grade": "3",
+    "area": "과학",
+    "areaGroup": "과학",
+    "subject": "지구과학Ⅲ",
+    "credits": 3,
+    "sem1": {
+     "avg": 87.3,
+     "A": null,
+     "B": null,
+     "dist": {}
+    },
+    "sem2": null
+   },
+   {
+    "grade": "3",
+    "area": "과학",
+    "areaGroup": "과학",
+    "subject": "화학Ⅳ",
+    "credits": 3,
+    "sem1": {
+     "avg": 87.3,
+     "A": null,
+     "B": null,
+     "dist": {}
+    },
+    "sem2": null
+   },
+   {
+    "grade": "3",
+    "area": "과학",
+    "areaGroup": "과학",
+    "subject": "생명과학Ⅳ",
+    "credits": 3,
+    "sem1": {
+     "avg": 85.8,
+     "A": null,
+     "B": null,
+     "dist": {}
+    },
+    "sem2": null
+   },
+   {
+    "grade": "3",
+    "area": "과학",
+    "areaGroup": "과학",
+    "subject": "고급화학Ⅰ",
+    "credits": 3,
+    "sem1": {
+     "avg": 89.9,
+     "A": null,
+     "B": null,
+     "dist": {}
+    },
+    "sem2": null
+   },
+   {
+    "grade": "3",
+    "area": "과학",
+    "areaGroup": "과학",
+    "subject": "고급화학Ⅱ",
+    "credits": 3,
+    "sem1": {
+     "avg": 82.9,
+     "A": null,
+     "B": null,
+     "dist": {}
+    },
+    "sem2": null
+   },
+   {
+    "grade": "3",
+    "area": "과학",
+    "areaGroup": "과학",
+    "subject": "고급생명과학Ⅰ",
+    "credits": 3,
+    "sem1": {
+     "avg": 82.7,
+     "A": null,
+     "B": null,
+     "dist": {}
+    },
+    "sem2": null
+   },
+   {
+    "grade": "3",
+    "area": "과학",
+    "areaGroup": "과학",
+    "subject": "고급생명과학Ⅱ",
+    "credits": 3,
+    "sem1": {
+     "avg": 84.2,
+     "A": null,
+     "B": null,
+     "dist": {}
+    },
+    "sem2": null
+   },
+   {
+    "grade": "3",
+    "area": "기타",
+    "areaGroup": "기타",
+    "subject": "창의융합특강Ⅴ",
+    "credits": 2,
+    "sem1": {
+     "avg": 92.1,
+     "A": null,
+     "B": null,
+     "dist": {}
+    },
+    "sem2": null
+   },
+   {
+    "grade": "3",
+    "area": "기타",
+    "areaGroup": "기타",
+    "subject": "창의융합특강Ⅵ",
+    "credits": 2,
+    "sem1": {
+     "avg": 93.7,
+     "A": null,
+     "B": null,
+     "dist": {}
+    },
+    "sem2": null
+   },
+   {
+    "grade": "3",
+    "area": "과학",
+    "areaGroup": "과학",
+    "subject": "고급지구과학Ⅰ",
+    "credits": 3,
+    "sem1": {
+     "avg": 94.1,
+     "A": null,
+     "B": null,
+     "dist": {}
+    },
+    "sem2": null
+   },
+   {
+    "grade": "3",
+    "area": "과학",
+    "areaGroup": "과학",
+    "subject": "고급물리학실험",
+    "credits": 2,
+    "sem1": {
+     "avg": 80.7,
+     "A": null,
+     "B": null,
+     "dist": {}
+    },
+    "sem2": null
+   },
+   {
+    "grade": "3",
+    "area": "과학",
+    "areaGroup": "과학",
+    "subject": "고급생명과학실험",
+    "credits": 2,
+    "sem1": {
+     "avg": 78.4,
+     "A": null,
+     "B": null,
+     "dist": {}
+    },
+    "sem2": null
+   },
+   {
+    "grade": "3",
+    "area": "정보",
+    "areaGroup": "정보",
+    "subject": "컴퓨터과학프로젝트",
+    "credits": 3,
+    "sem1": {
+     "avg": 92.9,
+     "A": null,
+     "B": null,
+     "dist": {}
+    },
+    "sem2": null
+   },
+   {
+    "grade": "3",
+    "area": "기타",
+    "areaGroup": "기타",
+    "subject": "창의융합특강 XV",
+    "credits": 2,
+    "sem1": {
+     "avg": 87.1,
+     "A": null,
+     "B": null,
+     "dist": {}
+    },
+    "sem2": null
+   },
+   {
+    "grade": "3",
+    "area": "기타",
+    "areaGroup": "기타",
+    "subject": "창의융합특강 ⅩⅥ",
+    "credits": 2,
+    "sem1": {
+     "avg": 89.5,
+     "A": null,
+     "B": null,
+     "dist": {}
+    },
+    "sem2": null
+   },
+   {
+    "grade": "3",
+    "area": "기타",
+    "areaGroup": "기타",
+    "subject": "창의융합특강 XIX",
+    "credits": 2,
+    "sem1": {
+     "avg": 94.8,
+     "A": null,
+     "B": null,
+     "dist": {}
+    },
+    "sem2": null
+   },
+   {
+    "grade": "3",
+    "area": "영어",
+    "areaGroup": "영어",
+    "subject": "영어소설",
+    "credits": 3,
+    "sem1": {
+     "avg": 90.2,
+     "A": null,
+     "B": null,
+     "dist": {}
+    },
+    "sem2": null
+   },
+   {
+    "grade": "3",
+    "area": "기술",
+    "areaGroup": "기술",
+    "subject": "로봇공학기초실습Ⅰ",
+    "credits": 2,
+    "sem1": {
+     "avg": 91.6,
+     "A": null,
+     "B": null,
+     "dist": {}
+    },
+    "sem2": null
+   },
+   {
+    "grade": "3",
+    "area": "과학",
+    "areaGroup": "과학",
+    "subject": "과학철학특강Ⅰ",
+    "credits": 2,
+    "sem1": {
+     "avg": 92.3,
+     "A": null,
+     "B": null,
+     "dist": {}
+    },
+    "sem2": null
+   }
+  ]
+ },
+ "metrics": {
+  "byArea": {},
+  "coreAvg": null,
+  "coreArate": null,
+  "elective23": 12,
+  "source": "2026학년도 1학기 교과별 학업성취 사항에서 집계 (학점 가중 평균)",
+  "confidence": "학교알리미 공시 집계 — 수강자수가 공개되지 않아 학점으로 가중한 근사치"
+ },
  "creditPlan": {
   "source": "학교알리미 교육과정 편성·운영(2-가) 첨부 학점배당표 · 2022 개정 (2026 입학생)",
   "note": "첨부 문서에서 자동으로 읽어 정리했습니다. 학년·학기 배치와 학점은 원본과 대조해 주세요. 묶음 선택(택N)은 표시하지 않았습니다.",

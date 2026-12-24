@@ -135,6 +135,118 @@
        "area": "제2외국어",
        "category": "진로선택",
        "credits": 6
+      },
+      {
+       "subject": "한문",
+       "area": "한문",
+       "category": "일반선택",
+       "credits": null
+      },
+      {
+       "subject": "한문 고전 읽기",
+       "area": "한문",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "언어생활과 한자",
+       "area": "한문",
+       "category": "융합선택",
+       "credits": null
+      },
+      {
+       "subject": "중국어",
+       "area": "제2외국어",
+       "category": "일반선택",
+       "credits": null
+      },
+      {
+       "subject": "중국 문화",
+       "area": "제2외국어",
+       "category": "융합선택",
+       "credits": null
+      },
+      {
+       "subject": "일본어",
+       "area": "제2외국어",
+       "category": "일반선택",
+       "credits": null
+      },
+      {
+       "subject": "일본어 회화",
+       "area": "제2외국어",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "일본 문화",
+       "area": "제2외국어",
+       "category": "융합선택",
+       "credits": null
+      },
+      {
+       "subject": "데이터 과학",
+       "area": "정보",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "소프트웨어와 생활",
+       "area": "정보",
+       "category": "융합선택",
+       "credits": null
+      }
+     ],
+     "groups": [
+      {
+       "sem": 1,
+       "pick": 1,
+       "subjects": [
+        "음악 연주와 창작",
+        "미술 창작"
+       ]
+      },
+      {
+       "sem": 2,
+       "pick": 1,
+       "subjects": [
+        "음악 감상과 비평",
+        "미술 감상과 비평"
+       ]
+      },
+      {
+       "sem": 1,
+       "pick": 1,
+       "subjects": [
+        "한문",
+        "한문 고전 읽기",
+        "언어생활과 한자",
+        "중국어",
+        "중국어 회화",
+        "중국 문화",
+        "일본어",
+        "일본어 회화",
+        "일본 문화",
+        "데이터 과학",
+        "소프트웨어와 생활"
+       ]
+      },
+      {
+       "sem": 2,
+       "pick": 1,
+       "subjects": [
+        "한문",
+        "한문 고전 읽기",
+        "언어생활과 한자",
+        "중국어",
+        "중국어 회화",
+        "중국 문화",
+        "일본어",
+        "일본어 회화",
+        "일본 문화",
+        "데이터 과학",
+        "소프트웨어와 생활"
+       ]
       }
      ]
     },
@@ -264,6 +376,16 @@
        "area": "교양",
        "category": "진로선택",
        "credits": 4
+      }
+     ],
+     "groups": [
+      {
+       "sem": 2,
+       "pick": 1,
+       "subjects": [
+        "과학의 역사와 문화",
+        "기후변화와 환경생태"
+       ]
       }
      ]
     },
@@ -463,66 +585,6 @@
       {
        "subject": "기후변화와 지속가능한 세계",
        "area": "사회",
-       "category": "융합선택",
-       "credits": null
-      },
-      {
-       "subject": "한문",
-       "area": "한문",
-       "category": "일반선택",
-       "credits": null
-      },
-      {
-       "subject": "한문 고전 읽기",
-       "area": "한문",
-       "category": "진로선택",
-       "credits": null
-      },
-      {
-       "subject": "언어생활과 한자",
-       "area": "한문",
-       "category": "융합선택",
-       "credits": null
-      },
-      {
-       "subject": "중국어",
-       "area": "제2외국어",
-       "category": "일반선택",
-       "credits": null
-      },
-      {
-       "subject": "중국 문화",
-       "area": "제2외국어",
-       "category": "융합선택",
-       "credits": null
-      },
-      {
-       "subject": "일본어",
-       "area": "제2외국어",
-       "category": "일반선택",
-       "credits": null
-      },
-      {
-       "subject": "일본어 회화",
-       "area": "제2외국어",
-       "category": "진로선택",
-       "credits": null
-      },
-      {
-       "subject": "일본 문화",
-       "area": "제2외국어",
-       "category": "융합선택",
-       "credits": null
-      },
-      {
-       "subject": "데이터 과학",
-       "area": "정보",
-       "category": "진로선택",
-       "credits": null
-      },
-      {
-       "subject": "소프트웨어와 생활",
-       "area": "정보",
        "category": "융합선택",
        "credits": null
       },
@@ -2255,7 +2317,7 @@
  },
  "creditPlan": {
   "source": "학교알리미 교육과정 편성·운영(2-가) 첨부 학점배당표 · 2022 개정 (2026 입학생)",
-  "note": "첨부 문서에서 자동으로 읽어 정리했습니다. 학년·학기 배치와 학점은 원본과 대조해 주세요. 묶음 선택(택N)은 표시하지 않았습니다.",
+  "note": "첨부 문서에서 자동으로 읽어 정리했습니다. 학년·학기 배치와 학점은 원본과 대조해 주세요. 묶음 선택(택N)은 편제표에 적힌 수를 옮겼습니다.",
   "byGrade": {
    "1": [
     {
@@ -2475,6 +2537,66 @@
      "area": "제2외국어",
      "category": "진로선택",
      "credits": "6"
+    },
+    {
+     "subject": "한문",
+     "area": "한문",
+     "category": "일반선택",
+     "credits": "-"
+    },
+    {
+     "subject": "한문 고전 읽기",
+     "area": "한문",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "언어생활과 한자",
+     "area": "한문",
+     "category": "융합선택",
+     "credits": "-"
+    },
+    {
+     "subject": "중국어",
+     "area": "제2외국어",
+     "category": "일반선택",
+     "credits": "-"
+    },
+    {
+     "subject": "중국 문화",
+     "area": "제2외국어",
+     "category": "융합선택",
+     "credits": "-"
+    },
+    {
+     "subject": "일본어",
+     "area": "제2외국어",
+     "category": "일반선택",
+     "credits": "-"
+    },
+    {
+     "subject": "일본어 회화",
+     "area": "제2외국어",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "일본 문화",
+     "area": "제2외국어",
+     "category": "융합선택",
+     "credits": "-"
+    },
+    {
+     "subject": "데이터 과학",
+     "area": "정보",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "소프트웨어와 생활",
+     "area": "정보",
+     "category": "융합선택",
+     "credits": "-"
     }
    ],
    "3": [

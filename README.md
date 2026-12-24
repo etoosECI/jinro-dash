@@ -110,6 +110,8 @@ node tools/validate.mjs
 | `category` | `공통과목` / `일반선택` / `진로선택` / `융합선택` **넷 중 하나만** (오타 나면 검증 스크립트가 잡아냅니다) |
 | `grade` | `2`, `3`, 또는 학년 공통 구간이면 `null` |
 | `requiredPickCount` | 그 구간에서 학생이 골라야 하는 과목 수 |
+| `groups` | 편제표의 선택 묶음(택N). `[{ "sem": 1, "pick": 3, "subjects": ["세계사", …] }]` — `sem`은 1·2학기 또는 `null`(1년). 자동으로 정리한 학교는 `requiredPickCount` 대신 이것을 씁니다. 넣는 도구: `node tools/schools/pick.mjs <묶음.json> --write` |
+| `pickRules` | (과정 단위) 편제표 유의사항에 적힌 학교별 선택 규칙 문장 목록. 예: "국어·수학·영어는 9과목 이내". `pick.mjs` 입력의 `rules`로 넣습니다 |
 | `professionalSubjects` | 편제표에 적힌 명칭을 **그대로** 넣습니다. 없으면 `[]` |
 | `gradeStats` | **운영자 입력 전용.** 비워 두면 화면에 "데이터 미입력"으로 표시됩니다. 추정값을 임의로 채우지 마세요. |
 | `subjectAchievement` | 학교알리미 **과목별** 원점수평균·A·B 비율. 학년/학기별 카드로 표시됩니다. 없으면 `null` |

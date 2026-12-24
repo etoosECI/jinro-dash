@@ -93,6 +93,153 @@
        "area": "제2외국어",
        "category": "융합선택",
        "credits": 3
+      },
+      {
+       "subject": "세계시민과 지리",
+       "area": "사회",
+       "category": "일반선택",
+       "credits": null
+      },
+      {
+       "subject": "세계사",
+       "area": "사회",
+       "category": "일반선택",
+       "credits": null
+      },
+      {
+       "subject": "사회와 문화",
+       "area": "사회",
+       "category": "일반선택",
+       "credits": null
+      },
+      {
+       "subject": "현대사회와 윤리",
+       "area": "사회",
+       "category": "일반선택",
+       "credits": null
+      },
+      {
+       "subject": "물리학",
+       "area": "과학",
+       "category": "일반선택",
+       "credits": null
+      },
+      {
+       "subject": "화학",
+       "area": "과학",
+       "category": "일반선택",
+       "credits": null
+      },
+      {
+       "subject": "생명과학",
+       "area": "과학",
+       "category": "일반선택",
+       "credits": null
+      },
+      {
+       "subject": "지구과학",
+       "area": "과학",
+       "category": "일반선택",
+       "credits": null
+      },
+      {
+       "subject": "한국지리 탐구",
+       "area": "사회",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "동아시아 역사 기행",
+       "area": "사회",
+       "category": "진로선택",
+       "credits": 3
+      },
+      {
+       "subject": "법과 사회",
+       "area": "사회",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "윤리와 사상",
+       "area": "사회",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "역학과 에너지",
+       "area": "과학",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "물질과 에너지",
+       "area": "과학",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "세포와 물질대사",
+       "area": "과학",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "지구시스템과학",
+       "area": "과학",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "중국어",
+       "area": "제2외국어",
+       "category": "일반선택",
+       "credits": null
+      },
+      {
+       "subject": "인공지능 기초",
+       "area": "정보",
+       "category": "진로선택",
+       "credits": null
+      }
+     ],
+     "groups": [
+      {
+       "sem": 1,
+       "pick": 3,
+       "subjects": [
+        "세계시민과 지리",
+        "세계사",
+        "사회와 문화",
+        "현대사회와 윤리",
+        "물리학",
+        "화학",
+        "생명과학",
+        "지구과학"
+       ]
+      },
+      {
+       "sem": 2,
+       "pick": 3,
+       "subjects": [
+        "한국지리 탐구",
+        "동아시아 역사 기행",
+        "법과 사회",
+        "윤리와 사상",
+        "역학과 에너지",
+        "물질과 에너지",
+        "세포와 물질대사",
+        "지구시스템과학"
+       ]
+      },
+      {
+       "sem": 1,
+       "pick": 1,
+       "subjects": [
+        "일본어",
+        "중국어",
+        "인공지능 기초"
+       ]
       }
      ]
     },
@@ -175,108 +322,6 @@
       {
        "subject": "경제 수학",
        "area": "수학",
-       "category": "진로선택",
-       "credits": null
-      },
-      {
-       "subject": "세계시민과 지리",
-       "area": "사회",
-       "category": "일반선택",
-       "credits": null
-      },
-      {
-       "subject": "세계사",
-       "area": "사회",
-       "category": "일반선택",
-       "credits": null
-      },
-      {
-       "subject": "사회와 문화",
-       "area": "사회",
-       "category": "일반선택",
-       "credits": null
-      },
-      {
-       "subject": "현대사회와 윤리",
-       "area": "사회",
-       "category": "일반선택",
-       "credits": null
-      },
-      {
-       "subject": "물리학",
-       "area": "과학",
-       "category": "일반선택",
-       "credits": null
-      },
-      {
-       "subject": "화학",
-       "area": "과학",
-       "category": "일반선택",
-       "credits": null
-      },
-      {
-       "subject": "생명과학",
-       "area": "과학",
-       "category": "일반선택",
-       "credits": null
-      },
-      {
-       "subject": "지구과학",
-       "area": "과학",
-       "category": "일반선택",
-       "credits": null
-      },
-      {
-       "subject": "한국지리 탐구",
-       "area": "사회",
-       "category": "진로선택",
-       "credits": null
-      },
-      {
-       "subject": "법과 사회",
-       "area": "사회",
-       "category": "진로선택",
-       "credits": null
-      },
-      {
-       "subject": "윤리와 사상",
-       "area": "사회",
-       "category": "진로선택",
-       "credits": null
-      },
-      {
-       "subject": "역학과 에너지",
-       "area": "과학",
-       "category": "진로선택",
-       "credits": null
-      },
-      {
-       "subject": "물질과 에너지",
-       "area": "과학",
-       "category": "진로선택",
-       "credits": null
-      },
-      {
-       "subject": "세포와 물질대사",
-       "area": "과학",
-       "category": "진로선택",
-       "credits": null
-      },
-      {
-       "subject": "지구시스템과학",
-       "area": "과학",
-       "category": "진로선택",
-       "credits": null
-      },
-      {
-       "subject": "중국어",
-       "area": "제2외국어",
-       "category": "일반선택",
-       "credits": null
-      },
-      {
-       "subject": "인공지능 기초",
-       "area": "정보",
        "category": "진로선택",
        "credits": null
       },
@@ -1673,7 +1718,7 @@
  },
  "creditPlan": {
   "source": "학교알리미 교육과정 편성·운영(2-가) 첨부 학점배당표 · 2022 개정 (2025 입학생)",
-  "note": "첨부 문서에서 자동으로 읽어 정리했습니다. 학년·학기 배치와 학점은 원본과 대조해 주세요. 묶음 선택(택N)은 표시하지 않았습니다.",
+  "note": "첨부 문서에서 자동으로 읽어 정리했습니다. 학년·학기 배치와 학점은 원본과 대조해 주세요. 묶음 선택(택N)은 편제표에 적힌 수를 옮겼습니다.",
   "byGrade": {
    "1": [
     {
@@ -1839,6 +1884,114 @@
      "area": "제2외국어",
      "category": "융합선택",
      "credits": "3"
+    },
+    {
+     "subject": "세계시민과 지리",
+     "area": "사회",
+     "category": "일반선택",
+     "credits": "-"
+    },
+    {
+     "subject": "세계사",
+     "area": "사회",
+     "category": "일반선택",
+     "credits": "-"
+    },
+    {
+     "subject": "사회와 문화",
+     "area": "사회",
+     "category": "일반선택",
+     "credits": "-"
+    },
+    {
+     "subject": "현대사회와 윤리",
+     "area": "사회",
+     "category": "일반선택",
+     "credits": "-"
+    },
+    {
+     "subject": "물리학",
+     "area": "과학",
+     "category": "일반선택",
+     "credits": "-"
+    },
+    {
+     "subject": "화학",
+     "area": "과학",
+     "category": "일반선택",
+     "credits": "-"
+    },
+    {
+     "subject": "생명과학",
+     "area": "과학",
+     "category": "일반선택",
+     "credits": "-"
+    },
+    {
+     "subject": "지구과학",
+     "area": "과학",
+     "category": "일반선택",
+     "credits": "-"
+    },
+    {
+     "subject": "한국지리 탐구",
+     "area": "사회",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "동아시아 역사 기행",
+     "area": "사회",
+     "category": "진로선택",
+     "credits": "3"
+    },
+    {
+     "subject": "법과 사회",
+     "area": "사회",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "윤리와 사상",
+     "area": "사회",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "역학과 에너지",
+     "area": "과학",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "물질과 에너지",
+     "area": "과학",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "세포와 물질대사",
+     "area": "과학",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "지구시스템과학",
+     "area": "과학",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "중국어",
+     "area": "제2외국어",
+     "category": "일반선택",
+     "credits": "-"
+    },
+    {
+     "subject": "인공지능 기초",
+     "area": "정보",
+     "category": "진로선택",
+     "credits": "-"
     }
    ],
    "3": [

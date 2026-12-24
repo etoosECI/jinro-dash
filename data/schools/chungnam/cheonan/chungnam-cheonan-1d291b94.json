@@ -135,6 +135,53 @@
        "category": "일반선택",
        "credits": 4,
        "from": "성적공시"
+      },
+      {
+       "subject": "음악과 미디어",
+       "area": "예술",
+       "category": "융합선택",
+       "credits": 4
+      },
+      {
+       "subject": "미술과 매체",
+       "area": "예술",
+       "category": "융합선택",
+       "credits": 4
+      },
+      {
+       "subject": "로봇과 공학세계",
+       "area": "기술",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "인공지능 기초",
+       "area": "정보",
+       "category": "진로선택",
+       "credits": null
+      }
+     ],
+     "groups": [
+      {
+       "sem": 1,
+       "pick": 4,
+       "subjects": [
+        "스포츠 개론",
+        "세계시민과 지리",
+        "세계사",
+        "사회와 문화",
+        "현대사회와 윤리",
+        "물리학",
+        "화학",
+        "생명과학",
+        "지구과학",
+        "일본어",
+        "중국어",
+        "음악과 미디어",
+        "미술과 매체",
+        "로봇과 공학세계",
+        "인공지능 기초"
+       ]
       }
      ]
     },
@@ -184,18 +231,6 @@
      "requiredPickCount": null,
      "totalCredits": null,
      "options": [
-      {
-       "subject": "로봇과 공학세계",
-       "area": "기술",
-       "category": "진로선택",
-       "credits": null
-      },
-      {
-       "subject": "인공지능 기초",
-       "area": "정보",
-       "category": "진로선택",
-       "credits": null
-      },
       {
        "subject": "심화 일본어",
        "area": "제2외국어",
@@ -1684,7 +1719,7 @@
  },
  "creditPlan": {
   "source": "학교알리미 교육과정 편성·운영(2-가) 첨부 학점배당표 · 2022 개정 (2026 입학생)",
-  "note": "첨부 문서에서 자동으로 읽어 정리했습니다. 학년·학기 배치와 학점은 원본과 대조해 주세요. 묶음 선택(택N)은 표시하지 않았습니다.",
+  "note": "첨부 문서에서 자동으로 읽어 정리했습니다. 학년·학기 배치와 학점은 원본과 대조해 주세요. 묶음 선택(택N)은 편제표에 적힌 수를 옮겼습니다.",
   "byGrade": {
    "1": [
     {
@@ -1868,6 +1903,30 @@
      "area": "체육",
      "category": "융합선택",
      "credits": "2"
+    },
+    {
+     "subject": "음악과 미디어",
+     "area": "예술",
+     "category": "융합선택",
+     "credits": "4"
+    },
+    {
+     "subject": "미술과 매체",
+     "area": "예술",
+     "category": "융합선택",
+     "credits": "4"
+    },
+    {
+     "subject": "로봇과 공학세계",
+     "area": "기술",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "인공지능 기초",
+     "area": "정보",
+     "category": "진로선택",
+     "credits": "-"
     }
    ],
    "3": [

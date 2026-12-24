@@ -181,6 +181,19 @@ textarea{width:100%;min-height:160px;line-height:1.6;resize:vertical}
 .curr-col{background:var(--panel2);border:1px solid var(--line);border-radius:12px;padding:14px}
 .curr-col h4{font-size:14px;color:var(--accent);margin-bottom:4px}
 .curr-col .rule{margin-bottom:8px;display:block}
+.pickguide{border:1px solid var(--line);border-radius:12px;background:var(--panel2);padding:4px 16px;font-size:13.5px;line-height:1.7}
+.pickguide>div{padding:10px 0}
+.pickguide>div+div{border-top:1px dashed var(--line)}
+.pickguide ul{margin:4px 0 0;padding-left:18px}
+.pickguide summary{cursor:pointer}
+.pickguide .note{font-size:12.5px}
+.pickgroup{font-size:12.5px;margin:12px 0 6px;padding-top:10px;border-top:1px dashed var(--line)}
+.pickgroup b{color:var(--warn)}
+.pickgroup .note{font-size:11.5px}
+.picklist{font-size:12.5px;margin:0 0 10px;padding:8px 12px;border:1px solid var(--line);border-radius:10px;background:var(--panel2)}
+.picklist summary{cursor:pointer}
+.picklist div{margin-top:8px;line-height:1.6}
+.picklist .note{font-size:12px}
 .cat-공통과목{border-color:#94a3b8}
 .cat-일반선택{border-color:#4f8cff}
 .cat-진로선택{border-color:#34d399}

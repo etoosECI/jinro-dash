@@ -159,6 +159,44 @@
        "category": "진로선택",
        "credits": 2,
        "from": "성적공시"
+      },
+      {
+       "subject": "현대사회와 윤리",
+       "area": "사회",
+       "category": "일반선택",
+       "credits": null
+      },
+      {
+       "subject": "기후변화와 환경생태",
+       "area": "과학",
+       "category": "융합선택",
+       "credits": null
+      }
+     ],
+     "groups": [
+      {
+       "sem": 1,
+       "pick": 1,
+       "subjects": [
+        "세계시민과 지리",
+        "현대사회와 윤리"
+       ]
+      },
+      {
+       "sem": 2,
+       "pick": 1,
+       "subjects": [
+        "융합과학 탐구",
+        "기후변화와 환경생태"
+       ]
+      },
+      {
+       "sem": 1,
+       "pick": 1,
+       "subjects": [
+        "생명과학",
+        "융합과학 탐구"
+       ]
       }
      ]
     },
@@ -186,6 +224,22 @@
        "area": "체육",
        "category": "진로선택",
        "credits": 2
+      },
+      {
+       "subject": "매체 의사소통",
+       "area": "국어",
+       "category": "융합선택",
+       "credits": null
+      }
+     ],
+     "groups": [
+      {
+       "sem": 1,
+       "pick": 1,
+       "subjects": [
+        "주제 탐구 독서",
+        "매체 의사소통"
+       ]
       }
      ]
     },
@@ -196,24 +250,6 @@
      "requiredPickCount": null,
      "totalCredits": null,
      "options": [
-      {
-       "subject": "현대사회와 윤리",
-       "area": "사회",
-       "category": "일반선택",
-       "credits": null
-      },
-      {
-       "subject": "기후변화와 환경생태",
-       "area": "과학",
-       "category": "융합선택",
-       "credits": null
-      },
-      {
-       "subject": "매체 의사소통",
-       "area": "국어",
-       "category": "융합선택",
-       "credits": null
-      },
       {
        "subject": "세포와 물질대사",
        "area": "과학",
@@ -1556,7 +1592,7 @@
  },
  "creditPlan": {
   "source": "학교알리미 교육과정 편성·운영(2-가) 첨부 학점배당표 · 2015 개정 (2024 입학생)",
-  "note": "첨부 문서에서 자동으로 읽어 정리했습니다. 학년·학기 배치와 학점은 원본과 대조해 주세요. 묶음 선택(택N)은 표시하지 않았습니다.",
+  "note": "첨부 문서에서 자동으로 읽어 정리했습니다. 학년·학기 배치와 학점은 원본과 대조해 주세요. 묶음 선택(택N)은 편제표에 적힌 수를 옮겼습니다.",
   "byGrade": {
    "1": [
     {
@@ -2112,6 +2148,18 @@
      "area": "제2외국어",
      "category": "일반선택",
      "credits": "-"
+    },
+    {
+     "subject": "현대사회와 윤리",
+     "area": "사회",
+     "category": "일반선택",
+     "credits": "-"
+    },
+    {
+     "subject": "기후변화와 환경생태",
+     "area": "과학",
+     "category": "융합선택",
+     "credits": "-"
     }
    ],
    "3": [
@@ -2246,6 +2294,12 @@
      "area": "예술",
      "category": "진로선택",
      "credits": "8"
+    },
+    {
+     "subject": "매체 의사소통",
+     "area": "국어",
+     "category": "융합선택",
+     "credits": "-"
     }
    ]
   }

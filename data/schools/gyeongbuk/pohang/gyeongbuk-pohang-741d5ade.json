@@ -156,6 +156,55 @@
        "category": "진로선택",
        "credits": 3,
        "from": "성적공시"
+      },
+      {
+       "subject": "윤리와 사상",
+       "area": "사회",
+       "category": "일반선택",
+       "credits": null
+      },
+      {
+       "subject": "일본 문화",
+       "area": "제2외국어",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "중국 문화",
+       "area": "제2외국어",
+       "category": "진로선택",
+       "credits": null
+      }
+     ],
+     "groups": [
+      {
+       "sem": 1,
+       "pick": 2,
+       "subjects": [
+        "세계시민과 지리",
+        "동아시아 역사 기행",
+        "윤리와 사상",
+        "물리학",
+        "화학",
+        "생명과학",
+        "지구과학"
+       ]
+      },
+      {
+       "sem": 1,
+       "pick": 1,
+       "subjects": [
+        "일본어",
+        "중국어"
+       ]
+      },
+      {
+       "sem": 2,
+       "pick": 1,
+       "subjects": [
+        "일본 문화",
+        "중국 문화"
+       ]
       }
      ]
     },
@@ -213,6 +262,22 @@
        "area": "제2외국어",
        "category": "일반선택",
        "credits": 4
+      },
+      {
+       "subject": "영미 문학 읽기",
+       "area": "영어",
+       "category": "진로선택",
+       "credits": null
+      }
+     ],
+     "groups": [
+      {
+       "sem": 1,
+       "pick": 1,
+       "subjects": [
+        "영어 독해와 작문",
+        "영미 문학 읽기"
+       ]
       }
      ]
     },
@@ -238,12 +303,6 @@
       {
        "subject": "수학과제 탐구",
        "area": "수학",
-       "category": "진로선택",
-       "credits": null
-      },
-      {
-       "subject": "영미 문학 읽기",
-       "area": "영어",
        "category": "진로선택",
        "credits": null
       },
@@ -284,12 +343,6 @@
        "credits": null
       },
       {
-       "subject": "윤리와 사상",
-       "area": "사회",
-       "category": "일반선택",
-       "credits": null
-      },
-      {
        "subject": "사회문제 탐구",
        "area": "사회",
        "category": "진로선택",
@@ -322,18 +375,6 @@
       {
        "subject": "인공지능 기초",
        "area": "정보",
-       "category": "진로선택",
-       "credits": null
-      },
-      {
-       "subject": "일본 문화",
-       "area": "제2외국어",
-       "category": "진로선택",
-       "credits": null
-      },
-      {
-       "subject": "중국 문화",
-       "area": "제2외국어",
        "category": "진로선택",
        "credits": null
       }
@@ -1861,7 +1902,7 @@
  },
  "creditPlan": {
   "source": "학교알리미 교육과정 편성·운영(2-가) 첨부 학점배당표 · 2022 개정 (입학연도 미상)",
-  "note": "첨부 문서에서 자동으로 읽어 정리했습니다. 학년·학기 배치와 학점은 원본과 대조해 주세요. 묶음 선택(택N)은 표시하지 않았습니다.",
+  "note": "첨부 문서에서 자동으로 읽어 정리했습니다. 학년·학기 배치와 학점은 원본과 대조해 주세요. 묶음 선택(택N)은 편제표에 적힌 수를 옮겼습니다.",
   "byGrade": {
    "1": [
     {
@@ -2123,6 +2164,24 @@
      "area": "교양",
      "category": "일반선택",
      "credits": "3"
+    },
+    {
+     "subject": "윤리와 사상",
+     "area": "사회",
+     "category": "일반선택",
+     "credits": "-"
+    },
+    {
+     "subject": "일본 문화",
+     "area": "제2외국어",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "중국 문화",
+     "area": "제2외국어",
+     "category": "진로선택",
+     "credits": "-"
     }
    ],
    "3": [
@@ -2173,6 +2232,12 @@
      "area": "제2외국어",
      "category": "일반선택",
      "credits": "4"
+    },
+    {
+     "subject": "영미 문학 읽기",
+     "area": "영어",
+     "category": "진로선택",
+     "credits": "-"
     }
    ]
   },

@@ -129,6 +129,120 @@
        "area": "사회",
        "category": "진로선택",
        "credits": null
+      },
+      {
+       "subject": "일본어",
+       "area": "제2외국어",
+       "category": "일반선택",
+       "credits": null
+      },
+      {
+       "subject": "프랑스어",
+       "area": "제2외국어",
+       "category": "일반선택",
+       "credits": null
+      },
+      {
+       "subject": "일본어 회화",
+       "area": "제2외국어",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "프랑스어 회화",
+       "area": "제2외국어",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "세계사",
+       "area": "사회",
+       "category": "일반선택",
+       "credits": null
+      },
+      {
+       "subject": "사회와 문화",
+       "area": "사회",
+       "category": "일반선택",
+       "credits": null
+      },
+      {
+       "subject": "법과 사회",
+       "area": "사회",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "현대사회와 윤리",
+       "area": "사회",
+       "category": "일반선택",
+       "credits": null
+      },
+      {
+       "subject": "물리학",
+       "area": "과학",
+       "category": "일반선택",
+       "credits": null
+      },
+      {
+       "subject": "화학",
+       "area": "과학",
+       "category": "일반선택",
+       "credits": null
+      },
+      {
+       "subject": "생명과학",
+       "area": "과학",
+       "category": "일반선택",
+       "credits": null
+      },
+      {
+       "subject": "지구과학",
+       "area": "과학",
+       "category": "일반선택",
+       "credits": null
+      },
+      {
+       "subject": "수학과제 탐구",
+       "area": "수학",
+       "category": "융합선택",
+       "credits": null
+      }
+     ],
+     "groups": [
+      {
+       "sem": 1,
+       "pick": 1,
+       "subjects": [
+        "프로그래밍",
+        "일본어",
+        "프랑스어"
+       ]
+      },
+      {
+       "sem": 2,
+       "pick": 1,
+       "subjects": [
+        "자료 구조",
+        "일본어 회화",
+        "프랑스어 회화"
+       ]
+      },
+      {
+       "sem": 1,
+       "pick": 4,
+       "subjects": [
+        "세계시민과 지리",
+        "세계사",
+        "사회와 문화",
+        "법과 사회",
+        "현대사회와 윤리",
+        "물리학",
+        "화학",
+        "생명과학",
+        "지구과학",
+        "수학과제 탐구"
+       ]
       }
      ]
     },
@@ -198,6 +312,22 @@
        "area": "교양",
        "category": "융합선택",
        "credits": 2
+      },
+      {
+       "subject": "인간과 철학",
+       "area": "교양",
+       "category": "진로선택",
+       "credits": null
+      }
+     ],
+     "groups": [
+      {
+       "sem": 1,
+       "pick": 1,
+       "subjects": [
+        "논리와 사고",
+        "인간과 철학"
+       ]
       }
      ]
     },
@@ -208,90 +338,6 @@
      "requiredPickCount": null,
      "totalCredits": null,
      "options": [
-      {
-       "subject": "일본어",
-       "area": "제2외국어",
-       "category": "일반선택",
-       "credits": null
-      },
-      {
-       "subject": "프랑스어",
-       "area": "제2외국어",
-       "category": "일반선택",
-       "credits": null
-      },
-      {
-       "subject": "일본어 회화",
-       "area": "제2외국어",
-       "category": "진로선택",
-       "credits": null
-      },
-      {
-       "subject": "프랑스어 회화",
-       "area": "제2외국어",
-       "category": "진로선택",
-       "credits": null
-      },
-      {
-       "subject": "세계사",
-       "area": "사회",
-       "category": "일반선택",
-       "credits": null
-      },
-      {
-       "subject": "사회와 문화",
-       "area": "사회",
-       "category": "일반선택",
-       "credits": null
-      },
-      {
-       "subject": "법과 사회",
-       "area": "사회",
-       "category": "진로선택",
-       "credits": null
-      },
-      {
-       "subject": "현대사회와 윤리",
-       "area": "사회",
-       "category": "일반선택",
-       "credits": null
-      },
-      {
-       "subject": "물리학",
-       "area": "과학",
-       "category": "일반선택",
-       "credits": null
-      },
-      {
-       "subject": "화학",
-       "area": "과학",
-       "category": "일반선택",
-       "credits": null
-      },
-      {
-       "subject": "인간과 철학",
-       "area": "교양",
-       "category": "진로선택",
-       "credits": null
-      },
-      {
-       "subject": "생명과학",
-       "area": "과학",
-       "category": "일반선택",
-       "credits": null
-      },
-      {
-       "subject": "지구과학",
-       "area": "과학",
-       "category": "일반선택",
-       "credits": null
-      },
-      {
-       "subject": "수학과제 탐구",
-       "area": "수학",
-       "category": "융합선택",
-       "credits": null
-      },
       {
        "subject": "도시의 미래 탐구",
        "area": "사회",
@@ -2183,7 +2229,7 @@
  },
  "creditPlan": {
   "source": "학교알리미 교육과정 편성·운영(2-가) 첨부 학점배당표 · 2022 개정 (2026 입학생)",
-  "note": "첨부 문서에서 자동으로 읽어 정리했습니다. 학년·학기 배치와 학점은 원본과 대조해 주세요. 묶음 선택(택N)은 표시하지 않았습니다.",
+  "note": "첨부 문서에서 자동으로 읽어 정리했습니다. 학년·학기 배치와 학점은 원본과 대조해 주세요. 묶음 선택(택N)은 편제표에 적힌 수를 옮겼습니다.",
   "byGrade": {
    "1": [
     {
@@ -2451,6 +2497,84 @@
      "area": "사회",
      "category": "진로선택",
      "credits": "-"
+    },
+    {
+     "subject": "일본어",
+     "area": "제2외국어",
+     "category": "일반선택",
+     "credits": "-"
+    },
+    {
+     "subject": "프랑스어",
+     "area": "제2외국어",
+     "category": "일반선택",
+     "credits": "-"
+    },
+    {
+     "subject": "일본어 회화",
+     "area": "제2외국어",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "프랑스어 회화",
+     "area": "제2외국어",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "세계사",
+     "area": "사회",
+     "category": "일반선택",
+     "credits": "-"
+    },
+    {
+     "subject": "사회와 문화",
+     "area": "사회",
+     "category": "일반선택",
+     "credits": "-"
+    },
+    {
+     "subject": "법과 사회",
+     "area": "사회",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "현대사회와 윤리",
+     "area": "사회",
+     "category": "일반선택",
+     "credits": "-"
+    },
+    {
+     "subject": "물리학",
+     "area": "과학",
+     "category": "일반선택",
+     "credits": "-"
+    },
+    {
+     "subject": "화학",
+     "area": "과학",
+     "category": "일반선택",
+     "credits": "-"
+    },
+    {
+     "subject": "생명과학",
+     "area": "과학",
+     "category": "일반선택",
+     "credits": "-"
+    },
+    {
+     "subject": "지구과학",
+     "area": "과학",
+     "category": "일반선택",
+     "credits": "-"
+    },
+    {
+     "subject": "수학과제 탐구",
+     "area": "수학",
+     "category": "융합선택",
+     "credits": "-"
     }
    ],
    "3": [
@@ -2513,6 +2637,12 @@
      "area": "교양",
      "category": "융합선택",
      "credits": "2"
+    },
+    {
+     "subject": "인간과 철학",
+     "area": "교양",
+     "category": "진로선택",
+     "credits": "-"
     }
    ]
   },

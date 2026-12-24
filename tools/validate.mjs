@@ -78,10 +78,17 @@ for (const entry of schoolPaths) {
   doc.tracks.forEach(t => {
     if (!t.trackId || !t.label) err(f, '트랙에 trackId/label이 없습니다');
     if (!Array.isArray(t.phases) || !t.phases.length) { err(f, `${t.label}: phases가 비어 있습니다`); return; }
+    if (t.pickRules && !(Array.isArray(t.pickRules) && t.pickRules.every(x => typeof x === 'string' && x.trim()))) err(f, `${t.label}: pickRules는 문장 목록이어야 합니다`);
     t.phases.forEach(p => {
       // grade가 null이면 "학년 공통·학교지정 구간"으로 보고 통과시킨다 (앱은 두 학년 모두에 노출)
       if (p.grade != null && ![2, 3].includes(p.grade)) err(f, `${t.label} / ${p.label}: grade는 2, 3 또는 null이어야 합니다 (${p.grade})`);
-      if (p.grade != null && !p.requiredPickCount) note('requiredPickCount(선택 과목 수)가 없는 구간', f, `${t.label} / ${p.label}: requiredPickCount(선택 과목 수)가 없습니다`);
+      if (p.grade != null && !p.requiredPickCount && !(p.groups || []).length) note('선택 과목 수(requiredPickCount·groups)가 없는 구간', f, `${t.label} / ${p.label}: 선택 과목 수가 없습니다`);
+      (p.groups || []).forEach((g, i) => {
+        const at = `${t.label} / ${p.label} / ${i + 1}번째 선택 묶음`, has = new Set((p.options || []).map(o => o.subject));
+        if (![1, 2, null].includes(g.sem)) err(f, `${at}: sem은 1, 2 또는 null(1년)이어야 합니다 (${g.sem})`);
+        if (!Number.isInteger(g.pick) || g.pick < 1 || g.pick >= (g.subjects || []).length) err(f, `${at}: ${(g.subjects || []).length}과목 중 ${g.pick}과목 선택은 맞지 않습니다`);
+        (g.subjects || []).filter(s => !has.has(s)).forEach(s => err(f, `${at}: "${s}"이(가) options에 없습니다`));
+      });
       if (!Array.isArray(p.options) || !p.options.length) { warn(f, `${t.label} / ${p.label}: 개설 과목(options)이 비어 있습니다`); return; }
       p.options.forEach(o => {
         if (!o.subject) err(f, `${p.label}: subject 없는 과목 항목이 있습니다`);

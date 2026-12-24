@@ -67,7 +67,7 @@ export function writeDoc(file, doc, raw) {
   fs.writeFileSync(file, out);
 }
 
-const COMMON_N = 20;          // 이 횟수 이상 나온 이름만 '확실한 과목명'으로 본다
+export const COMMON_N = 20;          // 이 횟수 이상 나온 이름만 '확실한 과목명'으로 본다
 /* ---------- 과목 사전 : 이미 수록된 학교들이 쓰는 표준 표기·교과군·과목 유형 ---------- */
 export function buildVocab(schools) {
   const seen = new Map();     // key → { names:{}, tags:{}, n }
@@ -160,9 +160,9 @@ const track = (doc, c) => doc.tracks.find(t => t.curriculum === c);
 const subjects = t => t.phases.flatMap(p => p.options.map(o => o.subject));
 const orderPhases = t => t.phases.sort((a, b) => (a.grade || 9) - (b.grade || 9));
 
-function addOptions(t, grade, list) {
+export function addOptions(t, grade, list, onlyThisGrade = false) {
   let p = t.phases.find(x => x.grade === grade);
-  const have = new Set(subjects(t).map(key));
+  const have = new Set((onlyThisGrade ? (p ? p.options.map(o => o.subject) : []) : subjects(t)).map(key));
   const fresh = list.filter(o => !have.has(key(o.subject)));
   if (!fresh.length) return 0;
   if (!p) { p = newPhase(grade); t.phases.push(p); orderPhases(t); }
@@ -335,6 +335,19 @@ export function buildMetrics(doc, term) {
 }
 
 /* ---------- 한 학교 다듬기 (여러 번 돌려도 결과가 같다) ---------- */
+/* 선택 묶음(groups)의 과목명을 지금 과목 목록(options)에 맞춘다. 목록에 없는 과목은 묶음에서 빼고, 고를 것이 없어진 묶음은 지운다 */
+export function syncGroups(p) {
+  if (!p.groups) return;
+  const name = new Map((p.options || []).map(o => [key(o.subject), o.subject]));
+  p.groups = p.groups.map(g => ({ ...g, subjects: [...new Set(g.subjects.map(s => name.get(key(s))).filter(Boolean))] }))
+    .filter(g => g.pick >= 1 && g.subjects.length > g.pick);
+  if (!p.groups.length) delete p.groups;
+}
+
+export function dropEmptyPhases(doc) {
+  doc.tracks.forEach(t => { t.phases = t.phases.filter(p => p.options.length); });
+}
+
 export function repairDoc(doc, vocab) {
   const stat = { names: 0, mixed: 0, plan: 0, filled: 0, filledTrack: 0, newTrack: 0, metric: 0 };
   const auto = !!doc.confidence;          // 사람이 정리한 학교는 편제를 건드리지 않는다
@@ -347,6 +360,7 @@ export function repairDoc(doc, vocab) {
     supplement(doc, vocab, stat);
     separatePlan(doc, stat);     // 배당표를 새로 만든 학교는 옛 배당표도 같은 기준으로 나눈다
   }
+  if (auto) doc.tracks.forEach(t => t.phases.forEach(syncGroups));
   const op = countOperated(doc);
   if (op && doc.metrics) {
     if (doc.metrics.elective23 !== op.n) { doc.metrics.elective23 = op.n; stat.metric++; }

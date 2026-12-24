@@ -59,6 +59,10 @@ ok('학과를 바꾸면 과목이 바뀜', dept[0].every(t => t.includes('국제
 ok('묶음이 없는 학교 안내', await (async () => { await open(est.path); return (await page.innerText('#pickGuide')).includes('확인하지 못했습니다'); })());
 await open(all.find(s => s.name === '동작고등학교').path);
 ok('편제표에 적힌 학교 규칙', (await page.innerText('#pickGuide')).includes('예술 교과에서 2과목 이상'));
+await open(all.find(s => s.path.includes('93054274')).path);
+ok('고를 학점만 적힌 학교 (부산 양식)', (await page.innerText('#pickGuide')).includes('1학기 22학점 · 2학기 22학점'));
+await open(all.find(s => s.name === '브니엘예술고등학교').path);
+ok('묶음을 일부만 읽은 학교는 그렇게 알림', (await page.innerText('#pickGuide')).includes('읽지 못한 묶음이 더 있을 수 있으니'));
 await open(all.find(s => s.name === '남성고등학교').path);
 const ns = await page.innerText('#pickGuide'), nsGrid = await page.innerText('#currGrid');
 ok('남성고 선택 과목 수 (선택과목수 열)', /2학년 1학기 5과목 · 2학기 5과목/.test(ns) && nsGrid.includes('1학기 2과목 선택'), ns.split('\n').slice(0, 2).join(' / '));

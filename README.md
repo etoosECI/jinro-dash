@@ -111,6 +111,7 @@ node tools/validate.mjs
 | `grade` | `2`, `3`, 또는 학년 공통 구간이면 `null` |
 | `requiredPickCount` | 그 구간에서 학생이 골라야 하는 과목 수 |
 | `groups` | 편제표의 선택 묶음(택N). `[{ "sem": 1, "pick": 3, "subjects": ["세계사", …] }]` — `sem`은 1·2학기 또는 `null`(1년). 자동으로 정리한 학교는 `requiredPickCount` 대신 이것을 씁니다. 넣는 도구: `node tools/schools/pick.mjs <묶음.json> --write` |
+| `choiceCredits` | 편제표의 '학생선택·학생자율 소계' 학점. `[1학기 학점, 2학기 학점]`. 과목 수가 안 적힌 양식(부산·경남·대구 등)은 이것만 있고, `groups`와 함께 있으면 묶음을 다 읽었는지 견주는 데 씁니다 |
 | `pickRules` | (과정 단위) 편제표 유의사항에 적힌 학교별 선택 규칙 문장 목록. 예: "국어·수학·영어는 9과목 이내". `pick.mjs` 입력의 `rules`로 넣습니다 |
 | `professionalSubjects` | 편제표에 적힌 명칭을 **그대로** 넣습니다. 없으면 `[]` |
 | `gradeStats` | **운영자 입력 전용.** 비워 두면 화면에 "데이터 미입력"으로 표시됩니다. 추정값을 임의로 채우지 마세요. |

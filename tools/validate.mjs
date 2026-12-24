@@ -82,7 +82,8 @@ for (const entry of schoolPaths) {
     t.phases.forEach(p => {
       // grade가 null이면 "학년 공통·학교지정 구간"으로 보고 통과시킨다 (앱은 두 학년 모두에 노출)
       if (p.grade != null && ![2, 3].includes(p.grade)) err(f, `${t.label} / ${p.label}: grade는 2, 3 또는 null이어야 합니다 (${p.grade})`);
-      if (p.grade != null && !p.requiredPickCount && !(p.groups || []).length) note('선택 과목 수(requiredPickCount·groups)가 없는 구간', f, `${t.label} / ${p.label}: 선택 과목 수가 없습니다`);
+      if (t.curriculum !== '2015' && p.grade != null && !p.requiredPickCount && !(p.groups || []).length && !p.choiceCredits) note('선택 과목 수(requiredPickCount·groups)가 없는 구간', f, `${t.label} / ${p.label}: 선택 과목 수가 없습니다`);
+      if (p.choiceCredits && !(p.choiceCredits.length === 2 && p.choiceCredits.every(x => x > 0 && x <= 32))) err(f, `${t.label} / ${p.label}: choiceCredits는 [1학기 학점, 2학기 학점]이어야 합니다`);
       (p.groups || []).forEach((g, i) => {
         const at = `${t.label} / ${p.label} / ${i + 1}번째 선택 묶음`, has = new Set((p.options || []).map(o => o.subject));
         if (![1, 2, null].includes(g.sem)) err(f, `${at}: sem은 1, 2 또는 null(1년)이어야 합니다 (${g.sem})`);

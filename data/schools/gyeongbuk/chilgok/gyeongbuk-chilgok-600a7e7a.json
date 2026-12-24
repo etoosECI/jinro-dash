@@ -218,6 +218,110 @@
        "area": "사회",
        "category": "진로선택",
        "credits": 5
+      },
+      {
+       "subject": "미적분Ⅱ",
+       "area": "수학",
+       "category": "진로선택",
+       "credits": 4
+      },
+      {
+       "subject": "독서 토론과 글쓰기",
+       "area": "국어",
+       "category": "융합선택",
+       "credits": 4
+      },
+      {
+       "subject": "실생활 영어 회화",
+       "area": "영어",
+       "category": "융합선택",
+       "credits": 4
+      },
+      {
+       "subject": "매체 의사소통",
+       "area": "국어",
+       "category": "융합선택",
+       "credits": 4
+      },
+      {
+       "subject": "세계사",
+       "area": "사회",
+       "category": "일반선택",
+       "credits": 4
+      },
+      {
+       "subject": "윤리와 사상",
+       "area": "사회",
+       "category": "진로선택",
+       "credits": 4
+      },
+      {
+       "subject": "융합과학 탐구",
+       "area": "과학",
+       "category": "융합선택",
+       "credits": 4
+      },
+      {
+       "subject": "금융과 경제생활",
+       "area": "사회",
+       "category": "융합선택",
+       "credits": 4
+      },
+      {
+       "subject": "역사로 탐구하는 현대 세계",
+       "area": "사회",
+       "category": "융합선택",
+       "credits": 4
+      },
+      {
+       "subject": "과학의 역사와 문화",
+       "area": "과학",
+       "category": "융합선택",
+       "credits": 4
+      }
+     ],
+     "groups": [
+      {
+       "sem": null,
+       "pick": 1,
+       "subjects": [
+        "미적분Ⅱ",
+        "독서 토론과 글쓰기"
+       ]
+      },
+      {
+       "sem": null,
+       "pick": 1,
+       "subjects": [
+        "실생활 영어 회화",
+        "매체 의사소통"
+       ]
+      },
+      {
+       "sem": null,
+       "pick": 1,
+       "subjects": [
+        "세계사",
+        "한국지리 탐구",
+        "윤리와 사상"
+       ]
+      },
+      {
+       "sem": null,
+       "pick": 1,
+       "subjects": [
+        "사회문제 탐구",
+        "융합과학 탐구"
+       ]
+      },
+      {
+       "sem": null,
+       "pick": 2,
+       "subjects": [
+        "금융과 경제생활",
+        "역사로 탐구하는 현대 세계",
+        "과학의 역사와 문화"
+       ]
       }
      ]
     }
@@ -1473,6 +1577,66 @@
      "area": "사회",
      "category": "진로선택",
      "credits": "5"
+    },
+    {
+     "subject": "미적분Ⅱ",
+     "area": "수학",
+     "category": "진로선택",
+     "credits": "4"
+    },
+    {
+     "subject": "독서 토론과 글쓰기",
+     "area": "국어",
+     "category": "융합선택",
+     "credits": "4"
+    },
+    {
+     "subject": "실생활 영어 회화",
+     "area": "영어",
+     "category": "융합선택",
+     "credits": "4"
+    },
+    {
+     "subject": "매체 의사소통",
+     "area": "국어",
+     "category": "융합선택",
+     "credits": "4"
+    },
+    {
+     "subject": "세계사",
+     "area": "사회",
+     "category": "일반선택",
+     "credits": "4"
+    },
+    {
+     "subject": "윤리와 사상",
+     "area": "사회",
+     "category": "진로선택",
+     "credits": "4"
+    },
+    {
+     "subject": "융합과학 탐구",
+     "area": "과학",
+     "category": "융합선택",
+     "credits": "4"
+    },
+    {
+     "subject": "금융과 경제생활",
+     "area": "사회",
+     "category": "융합선택",
+     "credits": "4"
+    },
+    {
+     "subject": "역사로 탐구하는 현대 세계",
+     "area": "사회",
+     "category": "융합선택",
+     "credits": "4"
+    },
+    {
+     "subject": "과학의 역사와 문화",
+     "area": "과학",
+     "category": "융합선택",
+     "credits": "4"
     }
    ]
   },

@@ -181,6 +181,10 @@
         "기하"
        ]
       }
+     ],
+     "choiceCredits": [
+      11,
+      12
      ]
     },
     {
@@ -310,6 +314,10 @@
        "category": "융합선택",
        "credits": 3
       }
+     ],
+     "choiceCredits": [
+      15,
+      15
      ]
     },
     {

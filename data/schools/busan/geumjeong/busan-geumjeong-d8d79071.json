@@ -40,6 +40,10 @@
        "category": "진로선택",
        "credits": 2
       }
+     ],
+     "choiceCredits": [
+      24,
+      25
      ]
     },
     {
@@ -152,6 +156,10 @@
         "논술"
        ]
       }
+     ],
+     "choiceCredits": [
+      21,
+      18
      ]
     },
     {

@@ -159,6 +159,72 @@
        "area": "정보",
        "category": "진로선택",
        "credits": null
+      },
+      {
+       "subject": "기초 체육 전공 실기",
+       "area": "체육",
+       "category": "진로선택",
+       "credits": 4
+      },
+      {
+       "subject": "심화 일본어",
+       "area": "제2외국어",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "심화 중국어",
+       "area": "제2외국어",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "기하",
+       "area": "수학",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "경제 수학",
+       "area": "수학",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "역학과 에너지",
+       "area": "과학",
+       "category": "진로선택",
+       "credits": 4
+      },
+      {
+       "subject": "물질과 에너지",
+       "area": "과학",
+       "category": "진로선택",
+       "credits": 4
+      },
+      {
+       "subject": "세포와 물질대사",
+       "area": "과학",
+       "category": "진로선택",
+       "credits": 4
+      },
+      {
+       "subject": "지구시스템과학",
+       "area": "과학",
+       "category": "진로선택",
+       "credits": 4
+      },
+      {
+       "subject": "경제",
+       "area": "사회",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "사회문제 탐구",
+       "area": "사회",
+       "category": "융합선택",
+       "credits": null
       }
      ],
      "groups": [
@@ -181,6 +247,37 @@
         "미술과 매체",
         "로봇과 공학세계",
         "인공지능 기초"
+       ]
+      },
+      {
+       "sem": 2,
+       "pick": 4,
+       "subjects": [
+        "세계시민과 지리",
+        "세계사",
+        "사회와 문화",
+        "현대사회와 윤리",
+        "물리학",
+        "화학",
+        "생명과학",
+        "지구과학",
+        "일본어",
+        "중국어",
+        "음악과 미디어",
+        "미술과 매체",
+        "로봇과 공학세계",
+        "인공지능 기초",
+        "기초 체육 전공 실기",
+        "심화 일본어",
+        "심화 중국어",
+        "기하",
+        "경제 수학",
+        "역학과 에너지",
+        "물질과 에너지",
+        "세포와 물질대사",
+        "지구시스템과학",
+        "경제",
+        "사회문제 탐구"
        ]
       }
      ]
@@ -221,51 +318,6 @@
        "area": "예술",
        "category": "진로선택",
        "credits": 3
-      }
-     ]
-    },
-    {
-     "phaseId": "gx",
-     "label": "학년 미표기 과목",
-     "grade": null,
-     "requiredPickCount": null,
-     "totalCredits": null,
-     "options": [
-      {
-       "subject": "심화 일본어",
-       "area": "제2외국어",
-       "category": "진로선택",
-       "credits": null
-      },
-      {
-       "subject": "심화 중국어",
-       "area": "제2외국어",
-       "category": "진로선택",
-       "credits": null
-      },
-      {
-       "subject": "기하",
-       "area": "수학",
-       "category": "진로선택",
-       "credits": null
-      },
-      {
-       "subject": "경제 수학",
-       "area": "수학",
-       "category": "진로선택",
-       "credits": null
-      },
-      {
-       "subject": "경제",
-       "area": "사회",
-       "category": "진로선택",
-       "credits": null
-      },
-      {
-       "subject": "사회문제 탐구",
-       "area": "사회",
-       "category": "융합선택",
-       "credits": null
       }
      ]
     }
@@ -1926,6 +1978,72 @@
      "subject": "인공지능 기초",
      "area": "정보",
      "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "기초 체육 전공 실기",
+     "area": "체육",
+     "category": "진로선택",
+     "credits": "4"
+    },
+    {
+     "subject": "심화 일본어",
+     "area": "제2외국어",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "심화 중국어",
+     "area": "제2외국어",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "기하",
+     "area": "수학",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "경제 수학",
+     "area": "수학",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "역학과 에너지",
+     "area": "과학",
+     "category": "진로선택",
+     "credits": "4"
+    },
+    {
+     "subject": "물질과 에너지",
+     "area": "과학",
+     "category": "진로선택",
+     "credits": "4"
+    },
+    {
+     "subject": "세포와 물질대사",
+     "area": "과학",
+     "category": "진로선택",
+     "credits": "4"
+    },
+    {
+     "subject": "지구시스템과학",
+     "area": "과학",
+     "category": "진로선택",
+     "credits": "4"
+    },
+    {
+     "subject": "경제",
+     "area": "사회",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "사회문제 탐구",
+     "area": "사회",
+     "category": "융합선택",
      "credits": "-"
     }
    ],

@@ -262,6 +262,10 @@
         "동아시아 역사 기행"
        ]
       }
+     ],
+     "choiceCredits": [
+      30,
+      30
      ]
     },
     {
@@ -295,6 +299,10 @@
        "category": "일반선택",
        "credits": null
       }
+     ],
+     "choiceCredits": [
+      15,
+      20
      ]
     },
     {

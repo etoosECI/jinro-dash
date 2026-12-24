@@ -179,6 +179,30 @@
        "area": "한문",
        "category": "일반선택",
        "credits": null
+      },
+      {
+       "subject": "중국어",
+       "area": "제2외국어",
+       "category": "일반선택",
+       "credits": null
+      },
+      {
+       "subject": "기하",
+       "area": "수학",
+       "category": "진로선택",
+       "credits": 3
+      },
+      {
+       "subject": "경제 수학",
+       "area": "수학",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "수학과 문화",
+       "area": "수학",
+       "category": "융합선택",
+       "credits": 3
       }
      ],
      "groups": [
@@ -197,9 +221,21 @@
        ]
       },
       {
-       "sem": 2,
-       "pick": 3,
+       "sem": 1,
+       "pick": 1,
        "subjects": [
+        "일본어",
+        "중국어",
+        "한문"
+       ]
+      },
+      {
+       "sem": 2,
+       "pick": 4,
+       "subjects": [
+        "기하",
+        "경제 수학",
+        "수학과 문화",
         "동아시아 역사 기행",
         "법과 사회",
         "기후변화와 지속가능한 세계",
@@ -209,14 +245,6 @@
         "세포와 물질대사",
         "지구시스템과학",
         "융합과학 탐구"
-       ]
-      },
-      {
-       "sem": 1,
-       "pick": 1,
-       "subjects": [
-        "일본어",
-        "한문"
        ]
       }
      ]
@@ -560,18 +588,6 @@
       {
        "subject": "스포츠 과학",
        "area": "체육",
-       "category": "진로선택",
-       "credits": null
-      },
-      {
-       "subject": "중국어",
-       "area": "제2외국어",
-       "category": "일반선택",
-       "credits": null
-      },
-      {
-       "subject": "경제 수학",
-       "area": "수학",
        "category": "진로선택",
        "credits": null
       },
@@ -2445,6 +2461,30 @@
      "area": "한문",
      "category": "일반선택",
      "credits": "-"
+    },
+    {
+     "subject": "중국어",
+     "area": "제2외국어",
+     "category": "일반선택",
+     "credits": "-"
+    },
+    {
+     "subject": "기하",
+     "area": "수학",
+     "category": "진로선택",
+     "credits": "3"
+    },
+    {
+     "subject": "경제 수학",
+     "area": "수학",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "수학과 문화",
+     "area": "수학",
+     "category": "융합선택",
+     "credits": "3"
     }
    ],
    "3": [

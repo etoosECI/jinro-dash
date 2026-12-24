@@ -73,6 +73,13 @@ h1{font-size:26px;font-weight:800;letter-spacing:-.5px}
 .ach-table th{color:var(--sub);font-size:11.5px;font-weight:700}
 .ach-bar{display:flex;height:20px;border-radius:5px;overflow:hidden;min-width:190px;background:var(--chip)}
 .ach-bar .seg{display:flex;align-items:center;justify-content:center;font-size:10px;color:#fff;font-weight:700;transition:width .3s}
+.ach-bar.dist{min-width:170px;height:16px;gap:0;padding:0}.ach-bar.dist .seg{padding:0;gap:0;border-radius:0;white-space:nowrap}
+.distN{display:block;font-size:10.5px;color:var(--sub);white-space:nowrap;margin-top:3px}.report .distN{color:var(--r-ink2);font-size:10px}.distT td.num{white-space:nowrap}
+.scard .ach-bar{min-width:0;height:7px;border-radius:3px;margin-top:5px}.scard .ach-bar .seg{font-size:0}
+.distT td,.distT th{font-size:12px;line-height:1.55}.distT tbody th{white-space:normal;min-width:70px;color:inherit}
+.distT td:last-child{min-width:210px}.distT .vb{display:inline-block;border-radius:10px;padding:1px 8px;font-size:11px;font-weight:700;background:var(--chip)}
+.distT .vb.good{background:#dcebe0;color:#2f5440}.distT .vb.bad{background:#f6dfda;color:#8d3a2e}
+.report .distT .ach-bar.dist{min-width:150px}.report .distT th,.report .distT td{padding:6px 8px}.report .distT td:last-child{min-width:0}
 .ach-bar .s0{background:#34d399}.ach-bar .s1{background:#4f8cff}.ach-bar .s2{background:#fbbf24}.ach-bar .s3{background:#fb923c}.ach-bar .s4{background:#ff6b6b}
 .ach-legend{font-size:11px;color:var(--sub);margin:8px 0}
 .ach-legend span{display:inline-block;margin-right:10px}

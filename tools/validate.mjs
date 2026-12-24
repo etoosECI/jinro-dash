@@ -246,6 +246,14 @@ if (adv) {
   ((regions && regions.sido) || []).forEach(s => { if (!((adv.regions || {})[s.name] || []).length) warn(f, `${s.name}: 공동교육과정 신청 누리집이 없습니다`); });
 }
 
+/* ---- 성취도별 분포비율 전국 기준 ---- */
+const bench = readJSON('dist-benchmark.json');
+if (bench) {
+  const f = 'dist-benchmark.json', asc = q => Array.isArray(q) && q.length === 3 && q[0] <= q[1] && q[1] <= q[2] && q[0] >= 0 && q[2] <= 100;
+  Object.entries({ ...bench.pool, ...bench.subjects }).forEach(([k, v]) => {
+    if (!/^20(15|22)\|/.test(k) || ![3, 5].includes(v.levels) || !asc(v.A) || (v.levels === 5 && !asc(v.E))) err(f, `"${k}": 값이 올바르지 않습니다`); });
+}
+
 /* ---- 결과 ---- */
 console.log(`\n검사 대상: 학교 ${schoolPaths.length}곳 · 계열 ${midx ? (midx.majors || []).length : 0}개 · 학과 ${pidx ? (pidx.programs || []).length : 0}개 · 탐구과목 ${res && res.subjects ? Object.keys(res.subjects).length : 0}개 · 참조군 ${ref ? (ref.groups || []).length : 0}개\n`);
 Object.entries(bulk).forEach(([k, l]) => {

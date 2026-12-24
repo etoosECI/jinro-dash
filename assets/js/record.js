@@ -936,30 +936,53 @@
     return xlsxPromise;
   }
 
-  const GRADE_COLS = ['학년', '학기', '교과', '과목', '이수단위', '원점수', '과목평균', '표준편차', '성취도', '수강자수', '석차등급'];
+  const DIST_COLS = ['A비율(%)', 'B비율(%)', 'C비율(%)', 'D비율(%)', 'E비율(%)'];
+  const GRADE_COLS = ['학년', '학기', '교과', '과목', '이수단위', '원점수', '과목평균', '표준편차', '성취도', ...DIST_COLS, '수강자수', '석차등급'];
   const COL_KEY = { 학년: 'grade', 학기: 'semester', 교과: 'area', 과목: 'subject', 이수단위: 'credits',
     원점수: 'rawScore', 과목평균: 'mean', 표준편차: 'stdev', 성취도: 'achievement', 수강자수: 'takers', 석차등급: 'rank' };
 
-  /* 내려받을 양식 — 이미 읽은 성적이 있으면 그 값을 채워서 준다 */
-  async function gradeWorkbook(rows) {
+  /* 빈 양식에 넣는 보기 — 교육과정마다 학생부에 적히는 칸이 다르다 */
+  const SAMPLE_ROWS = {
+    2022: [
+      { grade: 1, semester: 1, area: '국어', subject: '공통국어1', credits: 4, rawScore: 92, mean: 71.2, achievement: 'A', dist: { A: 21.4, B: 24.6, C: 22.1, D: 18.3, E: 13.6 }, takers: 312, rank: 2 },
+      { grade: 1, semester: 1, area: '수학', subject: '공통수학1', credits: 4, rawScore: 84, mean: 65.4, achievement: 'B', dist: { A: 15.2, B: 20.8, C: 21.5, D: 19.4, E: 23.1 }, takers: 312, rank: 2 },
+    ],
+    2015: [
+      { grade: 2, semester: 1, area: '수학', subject: '수학Ⅰ', credits: 4, rawScore: 88, mean: 65.4, stdev: 14.1, achievement: 'B', takers: 312, rank: 3 },
+      { grade: 3, semester: 1, area: '수학', subject: '기하', credits: 3, rawScore: 91, mean: 74.6, achievement: 'A', dist: { A: 48.3, B: 30.2, C: 21.5 }, takers: 118 },
+    ],
+  };
+
+  /* 내려받을 양식 — 이미 읽은 성적이 있으면 그 값을 채워서 준다.
+     2022 개정은 표준편차가 적히지 않으므로 그 칸을 빼고 준다(값이 이미 있으면 남긴다). */
+  async function gradeWorkbook(rows, curr) {
     const XLSX = await loadXlsx();
-    const body = (rows && rows.length ? rows : [
-      { grade: 1, semester: 1, area: '국어', subject: '공통국어1', credits: 4, rawScore: 92, mean: 71.2, stdev: 12.3, achievement: 'A', takers: 312, rank: 2 },
-      { grade: 1, semester: 1, area: '수학', subject: '공통수학1', credits: 4, rawScore: 88, mean: 65.4, stdev: 14.1, achievement: 'B', takers: 312, rank: 3 },
-    ]).map(r => GRADE_COLS.map(c => {
-      const v = r[COL_KEY[c]];
+    const cur = curr === '2015' ? '2015' : '2022';
+    const src = rows && rows.length ? rows : SAMPLE_ROWS[cur];
+    const cols = GRADE_COLS.filter(c => c !== '표준편차' || cur === '2015' || src.some(r => r.stdev != null && r.stdev !== ''));
+    const body = src.map(r => cols.map(c => {
+      const v = DIST_COLS.includes(c) ? (r.dist || {})[c[0]] : r[COL_KEY[c]];
       return v == null ? '' : v;
     }));
-    const aoa = [GRADE_COLS, ...body];
-    const ws = XLSX.utils.aoa_to_sheet(aoa);
-    ws['!cols'] = [6, 6, 10, 18, 8, 8, 9, 9, 8, 9, 9].map(w => ({ wch: w }));
+    const ws = XLSX.utils.aoa_to_sheet([cols, ...body]);
+    ws['!cols'] = cols.map(c => ({ wch: c === '과목' ? 18 : 10 }));
+    const guide = XLSX.utils.aoa_to_sheet([
+      ['성취도별 분포비율 적는 법'],
+      ['학생부의 「성취도별 분포비율」 칸에 A(21.4) B(24.6) … 처럼 적힌 숫자를 A비율~E비율 칸에 하나씩 옮겨 적습니다. 합은 100이 되어야 합니다.'],
+      [Dist.RULES[2022]], [Dist.RULES[2015]],
+      ['학생부에 없는 값은 비워 두세요. 어림해서 채우면 해석이 틀어집니다.'],
+      [], ['각 비율이 뜻하는 것'],
+      ...Dist.MEANING.map(([k, t]) => [`${k}: ${t}`]),
+    ]);
+    guide['!cols'] = [{ wch: 130 }];
     const wb = XLSX.utils.book_new();
     XLSX.utils.book_append_sheet(wb, ws, '교과성적');
+    XLSX.utils.book_append_sheet(wb, guide, '작성 안내');
     return { XLSX, wb };
   }
 
-  async function downloadGradeTemplate(rows, filename) {
-    const { XLSX, wb } = await gradeWorkbook(rows);
+  async function downloadGradeTemplate(rows, filename, curr) {
+    const { XLSX, wb } = await gradeWorkbook(rows, curr);
     /* XLSX.writeFile에 맡기면 브라우저에 따라 파일 이름이 'download'로 떨어진다.
        직접 Blob을 만들어 이름을 지정한다. */
     const out = XLSX.write(wb, { bookType: 'xlsx', type: 'array' });
@@ -986,6 +1009,21 @@
     const head = (aoa[h] || []).map(c => String(c).replace(/\s/g, ''));
     const idx = {};
     GRADE_COLS.forEach(c => { const i = head.indexOf(c.replace(/\s/g, '')); if (i >= 0) idx[COL_KEY[c]] = i; });
+    /* 분포비율 — A~E 다섯 칸, 또는 "A(21.4) B(24.6) …"를 통째로 적은 한 칸 */
+    const distIdx = {};
+    head.forEach((c, i) => {
+      const m = /비율|분포/.test(c) && c.match(/[A-Ea-e]/g);
+      if (m && m.length === 1) distIdx[m[0].toUpperCase()] = i;
+    });
+    const distText = head.findIndex(c => /분포비율/.test(c) && !/[A-E]/i.test(c));
+    const pct = v => num(String(v == null ? '' : v).replace('%', ''));
+    const readDist = r => {
+      const d = Dist.clean(Object.fromEntries(Object.entries(distIdx).map(([k, i]) => [k, pct(r[i])])));
+      if (!d) return distText >= 0 ? Dist.parse(r[distText]) : null;
+      /* 엑셀 '백분율' 서식 칸은 21.4%가 0.214로 저장된다 */
+      if (Object.keys(d).length > 1 && Dist.LV.reduce((n, k) => n + (d[k] || 0), 0) <= 1.05) Object.keys(d).forEach(k => { d[k] = Math.round(d[k] * 1000) / 10; });
+      return d;
+    };
     if (idx.subject == null) throw new Error('"과목" 열을 찾지 못했습니다. 내려받은 양식의 머리글을 그대로 두고 값만 채워 주세요.');
     const num = v => { const t = String(v == null ? '' : v).trim(); return t === '' ? null : (isNaN(Number(t)) ? null : Number(t)); };
     const rows = [];
@@ -1000,7 +1038,7 @@
         area: AREA_FIX[String(r[idx.area] == null ? '' : r[idx.area]).replace(/\s/g, '')] || String(r[idx.area] == null ? '' : r[idx.area]).trim() || '기타',
         subject,
         credits: num(r[idx.credits]), rawScore: num(r[idx.rawScore]), mean: num(r[idx.mean]), stdev: num(r[idx.stdev]),
-        achievement: /^[A-E]$/.test(ach) ? ach : null,
+        achievement: /^[A-E]$/.test(ach) ? ach : null, dist: readDist(r),
         takers: num(r[idx.takers]), rank: num(r[idx.rank]),
       });
     }

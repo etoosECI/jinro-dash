@@ -380,6 +380,7 @@
       renderCreditPlan();
     }
     renderCurrSeg();
+    renderGrades();
     if (!(opts && opts.quiet)) persist('교육과정 선택', v + ' 개정');
     if (S.track) renderBuilder();
   }
@@ -396,10 +397,11 @@
     const hasTrack = ((S.school && S.school.tracks) || []).some(x => x.curriculum === cur);
     note.innerHTML = cur === '2015'
       ? '<b>2015 개정</b> 기준으로 읽습니다 — 1학년 과목은 <b>국어·수학·영어·통합사회·통합과학·한국사</b>이고, 성적표에 <b>표준편차</b>가 있습니다. '
+        + '진로선택과목에는 표준편차와 등급 대신 <b>성취도별 분포비율(A~C)</b>이 적힙니다. '
         + (hasTrack ? '이 학교에는 2015 개정 편제가 따로 들어 있어 편제표도 그 과정으로 바뀝니다.'
                     : '이 학교의 편제표는 2022 개정 기준이라 그대로 두고, <b>학교생활기록부 해석만</b> 2015 기준으로 합니다.')
       : '<b>2022 개정</b> 기준으로 읽습니다 — 1학년 과목은 <b>공통국어1·2, 공통수학1·2, 공통영어1·2, 통합사회1·2…</b> 이고, '
-        + '2025학년도 고1부터 성적표에서 <b>표준편차가 삭제</b>되었습니다.';
+        + '2025학년도 고1부터 성적표에서 <b>표준편차가 삭제</b>되고, 전 과목에 <b>성취도별 분포비율(A~E)</b>이 적힙니다(체육·예술, 과학탐구실험, 교양 제외).';
   }
 
   function renderTracks(wantTrack) {
@@ -732,7 +734,7 @@
       tabs.appendChild(b);
     });
     body.appendChild(el('p', { class: 'note', html:
-      `출처: ${esc(sa.source || '미기재')} <span class="badge ok">공개데이터</span> · 숫자는 <b>과목별 원점수 평균</b>과 A·B 성취 비율이며 개인 성적이 아닙니다.` }));
+      `출처: ${esc(sa.source || '미기재')} <span class="badge ok">공개데이터</span> · 숫자는 <b>과목별 원점수 평균</b>과 A·B 성취 비율이며 개인 성적이 아닙니다. 막대는 <b>성취도별 분포(A→E)</b>로, 마우스를 올리면 비율이 모두 보입니다. A가 짧고 뒤쪽이 길수록 높은 성취도를 받기 어려운 과목입니다.` }));
 
     const gsubs = rows.filter(r => r.grade === achGrade);
     const split = el('div', { class: 'semSplit' });
@@ -749,11 +751,12 @@
         if (groups[k]) groups[k].forEach(r => {
           const v = r[key];
           const ach = [v.A != null ? 'A ' + v.A : '', v.B != null ? 'B ' + v.B : ''].filter(Boolean).join(' · ');
+          const d = Dist.clean(v.dist);
           cell.appendChild(el('div', { class: 'scard k-' + k, html:
             `<div class="cn">${esc(r.subject)}</div>` +
             `<div class="srow"><span class="cavg">${v.avg ?? '—'}</span>` +
             `<span class="cach">${esc(ach)}</span>` +
-            `<span class="ccr">${r.credits ?? '—'}학점</span></div>` }));
+            `<span class="ccr">${r.credits ?? '—'}학점</span></div>` + (d ? distBar(d) : '') }));
         });
         else cell.appendChild(el('div', { class: 'emptyk', text: '—' }));
         grid.appendChild(cell);
@@ -1939,7 +1942,36 @@
   }
 
   const EMPTY_ROW = () => ({ grade: 1, semester: 1, area: '', subject: '', credits: null,
-    rawScore: null, mean: null, stdev: null, achievement: null, takers: null, rank: null });
+    rawScore: null, mean: null, stdev: null, achievement: null, dist: null, takers: null, rank: null });
+
+  /* 성취도별 분포 막대 — 화면과 리포트가 함께 쓴다 */
+  function distBar(d) {
+    return '<div class="ach-bar dist" title="' + esc(Dist.LV.filter(k => d[k] != null).map(k => `${k} ${d[k]}%`).join(' · ')) + '">'
+      + Dist.LV.map((k, i) => (d[k] > 0 ? `<span class="seg s${i}" style="width:${d[k]}%">${d[k] >= 9 ? k : ''}</span>` : '')).join('') + '</div>';
+  }
+  /* 과목별 해석 표 */
+  function distTable(an, cls) {
+    return `<table class="${cls}"><thead><tr><th>과목</th><th>성취도</th><th>분포비율 (A→E)</th><th>내 위치</th><th>A비율<br>전국 중앙값</th><th>읽는 법</th></tr></thead><tbody>`
+      + an.items.map(({ row, read: x }) => `<tr><th>${esc(row.subject)}</th><td class="num">${esc(row.achievement || '–')}${row.rank == null || row.rank === '' ? '' : ' · ' + esc(row.rank) + '등급'}</td>`
+        + `<td>${distBar(x.dist)}<span class="distN">${Dist.LV.filter(k => x.dist[k] != null).map(k => `${k} ${x.dist[k]}`).join(' · ')}</span></td>`
+        + `<td class="num">${x.pos && !x.pos.conflict ? `위에서<br>${x.pos.lo}~${x.pos.hi}%` : '–'}</td>`
+        + `<td class="num">${x.dist.A}%<br><span class="note">${x.bench ? `${x.bench.A[1]}%${x.bench.label === '같은 과목' ? '' : ` (${esc(x.bench.label)})`}` : '기준 없음'}</span></td>`
+        + `<td><span class="vb ${x.tone}">${{ good: '강점 근거', bad: '보완 필요', same: '참고' }[x.tone]}</span> <b>${esc(x.shape || '비교 자료 없음')}</b><br>${esc(x.text)}</td></tr>`).join('') + '</tbody></table>';
+  }
+  const distBasis = () => (Dist.data ? `전국 기준은 ${Dist.data.term} 학교알리미 공시를 이 대시보드 수록 학교에서 모은 값입니다. A비율이 하위 25% 학교 안이면 ‘적은 분포’, 상위 25% 안이면 ‘많은 분포’로 봅니다. 학년도와 학교 유형이 다르면 참고용입니다.` : '');
+
+  function distPanel(rows) {
+    const cur = is2015() ? '2015' : '2022', an = Dist.analyze(rows, cur);
+    let h = `<div class="sec-title" style="margin-top:20px">성취도별 분포비율 읽기</div><p class="note">${esc(Dist.RULES[cur])}</p>`;
+    if (an.stdevIn2022) h += '<p class="note">2022 개정으로 읽고 있는데 <b>표준편차가 적힌 과목</b>이 있습니다. 2015 개정 학생이면 위의 교육과정 선택을 바꿔 주세요.</p>';
+    if (an.issues.length) h += `<div class="banner warn" style="margin:10px 0"><div><b>확인이 필요한 과목 ${an.issues.length}개</b><br>`
+      + an.issues.map(x => `${esc(x.row.subject)}: ${esc(x.issues.join(', '))}`).join('<br>') + '</div></div>';
+    if (an.items.length) h += `<div style="overflow:auto">${distTable(an, 'ach-table distT')}</div>`
+      + `<p class="note" style="margin-top:8px">‘내 위치’는 분포비율을 A부터 더한 구간이고, 석차등급이 있으면 두 구간이 겹치는 곳으로 좁힌 값입니다. ${esc(distBasis())}</p>`;
+    else h += '<p class="note">아직 분포비율이 입력된 과목이 없습니다. 위 표의 A%~E% 칸이나 엑셀 양식에 학생부에 적힌 값을 넣으면 해석이 나옵니다.</p>';
+    return h + '<details style="margin-top:8px"><summary class="note" style="cursor:pointer">각 성취도의 비율이 뜻하는 것</summary><ul class="note">'
+      + Dist.MEANING.map(([k, t]) => `<li><b>${k}</b> ${esc(t)}</li>`).join('') + '</ul></details>';
+  }
 
   function renderGrades() {
     const box = $('#gradeBox'); if (!box) return;
@@ -1975,17 +2007,20 @@
     if (rows.length) {
       const sum = Record.summarizeGrades(rows);
       const n = v => (v == null ? '–' : v);
+      const showSd = is2015() || rows.some(r => r.stdev != null && r.stdev !== '');   // 2022 개정에는 표준편차가 없다
+      const cell = (r, k) => (k.startsWith('dist.') ? (r.dist || {})[k[5]] : r[k]);
       html += `<div class="sec-title"${fail ? ' style="margin-top:18px"' : ''}>교과 성적 <span class="note" style="text-transform:none">— 확인하고 고쳐 주세요</span></div>
         <p class="note">출처: ${esc(S.grades.source)} · ${esc(S.grades.at)} · ${rows.length}과목 ·
           전 과목 평균 등급 <b>${n(sum.overallRank)}</b> · 이수단위 합 <b>${sum.totalCredits}</b></p>
         <div style="overflow:auto;margin-top:10px">
         <table class="ach-table"><thead><tr>
-          <th>학년</th><th>학기</th><th>교과</th><th>과목</th><th>단위</th><th>원점수</th><th>과목평균</th><th>표준편차</th><th>성취도</th><th>수강자수</th><th>등급</th><th></th>
+          <th>학년</th><th>학기</th><th>교과</th><th>과목</th><th>단위</th><th>원점수</th><th>과목평균</th>${showSd ? '<th>표준편차</th>' : ''}<th>성취도</th>${Dist.LV.map(k => `<th>${k}%</th>`).join('')}<th>수강자수</th><th>등급</th><th></th>
         </tr></thead><tbody>`
         + rows.map((r, i) => `<tr data-gi="${i}">`
           + [['grade', 3], ['semester', 3], ['area', 6], ['subject', 11], ['credits', 3.5],
-             ['rawScore', 4.5], ['mean', 4.5], ['stdev', 4.5], ['achievement', 3.5], ['takers', 4.5], ['rank', 3.5]]
-            .map(([k, w]) => `<td><input class="gin" style="width:${w}em" data-gk="${k}" value="${esc(r[k] == null ? '' : r[k])}"></td>`).join('')
+             ['rawScore', 4.5], ['mean', 4.5], ...(showSd ? [['stdev', 4.5]] : []), ['achievement', 3.5],
+             ...Dist.LV.map(k => ['dist.' + k, 3.6]), ['takers', 4.5], ['rank', 3.5]]
+            .map(([k, w]) => `<td><input class="gin" style="width:${w}em" data-gk="${k}" value="${esc(cell(r, k) == null ? '' : cell(r, k))}"></td>`).join('')
           + `<td><button class="btn ghost sm" type="button" data-gdel="${i}">삭제</button></td></tr>`).join('')
         + `</tbody></table></div>`
         + `<p class="note" style="margin-top:8px">교과별 요약: `
@@ -1993,7 +2028,8 @@
             const b = sum.byArea[a];
             return `${a} ${b.rank == null ? '–' : b.rank}등급/${b.credits}단위`;
           }).join(' · ')
-        + (sum.spread != null ? ` · 교과 간 격차 <b>${sum.spread}등급</b>` : '') + '</p>';
+        + (sum.spread != null ? ` · 교과 간 격차 <b>${sum.spread}등급</b>` : '') + '</p>'
+        + `<div id="distPanel">${distPanel(rows)}</div>`;
     } else {
       html += `<p class="note" style="margin-top:10px">아직 입력된 성적이 없습니다.</p>`;
     }
@@ -2005,7 +2041,14 @@
     $$('#gradeBox .gin').forEach(inp => {
       inp.onchange = () => {
         const i = Number(inp.closest('tr').dataset.gi), k = inp.dataset.gk;
+        if (k.startsWith('dist.')) {
+          const row = S.grades.rows[i];
+          row.dist = Dist.clean(Object.assign({}, row.dist, { [k[5]]: toNum(inp.value.replace('%', '')) }));
+          $('#distPanel').innerHTML = distPanel(S.grades.rows);
+          return;
+        }
         S.grades.rows[i][k] = ['area', 'subject', 'achievement'].includes(k) ? inp.value.trim() : toNum(inp.value);
+        $('#distPanel').innerHTML = distPanel(S.grades.rows);
       };
     });
     $$('#gradeBox [data-gdel]').forEach(b => {
@@ -2015,9 +2058,9 @@
     /* --- 양식 내려받기 / 올리기 / 직접 추가 --- */
     $('#gradeTpl').onclick = async () => {
       try {
-        await Record.downloadGradeTemplate(rows, rows.length ? '교과성적_확인용.xlsx' : '교과성적_양식.xlsx');
+        await Record.downloadGradeTemplate(rows, rows.length ? '교과성적_확인용.xlsx' : '교과성적_양식.xlsx', curriculum());
         banner('info', '엑셀 양식을 내려받았습니다.',
-          '머리글은 그대로 두고 값만 채운 뒤 [엑셀·CSV 올리기]로 올려 주세요. 한 줄이 한 과목입니다.', { replaceKey: 'grades' });
+          '머리글은 그대로 두고 값만 채운 뒤 [엑셀·CSV 올리기]로 올려 주세요. 한 줄이 한 과목입니다. 성취도별 분포비율은 A비율~E비율 칸에 적고, 자세한 방법은 [작성 안내] 시트에 있습니다.', { replaceKey: 'grades' });
       } catch (e) { banner('err', '엑셀 양식을 만들지 못했습니다', e.message); }
     };
     const fileIn = $('#gradeFile');
@@ -2759,7 +2802,7 @@
         const t = el('table');
         t.innerHTML = '<thead><tr><th>교과</th><th class="num">이수 과목</th><th class="num">이수단위</th>'
           + ['A', 'B', 'C', 'D', 'E'].map(g => `<th class="num">${g}</th>`).join('')
-          + '<th class="num">A 비율</th></tr></thead>';
+          + '<th class="num">A 받은 과목</th></tr></thead>';
         const tb = el('tbody');
         let tot = { A: 0, B: 0, C: 0, D: 0, E: 0, n: 0, cr: 0 };
         achAreas.forEach(a => {
@@ -2781,7 +2824,25 @@
         trs.appendChild(el('td', { class: 'num', text: tot.n ? Math.round((tot.A / tot.n) * 100) + '%' : '–' }));
         tb.appendChild(trs);
         t.appendChild(tb); r.appendChild(t);
-        r.appendChild(el('p', { class: 'note', text: '성취도는 과목 수 기준입니다. 2022 개정은 성취도 비율이 전 과목으로 확대되어, 등급과 함께 읽어야 합니다.' }));
+        r.appendChild(el('p', { class: 'note', text: '이 학생이 받은 성취도를 과목 수로 센 표입니다. 각 과목에서 다른 학생들이 받은 성취도 비율은 아래 분포비율 해석에 있습니다.' }));
+      }
+
+      /* 성취도별 분포비율 — 같은 A라도 과목마다 값이 다르다 */
+      const cur = is2015() ? '2015' : '2022', an = Dist.analyze(gradeRows, cur);
+      if (an.expected) {
+        r.appendChild(el('p', { class: 'axlabel', html: '<b>성취도별 분포비율 해석</b>' }));
+        r.appendChild(el('p', { class: 'note', text: Dist.RULES[cur] }));
+        if (!an.items.length) r.appendChild(el('p', { class: 'note', text: '분포비율이 입력되지 않아 해석을 싣지 않습니다. STEP 3의 성적 표나 엑셀 양식에 학생부에 적힌 비율을 넣어 주세요.' }));
+        else {
+          const box = el('div', { html: distTable(an, 'distT') });
+          r.appendChild(box.firstChild);
+          const say = [];
+          if (an.strong.length) say.push(`<li><b>앞세울 과목</b> ${esc(an.strong.join(', '))}: 높은 성취도를 받기 어려웠던 과목이라 같은 성취도라도 값이 큽니다.</li>`);
+          if (an.caution.length) say.push(`<li><b>보완할 과목</b> ${esc(an.caution.join(', '))}: 성취도만으로는 돋보이지 않습니다. 원점수, 세특, 다음 학기 성취로 보여 줘야 합니다.</li>`);
+          if (say.length) r.appendChild(el('ul', { html: say.join('') }));
+          if (an.items.length < an.expected) r.appendChild(el('p', { class: 'note', text: `분포비율이 적히는 과목 ${an.expected}개 중 ${an.items.length}개만 입력되어 그만큼만 해석했습니다.` }));
+          r.appendChild(el('p', { class: 'note', text: '‘내 위치’는 분포비율을 A부터 더한 구간이며, 석차등급이 있으면 함께 좁혔습니다. ' + distBasis() }));
+        }
       }
 
       /* 과목 하나하나도 확인할 수 있게 — 학년·학기 순 */
@@ -3117,7 +3178,7 @@
 
     initStart();
     initRecord();
-    await Promise.all([initSchool(), initMajor(), loadSubjectMap(), loadResearch(), loadReference(), loadAdvanced()]);
+    await Promise.all([initSchool(), initMajor(), loadSubjectMap(), loadResearch(), loadReference(), loadAdvanced(), loadDistBenchmark()]);
     applyEntry(2);
     renderGapBanners();
     go('start');
@@ -3126,6 +3187,10 @@
   async function loadAdvanced() {
     /* 없거나 깨져도 앱은 그대로 돌아간다 — 고급·심화 추천만 나오지 않는다 */
     Advanced.setData(await loadJSON('advanced.json', { schema: { subjects: '배열', programs: '객체', majors: '객체', regions: '객체', rules: '배열' } }));
+  }
+  async function loadDistBenchmark() {
+    /* 없거나 깨져도 앱은 그대로 돌아간다 — 전국 비교 없이 위치만 계산한다 */
+    Dist.setData(await loadJSON('dist-benchmark.json', { schema: { subjects: '객체', pool: '객체' } }));
   }
   async function loadSubjectMap() {
     /* 없거나 깨져도 앱은 그대로 돌아간다 — 대응 없이 정확 일치만 하게 된다 */

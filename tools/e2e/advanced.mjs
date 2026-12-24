@@ -74,6 +74,7 @@ ok('리포트에 네 과목 탐구 설계', ['12고대', '12이수', '12고미',
 const miss = await page.evaluate(async () => {
   const idx = await (await fetch('data/programs/index.json')).json(); return idx.programs.filter(p => Advanced.recommend(p.programId).length < 3).map(p => p.name); });
 ok('모든 학과에 추천 3과목 이상', !miss.length, miss.join(', '));
+await step('design');   // 리포트는 A4 폭 표라 휴대폰에서 원래 옆으로 넘친다
 await page.setViewportSize({ width: 390, height: 844 });
 ok('휴대폰 폭에서 넘치지 않음', await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth));
 ok('콘솔 오류 없음', !errs.length, errs.slice(0, 3).join(' | '));

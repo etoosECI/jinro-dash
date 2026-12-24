@@ -26,12 +26,14 @@ const c = await page.evaluate(() => {
     common: Dist.read(row({ subject: '기하', dist: { A: 90, B: 8, C: 2 } }), '2015').common,
     sum: Dist.check(row({ dist: { A: 10, B: 20 } }), '2022').length, pe: Dist.check(row({ area: '체육', subject: '체육1', dist: null }), '2022').length,
     need22: Dist.check(row({ dist: null, rank: 2 }), '2022').length, gen15: Dist.check(row({ dist: null, rank: 2, stdev: 12 }), '2015').length,
-    car15: Dist.check(row({ subject: '기하', dist: null }), '2015').length, sem2: Dist.benchmark(row({ subject: '공통수학2' }), '2022').label };
+    car15: Dist.check(row({ subject: '기하', dist: null }), '2015').length, peer: Dist.analyze([row({ rank: 2, credits: 4 }), row({ subject: '기하', dist: { A: 90, B: 8, C: 2 } })], '2015').items[1].peer,
+    top: Dist.read(row({ dist: { A: 45, B: 25, C: 15, D: 10, E: 5 }, rank: 1 }), '2022').tone, few: Dist.read(row({ takers: 8 }), '2022').text, sem2: Dist.benchmark(row({ subject: '공통수학2' }), '2022').label };
 });
 ok('학생부 표기 읽기', c.parse.E === 13.6 && c.parse3.D === undefined && c.none === null);
 ok('누적 위치', c.b.lo === 10 && c.b.hi === 30 && c.br.lo === 10 && c.br.hi === 30 && !c.br.byRank);
 ok('등급과 어긋나면 알림', c.bad === true);
 ok('전국 기준 비교', c.rare && c.common && c.sem2 === '1학기 짝 과목');
+ok('같은 교과 비교·1등급·소인수', c.peer.rank === 2 && c.top === 'same' && c.few.includes('8명'));
 ok('점검 대상 구분', c.sum === 1 && c.pe === 0 && c.need22 === 1 && c.gen15 === 0 && c.car15 === 1, JSON.stringify(c));
 
 /* 성적 상자 열기 */
@@ -87,7 +89,7 @@ await page.setInputFiles('#gradeFile', { name: '성적.xlsx', mimeType: 'applica
 await page.waitForTimeout(500);
 const panel = () => page.innerText('#distPanel');
 let p = await panel();
-ok('해석 표', await page.locator('#distPanel .distT tbody tr').count() === 5 && p.includes('A를 받기 어려운 과목에서 받은 A') && p.includes('A가 흔해'));
+ok('해석 표', await page.locator('#distPanel .distT:not(.univT) tbody tr').count() === 5 && p.includes('A를 받은 학생이 적은 과목의 A') && p.includes('추가 근거 필요') && p.includes('똑같이 최고점'));
 ok('표준편차 칸 숨김(2022)', !(await page.innerText('#gradeBox .ach-table >> nth=0')).includes('표준편차'));
 ok('합이 100이 아니면 알림', /통합사회1: 분포비율의 합이 110%/.test(p));
 await page.locator('#gradeBox').screenshot({ path: '/tmp/shots/dist-grade.png' });
@@ -104,8 +106,11 @@ await curr('2022');
 /* ⑥ 리포트 */
 await page.evaluate(() => document.querySelector('#steps button[data-step=report]').click()); await page.waitForTimeout(500);
 const rep = await page.innerText('.report');
-ok('리포트에 해석', rep.includes('성취도별 분포비율 해석') && /앞세울 과목 공통국어1, 공통수학1/.test(rep) && rep.includes('보완할 과목'));
-await page.locator('.report table.distT').screenshot({ path: '/tmp/shots/dist-report.png' });
+ok('리포트에 해석', rep.includes('성취도별 분포비율 해석') && /앞세울 과목 공통국어1, 공통수학1/.test(rep) && rep.includes('보완할 과목') && rep.includes('근거를 더할 과목 공통영어1'));
+ok('리포트에 대학별 방식(2028)', /서강대[\s\S]*고려대|고려대[\s\S]*서강대/.test(rep) && !rep.includes('서울시립대') && rep.includes('추정한 구분'));
+await page.locator('.report table.univT').screenshot({ path: '/tmp/shots/dist-univ.png' });
+await page.addStyleTag({ content: '#banners,.banner{display:none!important}' });
+await page.locator('.report table.distT').first().screenshot({ path: '/tmp/shots/dist-report.png' });
 
 /* ⑤ 저장본 이어하기 */
 const saved = await page.evaluate(() => JSON.stringify(localStorage).includes('dist'));

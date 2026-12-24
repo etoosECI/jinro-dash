@@ -46,6 +46,10 @@
     if (hit) return hit;
     const r = (((school && school.subjectAchievement) || {}).rows || []).find(x => norm(x.subject) === n);
     if (r) return { state: 'ran', subject: r.subject, grade: Number(r.grade), credits: r.credits || null };
+    /* 2015 개정 때 이어지는 과목을 운영했으면 새 과목도 열 가능성이 있다 (고급 수학Ⅰ → 고급 대수) */
+    const olds = ((find(name) || {}).old || []).map(norm);
+    const o = (((school && school.subjectAchievement) || {}).rows || []).find(x => olds.includes(norm(x.subject)));
+    if (o) return { state: 'ran', old: true, subject: o.subject, grade: Number(o.grade), credits: o.credits || null };
     return { state: missingG3 ? 'unknown' : 'none' };
   }
 
@@ -55,7 +59,13 @@
     const l = (programId && D.programs[programId]) || (majorId && D.majors[majorId]) || [];
     return l.map(find).filter(Boolean);
   }
+  /* 과목 전용 탐구 주제 — 학과에 맞는 것, 계열에 맞는 것, 나머지 순 */
+  function topicsFor(name, programId, majorId) {
+    const l = (find(name) || {}).topics || [];
+    const w = t => t.fit.includes(programId) ? 0 : t.fit.includes(majorId) ? 1 : 2;
+    return l.map((t, i) => [w(t), i, t]).sort((a, b) => a[0] - b[0] || a[1] - b[1]).map(x => x[2]);
+  }
   const links = sido => (D && D.regions[sido]) || [];
 
-  global.Advanced = { setData, find, tierOf, statusOf, recommend, links, norm, get data() { return D; } };
+  global.Advanced = { setData, find, tierOf, statusOf, recommend, topicsFor, links, norm, get data() { return D; } };
 })(window);

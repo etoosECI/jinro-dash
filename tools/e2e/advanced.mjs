@@ -71,6 +71,21 @@ ok('네 과목 모두 전용 주제 배정', ['고급 대수', '이산 수학', 
 await page.screenshot({ path: '/tmp/shots/adv-math.png', fullPage: true });
 await step('report'); const rep2 = await page.innerText('.report');
 ok('리포트에 네 과목 탐구 설계', ['12고대', '12이수', '12고미', '12고기'].every(x => rep2.includes(x)));
+for (const [prog, subs] of [['천문우주학과', [['고급 물리학', '분해능', '12고물'], ['고급 지구과학', '성단', '12고지']]], ['생명과학과', [['고급 생명과학', '플라스미드', '12고생'], ['고급 화학', '해양 산성화', '12고화']]]]) {
+  await step('major'); await page.locator('#progGrid > *', { hasText: prog }).first().click(); await page.waitForTimeout(300); await step('design');
+  for (const [n, t] of subs) {
+    const c = await card(n).innerText();
+    ok(`${prog} ${n}`, c.includes(t) && await card(n).locator('.advunits li').count() >= 3);
+    if ((await card(n).locator('button').innerText()) !== '설계에서 빼기') await card(n).locator('button').click();
+  }
+  await page.click('#genDesign'); await page.waitForTimeout(200);
+  const o = await page.innerText('#designOut');
+  ok(`${prog} 전용 주제 배정`, subs.every(([n, , c]) => o.includes(`${n} —`) && o.includes(c)));
+}
+const loose = await page.evaluate(() => { const D = Advanced.data, out = [];
+  Object.entries(D.programs).forEach(([id, l]) => l.forEach(n => { const s = Advanced.find(n); if (!s.topics) return;
+    if (!Advanced.topicsFor(n, id)[0].fit.includes(id)) out.push(id + ':' + n); })); return out; });
+console.log('ℹ️ 학과 전용으로 지정한 주제가 없는 조합: ' + (loose.join(', ') || '없음'));
 const miss = await page.evaluate(async () => {
   const idx = await (await fetch('data/programs/index.json')).json(); return idx.programs.filter(p => Advanced.recommend(p.programId).length < 3).map(p => p.name); });
 ok('모든 학과에 추천 3과목 이상', !miss.length, miss.join(', '));

@@ -53,7 +53,7 @@ await page.waitForTimeout(600);
 L('첫 화면에서 라이브러리', libs.length === 0 ? '안 읽음 ✅' : '❌ ' + libs.join(','));
 
 await page.click('#entrySeg button[data-entry="3"]');
-await page.check('#nameConsent'); await page.fill('#nameInput', '홍서연');
+await page.check('#nameConsent'); await page.fill('#nameInput', '가나다');
 await page.click('#addStudentBtn'); await page.waitForTimeout(500);
 await page.click('#toSchool'); await page.waitForTimeout(400);
 await page.fill('#schoolSearch', '경기고'); await page.waitForTimeout(500);

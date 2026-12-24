@@ -342,6 +342,8 @@ node tools/validate.mjs                                # 검사
 - '내 위치'는 분포비율의 누적 구간이고, 석차등급이 있으면 겹치는 구간으로 좁힙니다. 표준편차를 추정해 넣지 않습니다.
 - 'A가 적은/많은 분포'는 전국 같은 과목의 하위·상위 25% 학교를 기준으로 가릅니다. 기준은 `data/dist-benchmark.json`이고,
   새 학기 성적을 추가한 뒤 `tools/schools/dist-benchmark.mjs`의 학기를 고쳐 `--write`로 다시 만듭니다.
+- 대학이 성취도와 분포비율을 쓰는 방식은 `data/univ-achievement.json`에 출처·쪽수와 함께 있습니다. 새 시행계획이나 안내서가 나오면 고치고 `checkedAt`을 바꿉니다.
+  공식 자료에서 확인한 내용만 넣습니다. '강점 근거/추가 근거 필요/보완 필요'는 대학 기준이 아니라 **이 대시보드의 추정**입니다.
 - 고친 뒤에는 `node tools/e2e/grade-dist.mjs`를 돌립니다.
 
 ## 5. 탐구 자료(도서·논문) 추가하는 법
@@ -420,6 +422,7 @@ data/majors/                   계열별 권장 과목·로드맵·진학 방향
 data/research/subjects.json    과목별 탐구 주제·설계·검증 도서/논문
 data/reference-groups.json     참조 바스켓 (자사고/일반고 평균)
 data/dist-benchmark.json       과목별 성취도 분포비율 전국 기준
+data/univ-achievement.json     대학별 성취도·분포비율 반영 방식(출처 포함)
 data/snu-analysis.json         ⑦ 서울대 배출 격차 역추산 분석 데이터
 assets/js/snu.js               ⑦ 서울대 배출 분석 화면
 data/programs/                 세부 학과별 탐구 주제 풀 + 검증 자료

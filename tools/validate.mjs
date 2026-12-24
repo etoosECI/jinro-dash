@@ -254,6 +254,12 @@ if (bench) {
     if (!/^20(15|22)\|/.test(k) || ![3, 5].includes(v.levels) || !asc(v.A) || (v.levels === 5 && !asc(v.E))) err(f, `"${k}": 값이 올바르지 않습니다`); });
 }
 
+/* ---- 대학별 성취도 반영 방식 ---- */
+const univ = readJSON('univ-achievement.json');
+if (univ) (univ.items || []).forEach(x => { const f = 'univ-achievement.json';
+  ['univ', 'year', 'name', 'text', 'source', 'url'].forEach(k => { if (!x[k]) err(f, `${x.univ || '(대학 없음)'}: ${k} 항목이 비어 있습니다`); });
+  if (!['정성', '정량'].includes(x.type) || typeof x.usesDist !== 'boolean' || !(x.curr || []).length) err(f, `${x.univ}: type·usesDist·curr 값이 올바르지 않습니다`); });
+
 /* ---- 결과 ---- */
 console.log(`\n검사 대상: 학교 ${schoolPaths.length}곳 · 계열 ${midx ? (midx.majors || []).length : 0}개 · 학과 ${pidx ? (pidx.programs || []).length : 0}개 · 탐구과목 ${res && res.subjects ? Object.keys(res.subjects).length : 0}개 · 참조군 ${ref ? (ref.groups || []).length : 0}개\n`);
 Object.entries(bulk).forEach(([k, l]) => {

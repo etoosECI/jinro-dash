@@ -1962,13 +1962,23 @@
   /* 과목별 해석 표 */
   function distTable(an, cls) {
     return `<table class="${cls}"><thead><tr><th>과목</th><th>성취도</th><th>분포비율 (A→E)</th><th>내 위치</th><th>A비율<br>전국 중앙값</th><th>읽는 법</th></tr></thead><tbody>`
-      + an.items.map(({ row, read: x }) => `<tr><th>${esc(row.subject)}</th><td class="num">${esc(row.achievement || '–')}${row.rank == null || row.rank === '' ? '' : ' · ' + esc(row.rank) + '등급'}</td>`
+      + an.items.map(({ row, read: x, peer }) => `<tr><th>${esc(row.subject)}</th><td class="num">${esc(row.achievement || '–')}${row.rank == null || row.rank === '' ? '' : ' · ' + esc(row.rank) + '등급'}</td>`
         + `<td>${distBar(x.dist)}<span class="distN">${Dist.LV.filter(k => x.dist[k] != null).map(k => `${k} ${x.dist[k]}`).join(' · ')}</span></td>`
         + `<td class="num">${x.pos && !x.pos.conflict ? `위에서<br>${x.pos.lo}~${x.pos.hi}%` : '–'}</td>`
         + `<td class="num">${x.dist.A}%<br><span class="note">${x.bench ? `${x.bench.A[1]}%${x.bench.label === '같은 과목' ? '' : ` (${esc(x.bench.label)})`}` : '기준 없음'}</span></td>`
-        + `<td><span class="vb ${x.tone}">${{ good: '강점 근거', bad: '보완 필요', same: '참고' }[x.tone]}</span> <b>${esc(x.shape || '비교 자료 없음')}</b><br>${esc(x.text)}</td></tr>`).join('') + '</tbody></table>';
+        + `<td><span class="vb ${x.tone}">${{ good: '강점 근거', more: '추가 근거 필요', bad: '보완 필요', same: '참고' }[x.tone]}</span> <b>${esc(x.shape || '비교 자료 없음')}</b><br>${esc(x.text)}${x.gap == null ? '' : `<span class="distN wrap">원점수가 과목평균보다 ${Math.abs(x.gap)}점 ${x.gap >= 0 ? '높음' : '낮음'}${peer ? ` · 같은 ${esc(peer.area)} 교과의 등급 과목 평균 ${peer.rank}등급` : ''}</span>`}</td></tr>`).join('') + '</tbody></table>';
   }
   const distBasis = () => (Dist.data ? `전국 기준은 ${Dist.data.term} 학교알리미 공시를 이 대시보드 수록 학교에서 모은 값입니다. A비율이 하위 25% 학교 안이면 ‘적은 분포’, 상위 25% 안이면 ‘많은 분포’로 봅니다. 학년도와 학교 유형이 다르면 참고용입니다.` : '');
+
+  /* 대학이 성취도와 분포비율을 쓰는 방식 — 공식 자료에서 확인한 것과 추정을 나눠 보여 준다 */
+  function univTable(cur) {
+    const u = Dist.univ(cur); if (!u || !u.items.length) return '';
+    const part = t => u.items.filter(x => x.type === t).map(x => `<tr><th>${esc(x.univ)}<br><span class="note">${x.year} ${esc(x.name)}</span></th>`
+      + `<td class="num">${x.type === '정성' ? '정성평가' : '점수 계산'}</td><td class="num">${x.usesDist ? '씀' : '언급 없음'}</td>`
+      + `<td>${esc(x.text)}<span class="distN wrap"><a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.source)}</a>${x.page ? ' ' + esc(x.page) : ''}</span></td></tr>`).join('');
+    return `<table class="ach-table distT univT"><thead><tr><th>대학</th><th>방식</th><th>분포비율</th><th>공식 자료에 적힌 내용</th></tr></thead><tbody>${part('정성')}${part('정량')}</tbody></table>`;
+  }
+  const univNote = cur => { const u = Dist.univ(cur); return u ? `${u.unknown} 대학 자료는 ${u.checkedAt}에 확인했습니다.${cur === '2022' ? ' 학생부종합 설명은 2027학년도까지의 안내서 기준이며, 2028학년도 안내서가 나오면 달라질 수 있습니다.' : ''}` : ''; };
 
   function distPanel(rows) {
     const cur = is2015() ? '2015' : '2022', an = Dist.analyze(rows, cur);
@@ -1979,6 +1989,8 @@
     if (an.items.length) h += `<div style="overflow:auto">${distTable(an, 'ach-table distT')}</div>`
       + `<p class="note" style="margin-top:8px">‘내 위치’는 분포비율을 A부터 더한 구간이고, 석차등급이 있으면 두 구간이 겹치는 곳으로 좁힌 값입니다. ${esc(distBasis())}</p>`;
     else h += '<p class="note">아직 분포비율이 입력된 과목이 없습니다. 위 표의 A%~E% 칸이나 엑셀 양식에 학생부에 적힌 값을 넣으면 해석이 나옵니다.</p>';
+    const ut = univTable(cur);
+    if (ut) h += `<details style="margin-top:8px"><summary class="note" style="cursor:pointer"><b>대학은 성취도와 분포비율을 이렇게 봅니다</b></summary><p class="note">${esc(Dist.univ(cur).summary)}</p><div style="overflow:auto">${ut}</div></details><p class="note">${esc(univNote(cur))}</p>`;
     return h + '<details style="margin-top:8px"><summary class="note" style="cursor:pointer">각 성취도의 비율이 뜻하는 것</summary><ul class="note">'
       + Dist.MEANING.map(([k, t]) => `<li><b>${k}</b> ${esc(t)}</li>`).join('') + '</ul></details>';
   }
@@ -2847,11 +2859,19 @@
           const box = el('div', { html: distTable(an, 'distT') });
           r.appendChild(box.firstChild);
           const say = [];
-          if (an.strong.length) say.push(`<li><b>앞세울 과목</b> ${esc(an.strong.join(', '))}: 높은 성취도를 받기 어려웠던 과목이라 같은 성취도라도 값이 큽니다.</li>`);
-          if (an.caution.length) say.push(`<li><b>보완할 과목</b> ${esc(an.caution.join(', '))}: 성취도만으로는 돋보이지 않습니다. 원점수, 세특, 다음 학기 성취로 보여 줘야 합니다.</li>`);
+          if (an.strong.length) say.push(`<li><b>앞세울 과목</b> ${esc(an.strong.join(', '))}: 높은 성취도를 받기 어려웠던 과목이라 학생부종합에서 학업역량의 근거로 쓸 만합니다.</li>`);
+          if (an.more.length) say.push(`<li><b>근거를 더할 과목</b> ${esc(an.more.join(', '))}: A가 많은 과목이라 학생부종합에서는 원점수와 세특이 함께 필요합니다. 학생부교과의 성취도 점수에는 불리하지 않습니다.</li>`);
+          if (an.caution.length) say.push(`<li><b>보완할 과목</b> ${esc(an.caution.join(', '))}: 절반 이상의 학생이 더 높은 성취도를 받은 과목입니다. 다음 학기 성취를 먼저 끌어올려야 합니다.</li>`);
           if (say.length) r.appendChild(el('ul', { html: say.join('') }));
           if (an.items.length < an.expected) r.appendChild(el('p', { class: 'note', text: `분포비율이 적히는 과목 ${an.expected}개 중 ${an.items.length}개만 입력되어 그만큼만 해석했습니다.` }));
           r.appendChild(el('p', { class: 'note', text: '‘내 위치’는 분포비율을 A부터 더한 구간이며, 석차등급이 있으면 함께 좁혔습니다. ' + distBasis() }));
+          const ut = univTable(cur);
+          if (ut) {
+            r.appendChild(el('p', { class: 'axlabel', html: '<b>대학이 성취도와 분포비율을 보는 방식</b>' }));
+            r.appendChild(el('p', { class: 'note', text: Dist.univ(cur).summary }));
+            r.appendChild(el('div', { html: ut }).firstChild);
+            r.appendChild(el('p', { class: 'note', text: univNote(cur) }));
+          }
         }
       }
 
@@ -3201,6 +3221,7 @@
   async function loadDistBenchmark() {
     /* 없거나 깨져도 앱은 그대로 돌아간다 — 전국 비교 없이 위치만 계산한다 */
     Dist.setData(await loadJSON('dist-benchmark.json', { schema: { subjects: '객체', pool: '객체' } }));
+    Dist.setUniv(await loadJSON('univ-achievement.json', { schema: { items: '배열' } }));
   }
   async function loadSubjectMap() {
     /* 없거나 깨져도 앱은 그대로 돌아간다 — 대응 없이 정확 일치만 하게 된다 */

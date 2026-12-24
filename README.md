@@ -326,6 +326,24 @@ node tools/validate.mjs                                # 검사
 학점은 편제표 값을 먼저 쓰고, 비어 있으면 성적 공시의 과목명 옆 괄호 숫자로 채웁니다.
 고친 뒤에는 `node tools/validate.mjs`와 `node tools/e2e/advanced.mjs`를 돌립니다.
 
+## 4-5. 성취도별 분포비율 해석
+
+학생부에 적히는 칸은 교육과정마다 다릅니다.
+
+| 과목 | 표준편차 | 석차등급 | 분포비율 |
+|---|---|---|---|
+| 2015 개정 공통·일반선택 | 있음 | 9등급 | 없음 |
+| 2015 개정 진로선택 | 없음 | 없음 | A~C |
+| 2022 개정 (아래 제외) | 없음 | 5등급 | A~E |
+| 2022 개정 사회·과학 융합선택 | 없음 | 없음(ㆍ) | A~E |
+| 체육·예술, 과학탐구실험, 교양 | 해석 대상 아님 | 없음 | 없음 |
+
+- 계산은 `assets/js/dist.js`, 성적 행의 필드는 `dist: { A: 21.4, B: 24.6, … }`(퍼센트, 적힌 성취도만, 없으면 `null`)입니다.
+- '내 위치'는 분포비율의 누적 구간이고, 석차등급이 있으면 겹치는 구간으로 좁힙니다. 표준편차를 추정해 넣지 않습니다.
+- 'A가 적은/많은 분포'는 전국 같은 과목의 하위·상위 25% 학교를 기준으로 가릅니다. 기준은 `data/dist-benchmark.json`이고,
+  새 학기 성적을 추가한 뒤 `tools/schools/dist-benchmark.mjs`의 학기를 고쳐 `--write`로 다시 만듭니다.
+- 고친 뒤에는 `node tools/e2e/grade-dist.mjs`를 돌립니다.
+
 ## 5. 탐구 자료(도서·논문) 추가하는 법
 
 `data/research/subjects.json`의 `subjects`에 과목명을 키로 추가합니다.
@@ -393,6 +411,7 @@ index.html                     화면 뼈대 (데이터 없음)
 assets/css/app.css             스타일 + 인쇄 레이아웃
 assets/js/core.js              안전 로더 · 스키마 검증 · 오류 배너
 assets/js/store.js             가명 ID 기반 개별 저장
+assets/js/dist.js              성취도별 분포비율 해석
 assets/js/record.js            생기부 파싱 · 마스킹 · 진단 엔진
 assets/js/app.js               화면 흐름
 data/regions.json              시·도 → 시·군·구 → 학교 (가벼운 인덱스, 먼저 로드)
@@ -400,6 +419,7 @@ data/schools/<시도>/<시군구>/  학교별 편제 (학교를 고른 순간에
 data/majors/                   계열별 권장 과목·로드맵·진학 방향
 data/research/subjects.json    과목별 탐구 주제·설계·검증 도서/논문
 data/reference-groups.json     참조 바스켓 (자사고/일반고 평균)
+data/dist-benchmark.json       과목별 성취도 분포비율 전국 기준
 data/snu-analysis.json         ⑦ 서울대 배출 격차 역추산 분석 데이터
 assets/js/snu.js               ⑦ 서울대 배출 분석 화면
 data/programs/                 세부 학과별 탐구 주제 풀 + 검증 자료

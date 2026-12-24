@@ -576,3 +576,6 @@ header{position:relative}
 .advguide ul{margin:8px 0;padding-left:18px}
 .advguide li{margin:4px 0}
 .advguide a,#proSubj a{color:var(--accent);text-decoration:underline}
+.advunits{margin:4px 0 6px;padding-left:16px}
+.advunits li{margin:2px 0}
+.advunits b{color:var(--txt)}

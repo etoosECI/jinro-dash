@@ -1868,7 +1868,7 @@
        <p class="note" style="margin-top:6px">스캔하거나 사진으로 만든 PDF는 안에 든 것이 글자가 아니라 <b>이미지</b>입니다.
        그래서 복사·붙여넣기도 되지 않습니다. 이미지에서 글자를 읽어 내는 <b>OCR</b>로 처리할 수 있습니다.</p>
        <p class="note">처리는 <b>이 브라우저 안에서만</b> 이루어지며 파일이 밖으로 나가지 않습니다.
-       ${pages ? `${pages}쪽이면 대략 ${Math.max(5, Math.round(pages * 2.5))}초 안팎 걸립니다. ` : ''}
+       ${pages ? `${pages}쪽이면 대략 ${Math.max(10, Math.round(pages * 8))}초 안팎 걸립니다. ` : ''}
        OCR은 글자를 잘못 읽는 경우가 있어, <b>결과를 반드시 눈으로 확인한 뒤</b> 진단을 실행해 주세요.</p>
        <div class="row" style="margin-top:10px;align-items:center;gap:8px">
          <button class="btn sm" id="ocrRun" type="button">이미지에서 글자 읽기 (OCR) 시작</button>
@@ -1896,7 +1896,7 @@
       const chars = masked.replace(/\s/g, '').length;
       hideOcrBox();
       banner('warn', `OCR로 ${chars}자를 읽었습니다. (${((Date.now() - t0) / 1000).toFixed(0)}초)`,
-        'OCR은 글자를 잘못 읽을 수 있습니다. 아래 입력칸에서 내용을 훑어본 뒤 [진단 실행]을 눌러 주세요. 특히 과목명 뒤의 Ⅰ·Ⅱ와 숫자는 자주 놓치니 확인이 필요합니다. 진단은 입력칸에 실제로 있는 문장만 근거로 씁니다.',
+        'OCR은 글자를 잘못 읽을 수 있습니다. 아래 입력칸에서 내용을 훑어본 뒤 [진단 실행]을 눌러 주세요. 성적표에서 숫자가 또렷하지 않은 과목은 줄 끝에 ‘확인필요’를 붙였습니다. 진단은 입력칸에 실제로 있는 문장만 근거로 씁니다.',
         { replaceKey: 'ocr-done' });
       $('#recText').focus();
     } catch (e) {
@@ -1910,7 +1910,7 @@
   /* ---------- 교과 성적 (생기부 표에서 읽고, 사람이 검수) ---------- */
   /* ---------- 교과 성적 (생기부에서 읽기 · 엑셀로 직접 입력 · 화면에서 수정) ---------- */
   function readGradesFrom(text) {
-    const rows = Record.parseGrades(text);
+    const rows = Record.parseGrades(text, knownSubjectSet());
     if (!rows.length) {
       if (!S.grades) {
         /* 왜 못 읽었는지 보이게 — 성적줄처럼 생긴 줄을 그대로 모아 둔다 */
@@ -1929,8 +1929,18 @@
     S.grades = { source: '생기부 교과학습발달상황', at: Core.nowKST(), rows };
     persist('성적 읽기', `${rows.length}과목`);
     renderGrades();
-    banner('warn', `교과 성적 ${rows.length}과목을 읽었습니다.`,
-      '아래 표에서 등급·원점수·이수단위가 맞는지 확인하고 고쳐 주세요. 잘못 읽은 줄은 삭제하면 됩니다. 이 성적이 상담 진단실의 교과 경쟁력 분석에 그대로 쓰입니다.',
+    /* 규칙에 어긋나는 값과 끝내 못 읽은 줄은 이름을 짚어 알린다 — 조용히 넘어가면 틀린 숫자가 진단에 쓰인다 */
+    const doubt = rows.map(r => ({ r, w: Record.checkRow(r) })).filter(x => x.w.length);
+    const unread = rows.unread || [], gaps = rows.gaps || [];
+    const some = (list, f) => list.slice(0, 5).map(f).join(' / ') + (list.length > 5 ? ` 외 ${list.length - 5}건` : '');
+    banner('warn', `교과 성적 ${rows.length}과목을 읽었습니다.`
+      + (doubt.length ? ` 숫자를 다시 볼 과목이 ${doubt.length}개 있습니다.` : '')
+      + (unread.length ? ` 읽지 못한 줄이 ${unread.length}개 있습니다.` : '')
+      + (gaps.length ? ' 빠진 과목이 있을 수 있습니다.' : ''),
+      (doubt.length ? `확인할 값: ${some(doubt, x => `${x.r.grade}학년 ${x.r.semester}학기 ${x.r.subject}(${x.w.join(', ')})`)}. ` : '')
+      + (unread.length ? `못 읽은 줄: ${some(unread, x => x)}. 표에서 [과목 직접 추가]로 넣어 주세요. ` : '')
+      + (gaps.length ? `이수학점 합계가 맞지 않는 표: ${gaps.map(g => `${g.grade}학년(학생부 ${g.want}, 읽은 합 ${g.got})`).join(', ')}. ` : '')
+      + '아래 표에서 등급·원점수·이수단위가 맞는지 확인하고 고쳐 주세요. 잘못 읽은 줄은 삭제하면 됩니다. 이 성적이 상담 진단실의 교과 경쟁력 분석에 그대로 쓰입니다.',
       { replaceKey: 'grades' });
   }
 

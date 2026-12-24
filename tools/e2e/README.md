@@ -36,3 +36,11 @@ node tools/e2e/program-subjects.mjs medicine,law    # 지정 학과 상세
 
 `school-data.mjs` 는 학교 검색(줄임말·지역), 시·도별로 고르게 뽑은 학교의 편제·성적 화면,
 3학년 편제 미확보 안내를 확인합니다. **학교를 추가한 뒤에는 이 점검을 돌려 주세요.**
+
+`record-grades.mjs` 는 **학생부 성적표를 제대로 읽는지**를 확인합니다. 지어낸 학생부로 PDF를 만들어 읽고 정답과 칸마다 맞춰 봅니다.
+`gradetable.js`·`gradescan.js`·`record.js` 를 고친 뒤에 돌려 주세요. 실제 학생부 파일은 저장소에 넣지 않습니다.
+
+```bash
+node tools/e2e/record-grades.mjs          # PDF·붙여넣기·이름 가리기
+node tools/e2e/record-grades.mjs --scan   # 스캔본 글자 인식까지 (20초쯤)
+```

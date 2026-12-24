@@ -289,6 +289,20 @@ textarea{width:100%;min-height:160px;line-height:1.6;resize:vertical}
 .report.pdfpage .snu-report h2{font-size:17.5px;font-weight:800;letter-spacing:-.3px}
 .report.pdfpage table{max-width:100%}
 .report.pdfpage td,.report.pdfpage th{word-break:keep-all;overflow-wrap:anywhere}
+/* 표지 — 저장·인쇄할 때만 나온다. 치수는 A4 한 장(210×297mm) 기준 */
+.front{display:none;position:relative;background:#fff}
+.pdffront .front{display:block;width:100%;height:100%}
+.front-frame{position:absolute;inset:3mm;border:4px double #1f4e79}
+.front-title{position:absolute;left:0;right:0;top:28mm;text-align:center;white-space:nowrap;line-height:1.3;
+  font-family:'Batang','바탕','AppleMyungjo','Nanum Myeongjo','NanumMyeongjo',serif;font-size:21mm;font-weight:700;color:#1f3864}
+.report table.front-id{position:absolute;right:22mm;bottom:33mm;width:100mm;margin:0;table-layout:fixed;
+  border-collapse:collapse;border-top:1.5px solid #222;border-bottom:1.5px solid #222}
+.report table.front-id td{border:0!important;padding:3mm 2mm;text-align:center;font-size:4.4mm;line-height:1.4;
+  color:#222;background:#fff!important;word-break:keep-all;overflow-wrap:anywhere}
+.report table.front-id td:first-child{width:28mm;border-right:1px dashed #555!important}
+.report table.front-id tr:first-child td{border-bottom:1px dashed #555!important}
+.report table.front-id td.nm{font-size:5.6mm;font-weight:800}
+
 .cover{text-align:center;padding:12px 0 6px;border-bottom:1px solid var(--line)}
 .cover h1{font-size:24px}
 .cover .meta{color:var(--sub);font-size:13px;margin-top:8px}
@@ -312,13 +326,14 @@ textarea{width:100%;min-height:160px;line-height:1.6;resize:vertical}
 
 /* 인쇄 */
 @page{ size:A4; margin:14mm 13mm 16mm; }
+@page front{ size:A4; margin:0; }   /* 표지는 여백 없이 한 장 */
 
 @media print{
   /* A4 한 장에 넉넉히 — 촘촘하지 않게, 표가 잘리지 않게 */
   html,body{background:#fff!important;color:var(--r-ink)!important;padding:0;margin:0}
   body{font-size:10.5pt;line-height:1.75;-webkit-print-color-adjust:exact;print-color-adjust:exact}
   .wrap{max-width:none;margin:0}
-  .noprint,.steps,#banners,footer .noprint,header h1,header .lead,header .cur-school,
+  .noprint,.steps,#banners,footer .noprint,header,
   #recEdit,#gradeBox,.ec-bridge{display:none!important}
   .card{border:0;padding:0;margin:0;background:#fff!important}
 
@@ -349,6 +364,9 @@ textarea{width:100%;min-height:160px;line-height:1.6;resize:vertical}
   .report .vb.good{background:var(--r-sage)!important;color:#2f5440!important}
   .report .vb.bad{background:var(--r-blush)!important;color:#8d3a2e!important}
   .report .vb.same{background:var(--r-mist)!important;color:#49596e!important}
+
+  .front{display:block;height:264mm;break-after:page;page-break-after:always}
+  @supports (page:front){ .front{page:front;width:210mm;height:296mm} }
 
   .cover{border-bottom:1.2pt solid var(--r-gold);padding-bottom:8pt;margin-bottom:5pt}
   .cover .meta{color:var(--r-ink2)!important}

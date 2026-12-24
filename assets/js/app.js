@@ -2609,6 +2609,13 @@
     const p = S.profile || {};
     const school = S.school, major = S.major, d = S.diagnosis;
 
+    /* 표지 — 화면에는 안 보이고, PDF로 저장하거나 인쇄할 때만 첫 장이 된다 */
+    const front = el('div', { class: 'front' });
+    front.innerHTML = '<div class="front-frame"><div class="front-title">진로 설계 리포트</div><table class="front-id"><tbody>'
+      + `<tr><td>학교</td><td>${esc(school ? school.name : '')}</td></tr>`
+      + `<tr><td>성명</td><td class="nm">${esc(p.studentName || p.studentKey || '')}</td></tr></tbody></table></div>`;
+    r.appendChild(front);
+
     const cover = el('div', { class: 'cover' });
     cover.appendChild(el('h1', { text: '진로·선택과목 설계 리포트' }));
     cover.appendChild(el('div', { class: 'meta', html:

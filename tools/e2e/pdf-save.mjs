@@ -6,6 +6,8 @@
      ③ 쪽이 여러 장으로 제대로 나뉘고, 내용이 담겨 있다
      ④ 단추가 눌린 상태로 남지 않고 원래 글자로 돌아온다
      ⑤ 라이브러리는 '누른 뒤'에 불려 온다 (첫 화면에서는 안 읽는다)
+     ⑥ 표지에 제목·학교·이름이 있고 화면에서는 보이지 않는다
+        (인쇄 결과는 /tmp/pdfsave-e2e-print.pdf 로 남으니 첫 장을 눈으로 본다)
 
    준비: 저장소 루트에서  python3 -m http.server 8899
    실행: node tools/e2e/pdf-save.mjs
@@ -67,6 +69,12 @@ await page.locator('#progGrid .progcard:not(.soon)', { hasText: '의예' }).firs
 await page.click('#toDesign'); await page.waitForTimeout(800);
 await page.click('#applyRec'); await page.waitForTimeout(900);
 await page.click('[data-step="report"]'); await page.waitForTimeout(2500);
+
+const front = page.locator('#report > .front');
+L('화면에서 표지', await front.isVisible() ? '❌ 보임' : '숨김 ✅');
+const ft = await front.evaluate(n => n.textContent);
+L('표지 글', ['진로 설계 리포트', '경기고등학교', '가나다'].every(t => ft.includes(t)) ? '✅' : '❌ ' + ft);
+fs.writeFileSync(OUT.replace('.pdf', '-print.pdf'), await page.pdf({ preferCSSPageSize: true, printBackground: true }));
 
 const label = (await page.locator('#pdfBtn').innerText()).trim();
 L('단추', label);

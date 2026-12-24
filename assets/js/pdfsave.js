@@ -13,6 +13,7 @@
         — 표가 한 쪽보다 길면 줄(tr) 단위로 쪼개고 머리칸을 다시 얹는다
      ③ 쪽마다 그림으로 떠서 A4 페이지에 얹는다
      ④ 파일로 내려준다
+     표지(.front)는 여백 없이 A4 한 장을 통째로 쓴다
 
    ★ 전부 브라우저 안에서 끝난다. 리포트 내용이 바깥으로 나가지 않는다.
    ★ 무거운 라이브러리(약 560KB)는 단추를 누른 순간에만 불러온다.
@@ -33,6 +34,8 @@
   const PX_PER_MM = 96 / 25.4;                      // CSS 기준 환산
   const BODY_W_PX = Math.round(BODY_W * PX_PER_MM); // ≈ 696px
   const BODY_H_PX = Math.round(BODY_H * PX_PER_MM); // ≈ 1009px
+  const PAGE_W_PX = Math.round(PAGE.w * PX_PER_MM);
+  const PAGE_H_PX = Math.round(PAGE.h * PX_PER_MM);
   const SCALE = 2;                                  // 글자가 뭉개지지 않을 만큼
 
   let loading = null;
@@ -195,10 +198,19 @@
       kids.forEach(k => place(k, depth + 1));
     }
 
-    Array.from(report.children).forEach(n => place(n.cloneNode(true), 0));
+    /* 표지는 본문 쪽 나누기에 섞지 않고 맨 앞에 따로 둔다 */
+    const fronts = [];
+    Array.from(report.children).forEach(n => {
+      if (!n.classList.contains('front')) { place(n.cloneNode(true), 0); return; }
+      const pg = makePage(stage);
+      pg.classList.add('pdffront');
+      pg.style.width = PAGE_W_PX + 'px'; pg.style.height = PAGE_H_PX + 'px';
+      pg.appendChild(n.cloneNode(true));
+      fronts.push(pg);
+    });
 
     probe.remove();
-    return pages.filter(p => p.children.length);
+    return fronts.concat(pages.filter(p => p.children.length));
   }
 
   /* ---------- 본작업 ---------- */
@@ -219,17 +231,19 @@
       pdf = new jsPDF({ unit: 'mm', format: 'a4', orientation: 'portrait', compress: true });
       for (let i = 0; i < pages.length; i++) {
         if (typeof o.onProgress === 'function') o.onProgress(i + 1, pages.length);
-        const wPx = Math.max(BODY_W_PX, pages[i].scrollWidth);
+        const isFront = pages[i].classList.contains('pdffront');
+        const wPx = isFront ? PAGE_W_PX : Math.max(BODY_W_PX, pages[i].scrollWidth);
         const canvas = await global.html2canvas(pages[i], {
           scale: SCALE, backgroundColor: '#ffffff', useCORS: true, logging: false,
           windowWidth: wPx, width: wPx,
         });
         const img = canvas.toDataURL('image/jpeg', 0.92);
+        if (i > 0) pdf.addPage();
+        if (isFront) { pdf.addImage(img, 'JPEG', 0, 0, PAGE.w, PAGE.h, undefined, 'FAST'); continue; }
         /* ★ 가로·세로를 따로 자르면 글씨가 눌린다. 비율은 그대로 두고,
            한 쪽에 안 들어가면 통째로 조금 줄여서 넣는다. */
         let w = BODY_W, h = (canvas.height / canvas.width) * BODY_W;
         if (h > BODY_H) { const k = BODY_H / h; w *= k; h = BODY_H; }
-        if (i > 0) pdf.addPage();
         pdf.addImage(img, 'JPEG', PAGE.left + (BODY_W - w) / 2, PAGE.top, w, h, undefined, 'FAST');
       }
     } finally {

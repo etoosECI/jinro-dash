@@ -1,0 +1,151 @@
+{
+  "checkedAt": "2026-12-24",
+  "summary": "학생부종합은 분포비율을 원점수·과목평균·수강자수와 함께 정성적으로 봅니다. 학생부교과는 확인한 대학 대부분이 성취도를 정해진 점수로 바꾸며, 분포비율을 쓴다는 내용이 없습니다.",
+  "unknown": "대학은 분포비율이 몇 %면 유리한지 공개하지 않습니다. 화면의 ‘강점 근거’, ‘추가 근거 필요’, ‘보완 필요’는 대학의 기준이 아니라 이 대시보드가 상담용으로 추정한 구분입니다.",
+  "items": [
+    {
+      "univ": "서울대",
+      "year": 2027,
+      "type": "정성",
+      "name": "학생부종합",
+      "curr": [
+        "2022",
+        "2015"
+      ],
+      "usesDist": true,
+      "text": "과목별 원점수, 과목평균, 표준편차, 수강인원, 성취도별 분포비율을 모두 고려합니다. 진로선택과목은 과목 특성에 따라 분포비율이 다를 수 있음을 감안합니다.",
+      "source": "2027 학생부종합전형 서류평가 안내 영상",
+      "page": "",
+      "url": "https://admission.snu.ac.kr/materials/guide_movie/admission_guide"
+    },
+    {
+      "univ": "연세대",
+      "year": 2027,
+      "type": "정성",
+      "name": "학생부종합",
+      "curr": [
+        "2022",
+        "2015"
+      ],
+      "usesDist": true,
+      "text": "원점수, 평균, 수강자수, 성취도 비율을 등급을 보완하는 근거로 씁니다. 진로선택과목 성취도는 같은 교과 일반선택과목의 등급과 비교합니다.",
+      "source": "2027 학생부종합전형 안내서",
+      "page": "10~11, 18쪽",
+      "url": "https://www2.yonsei.ac.kr/entrance/2026/2027%ED%95%99%EB%85%84%EB%8F%84_%EC%97%B0%EC%84%B8%EB%8C%80%ED%95%99%EA%B5%90_%ED%95%99%EC%83%9D%EB%B6%80%EC%A2%85%ED%95%A9%EC%A0%84%ED%98%95_%EC%95%88%EB%82%B4%EC%84%9C.pdf"
+    },
+    {
+      "univ": "경희대",
+      "year": 2027,
+      "type": "정성",
+      "name": "학생부종합",
+      "curr": [
+        "2022",
+        "2015"
+      ],
+      "usesDist": true,
+      "text": "석차등급·성취도, 원점수, 평균, 수강자수, 분포비율을 종합해 성취 수준을 판단합니다. 같은 교과의 일반선택과 진로선택 성취를 비교합니다.",
+      "source": "2027 학생부전형 가이드북",
+      "page": "14, 17쪽",
+      "url": "https://kr.object.gov-ncloudstorage.com/khuiphakstorage/upload/20260429043102836_2027%20%ED%95%99%EC%83%9D%EB%B6%80%EC%A0%84%ED%98%95%20%EA%B0%80%EC%9D%B4%EB%93%9C%EB%B6%81.pdf"
+    },
+    {
+      "univ": "한양대 ERICA",
+      "year": 2026,
+      "type": "정성",
+      "name": "학생부종합",
+      "curr": [
+        "2022",
+        "2015"
+      ],
+      "usesDist": true,
+      "text": "평가 사례에서 성취도별 분포비율과, 과목평균과 비교한 원점수를 확인합니다.",
+      "source": "2026 학생부종합전형 가이드북",
+      "page": "",
+      "url": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2025/%ED%95%9C%EC%96%91%EB%8C%80%ED%95%99%EA%B5%90(ERICA)/%ED%95%9C%EC%96%91%EB%8C%80%ED%95%99%EA%B5%90(ERICA)_2026%ED%95%99%EB%85%84%EB%8F%84_%ED%95%99%EC%83%9D%EB%B6%80%EC%A0%84%ED%98%95%EA%B0%80%EC%9D%B4%EB%93%9C%EB%B6%81.pdf"
+    },
+    {
+      "univ": "고려대",
+      "year": 2028,
+      "type": "정량",
+      "name": "학교추천",
+      "curr": [
+        "2022"
+      ],
+      "usesDist": false,
+      "text": "석차등급이 있으면 등급, 없으면 성취도로 점수를 줍니다(A 100, B 95, C 83, D 67, E 55). 분포비율을 쓴다는 내용은 없습니다.",
+      "source": "2028 입학전형시행계획",
+      "page": "11~12쪽",
+      "url": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%EA%B3%A0%EB%A0%A4%EB%8C%80%ED%95%99%EA%B5%90/%EA%B3%A0%EB%A0%A4%EB%8C%80%ED%95%99%EA%B5%90_2028%ED%95%99%EB%85%84%EB%8F%84_%EB%8C%80%ED%95%99%EC%9E%85%ED%95%99%EC%A0%84%ED%98%95%EA%B3%84%ED%9A%8D.pdf"
+    },
+    {
+      "univ": "연세대",
+      "year": 2028,
+      "type": "정량",
+      "name": "추천형",
+      "curr": [
+        "2022"
+      ],
+      "usesDist": false,
+      "text": "공통·일반선택·진로선택은 등급 70%와 성취도 30%로 계산합니다(성취도 A 30, B 27, C 20, D 10, E 0점). 융합선택의 E, 체육·예술과 과학탐구실험의 C는 감점합니다. 분포비율을 쓴다는 내용은 없습니다.",
+      "source": "2028 입학전형 시행계획",
+      "page": "12쪽",
+      "url": "https://www2.yonsei.ac.kr/entrance/plan/2028_plan.pdf"
+    },
+    {
+      "univ": "서강대",
+      "year": 2028,
+      "type": "정량",
+      "name": "지역균형",
+      "curr": [
+        "2022"
+      ],
+      "usesDist": false,
+      "text": "석차등급 800점과 별도로 성취도 100점을 반영합니다(A 100, B 90, C 70, D 40, E 0). 분포비율을 쓴다는 내용은 없습니다.",
+      "source": "2028 전형시행계획",
+      "page": "10, 28쪽",
+      "url": "https://admission.sogang.ac.kr/upload/GUIDES/20260430161704MS56GA.pdf"
+    },
+    {
+      "univ": "고려대",
+      "year": 2027,
+      "type": "정량",
+      "name": "학교추천",
+      "curr": [
+        "2015"
+      ],
+      "usesDist": true,
+      "text": "진로선택과목의 A는 분포와 상관없이 1등급입니다. B와 C는 앞 성취도까지의 누적비율로 변환등급을 정해, A가 많은 과목일수록 B가 불리합니다.",
+      "source": "2027 수시모집요강",
+      "page": "13~14쪽",
+      "url": "https://oku.korea.ac.kr/attach/202609/1788832925216_0.pdf"
+    },
+    {
+      "univ": "서울시립대",
+      "year": 2027,
+      "type": "정량",
+      "name": "고교추천",
+      "curr": [
+        "2015"
+      ],
+      "usesDist": false,
+      "text": "진로선택과목 성취도를 정해진 점수로 바꿉니다(A 100, B 97, C 90). 분포비율을 쓴다는 내용은 없습니다.",
+      "source": "2027 수시모집요강",
+      "page": "33쪽",
+      "url": "https://file.uos.ac.kr/upload/admission/2027%ED%95%99%EB%85%84%EB%8F%84%20%EC%88%98%EC%8B%9C%EB%AA%A8%EC%A7%91%20%EC%8B%A0%EC%9E%85%EC%83%9D%20%EB%AA%A8%EC%A7%91%EC%9A%94%EA%B0%95.pdf"
+    },
+    {
+      "univ": "인하대",
+      "year": 2027,
+      "type": "정량",
+      "name": "지역균형 등 교과",
+      "curr": [
+        "2015"
+      ],
+      "usesDist": false,
+      "text": "진로선택 상위 3과목까지 A는 1등급, B는 2등급, C는 4등급으로 바꿉니다. 분포비율을 쓴다는 내용은 없습니다.",
+      "source": "2027 수시모집요강",
+      "page": "49쪽",
+      "url": "https://admission.inha.ac.kr/ajaxfile/CMN_SVC/FileView.do?GBN=X12&SITE_NO=2&MENU_NO=80&CONTENTS_NO=1&TYPE_CODE=C0601"
+    }
+  ]
+}

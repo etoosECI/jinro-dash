@@ -477,6 +477,10 @@
         "심화 프랑스어"
        ]
       }
+     ],
+     "choiceCredits": [
+      8,
+      7
      ]
     },
     {
@@ -666,6 +670,10 @@
        "category": "진로선택",
        "credits": 6
       }
+     ],
+     "choiceCredits": [
+      6,
+      6
      ]
     }
    ],

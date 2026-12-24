@@ -261,6 +261,10 @@
         "중국어 회화"
        ]
       }
+     ],
+     "choiceCredits": [
+      16,
+      16
      ]
     },
     {
@@ -431,6 +435,30 @@
        "area": "예술",
        "category": "융합선택",
        "credits": null
+      },
+      {
+       "subject": "전자기와 양자",
+       "area": "과학",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "화학 반응의 세계",
+       "area": "과학",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "생물의 유전",
+       "area": "과학",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "행성우주과학",
+       "area": "과학",
+       "category": "진로선택",
+       "credits": null
       }
      ],
      "groups": [
@@ -471,6 +499,22 @@
        ]
       },
       {
+       "sem": 1,
+       "pick": 2,
+       "subjects": [
+        "여행지리",
+        "역사로 탐구하는 현대 세계",
+        "금융과 경제생활",
+        "사회문제 탐구",
+        "윤리문제 탐구",
+        "기후변화와 지속가능한 세계",
+        "전자기와 양자",
+        "화학 반응의 세계",
+        "생물의 유전",
+        "행성우주과학"
+       ]
+      },
+      {
        "sem": 2,
        "pick": 1,
        "subjects": [
@@ -478,39 +522,10 @@
         "미술과 매체"
        ]
       }
-     ]
-    },
-    {
-     "phaseId": "gx",
-     "label": "학년 미표기 과목",
-     "grade": null,
-     "requiredPickCount": null,
-     "totalCredits": null,
-     "options": [
-      {
-       "subject": "전자기와 양자",
-       "area": "과학",
-       "category": "진로선택",
-       "credits": null
-      },
-      {
-       "subject": "화학 반응의 세계",
-       "area": "과학",
-       "category": "진로선택",
-       "credits": null
-      },
-      {
-       "subject": "생물의 유전",
-       "area": "과학",
-       "category": "진로선택",
-       "credits": null
-      },
-      {
-       "subject": "행성우주과학",
-       "area": "과학",
-       "category": "진로선택",
-       "credits": null
-      }
+     ],
+     "choiceCredits": [
+      13,
+      22
      ]
     }
    ],
@@ -2339,6 +2354,30 @@
      "subject": "미술과 매체",
      "area": "예술",
      "category": "융합선택",
+     "credits": "-"
+    },
+    {
+     "subject": "전자기와 양자",
+     "area": "과학",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "화학 반응의 세계",
+     "area": "과학",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "생물의 유전",
+     "area": "과학",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "행성우주과학",
+     "area": "과학",
+     "category": "진로선택",
      "credits": "-"
     }
    ]

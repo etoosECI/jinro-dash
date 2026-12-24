@@ -528,9 +528,19 @@
     return names.filter(n => gs.some(g => g.subjects.includes(n)) && !place(n, new Set()));
   }
   const pickRule = p => p.requiredPickCount ? p.requiredPickCount + '과목'
+    : !(p.groups || []).length && p.choiceCredits ? `1학기 ${p.choiceCredits[0]}학점 · 2학기 ${p.choiceCredits[1]}학점`
     : groupRows(p).map(r => r.rule.replace(/ 선택$/, '')).join(' / ');
 
   /* 학기마다 몇 과목을 고르는지, 과학·사회를 최대 몇 과목까지 고를 수 있는지 — 묶음에서 계산한다 */
+  /* 읽은 묶음의 학점이 '학생이 고를 학점'보다 뚜렷이 적으면(그 값이 없으면 한 학기 9학점 미만이면) 못 읽은 묶음이 있을 수 있다 */
+  function pickGap(p) {
+    const cr = new Map((p.options || []).map(o => [o.subject, Number(o.credits) || 3]));
+    return [1, 2].some(s => {
+      const sum = p.groups.filter(g => g.sem === s || g.sem === null)
+        .reduce((a, g) => a + g.pick * g.subjects.reduce((x, n) => x + (cr.get(n) || 3), 0) / g.subjects.length / (g.sem ? 1 : 2), 0);
+      return sum < (p.choiceCredits ? p.choiceCredits[s - 1] - 3 : 9);
+    });
+  }
   function pickSummary(p) {
     const by = [[1, '1학기'], [2, '2학기'], [null, '1년 과목']]
       .map(([s, n]) => [n, p.groups.filter(g => g.sem === s).reduce((a, g) => a + g.pick, 0)]).filter(x => x[1]);
@@ -562,6 +572,12 @@
     return `<b>${esc(ctxName())}</b> 핵심·권장 과목 ${f.wanted.length}과목을 <b class="warnc">전부 고를 수는 없습니다.</b> 자리가 모자라 우선순위를 정해야 하는 과목입니다.<ul>` +
       f.out.map(o => `<li>${o.grade ? o.grade + '학년 ' : ''}<b>${esc(o.name)}</b> <span class="note">— ${esc(o.rule)}만 고르는 묶음에 ${esc(o.rivals.slice(0, 8).join(', '))}도 함께 있습니다.</span></li>`).join('') + '</ul>';
   }
+  const creditText = p => p.choiceCredits.map((c, i) => `${i + 1}학기 <b>${c}학점</b>`).join(' · ');
+  /* 고를 학점을 과목 수로 어림한다 — 그 학년 과목에 가장 흔한 학점(3·4학점)으로 나눈다 */
+  function creditHint(p) {
+    const lo = Math.min(...p.choiceCredits), hi = Math.max(...p.choiceCredits), a = Math.max(1, Math.floor(lo / 4)), b = Math.ceil(hi / 3);
+    return `한 과목이 3~4학점이면 한 학기에 ${a === b ? a : a + '~' + b}과목쯤입니다. `;
+  }
   function renderPickGuide() {
     const host = $('#pickGuide'); if (!host) return; host.innerHTML = '';
     if (!S.track) return;
@@ -569,7 +585,16 @@
     ph.forEach(p => {
       const s = pickSummary(p), top = [['과학', s.science], ['사회', s.social]].filter(x => x[1][0] > 1)
         .map(([n, [all, k]]) => all === k ? `${n} ${all}과목 모두` : `${n} ${all}과목 중 최대 ${k}과목`);
-      rows.push(`<b>${p.grade}학년</b> ${s.by.map(([n, k]) => `${n} <b>${k}과목</b>`).join(' · ')}을 고릅니다.` + (top.length ? ` <span class="note">한 교과로만 채우면 ${top.join(', ')}까지 담을 수 있습니다.</span>` : ''));
+      const gap = pickGap(p), list = s.by.map(([n, k]) => `${n} <b>${k}과목</b>`).join(' · ');
+      if (gap) {
+        rows.push(`<b>${p.grade}학년</b> ` + (p.choiceCredits ? `${creditText(p)}을 학생이 고른 과목으로 채웁니다. 그중 확인한 묶음은 ${list}입니다.` : `확인한 묶음은 ${list}입니다.`) +
+          ' <span class="note">편제표에서 읽지 못한 묶음이 더 있을 수 있으니 학교 안내로 확인해 주세요.</span>');
+        return;
+      }
+      rows.push(`<b>${p.grade}학년</b> ${list}을 고릅니다.` + (top.length ? ` <span class="note">한 교과로만 채우면 ${top.join(', ')}까지 담을 수 있습니다.</span>` : ''));
+    });
+    (S.track.phases || []).filter(p => p.choiceCredits && !(p.groups || []).length).forEach(p => {
+      rows.push(`<b>${p.grade}학년</b> ${creditText(p)}을 학생이 고른 과목으로 채웁니다. <span class="note">${creditHint(p)}편제표에는 과목 수 대신 학점만 적혀 있습니다.</span>`);
     });
     const hand = (S.track.phases || []).filter(p => p.requiredPickCount);
     if (hand.length) rows.push(hand.map(p => `${esc(p.label)} <b>${p.requiredPickCount}과목</b>`).join(' · '));
@@ -596,7 +621,7 @@
       if (p.requiredPickCount) bits.push(`이 구간에서 ${p.requiredPickCount}과목 선택`);
       if (p.totalCredits) bits.push(`총 ${p.totalCredits}학점`);
       const rows = groupRows(p), grouped = new Set(rows.flatMap(r => r.subjects));
-      col.appendChild(el('span', { class: 'rule', text: bits.join(' · ') || (rows.length ? `편제표의 선택 묶음 ${rows.length}개` : '선택 규칙 미기재') }));
+      col.appendChild(el('span', { class: 'rule', text: bits.join(' · ') || (rows.length ? `편제표의 선택 묶음 ${rows.length}개` : p.choiceCredits ? `학생이 고를 학점: 1학기 ${p.choiceCredits[0]} · 2학기 ${p.choiceCredits[1]}` : '선택 규칙 미기재') }));
       const pill = o => {
         const cr = o.credits || achCredit(o.subject);
         const chip = el('span', { class: 'pill cat-' + Core.normCat(o.category), title: `${o.area} · ${o.category} · ${cr ? cr + '학점' + (o.credits ? '' : ' (성적 공시 기준)') : '학점 미확인'}`, 'data-cr': cr || null });

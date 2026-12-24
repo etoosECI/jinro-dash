@@ -188,6 +188,231 @@
      ]
     },
     {
+     "phaseId": "g3",
+     "label": "3학년 선택 과목",
+     "grade": 3,
+     "requiredPickCount": null,
+     "totalCredits": null,
+     "options": [
+      {
+       "subject": "미적분Ⅱ",
+       "area": "수학",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "심화 영어 독해와 작문",
+       "area": "영어",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "한국지리 탐구",
+       "area": "사회",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "동아시아 역사 기행",
+       "area": "사회",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "국제 관계의 이해",
+       "area": "사회",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "법과 사회",
+       "area": "사회",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "인문학과 윤리",
+       "area": "사회",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "기후변화와 지속가능한 세계",
+       "area": "사회",
+       "category": "융합선택",
+       "credits": null
+      },
+      {
+       "subject": "음악 감상과 비평",
+       "area": "예술",
+       "category": "진로선택",
+       "credits": 2
+      },
+      {
+       "subject": "미술 감상과 비평",
+       "area": "예술",
+       "category": "진로선택",
+       "credits": 2
+      },
+      {
+       "subject": "문학과 영상",
+       "area": "국어",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "경제 수학",
+       "area": "수학",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "수학과제 탐구",
+       "area": "수학",
+       "category": "융합선택",
+       "credits": null
+      },
+      {
+       "subject": "세계 문화와 영어",
+       "area": "영어",
+       "category": "융합선택",
+       "credits": null
+      },
+      {
+       "subject": "역사로 탐구하는 현대 세계",
+       "area": "사회",
+       "category": "융합선택",
+       "credits": null
+      },
+      {
+       "subject": "사회문제 탐구",
+       "area": "사회",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "윤리문제 탐구",
+       "area": "사회",
+       "category": "융합선택",
+       "credits": null
+      },
+      {
+       "subject": "기후변화와 환경생태",
+       "area": "과학",
+       "category": "융합선택",
+       "credits": null
+      },
+      {
+       "subject": "과학의 역사와 문화",
+       "area": "과학",
+       "category": "융합선택",
+       "credits": null
+      },
+      {
+       "subject": "소프트웨어와 생활",
+       "area": "정보",
+       "category": "융합선택",
+       "credits": null
+      },
+      {
+       "subject": "심화 일본어",
+       "area": "제2외국어",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "심화 중국어",
+       "area": "제2외국어",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "인간과 심리",
+       "area": "교양",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "인간과 철학",
+       "area": "교양",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "교육의 이해",
+       "area": "교양",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "음악과 미디어",
+       "area": "예술",
+       "category": "융합선택",
+       "credits": 2
+      },
+      {
+       "subject": "미술과 매체",
+       "area": "예술",
+       "category": "융합선택",
+       "credits": 2
+      }
+     ],
+     "groups": [
+      {
+       "sem": 1,
+       "pick": 4,
+       "subjects": [
+        "미적분Ⅱ",
+        "심화 영어 독해와 작문",
+        "한국지리 탐구",
+        "동아시아 역사 기행",
+        "국제 관계의 이해",
+        "법과 사회",
+        "인문학과 윤리",
+        "기후변화와 지속가능한 세계"
+       ]
+      },
+      {
+       "sem": 1,
+       "pick": 1,
+       "subjects": [
+        "음악 감상과 비평",
+        "미술 감상과 비평"
+       ]
+      },
+      {
+       "sem": 2,
+       "pick": 7,
+       "subjects": [
+        "문학과 영상",
+        "경제 수학",
+        "수학과제 탐구",
+        "세계 문화와 영어",
+        "기후변화와 지속가능한 세계",
+        "역사로 탐구하는 현대 세계",
+        "사회문제 탐구",
+        "윤리문제 탐구",
+        "기후변화와 환경생태",
+        "과학의 역사와 문화",
+        "소프트웨어와 생활",
+        "심화 일본어",
+        "심화 중국어",
+        "인간과 심리",
+        "인간과 철학",
+        "교육의 이해"
+       ]
+      },
+      {
+       "sem": 2,
+       "pick": 1,
+       "subjects": [
+        "음악과 미디어",
+        "미술과 매체"
+       ]
+      }
+     ]
+    },
+    {
      "phaseId": "gx",
      "label": "학년 미표기 과목",
      "grade": null,
@@ -213,39 +438,9 @@
        "credits": null
       },
       {
-       "subject": "심화 영어 독해와 작문",
-       "area": "영어",
-       "category": "진로선택",
-       "credits": null
-      },
-      {
        "subject": "인공지능 기초",
        "area": "정보",
        "category": "진로선택",
-       "credits": null
-      },
-      {
-       "subject": "문학과 영상",
-       "area": "국어",
-       "category": "진로선택",
-       "credits": null
-      },
-      {
-       "subject": "수학과제 탐구",
-       "area": "수학",
-       "category": "융합선택",
-       "credits": null
-      },
-      {
-       "subject": "세계 문화와 영어",
-       "area": "영어",
-       "category": "융합선택",
-       "credits": null
-      },
-      {
-       "subject": "소프트웨어와 생활",
-       "area": "정보",
-       "category": "융합선택",
        "credits": null
       }
      ]
@@ -1724,6 +1919,170 @@
      "area": "한문",
      "category": "일반선택",
      "credits": "4"
+    }
+   ],
+   "3": [
+    {
+     "subject": "미적분Ⅱ",
+     "area": "수학",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "심화 영어 독해와 작문",
+     "area": "영어",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "한국지리 탐구",
+     "area": "사회",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "동아시아 역사 기행",
+     "area": "사회",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "국제 관계의 이해",
+     "area": "사회",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "법과 사회",
+     "area": "사회",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "인문학과 윤리",
+     "area": "사회",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "기후변화와 지속가능한 세계",
+     "area": "사회",
+     "category": "융합선택",
+     "credits": "-"
+    },
+    {
+     "subject": "음악 감상과 비평",
+     "area": "예술",
+     "category": "진로선택",
+     "credits": "2"
+    },
+    {
+     "subject": "미술 감상과 비평",
+     "area": "예술",
+     "category": "진로선택",
+     "credits": "2"
+    },
+    {
+     "subject": "문학과 영상",
+     "area": "국어",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "경제 수학",
+     "area": "수학",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "수학과제 탐구",
+     "area": "수학",
+     "category": "융합선택",
+     "credits": "-"
+    },
+    {
+     "subject": "세계 문화와 영어",
+     "area": "영어",
+     "category": "융합선택",
+     "credits": "-"
+    },
+    {
+     "subject": "역사로 탐구하는 현대 세계",
+     "area": "사회",
+     "category": "융합선택",
+     "credits": "-"
+    },
+    {
+     "subject": "사회문제 탐구",
+     "area": "사회",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "윤리문제 탐구",
+     "area": "사회",
+     "category": "융합선택",
+     "credits": "-"
+    },
+    {
+     "subject": "기후변화와 환경생태",
+     "area": "과학",
+     "category": "융합선택",
+     "credits": "-"
+    },
+    {
+     "subject": "과학의 역사와 문화",
+     "area": "과학",
+     "category": "융합선택",
+     "credits": "-"
+    },
+    {
+     "subject": "소프트웨어와 생활",
+     "area": "정보",
+     "category": "융합선택",
+     "credits": "-"
+    },
+    {
+     "subject": "심화 일본어",
+     "area": "제2외국어",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "심화 중국어",
+     "area": "제2외국어",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "인간과 심리",
+     "area": "교양",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "인간과 철학",
+     "area": "교양",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "교육의 이해",
+     "area": "교양",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "음악과 미디어",
+     "area": "예술",
+     "category": "융합선택",
+     "credits": "2"
+    },
+    {
+     "subject": "미술과 매체",
+     "area": "예술",
+     "category": "융합선택",
+     "credits": "2"
     }
    ]
   },

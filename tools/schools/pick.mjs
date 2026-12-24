@@ -6,6 +6,8 @@
      sem     1·2 = 그 학기에 고른다, null = 1년 동안 고른다
      pick    묶음에서 고를 과목 수 — 편제표의 '택N'·'선택 과목 수', 또는 묶음 총학점 ÷ 한 과목 학점
      credits 한 과목 학점 (없어도 된다)
+     choiceCredits  { "2": [21, 21] } 편제표의 '학생자율·학생선택 소계' 학점 — [1학기, 2학기]. 묶음을 다 읽었는지 견주는 데도 쓴다
+     (어느 학년이 빈 목록 []이면 그 학년의 묶음을 지운다)
      rules   편제표의 '유의사항'에 적힌 선택 규칙 문장 (없어도 된다) — 과정의 pickRules 로 들어간다
      add     화면에 그 학년 선택 과목이 통째로 빠져 있어 묶음의 과목을 새로 넣을 학년 (같은 표의 다른 학년이 맞는 것을 확인한 경우만)
    규칙
@@ -26,7 +28,7 @@ const vocab = buildVocab(schools);
 const byId = new Map(schools.filter(s => s.doc.schoolinfoId).map(s => [s.doc.schoolinfoId.slice(0, 8), s]));
 const bare = s => key(String(s).replace(/\([^)]*\)/g, ''));      // 괄호 속 덧붙임은 빼고 비교한다
 const OLD_NOTE = '묶음 선택(택N)은 표시하지 않았습니다', NEW_NOTE = '묶음 선택(택N)은 편제표에 적힌 수를 옮겼습니다';
-const n = { 학교: 0, 학년: 0, 묶음: 0, 옮긴과목: 0, 채운과목: 0, 유의사항: 0 }, skip = [];
+const n = { 학교: 0, 학년: 0, 묶음: 0, 옮긴과목: 0, 채운과목: 0, 유의사항: 0, 고를학점: 0 }, skip = [];
 
 /* 한 과정의 한 학년에 묶음을 넣는다. 넣은 묶음 수를 돌려준다 */
 function apply(doc, t, grade, list, { add, strict }) {
@@ -71,7 +73,10 @@ for (const [id, item] of Object.entries(input)) {
   if (!doc.confidence || !tracks.length) { skip.push(`${doc.name} — 직접 정리했거나 2022 개정 과정이 없음`); continue; }
   let hit = 0;
   tracks.forEach(t => [2, 3].forEach(g => {
+    const cr = (item.choiceCredits || {})[g], p = t.phases.find(x => x.grade === g);
+    if (cr && p) { p.choiceCredits = cr; hit++; n.고를학점++; }
     if (!item[g]) return;
+    if (!item[g].length) { if (p && p.groups) { delete p.groups; hit++; } return; }      // 빈 목록 = 잘못 읽은 묶음을 지운다
     const c = apply(doc, t, g, item[g], { add: (item.add || []).includes(g), strict: tracks.length > 1 });
     if (c) { hit++; n.묶음 += c; }
   }));

@@ -231,6 +231,176 @@
        "area": "교양",
        "category": "일반선택",
        "credits": 3
+      },
+      {
+       "subject": "과학의 역사와 문화",
+       "area": "과학",
+       "category": "융합선택",
+       "credits": 3
+      },
+      {
+       "subject": "기후변화와 환경생태",
+       "area": "과학",
+       "category": "융합선택",
+       "credits": 3
+      },
+      {
+       "subject": "사회문제 탐구",
+       "area": "사회",
+       "category": "진로선택",
+       "credits": 6
+      },
+      {
+       "subject": "여행지리",
+       "area": "사회",
+       "category": "진로선택",
+       "credits": 6
+      },
+      {
+       "subject": "윤리문제 탐구",
+       "area": "사회",
+       "category": "융합선택",
+       "credits": 6
+      },
+      {
+       "subject": "역사로 탐구하는 현대 세계",
+       "area": "사회",
+       "category": "융합선택",
+       "credits": 6
+      },
+      {
+       "subject": "국제 관계와 국제기구",
+       "area": "사회",
+       "category": "진로선택",
+       "credits": 3
+      },
+      {
+       "subject": "세계 문제와 미래 사회",
+       "area": "사회",
+       "category": "진로선택",
+       "credits": 3
+      },
+      {
+       "subject": "심화 영어 회화Ⅰ",
+       "area": "영어",
+       "category": "진로선택",
+       "credits": 6
+      },
+      {
+       "subject": "심화 영어 작문Ⅰ",
+       "area": "영어",
+       "category": "진로선택",
+       "credits": 6
+      },
+      {
+       "subject": "심화 영어 독해Ⅰ",
+       "area": "영어",
+       "category": "진로선택",
+       "credits": 6
+      },
+      {
+       "subject": "심화 영어 회화Ⅱ",
+       "area": "영어",
+       "category": "진로선택",
+       "credits": 6
+      },
+      {
+       "subject": "심화 영어 작문Ⅱ",
+       "area": "영어",
+       "category": "진로선택",
+       "credits": 6
+      },
+      {
+       "subject": "심화 영어 독해Ⅱ",
+       "area": "영어",
+       "category": "진로선택",
+       "credits": 6
+      },
+      {
+       "subject": "중국어 회화Ⅱ",
+       "area": "제2외국어",
+       "category": "진로선택",
+       "credits": 3
+      },
+      {
+       "subject": "일본어 회화Ⅱ",
+       "area": "제2외국어",
+       "category": "진로선택",
+       "credits": 3
+      },
+      {
+       "subject": "중국어 독해와 작문Ⅱ",
+       "area": "제2외국어",
+       "category": "진로선택",
+       "credits": 3
+      },
+      {
+       "subject": "일본어 독해와 작문Ⅱ",
+       "area": "제2외국어",
+       "category": "진로선택",
+       "credits": 3
+      }
+     ],
+     "groups": [
+      {
+       "sem": null,
+       "pick": 1,
+       "subjects": [
+        "과학의 역사와 문화",
+        "기후변화와 환경생태"
+       ]
+      },
+      {
+       "sem": null,
+       "pick": 2,
+       "subjects": [
+        "사회문제 탐구",
+        "여행지리",
+        "윤리문제 탐구",
+        "역사로 탐구하는 현대 세계"
+       ]
+      },
+      {
+       "sem": null,
+       "pick": 1,
+       "subjects": [
+        "국제 관계와 국제기구",
+        "세계 문제와 미래 사회"
+       ]
+      },
+      {
+       "sem": null,
+       "pick": 2,
+       "subjects": [
+        "심화 영어 회화Ⅰ",
+        "심화 영어 작문Ⅰ",
+        "심화 영어 독해Ⅰ"
+       ]
+      },
+      {
+       "sem": null,
+       "pick": 2,
+       "subjects": [
+        "심화 영어 회화Ⅱ",
+        "심화 영어 작문Ⅱ",
+        "심화 영어 독해Ⅱ"
+       ]
+      },
+      {
+       "sem": null,
+       "pick": 1,
+       "subjects": [
+        "중국어 회화Ⅱ",
+        "일본어 회화Ⅱ"
+       ]
+      },
+      {
+       "sem": null,
+       "pick": 1,
+       "subjects": [
+        "중국어 독해와 작문Ⅱ",
+        "일본어 독해와 작문Ⅱ"
+       ]
       }
      ]
     }
@@ -1653,6 +1823,114 @@
      "subject": "생태와 환경",
      "area": "교양",
      "category": "일반선택",
+     "credits": "3"
+    },
+    {
+     "subject": "과학의 역사와 문화",
+     "area": "과학",
+     "category": "융합선택",
+     "credits": "3"
+    },
+    {
+     "subject": "기후변화와 환경생태",
+     "area": "과학",
+     "category": "융합선택",
+     "credits": "3"
+    },
+    {
+     "subject": "사회문제 탐구",
+     "area": "사회",
+     "category": "진로선택",
+     "credits": "6"
+    },
+    {
+     "subject": "여행지리",
+     "area": "사회",
+     "category": "진로선택",
+     "credits": "6"
+    },
+    {
+     "subject": "윤리문제 탐구",
+     "area": "사회",
+     "category": "융합선택",
+     "credits": "6"
+    },
+    {
+     "subject": "역사로 탐구하는 현대 세계",
+     "area": "사회",
+     "category": "융합선택",
+     "credits": "6"
+    },
+    {
+     "subject": "국제 관계와 국제기구",
+     "area": "사회",
+     "category": "진로선택",
+     "credits": "3"
+    },
+    {
+     "subject": "세계 문제와 미래 사회",
+     "area": "사회",
+     "category": "진로선택",
+     "credits": "3"
+    },
+    {
+     "subject": "심화 영어 회화Ⅰ",
+     "area": "영어",
+     "category": "진로선택",
+     "credits": "6"
+    },
+    {
+     "subject": "심화 영어 작문Ⅰ",
+     "area": "영어",
+     "category": "진로선택",
+     "credits": "6"
+    },
+    {
+     "subject": "심화 영어 독해Ⅰ",
+     "area": "영어",
+     "category": "진로선택",
+     "credits": "6"
+    },
+    {
+     "subject": "심화 영어 회화Ⅱ",
+     "area": "영어",
+     "category": "진로선택",
+     "credits": "6"
+    },
+    {
+     "subject": "심화 영어 작문Ⅱ",
+     "area": "영어",
+     "category": "진로선택",
+     "credits": "6"
+    },
+    {
+     "subject": "심화 영어 독해Ⅱ",
+     "area": "영어",
+     "category": "진로선택",
+     "credits": "6"
+    },
+    {
+     "subject": "중국어 회화Ⅱ",
+     "area": "제2외국어",
+     "category": "진로선택",
+     "credits": "3"
+    },
+    {
+     "subject": "일본어 회화Ⅱ",
+     "area": "제2외국어",
+     "category": "진로선택",
+     "credits": "3"
+    },
+    {
+     "subject": "중국어 독해와 작문Ⅱ",
+     "area": "제2외국어",
+     "category": "진로선택",
+     "credits": "3"
+    },
+    {
+     "subject": "일본어 독해와 작문Ⅱ",
+     "area": "제2외국어",
+     "category": "진로선택",
      "credits": "3"
     }
    ]

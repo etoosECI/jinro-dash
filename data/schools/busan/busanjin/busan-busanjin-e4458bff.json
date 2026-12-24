@@ -165,6 +165,78 @@
        "area": "사회",
        "category": "일반선택",
        "credits": null
+      },
+      {
+       "subject": "현대사회와 윤리",
+       "area": "사회",
+       "category": "일반선택",
+       "credits": null
+      },
+      {
+       "subject": "한국지리 탐구",
+       "area": "사회",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "법과 사회",
+       "area": "사회",
+       "category": "진로선택",
+       "credits": null
+      },
+      {
+       "subject": "윤리와 사상",
+       "area": "사회",
+       "category": "일반선택",
+       "credits": null
+      },
+      {
+       "subject": "역학과 에너지",
+       "area": "과학",
+       "category": "진로선택",
+       "credits": 3
+      }
+     ],
+     "groups": [
+      {
+       "sem": 1,
+       "pick": 1,
+       "subjects": [
+        "음악",
+        "미술"
+       ]
+      },
+      {
+       "sem": 2,
+       "pick": 1,
+       "subjects": [
+        "음악",
+        "미술"
+       ]
+      },
+      {
+       "sem": 1,
+       "pick": 2,
+       "subjects": [
+        "사회와 문화",
+        "현대사회와 윤리",
+        "물리학",
+        "생명과학",
+        "지구과학"
+       ]
+      },
+      {
+       "sem": 2,
+       "pick": 2,
+       "subjects": [
+        "세계사",
+        "한국지리 탐구",
+        "법과 사회",
+        "윤리와 사상",
+        "화학",
+        "생명과학",
+        "역학과 에너지"
+       ]
       }
      ]
     },
@@ -397,6 +469,16 @@
        "category": "일반선택",
        "credits": null
       }
+     ],
+     "groups": [
+      {
+       "sem": 1,
+       "pick": 1,
+       "subjects": [
+        "음악 감상과 비평",
+        "미술 감상과 비평"
+       ]
+      }
      ]
     },
     {
@@ -438,12 +520,6 @@
       },
       {
        "subject": "경제",
-       "area": "사회",
-       "category": "일반선택",
-       "credits": null
-      },
-      {
-       "subject": "윤리와 사상",
        "area": "사회",
        "category": "일반선택",
        "credits": null
@@ -623,25 +699,7 @@
        "credits": null
       },
       {
-       "subject": "현대사회와 윤리",
-       "area": "사회",
-       "category": "일반선택",
-       "credits": null
-      },
-      {
-       "subject": "한국지리 탐구",
-       "area": "사회",
-       "category": "진로선택",
-       "credits": null
-      },
-      {
        "subject": "도시의 미래 탐구",
-       "area": "사회",
-       "category": "진로선택",
-       "credits": null
-      },
-      {
-       "subject": "법과 사회",
        "area": "사회",
        "category": "진로선택",
        "credits": null
@@ -2015,7 +2073,7 @@
  },
  "creditPlan": {
   "source": "학교알리미 교육과정 편성·운영(2-가) 첨부 학점배당표 · 2022 개정 (입학연도 미상)",
-  "note": "첨부 문서에서 자동으로 읽어 정리했습니다. 학년·학기 배치와 학점은 원본과 대조해 주세요. 묶음 선택(택N)은 표시하지 않았습니다.",
+  "note": "첨부 문서에서 자동으로 읽어 정리했습니다. 학년·학기 배치와 학점은 원본과 대조해 주세요. 묶음 선택(택N)은 편제표에 적힌 수를 옮겼습니다.",
   "byGrade": {
    "1": [
     {
@@ -2283,6 +2341,36 @@
      "area": "사회",
      "category": "일반선택",
      "credits": "-"
+    },
+    {
+     "subject": "현대사회와 윤리",
+     "area": "사회",
+     "category": "일반선택",
+     "credits": "-"
+    },
+    {
+     "subject": "한국지리 탐구",
+     "area": "사회",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "법과 사회",
+     "area": "사회",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "윤리와 사상",
+     "area": "사회",
+     "category": "일반선택",
+     "credits": "-"
+    },
+    {
+     "subject": "역학과 에너지",
+     "area": "과학",
+     "category": "진로선택",
+     "credits": "3"
     }
    ],
    "3": [

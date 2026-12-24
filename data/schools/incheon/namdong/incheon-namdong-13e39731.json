@@ -142,6 +142,32 @@
        "category": "진로선택",
        "credits": 4,
        "from": "성적공시"
+      },
+      {
+       "subject": "주제 탐구 독서",
+       "area": "국어",
+       "category": "진로선택",
+       "credits": null
+      }
+     ],
+     "groups": [
+      {
+       "sem": null,
+       "pick": 1,
+       "subjects": [
+        "독서와 작문",
+        "주제 탐구 독서"
+       ]
+      },
+      {
+       "sem": null,
+       "pick": 1,
+       "subjects": [
+        "스페인어 독해와 작문Ⅰ",
+        "프랑스어 독해와 작문Ⅰ",
+        "중국어 독해와 작문Ⅰ",
+        "일본어 독해와 작문Ⅰ"
+       ]
       }
      ]
     },
@@ -205,21 +231,6 @@
        "area": "교양",
        "category": "일반선택",
        "credits": 3
-      }
-     ]
-    },
-    {
-     "phaseId": "gx",
-     "label": "학년 미표기 과목",
-     "grade": null,
-     "requiredPickCount": null,
-     "totalCredits": null,
-     "options": [
-      {
-       "subject": "주제 탐구 독서",
-       "area": "국어",
-       "category": "진로선택",
-       "credits": null
       }
      ]
     }
@@ -1391,7 +1402,7 @@
  },
  "creditPlan": {
   "source": "학교알리미 교육과정 편성·운영(2-가) 첨부 학점배당표 · 2022 개정 (2026 입학생)",
-  "note": "첨부 문서에서 자동으로 읽어 정리했습니다. 학년·학기 배치와 학점은 원본과 대조해 주세요. 묶음 선택(택N)은 표시하지 않았습니다.",
+  "note": "첨부 문서에서 자동으로 읽어 정리했습니다. 학년·학기 배치와 학점은 원본과 대조해 주세요. 묶음 선택(택N)은 편제표에 적힌 수를 옮겼습니다.",
   "byGrade": {
    "1": [
     {
@@ -1581,6 +1592,12 @@
      "area": "국어",
      "category": "일반선택",
      "credits": "4"
+    },
+    {
+     "subject": "주제 탐구 독서",
+     "area": "국어",
+     "category": "진로선택",
+     "credits": "-"
     }
    ],
    "3": [

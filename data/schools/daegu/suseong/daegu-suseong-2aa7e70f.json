@@ -171,49 +171,7 @@
        "category": "일반선택",
        "credits": 3,
        "from": "성적공시"
-      }
-     ]
-    },
-    {
-     "phaseId": "g3",
-     "label": "3학년 선택 과목",
-     "grade": 3,
-     "requiredPickCount": null,
-     "totalCredits": null,
-     "options": [
-      {
-       "subject": "스포츠 생활1",
-       "area": "체육",
-       "category": "융합선택",
-       "credits": 2
       },
-      {
-       "subject": "스포츠 생활2",
-       "area": "체육",
-       "category": "융합선택",
-       "credits": 2
-      },
-      {
-       "subject": "화법과 언어",
-       "area": "국어",
-       "category": "일반선택",
-       "credits": null
-      },
-      {
-       "subject": "문학",
-       "area": "국어",
-       "category": "일반선택",
-       "credits": null
-      }
-     ]
-    },
-    {
-     "phaseId": "gx",
-     "label": "학년 미표기 과목",
-     "grade": null,
-     "requiredPickCount": null,
-     "totalCredits": null,
-     "options": [
       {
        "subject": "독서 토론과 글쓰기",
        "area": "국어",
@@ -267,7 +225,85 @@
        "area": "사회",
        "category": "진로선택",
        "credits": null
+      }
+     ],
+     "groups": [
+      {
+       "sem": 1,
+       "pick": 3,
+       "subjects": [
+        "화법과 언어",
+        "문학",
+        "독서 토론과 글쓰기",
+        "미적분Ⅰ",
+        "미적분Ⅱ",
+        "확률과 통계",
+        "영어Ⅰ",
+        "영어Ⅱ",
+        "영어 발표와 토론",
+        "한국 사회의 이해",
+        "동아시아 역사 기행"
+       ]
       },
+      {
+       "sem": 2,
+       "pick": 3,
+       "subjects": [
+        "화법과 언어",
+        "문학",
+        "독서 토론과 글쓰기",
+        "미적분Ⅰ",
+        "미적분Ⅱ",
+        "확률과 통계",
+        "영어Ⅰ",
+        "영어Ⅱ",
+        "영어 발표와 토론",
+        "한국 사회의 이해",
+        "동아시아 역사 기행"
+       ]
+      }
+     ]
+    },
+    {
+     "phaseId": "g3",
+     "label": "3학년 선택 과목",
+     "grade": 3,
+     "requiredPickCount": null,
+     "totalCredits": null,
+     "options": [
+      {
+       "subject": "스포츠 생활1",
+       "area": "체육",
+       "category": "융합선택",
+       "credits": 2
+      },
+      {
+       "subject": "스포츠 생활2",
+       "area": "체육",
+       "category": "융합선택",
+       "credits": 2
+      },
+      {
+       "subject": "화법과 언어",
+       "area": "국어",
+       "category": "일반선택",
+       "credits": null
+      },
+      {
+       "subject": "문학",
+       "area": "국어",
+       "category": "일반선택",
+       "credits": null
+      }
+     ]
+    },
+    {
+     "phaseId": "gx",
+     "label": "학년 미표기 과목",
+     "grade": null,
+     "requiredPickCount": null,
+     "totalCredits": null,
+     "options": [
       {
        "subject": "미디어 영어",
        "area": "영어",
@@ -1557,7 +1593,7 @@
  },
  "creditPlan": {
   "source": "학교알리미 교육과정 편성·운영(2-가) 첨부 학점배당표 · 2022 개정 (2026 입학생)",
-  "note": "첨부 문서에서 자동으로 읽어 정리했습니다. 학년·학기 배치와 학점은 원본과 대조해 주세요. 묶음 선택(택N)은 표시하지 않았습니다.",
+  "note": "첨부 문서에서 자동으로 읽어 정리했습니다. 학년·학기 배치와 학점은 원본과 대조해 주세요. 묶음 선택(택N)은 편제표에 적힌 수를 옮겼습니다.",
   "byGrade": {
    "1": [
     {
@@ -1728,6 +1764,60 @@
      "subject": "문학",
      "area": "국어",
      "category": "일반선택",
+     "credits": "-"
+    },
+    {
+     "subject": "독서 토론과 글쓰기",
+     "area": "국어",
+     "category": "융합선택",
+     "credits": "-"
+    },
+    {
+     "subject": "미적분Ⅰ",
+     "area": "수학",
+     "category": "일반선택",
+     "credits": "-"
+    },
+    {
+     "subject": "미적분Ⅱ",
+     "area": "수학",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "확률과 통계",
+     "area": "수학",
+     "category": "일반선택",
+     "credits": "-"
+    },
+    {
+     "subject": "영어Ⅰ",
+     "area": "영어",
+     "category": "일반선택",
+     "credits": "-"
+    },
+    {
+     "subject": "영어Ⅱ",
+     "area": "영어",
+     "category": "일반선택",
+     "credits": "-"
+    },
+    {
+     "subject": "영어 발표와 토론",
+     "area": "영어",
+     "category": "융합선택",
+     "credits": "-"
+    },
+    {
+     "subject": "한국 사회의 이해",
+     "area": "사회",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "동아시아 역사 기행",
+     "area": "사회",
+     "category": "진로선택",
      "credits": "-"
     }
    ],

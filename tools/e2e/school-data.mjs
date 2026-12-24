@@ -55,6 +55,19 @@ const dept = [];
 for (let i = 0; i < 4; i++) { await seg.nth(i).click(); dept.push([await page.innerText('#currGrid'), await page.innerText('#creditPlan')]); }
 ok('학과를 바꾸면 과목이 바뀜', dept[0].every(t => t.includes('국제법')) && dept[1].every(t => t.includes('스페인어권 문화') && !t.includes('국제법'))
   && dept[2].every(t => t.includes('일본어 독해와 작문Ⅱ')) && dept[3].every(t => t.includes('중국어 독해와 작문Ⅱ') && !t.includes('일본어 독해')));
+/* 선택 묶음(택N) — 편제표에 적힌 수만큼만 고르게 되어 있는지 */
+ok('묶음이 없는 학교 안내', await (async () => { await open(est.path); return (await page.innerText('#pickGuide')).includes('확인하지 못했습니다'); })());
+await open(all.find(s => s.name === '동작고등학교').path);
+ok('편제표에 적힌 학교 규칙', (await page.innerText('#pickGuide')).includes('예술 교과에서 2과목 이상'));
+await open(all.find(s => s.name === '남성고등학교').path);
+const ns = await page.innerText('#pickGuide'), nsGrid = await page.innerText('#currGrid');
+ok('남성고 선택 과목 수 (선택과목수 열)', /2학년 1학기 5과목 · 2학기 5과목/.test(ns) && nsGrid.includes('1학기 2과목 선택'), ns.split('\n').slice(0, 2).join(' / '));
+await open(all.find(s => s.name === '인천연송고등학교').path);
+const ys = await page.innerText('#pickGuide'), ysGrid = await page.innerText('#currGrid');
+ok('인천연송고 선택 과목 수 (택N 칸)', /2학년 1학기 5과목 · 2학기 5과목/.test(ys) && /3학년 1학기 6과목 · 2학기 6과목/.test(ys) && ysGrid.includes('1학기 3과목 선택'), ys.split('\n').slice(0, 2).join(' / '));
+await page.locator('#schoolBody').screenshot({ path: '/tmp/shots/sd-pick.png' });
+await open(all.find(s => s.name === '인천외국어고등학교').path);
+await seg.nth(3).click();
 await page.evaluate(() => document.querySelector('#currSeg [data-curr="2022"]').click());
 ok('교육과정 단추를 눌러도 학과 유지', (await page.locator('#trackSeg button.on').innerText()).startsWith('영·중국어과'));
 ok('과정 단추가 화면 밖으로 나가지 않음', await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth));

@@ -268,16 +268,7 @@
        "area": "예술",
        "category": "진로선택",
        "credits": 2
-      }
-     ]
-    },
-    {
-     "phaseId": "gx",
-     "label": "학년 미표기 과목",
-     "grade": null,
-     "requiredPickCount": null,
-     "totalCredits": null,
-     "options": [
+      },
       {
        "subject": "실생활 영어 회화",
        "area": "영어",
@@ -289,6 +280,24 @@
        "area": "영어",
        "category": "진로선택",
        "credits": null
+      }
+     ],
+     "groups": [
+      {
+       "sem": 1,
+       "pick": 1,
+       "subjects": [
+        "영어Ⅰ",
+        "실생활 영어 회화"
+       ]
+      },
+      {
+       "sem": 2,
+       "pick": 1,
+       "subjects": [
+        "영어Ⅱ",
+        "직무 영어"
+       ]
       }
      ]
     }
@@ -360,7 +369,7 @@
  "metrics": null,
  "creditPlan": {
   "source": "학교알리미 교육과정 편성·운영(2-가) 첨부 학점배당표 · 2022 개정 (2026 입학생)",
-  "note": "첨부 문서에서 자동으로 읽어 정리했습니다. 학년·학기 배치와 학점은 원본과 대조해 주세요. 묶음 선택(택N)은 표시하지 않았습니다.",
+  "note": "첨부 문서에서 자동으로 읽어 정리했습니다. 학년·학기 배치와 학점은 원본과 대조해 주세요. 묶음 선택(택N)은 편제표에 적힌 수를 옮겼습니다.",
   "byGrade": {
    "1": [
     {
@@ -646,6 +655,18 @@
      "area": "예술",
      "category": "전문교과",
      "credits": "3"
+    },
+    {
+     "subject": "실생활 영어 회화",
+     "area": "영어",
+     "category": "융합선택",
+     "credits": "-"
+    },
+    {
+     "subject": "직무 영어",
+     "area": "영어",
+     "category": "진로선택",
+     "credits": "-"
     }
    ],
    "3": [

@@ -98,7 +98,7 @@ opt.ach.forEach(p => {
 /* ---------- 편제표 → 과정(track) ---------- */
 const CUR_SOURCE = '학교알리미 교육과정 편성·운영(2-가) 첨부파일 자동 정리', CUR_CONFIDENCE = '자동 추출 — 원본 대조 권장';
 const PLAN_SOURCE = '학교알리미 교육과정 편성·운영(2-가) 첨부 학점배당표 · ';
-const PLAN_NOTE = '첨부 문서에서 자동으로 읽어 정리했습니다. 학년·학기 배치와 학점은 원본과 대조해 주세요. 묶음 선택(택N)은 표시하지 않았습니다.';
+const PLAN_NOTE = '첨부 문서에서 자동으로 읽어 정리했습니다. 학년·학기 배치와 학점은 원본과 대조해 주세요. 묶음 선택(택N)은 표시하지 않았습니다.';   // pick.mjs 가 묶음을 넣으면 이 문장을 바꾼다
 const label = (c, cur) => /^\d{4}$/.test(c) ? `${cur} 개정 (${c} 입학생)` : `${cur} 개정 (입학연도 미상)`;
 function pickCohorts(cohorts) {
   const has = k => (cohorts[k] || []).length;

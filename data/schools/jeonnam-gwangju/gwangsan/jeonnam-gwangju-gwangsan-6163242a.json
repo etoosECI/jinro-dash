@@ -99,37 +99,7 @@
        "area": "수학",
        "category": "진로선택",
        "credits": 3
-      }
-     ]
-    },
-    {
-     "phaseId": "g3",
-     "label": "3학년 선택 과목",
-     "grade": 3,
-     "requiredPickCount": null,
-     "totalCredits": null,
-     "options": [
-      {
-       "subject": "스포츠 생활1",
-       "area": "체육",
-       "category": "융합선택",
-       "credits": 2
       },
-      {
-       "subject": "스포츠 생활2",
-       "area": "체육",
-       "category": "융합선택",
-       "credits": 2
-      }
-     ]
-    },
-    {
-     "phaseId": "gx",
-     "label": "학년 미표기 과목",
-     "grade": null,
-     "requiredPickCount": null,
-     "totalCredits": null,
-     "options": [
       {
        "subject": "인공지능 수학",
        "area": "수학",
@@ -239,18 +209,6 @@
        "credits": null
       },
       {
-       "subject": "아랍어",
-       "area": "제2외국어",
-       "category": "일반선택",
-       "credits": null
-      },
-      {
-       "subject": "베트남어",
-       "area": "제2외국어",
-       "category": "일반선택",
-       "credits": null
-      },
-      {
        "subject": "화법과 언어",
        "area": "국어",
        "category": "일반선택",
@@ -271,6 +229,94 @@
       {
        "subject": "세계사",
        "area": "사회",
+       "category": "일반선택",
+       "credits": null
+      }
+     ],
+     "groups": [
+      {
+       "sem": 1,
+       "pick": 5,
+       "subjects": [
+        "독서 토론과 글쓰기",
+        "인공지능 수학",
+        "영미 문학 읽기",
+        "동아시아 역사 기행",
+        "사회와 문화",
+        "현대사회와 윤리",
+        "세계시민과 지리",
+        "물리학",
+        "생명과학",
+        "과학과제 연구",
+        "과학의 역사와 문화",
+        "정보",
+        "기하",
+        "생활과학 탐구",
+        "일본어",
+        "중국어",
+        "독일어",
+        "프랑스어",
+        "스페인어",
+        "러시아어"
+       ]
+      },
+      {
+       "sem": 2,
+       "pick": 5,
+       "subjects": [
+        "기하",
+        "생활과학 탐구",
+        "일본어",
+        "중국어",
+        "독일어",
+        "프랑스어",
+        "스페인어",
+        "러시아어",
+        "화법과 언어",
+        "경제 수학",
+        "세계 문화와 영어",
+        "세계사"
+       ]
+      }
+     ]
+    },
+    {
+     "phaseId": "g3",
+     "label": "3학년 선택 과목",
+     "grade": 3,
+     "requiredPickCount": null,
+     "totalCredits": null,
+     "options": [
+      {
+       "subject": "스포츠 생활1",
+       "area": "체육",
+       "category": "융합선택",
+       "credits": 2
+      },
+      {
+       "subject": "스포츠 생활2",
+       "area": "체육",
+       "category": "융합선택",
+       "credits": 2
+      }
+     ]
+    },
+    {
+     "phaseId": "gx",
+     "label": "학년 미표기 과목",
+     "grade": null,
+     "requiredPickCount": null,
+     "totalCredits": null,
+     "options": [
+      {
+       "subject": "아랍어",
+       "area": "제2외국어",
+       "category": "일반선택",
+       "credits": null
+      },
+      {
+       "subject": "베트남어",
+       "area": "제2외국어",
        "category": "일반선택",
        "credits": null
       }
@@ -2146,7 +2192,7 @@
  },
  "creditPlan": {
   "source": "학교알리미 교육과정 편성·운영(2-가) 첨부 학점배당표 · 2022 개정 (2026 입학생)",
-  "note": "첨부 문서에서 자동으로 읽어 정리했습니다. 학년·학기 배치와 학점은 원본과 대조해 주세요. 묶음 선택(택N)은 표시하지 않았습니다.",
+  "note": "첨부 문서에서 자동으로 읽어 정리했습니다. 학년·학기 배치와 학점은 원본과 대조해 주세요. 묶음 선택(택N)은 편제표에 적힌 수를 옮겼습니다.",
   "byGrade": {
    "1": [
     {
@@ -2318,6 +2364,138 @@
      "area": "수학",
      "category": "진로선택",
      "credits": "3"
+    },
+    {
+     "subject": "인공지능 수학",
+     "area": "수학",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "영미 문학 읽기",
+     "area": "영어",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "동아시아 역사 기행",
+     "area": "사회",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "사회와 문화",
+     "area": "사회",
+     "category": "일반선택",
+     "credits": "-"
+    },
+    {
+     "subject": "현대사회와 윤리",
+     "area": "사회",
+     "category": "일반선택",
+     "credits": "-"
+    },
+    {
+     "subject": "세계시민과 지리",
+     "area": "사회",
+     "category": "일반선택",
+     "credits": "-"
+    },
+    {
+     "subject": "물리학",
+     "area": "과학",
+     "category": "일반선택",
+     "credits": "-"
+    },
+    {
+     "subject": "생명과학",
+     "area": "과학",
+     "category": "일반선택",
+     "credits": "-"
+    },
+    {
+     "subject": "과학과제 연구",
+     "area": "과학",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "과학의 역사와 문화",
+     "area": "과학",
+     "category": "융합선택",
+     "credits": "-"
+    },
+    {
+     "subject": "정보",
+     "area": "정보",
+     "category": "일반선택",
+     "credits": "-"
+    },
+    {
+     "subject": "생활과학 탐구",
+     "area": "기술",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "일본어",
+     "area": "제2외국어",
+     "category": "일반선택",
+     "credits": "-"
+    },
+    {
+     "subject": "중국어",
+     "area": "제2외국어",
+     "category": "일반선택",
+     "credits": "-"
+    },
+    {
+     "subject": "독일어",
+     "area": "제2외국어",
+     "category": "일반선택",
+     "credits": "-"
+    },
+    {
+     "subject": "프랑스어",
+     "area": "제2외국어",
+     "category": "일반선택",
+     "credits": "-"
+    },
+    {
+     "subject": "스페인어",
+     "area": "제2외국어",
+     "category": "일반선택",
+     "credits": "-"
+    },
+    {
+     "subject": "러시아어",
+     "area": "제2외국어",
+     "category": "일반선택",
+     "credits": "-"
+    },
+    {
+     "subject": "화법과 언어",
+     "area": "국어",
+     "category": "일반선택",
+     "credits": "-"
+    },
+    {
+     "subject": "경제 수학",
+     "area": "수학",
+     "category": "진로선택",
+     "credits": "-"
+    },
+    {
+     "subject": "세계 문화와 영어",
+     "area": "영어",
+     "category": "융합선택",
+     "credits": "-"
+    },
+    {
+     "subject": "세계사",
+     "area": "사회",
+     "category": "일반선택",
+     "credits": "-"
     }
    ],
    "3": [

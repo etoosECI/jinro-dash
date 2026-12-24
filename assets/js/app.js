@@ -501,7 +501,92 @@
   const jointLinks = () => Advanced.links(S.school && S.school.region && S.school.region.sido)
     .map(x => `<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.label)}</a>`).join(' · ');
 
+  /* ---------- 선택 묶음(택N) — 편제표에서 '이 과목들 중 N과목'으로 묶인 칸 ----------
+     phase.groups = [{ sem: 1|2|null(1년), pick: 고를 과목 수, subjects: [과목명] }]
+     1·2학기에 같은 과목이 열리면 한 과목이 두 묶음에 들어 있다. */
+  const semName = g => g.sem ? g.sem + '학기' : '1년';
+  /* 과목 목록이 같은 묶음은 한 줄로 모은다 */
+  function groupRows(p) {
+    const m = new Map();
+    (p.groups || []).forEach(g => {
+      const k = [...g.subjects].sort().join('|');
+      if (!m.has(k)) m.set(k, { subjects: g.subjects, groups: [] });
+      m.get(k).groups.push(g);
+    });
+    return [...m.values()].map(r => ({ ...r, pick: r.groups.reduce((a, g) => a + g.pick, 0),
+      rule: r.groups.map(g => `${semName(g)} ${g.pick}과목`).join(' · ') + ' 선택' }));
+  }
+  /* 고른 과목을 묶음에 하나씩 채워 보고, 들어갈 자리가 없는 과목을 돌려준다 (두 묶음에 있는 과목은 빈자리로 옮긴다) */
+  function overPicked(p, names) {
+    const gs = p.groups || [], held = gs.map(() => []);
+    const place = (n, seen) => gs.some((g, i) => {
+      if (seen.has(i) || !g.subjects.includes(n)) return false;
+      seen.add(i);
+      if (held[i].length < g.pick) { held[i].push(n); return true; }
+      return held[i].some((x, j) => place(x, seen) && (held[i][j] = n, true));
+    });
+    return names.filter(n => gs.some(g => g.subjects.includes(n)) && !place(n, new Set()));
+  }
+  const pickRule = p => p.requiredPickCount ? p.requiredPickCount + '과목'
+    : groupRows(p).map(r => r.rule.replace(/ 선택$/, '')).join(' / ');
+
+  /* 학기마다 몇 과목을 고르는지, 과학·사회를 최대 몇 과목까지 고를 수 있는지 — 묶음에서 계산한다 */
+  function pickSummary(p) {
+    const by = [[1, '1학기'], [2, '2학기'], [null, '1년 과목']]
+      .map(([s, n]) => [n, p.groups.filter(g => g.sem === s).reduce((a, g) => a + g.pick, 0)]).filter(x => x[1]);
+    const max = area => {
+      const l = (p.options || []).filter(o => o.area === area && p.groups.some(g => g.subjects.includes(o.subject))).map(o => o.subject);
+      return [l.length, l.length - overPicked(p, l).length];
+    };
+    return { by, science: max('과학'), social: max('사회') };
+  }
+  /* 희망 학과(계열)의 핵심·권장 과목을 묶음 안에서 모두 고를 수 있는가. 핵심 과목부터 자리를 채운다 */
+  function careerFit() {
+    if (!ctx() || !S.track) return null;
+    const wanted = [], out = [];
+    (S.track.phases || []).filter(p => (p.groups || []).length).forEach(p => {
+      const l = (p.options || []).map(o => o.subject).filter(n => recLevel(n) && p.groups.some(g => g.subjects.includes(n)))
+        .sort((a, b) => (recLevel(b) === 'core') - (recLevel(a) === 'core'));
+      wanted.push(...l);
+      overPicked(p, l).forEach(n => {
+        const g = p.groups.filter(x => x.subjects.includes(n));
+        const same = new Set(g.flatMap(x => x.subjects));
+        out.push({ name: n, grade: p.grade, rule: g.map(x => `${semName(x)} ${x.pick}과목`).join(' · '), rivals: l.filter(x => x !== n && same.has(x)) });
+      });
+    });
+    return wanted.length ? { wanted: [...new Set(wanted)], out } : null;
+  }
+  function careerFitHtml() {
+    const f = careerFit(); if (!f) return '';
+    if (!f.out.length) return `<b>${esc(ctxName())}</b> 핵심·권장 과목 중 이 학교 선택 묶음에 있는 ${f.wanted.length}과목은 <b class="ok">모두 함께 고를 수 있습니다.</b> <span class="note">(${esc(f.wanted.join(', '))})</span>`;
+    return `<b>${esc(ctxName())}</b> 핵심·권장 과목 ${f.wanted.length}과목을 <b class="warnc">전부 고를 수는 없습니다.</b> 자리가 모자라 우선순위를 정해야 하는 과목입니다.<ul>` +
+      f.out.map(o => `<li>${o.grade ? o.grade + '학년 ' : ''}<b>${esc(o.name)}</b> <span class="note">— ${esc(o.rule)}만 고르는 묶음에 ${esc(o.rivals.slice(0, 8).join(', '))}도 함께 있습니다.</span></li>`).join('') + '</ul>';
+  }
+  function renderPickGuide() {
+    const host = $('#pickGuide'); if (!host) return; host.innerHTML = '';
+    if (!S.track) return;
+    const ph = (S.track.phases || []).filter(p => p.grade && (p.groups || []).length), rows = [];
+    ph.forEach(p => {
+      const s = pickSummary(p), top = [['과학', s.science], ['사회', s.social]].filter(x => x[1][0] > 1)
+        .map(([n, [all, k]]) => all === k ? `${n} ${all}과목 모두` : `${n} ${all}과목 중 최대 ${k}과목`);
+      rows.push(`<b>${p.grade}학년</b> ${s.by.map(([n, k]) => `${n} <b>${k}과목</b>`).join(' · ')}을 고릅니다.` + (top.length ? ` <span class="note">한 교과로만 채우면 ${top.join(', ')}까지 담을 수 있습니다.</span>` : ''));
+    });
+    const hand = (S.track.phases || []).filter(p => p.requiredPickCount);
+    if (hand.length) rows.push(hand.map(p => `${esc(p.label)} <b>${p.requiredPickCount}과목</b>`).join(' · '));
+    if (!rows.length) rows.push('<span class="note">받은 편제표에서 몇 과목을 고르는지 확인하지 못했습니다. 학교의 과목 선택 안내서를 함께 봐 주세요.</span>');
+    const fit = ph.length && careerFitHtml(); if (fit) rows.push(fit);
+    const own = S.track.pickRules || [];
+    if (own.length) rows.push(`<b>편제표에 적힌 이 학교의 선택 규칙</b><ul>${own.map(x => `<li>${esc(x)}</li>`).join('')}</ul>`);
+    rows.push('<details><summary>어느 학교에서나 확인할 점</summary><ul>' +
+      '<li>한 묶음 안에서는 적힌 수만큼만 고릅니다. 1·2학기에 같은 과목이 열려도 한 번만 들을 수 있습니다.</li>' +
+      '<li>국어·수학·영어는 3년 동안 합쳐 81학점을 넘기지 않는 것이 원칙이라, 이 교과를 많이 고르면 제한될 수 있습니다.</li>' +
+      '<li>이어지는 과목은 순서대로 듣는 것이 기본입니다. 예: 대수 → 미적분Ⅰ → 미적분Ⅱ, 물리학 → 역학과 에너지·전자기와 양자.</li>' +
+      '<li>신청 인원이 적으면 열리지 않을 수 있습니다. 최종 개설 과목은 학교 안내로 확인해 주세요.</li></ul></details>');
+    rows.forEach(h => host.appendChild(el('div', { html: h })));
+  }
+
   function renderCurriculum() {
+    renderPickGuide();
     const grid = $('#currGrid'); grid.innerHTML = '';
     if (!S.track) { grid.appendChild(el('p', { class: 'note', text: '편제 정보가 없습니다.' })); return; }
     (S.track.phases || []).forEach(p => {
@@ -510,15 +595,25 @@
       const bits = [];
       if (p.requiredPickCount) bits.push(`이 구간에서 ${p.requiredPickCount}과목 선택`);
       if (p.totalCredits) bits.push(`총 ${p.totalCredits}학점`);
-      col.appendChild(el('span', { class: 'rule', text: bits.join(' · ') || '선택 규칙 미기재' }));
-      const pool = el('div', { class: 'pool' });
-      (p.options || []).forEach(o => {
+      const rows = groupRows(p), grouped = new Set(rows.flatMap(r => r.subjects));
+      col.appendChild(el('span', { class: 'rule', text: bits.join(' · ') || (rows.length ? `편제표의 선택 묶음 ${rows.length}개` : '선택 규칙 미기재') }));
+      const pill = o => {
         const cr = o.credits || achCredit(o.subject);
         const chip = el('span', { class: 'pill cat-' + Core.normCat(o.category), title: `${o.area} · ${o.category} · ${cr ? cr + '학점' + (o.credits ? '' : ' (성적 공시 기준)') : '학점 미확인'}`, 'data-cr': cr || null });
         chip.style.borderLeft = '4px solid';
         chip.textContent = o.subject;
-        pool.appendChild(chip);
+        return chip;
+      };
+      const byName = new Map((p.options || []).map(o => [o.subject, o]));
+      rows.forEach(r => {
+        col.appendChild(el('div', { class: 'pickgroup', html: `<b>${esc(r.rule)}</b> <span class="note">${r.subjects.length}과목 중</span>` }));
+        const pl = el('div', { class: 'pool' });
+        r.subjects.forEach(n => byName.has(n) && pl.appendChild(pill(byName.get(n))));
+        col.appendChild(pl);
       });
+      const pool = el('div', { class: 'pool' }), rest = (p.options || []).filter(o => !grouped.has(o.subject));
+      if (rows.length && rest.length) col.appendChild(el('div', { class: 'pickgroup', html: '<b>그 밖의 과목</b> <span class="note">모두 듣는 학교 지정 과목이거나, 묶음을 확인하지 못한 과목</span>' }));
+      rest.forEach(o => pool.appendChild(pill(o)));
       if (!(p.options || []).length) pool.appendChild(el('span', { class: 'note', text: '개설 과목 데이터 미입력' }));
       col.appendChild(pool);
       grid.appendChild(col);
@@ -1169,6 +1264,15 @@
       };
       opts.sort((a, b) => rank(a) - rank(b));
       /* ★ 학기별 택N 상한을 넘겨 고르지 않는다 — 실제로 선택할 수 없는 조합을 만들지 않기 위함 */
+      if (!p.requiredPickCount && (p.groups || []).length) {
+        const inPhase = new Set((p.options || []).map(o => o.subject));
+        opts.forEach(o => {
+          if (S.selected.has(o.subject)) return;
+          if (overPicked(p, [...[...S.selected].filter(n => inPhase.has(n)), o.subject]).includes(o.subject)) over++;
+          else S.selected.add(o.subject);
+        });
+        return;
+      }
       const cap = p.requiredPickCount || opts.length;
       const already = (p.options || []).filter(o => S.selected.has(o.subject)).length;
       const room = Math.max(0, cap - already);
@@ -1203,13 +1307,16 @@
     builder.innerHTML = ''; pool.innerHTML = '';
     if (!S.track) { builder.appendChild(el('p', { class: 'note', text: '학교와 과정을 먼저 선택해 주세요.' })); return; }
     const { design, taken } = phasesInScope();
+    renderPickGuide();      // 학과가 바뀌면 '함께 고를 수 있는지'도 다시 본다
+    const fit = careerFitHtml();
+    if (fit) builder.appendChild(el('div', { class: 'pickguide', style: 'margin-bottom:12px', html: `<div>${fit}</div>` }));
 
     /* 3학년 진입 — 2학년 이수과목 고정 */
     box.hidden = taken.length === 0 || (S.profile && S.profile.takenLocked);
     if (taken.length && !(S.profile && S.profile.takenLocked)) {
       taken.forEach(p => {
         const g = el('div', { class: 'pool-group' });
-        g.appendChild(el('div', { class: 'gh', html: `<span>${esc(p.label)}</span><span class="rule">${p.requiredPickCount ? p.requiredPickCount + '과목' : ''}</span>` }));
+        g.appendChild(el('div', { class: 'gh', html: `<span>${esc(p.label)}</span><span class="rule">${esc(pickRule(p))}</span>` }));
         const pl = el('div', { class: 'pool' });
         (p.options || []).forEach(o => {
           const b = el('span', { class: 'opt' + (S.taken.has(o.subject) ? ' sel' : ''), text: o.subject });
@@ -1247,6 +1354,21 @@
       const picked = (p.options || []).filter(o => S.selected.has(o.subject)).length;
       const rule = p.requiredPickCount ? `${picked} / ${p.requiredPickCount}과목 선택` : `${picked}과목 선택`;
       g.appendChild(el('div', { class: 'gh', html: `<span>${esc(p.label)}</span><span class="rule">${esc(rule)}</span>` }));
+
+      const rows = p.requiredPickCount ? [] : groupRows(p);
+      if (rows.length) {
+        const names = (p.options || []).map(o => o.subject).filter(n => S.selected.has(n)), over = overPicked(p, names);
+        const list = el('details', { class: 'picklist' });
+        if (S.showPick) list.open = true;
+        list.addEventListener('toggle', () => { S.showPick = list.open; });
+        list.appendChild(el('summary', { html: `편제표의 선택 묶음 ${rows.length}개 보기` +
+          (over.length ? ` <b class="warnc">· 묶음에서 고를 수 있는 수를 넘은 과목: ${esc(over.join(', '))}</b>` : '') }));
+        rows.forEach(r => {
+          const n = r.subjects.filter(x => S.selected.has(x)).length;
+          list.appendChild(el('div', { html: `<b>${esc(r.rule)}</b> <span class="${n > r.pick ? 'warnc' : 'note'}">(${n}과목 고름)</span><br><span class="note">${esc(r.subjects.join(', '))}</span>` }));
+        });
+        g.appendChild(list);
+      }
 
       const opts = p.options || [];
       const hasFocus = !!(ctx() && (ctx().focusAreas || []).length);
@@ -2646,7 +2768,7 @@
       ((S.track && S.track.phases) || []).forEach(ph => {
         const adv = (ph.options || []).filter(o => /진로|융합/.test(o.category)).length;
         const tr = el('tr');
-        [ph.label, (ph.requiredPickCount ? ph.requiredPickCount + '과목' : '-') + (ph.totalCredits ? ` / ${ph.totalCredits}학점` : ''), String((ph.options || []).length), String(adv)]
+        [ph.label, (pickRule(ph) || '-') + (ph.totalCredits ? ` / ${ph.totalCredits}학점` : ''), String((ph.options || []).length), String(adv)]
           .forEach(v => tr.appendChild(el('td', { text: v })));
         tb.appendChild(tr);
       });

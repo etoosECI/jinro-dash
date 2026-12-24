@@ -58,9 +58,23 @@ ok('학교 과목은 직접 추가로 넣지 않음', (await page.innerText('#se
 await step('school'); await open(noG3.path); await step('design');
 ok('3학년 편제 미확보 학교는 확인 필요로 표시', (await card('고급 물리학').innerText()).includes('확인 필요'), noG3.name);
 
+await step('major'); await page.click('#fields .field[data-id="nat"]'); await page.waitForTimeout(200);
+await page.locator('#progGrid > *', { hasText: '수학과' }).first().click(); await page.waitForTimeout(300); await step('design');
+for (const [n, t] of [['고급 대수', '웹페이지 순위'], ['이산 수학', '재귀 알고리즘'], ['고급 미적분', '사인 값'], ['고급 기하', '작도']]) {
+  const c = await card(n).innerText();
+  ok(`${n} — 배우는 내용과 수학과 탐구 예`, c.includes('이 진로의 탐구 예') && c.includes(t) && await card(n).locator('.advunits li').count() >= 3);
+  if ((await card(n).locator('button').innerText()) !== '설계에서 빼기') await card(n).locator('button').click();
+}
+await page.click('#genDesign'); await page.waitForTimeout(200);
+const des = await page.innerText('#designOut');
+ok('네 과목 모두 전용 주제 배정', ['고급 대수', '이산 수학', '고급 미적분', '고급 기하'].every(n => des.includes(`${n} —`)) && ['12고대', '12이수', '12고미', '12고기'].every(x => des.includes(x)));
+await page.screenshot({ path: '/tmp/shots/adv-math.png', fullPage: true });
+await step('report'); const rep2 = await page.innerText('.report');
+ok('리포트에 네 과목 탐구 설계', ['12고대', '12이수', '12고미', '12고기'].every(x => rep2.includes(x)));
 const miss = await page.evaluate(async () => {
   const idx = await (await fetch('data/programs/index.json')).json(); return idx.programs.filter(p => Advanced.recommend(p.programId).length < 3).map(p => p.name); });
 ok('모든 학과에 추천 3과목 이상', !miss.length, miss.join(', '));
+await step('design');   // 리포트는 A4 폭 표라 휴대폰에서 원래 옆으로 넘친다
 await page.setViewportSize({ width: 390, height: 844 });
 ok('휴대폰 폭에서 넘치지 않음', await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth));
 ok('콘솔 오류 없음', !errs.length, errs.slice(0, 3).join(' | '));

@@ -234,7 +234,8 @@ if (pidx) {
 const adv = readJSON('advanced.json');
 if (adv) {
   const f = 'advanced.json', names = new Set((adv.subjects || []).map(s => s.name));
-  (adv.subjects || []).forEach(s => { if (!(adv.tiers || {})[s.tier]) err(f, `"${s.name}": 구분 "${s.tier}"이(가) tiers에 없습니다`); });
+  (adv.subjects || []).forEach(s => { if (!(adv.tiers || {})[s.tier]) err(f, `"${s.name}": 구분 "${s.tier}"이(가) tiers에 없습니다`);
+    (s.topics || []).forEach(t => ['title', 'background', 'question', 'method', 'output', 'setuk', 'extend', 'codes', 'fit'].forEach(k => { if (!t[k] || !t[k].length) err(f, `"${s.name}" 주제 "${t.title}": ${k} 항목이 비어 있습니다`); })); });
   [['programs', (pidx && pidx.programs || []).map(p => p.programId)], ['majors', (midx && midx.majors || []).map(m => m.majorId)]].forEach(([k, ids]) => {
     Object.entries(adv[k] || {}).forEach(([id, l]) => {
       if (!ids.includes(id)) err(f, `${k}의 "${id}"은(는) 없는 학과·계열입니다`);

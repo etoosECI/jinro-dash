@@ -475,6 +475,8 @@
     (((S.school && S.school.subjectAchievement) || {}).rows || []).forEach(r => add(r.subject, Number(r.grade), r.credits, 'ran'));
     return [...seen.values()];
   }
+  /* 2015 개정 이름이면 이어지는 2022 개정 과목을 함께 적는다 (고급 수학Ⅰ → 고급 대수) */
+  const oldTo = name => { const s = Advanced.find(name); return s && Advanced.norm(s.name) !== Advanced.norm(name) ? ` · 2022 개정은 ${esc(s.name)}` : ''; };
   function renderAdvancedList() {
     const pro = $('#proSubj'); pro.innerHTML = '';
     const list = advancedInSchool();
@@ -485,7 +487,7 @@
       row.appendChild(el('div', { class: 'advhead', html: `<span class="advtag t-${t === '고급' ? 'adv' : t === '심화' ? 'deep' : 'lab'}">${esc(t)}</span> <span class="note">${esc(desc[t] || '')}</span>` }));
       const pool = el('div', { class: 'chiprow' });
       l.forEach(x => pool.appendChild(el('span', { class: 'subchip', html: `${esc(x.name)}${x.credits ? ` (${esc(x.credits)})` : ''}` +
-        ` <span class="note" style="font-size:10.5px">${x.grade ? x.grade + '학년' : ''}${x.from === 'ran' ? ' · 성적 공시' : ''}</span>` })));
+        ` <span class="note" style="font-size:10.5px">${x.grade ? x.grade + '학년' : ''}${x.from === 'ran' ? ' · 성적 공시' : ''}${oldTo(x.name)}</span>` })));
       if (!l.length) pool.appendChild(el('span', { class: 'note', text: noG3() ? '수록된 자료에서 확인되지 않음 (3학년 편제 미확보)' : '확인되지 않음' }));
       row.appendChild(pool); pro.appendChild(row);
     });
@@ -1373,7 +1375,7 @@
     const g = (st.grade ? st.grade + '학년' : '') + (cr ? ` · ${cr}학점` : '');
     return {
       offered: ['ok', '우리 학교 편제', g], joint: ['ok', '학교가 공동교육과정으로 편성', g],
-      ran: ['mid', '운영 기록 있음', `성적 공시에 ${g}로 나옵니다. 내 학년 편제에 있는지 확인하고, 없으면 공동교육과정으로 신청합니다.`],
+      ran: ['mid', '운영 기록 있음', `성적 공시에 ${st.old ? '이전 교육과정의 ' + st.subject + '(으)로 ' : ''}${g}로 나옵니다. 내 학년 편제에 있는지 확인하고, 없으면 공동교육과정으로 신청합니다.`],
       unknown: ['mid', '학교 개설 확인 필요', '3학년 편제를 확보하지 못한 학교입니다. 학교에 없으면 공동교육과정으로 신청합니다.'],
       none: ['ext', '공동교육과정 추천', ''],
     }[st.state];
@@ -1401,10 +1403,13 @@
       card.appendChild(el('div', { class: 'advpath', html: [
         pre.length ? pre.map(step).join(', ') : '', `<b>${esc(s.name)}</b>`, s.next.length ? s.next.map(step).join(', ') : ''].filter(Boolean).join(' <i>→</i> ') }));
       const bits = [];
-      if (s.what) bits.push('배우는 내용: ' + esc(s.what));
+      if (s.what && !s.units) bits.push('배우는 내용: ' + esc(s.what));
       const lack = s.must.filter(x => !has(x));
       if (lack.length) bits.push(`<b>먼저 들을 과목:</b> ${esc(lack.join(', '))}`);
       if (desc) bits.push(esc(desc));
+      if (s.units) card.appendChild(el('div', { class: 'note', html: unitList(s) }));
+      const tp = Advanced.topicsFor(s.name, S.program && S.program.programId, S.major && S.major.majorId)[0];
+      if (tp) bits.push(`<b>이 진로의 탐구 예:</b> ${esc(tp.title)}`);
       card.appendChild(el('p', { class: 'note', html: bits.join('<br>') }));
       const name = inSchool(st) ? st.subject : s.name;
       if (taken) card.appendChild(el('span', { class: 'note', text: '2학년에 이수한 과목입니다.' }));
@@ -1555,6 +1560,8 @@
     return null;
   }
   function poolFor(subject) {
+    const own = Advanced.topicsFor(subject, S.program && S.program.programId, S.major && S.major.majorId);
+    if (own.length) return own;                            // 과목 전용 주제가 있으면 학과 공통 주제보다 먼저 쓴다
     const c = ctx();
     if (!c || !c.topicPools) return [];
     const area = areaOf(subject);
@@ -1596,6 +1603,7 @@
     }
     const chosen = order[i];
     let chosenArea = area;
+    if (chosen.codes) return { topic: chosen, idx: i, len: order.length, area };
     Object.entries((ctx() && ctx().topicPools) || {}).forEach(([a, arr]) => {
       if ((arr || []).some(t => t.title === chosen.title)) chosenArea = a;
     });
@@ -1671,7 +1679,7 @@
     m.appendChild(ol);
     box.appendChild(m);
     box.appendChild(el('div', { class: 'fld2', html: `<b>예상 산출물</b> ${esc(t.output)}` }));
-    box.appendChild(el('div', { class: 'fld2', html: `<b>세특 연결</b> ${esc(t.setuk)}` }));
+    box.appendChild(el('div', { class: 'fld2', html: `<b>세특 연결</b> ${esc(t.setuk)}${t.codes ? ` <span class="note">(성취기준 ${esc(t.codes.join(', '))})</span>` : ''}` }));
     box.appendChild(el('div', { class: 'fld2', html: `<b>심화·확장</b> ${esc(t.extend)}` }));
     return box;
   }
@@ -1766,10 +1774,17 @@
   }
 
   /* 과목별 탐구 모달 */
+  const unitList = s => `<ul class="advunits">${(s.units || []).map(u => `<li><b>${esc(u.name)}</b> ${esc(u.points)}</li>`).join('')}</ul>`;
   function openResearch(name) {
     const r = S.research && S.research.subjects && S.research.subjects[name];
+    const adv = Advanced.find(name), own = r ? [] : Advanced.topicsFor(name, S.program && S.program.programId, S.major && S.major.majorId);
     $('#mTitle').textContent = name;
-    if (!r) {
+    if (own.length) {
+      $('#mSub').textContent = '2022 개정 과학 계열 진로 선택 과목';
+      $('#mTopics').innerHTML = own.map(t => `<div class="topic"><b>${esc(t.title)}</b><br>${esc(t.question)}</div>`).join('');
+      $('#mDesign').innerHTML = '<b>배우는 내용</b>' + unitList(adv);
+      $('#mBooks').innerHTML = '<p class="note">검증된 도서 0건</p>'; $('#mPapers').innerHTML = '<p class="note">검증된 논문 0건</p>';
+    } else if (!r) {
       $('#mSub').textContent = '사전 검증된 탐구자료 미등록';
       $('#mTopics').innerHTML = '<p class="note">이 과목의 탐구 자료가 아직 준비되지 않았습니다. 없는 자료를 지어내지 않기 위해 비워 둡니다.</p>';
       $('#mDesign').innerHTML = '';
@@ -2805,6 +2820,7 @@
       t.innerHTML = '<thead><tr><th>학년</th><th>과목</th><th>교과</th><th>구분</th><th>학점</th><th>출처</th><th>계열 권장</th></tr></thead>';
       const tb = el('tbody');
       const order = x => phaseOf[x] || 9;
+      const advRecNames = new Set(Advanced.recommend(S.program && S.program.programId, S.major && S.major.majorId).map(x => x.name));
       future.slice().sort((a, b) => order(a) - order(b)).forEach(x => {
         const m = meta[x] || {};
         const lv = recLevel(x);
@@ -2813,7 +2829,7 @@
           : '학교 편제에서 선택';
         const tr = el('tr');
         [phaseOf[x] ? phaseOf[x] + '학년' : '—', x, m.area || '—', m.category || '—',
-         String(m.credits || achCredit(x) || '—'), src, lv === 'core' ? '★ 핵심' : lv === 'rec' ? '★ 권장' : '자유 선택']
+         String(m.credits || achCredit(x) || '—'), src, lv === 'core' ? '★ 핵심' : lv === 'rec' ? '★ 권장' : advRecNames.has((Advanced.find(x) || {}).name) ? '심화 추천' : '자유 선택']
           .forEach(v => tr.appendChild(el('td', { text: v })));
         tb.appendChild(tr);
       });
@@ -2822,11 +2838,11 @@
       if (adv.length) {
         r.appendChild(el('h3', { text: '고급·심화 과목 이수 계획' }));
         const ta = el('table');
-        ta.innerHTML = '<thead><tr><th>구분</th><th>과목</th><th>먼저 들을 과목</th><th>이수 경로</th><th>설계</th></tr></thead>';
+        ta.innerHTML = '<thead><tr><th>구분</th><th>과목</th><th>배우는 내용</th><th>먼저 들을 과목</th><th>이수 경로</th><th>설계</th></tr></thead>';
         const tab = el('tbody');
         adv.slice().sort((a, b) => b.done - a.done).forEach(({ s, st, done, taken }) => {
           const tr = el('tr');
-          [s.tier, s.name, [...s.must, ...s.should].join(', ') || '—', advRoute(st)[1] + (inSchool(st) && st.grade ? ` (${st.grade}학년)` : ''), taken ? '이수함' : done ? '담음' : '추천']
+          [s.tier, s.name, s.what || '—', [...s.must, ...s.should].join(', ') || '—', advRoute(st)[1] + (inSchool(st) && st.grade ? ` (${st.grade}학년)` : ''), taken ? '이수함' : done ? '담음' : '추천']
             .forEach((v, i) => tr.appendChild(el('td', { text: v, class: i === 0 ? 'kind' : null })));
           tab.appendChild(tr);
         });
@@ -2876,7 +2892,8 @@
 
     /* 6. 탐구 주제 및 설계 — 학과 주제 풀이 있으면 구조화된 설계를 그대로 싣는다 */
     r.appendChild(el('h2', { class: 'page-break', text: '6. 탐구 주제 · 탐구 과정 설계' }));
-    const picked = [...S.selected];
+    /* 리포트에는 10과목까지만 싣는다. 직접 추가한 과목(공동교육과정 등)이 뒤로 밀려 빠지지 않게 앞에 둔다 */
+    const picked = [...S.selected].sort((a, b) => S.manual.includes(b) - S.manual.includes(a));
     let printed = 0;
     const usedR = new Set();
     picked.slice(0, 10).forEach(sub => {
@@ -2892,7 +2909,7 @@
         (t.method || []).forEach(x => ul.appendChild(el('li', { text: x })));
         r.appendChild(ul);
         r.appendChild(el('p', { html:
-          `<b>예상 산출물</b> ${esc(t.output)}<br><b>세특 연결</b> ${esc(t.setuk)}<br><b>심화·확장</b> ${esc(t.extend)}` }));
+          `<b>예상 산출물</b> ${esc(t.output)}<br><b>세특 연결</b> ${esc(t.setuk)}${t.codes ? ` (성취기준 ${esc(t.codes.join(', '))})` : ''}<br><b>심화·확장</b> ${esc(t.extend)}` }));
         return;
       }
       const x = S.research && S.research.subjects && S.research.subjects[sub];

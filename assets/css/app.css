@@ -618,3 +618,22 @@ header{position:relative}
 .advunits{margin:4px 0 6px;padding-left:16px}
 .advunits li{margin:2px 0}
 .advunits b{color:var(--txt)}
+
+/* ---- 로그인 (auth.js) ---- */
+.locked .wrap{display:none}
+.auth-gate{display:flex;justify-content:center;padding-top:6vh}
+.auth-card{width:100%;max-width:430px;padding:28px}
+.auth-card h1{font-size:19px;margin-bottom:10px}
+.auth-card h2{font-size:17px;margin:6px 0}
+.auth-card form{display:grid;gap:12px;margin-top:16px}
+.auth-card .fld{width:100%}
+.auth-card input:not([type=checkbox]){width:100%}
+.auth-card .btn:not(.sm){width:100%}
+.auth-links{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.auth-msg{min-height:1.6em;margin:10px 0;font-size:13.5px;color:var(--sub)}
+.auth-msg.bad{color:var(--bad)} .auth-msg.ok{color:var(--ok)}
+.auth-bar{display:flex;flex-wrap:wrap;justify-content:flex-end;align-items:center;gap:8px;font-size:13px;color:var(--sub);margin-bottom:10px}
+.auth-admin{max-width:900px}
+.auth-admin textarea{width:100%;min-height:90px}
+.auth-admin td .btn{margin:2px}
+.auth-table{overflow-x:auto}

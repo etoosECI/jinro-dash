@@ -8,7 +8,7 @@
   /* 배포 버전 — 올릴 때마다 이 값을 바꾸면 브라우저가 들고 있던 옛 파일을 버린다.
      (index.html의 ?v= 값과 같게 유지할 것. 예전에 새 학과를 올렸는데
       캐시 때문에 화면에 안 나타난 적이 있다.) */
-  const VERSION = '8.4';
+  const VERSION = '8.5';
 
   /* ---------- DOM 헬퍼 ---------- */
   const $ = (sel, root) => (root || document).querySelector(sel);
@@ -87,9 +87,12 @@
     const url = BASE + 'data/' + relPath.split('/').map(encodeURIComponent).join('/') + '?v=' + VERSION;
     let data = null;
     try {
-      const res = await fetch(url, { cache: 'no-cache' });
-      if (!res.ok) throw new Error('HTTP ' + res.status);
-      data = await res.json();
+      if (global.JinroAuth && JinroAuth.enabled) data = await JinroAuth.fetchData(relPath);   // 로그인을 켠 배포
+      else {
+        const res = await fetch(url, { cache: 'no-cache' });
+        if (!res.ok) throw new Error('HTTP ' + res.status);
+        data = await res.json();
+      }
     } catch (e) {
       const local = location.protocol === 'file:';
       banner('err', `데이터를 불러오지 못했습니다: ${relPath}`,

@@ -3271,6 +3271,7 @@
   }
 
   async function boot() {
+    await JinroAuth.ready;                       // 로그인을 켠 배포에서는 허용된 사람만 여기를 지난다
     $$('#steps button').forEach(b => b.onclick = () => go(b.dataset.step));
     $('#mClose').onclick = closeModal;
     $('#modal').onclick = e => { if (e.target.id === 'modal') closeModal(); };

@@ -5,9 +5,9 @@
    =========================================================== */
 (function (global) {
   'use strict';
-  const KEY = 'jinro.profiles.v4';
+  let KEY = 'jinro.profiles.v4';
   const THEME_KEY = 'jinro.theme';
-  const LAST_KEY = 'jinro.lastProfile';
+  let LAST_KEY = 'jinro.lastProfile';
 
   const SYL = ['별빛', '푸른', '하늘', '단단', '고요', '맑은', '너른', '깊은', '새벽', '한결', '바람', '무늬'];
 
@@ -56,8 +56,11 @@
     };
   }
 
+  /* 로그인을 켠 배포: 한 PC를 여럿이 써도 다른 계정의 학생 명단이 보이지 않게 계정별로 나눠 저장한다 */
+  function useAccount(uid) { KEY += '.' + uid; LAST_KEY += '.' + uid; }
+
   const Store = {
-    newId,
+    newId, useAccount,
     list() { return Object.keys(readAll()).sort(); },
     get(id) { return readAll()[id] || null; },
     exists(id) { return !!readAll()[id]; },

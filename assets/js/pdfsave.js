@@ -13,7 +13,7 @@
         — 표가 한 쪽보다 길면 줄(tr) 단위로 쪼개고 머리칸을 다시 얹는다
      ③ 쪽마다 그림으로 떠서 A4 페이지에 얹는다
      ④ 파일로 내려준다
-     표지(.front)는 여백 없이 A4 한 장을 통째로 쓴다
+     표지(.front)는 여백 없이 A4 한 장을 통째로 쓰고, 그 뒷면은 비워 둔다
 
    ★ 전부 브라우저 안에서 끝난다. 리포트 내용이 바깥으로 나가지 않는다.
    ★ 무거운 라이브러리(약 560KB)는 단추를 누른 순간에만 불러온다.
@@ -201,6 +201,7 @@
     /* 표지는 본문 쪽 나누기에 섞지 않고 맨 앞에 따로 둔다 */
     const fronts = [];
     Array.from(report.children).forEach(n => {
+      if (n.classList.contains('front-blank')) return;   // 빈 쪽은 PDF에 바로 넣는다
       if (!n.classList.contains('front')) { place(n.cloneNode(true), 0); return; }
       const pg = makePage(stage);
       pg.classList.add('pdffront');
@@ -239,7 +240,11 @@
         });
         const img = canvas.toDataURL('image/jpeg', 0.92);
         if (i > 0) pdf.addPage();
-        if (isFront) { pdf.addImage(img, 'JPEG', 0, 0, PAGE.w, PAGE.h, undefined, 'FAST'); continue; }
+        if (isFront) {
+          pdf.addImage(img, 'JPEG', 0, 0, PAGE.w, PAGE.h, undefined, 'FAST');
+          pdf.addPage();                          // 표지 뒷면 — 본문은 새 장에서 시작한다
+          continue;
+        }
         /* ★ 가로·세로를 따로 자르면 글씨가 눌린다. 비율은 그대로 두고,
            한 쪽에 안 들어가면 통째로 조금 줄여서 넣는다. */
         let w = BODY_W, h = (canvas.height / canvas.width) * BODY_W;

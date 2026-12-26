@@ -2774,6 +2774,8 @@
       + `<tr><td>학교</td><td>${esc(school ? school.name : '')}</td></tr>`
       + `<tr><td>성명</td><td class="nm">${esc(p.studentName || p.studentKey || '')}</td></tr></tbody></table></div>`;
     r.appendChild(front);
+    /* 표지 뒷면 — 양면 인쇄에서 본문이 새 장에서 시작하도록 비워 둔다 (PDF 저장은 pdfsave.js가 빈 쪽을 넣는다) */
+    r.appendChild(el('div', { class: 'front-blank' }));
 
     const cover = el('div', { class: 'cover' });
     cover.appendChild(el('h1', { text: '진로·선택과목 설계 리포트' }));

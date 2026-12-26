@@ -8,12 +8,14 @@
      ⑤ 라이브러리는 '누른 뒤'에 불려 온다 (첫 화면에서는 안 읽는다)
      ⑥ 표지에 제목·학교·이름이 있고 화면에서는 보이지 않는다
         (인쇄 결과는 /tmp/pdfsave-e2e-print.pdf 로 남으니 첫 장을 눈으로 본다)
+     ⑦ 표지 뒷면(둘째 쪽)만 비어 있다 — pdfinfo·pdftoppm(poppler) 필요
 
    준비: 저장소 루트에서  python3 -m http.server 8899
    실행: node tools/e2e/pdf-save.mjs
 */
 import { chromium } from '/tmp/node_modules/playwright/index.mjs';
 import fs from 'fs';
+import { execFileSync } from 'child_process';
 
 const BASE = 'http://localhost:8899/';
 const OUT = '/tmp/pdfsave-e2e.pdf';
@@ -107,6 +109,20 @@ const size = buf.length;
 const pages = (buf.toString('latin1').match(/\/Type\s*\/Page[^s]/g) || []).length;
 L('파일 크기', (size / 1024 / 1024).toFixed(2) + 'MB ' + (size > 50000 ? '✅' : '❌ 너무 작음'));
 L('쪽 수', pages + '쪽 ' + (pages >= 3 ? '✅' : '❌ 너무 적음'));
+/* 표지 뒷면 — 둘째 쪽만 비어 있어야 한다 */
+const blanks = f => {
+  const n = +/Pages:\s+(\d+)/.exec(execFileSync('pdfinfo', [f]).toString())[1], out = [];
+  for (let i = 1; i <= n; i++) {
+    const px = execFileSync('pdftoppm', ['-r', '20', '-gray', '-f', i, '-l', i, f], { maxBuffer: 1e8 });
+    const body = px.subarray(px.indexOf('255\n') + 4);
+    if (body.every(v => v > 250)) out.push(i);
+  }
+  return out.join(',');
+};
+for (const [k, f] of [['PDF 저장', OUT], ['인쇄', OUT.replace('.pdf', '-print.pdf')]]) {
+  const b = blanks(f);
+  L(k + ' 빈 쪽', b === '2' ? '표지 뒷면만 ✅' : '❌ ' + (b || '없음'));
+}
 L('PDF 서명', buf.slice(0, 5).toString() === '%PDF-' ? '✅' : '❌');
 
 await page.waitForTimeout(800);

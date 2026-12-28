@@ -2955,7 +2955,7 @@
 
     /* 표지 — 화면에는 안 보이고, PDF로 저장하거나 인쇄할 때만 첫 장이 된다 */
     const front = el('div', { class: 'front' });
-    front.innerHTML = '<div class="front-frame"><div class="front-title">진로 설계 리포트</div><table class="front-id"><tbody>'
+    front.innerHTML = '<div class="front-frame"><div class="front-title">고교 진로 설계 리포트</div><table class="front-id"><tbody>'
       + `<tr><td>학교</td><td>${esc(school ? school.name : '')}</td></tr>`
       + `<tr><td>성명</td><td class="nm">${esc(p.studentName || p.studentKey || '')}</td></tr></tbody></table></div>`;
     r.appendChild(front);
@@ -2963,7 +2963,7 @@
     r.appendChild(el('div', { class: 'front-blank' }));
 
     const cover = el('div', { class: 'cover' });
-    cover.appendChild(el('h1', { text: '진로·선택과목 설계 리포트' }));
+    cover.appendChild(el('h1', { text: '고교 진로 설계 리포트' }));
     cover.appendChild(el('div', { class: 'meta', html:
       `${esc(school ? school.name : '학교 미선택')} · ${esc(major ? major.name : '계열 미선택')}<br>` +
       `${p.entryGrade ? p.entryGrade + '학년 진입' : ''} · 작성일 ${todayKST()} · 학생 <span class="idchip">${esc(p.studentName || p.studentKey || '-')}</span>` }));
@@ -3479,7 +3479,7 @@
     $('#printBtn').onclick = () => {
       const name = (S.profile && (S.profile.studentName || S.profile.studentKey)) || '학생';
       const was = document.title;
-      document.title = `진로설계리포트_${name}_${todayKST()}`;   // 저장 창의 기본 파일 이름이 된다
+      document.title = `고교진로설계리포트_${name}_${todayKST()}`;   // 저장 창의 기본 파일 이름이 된다
       banner('info', '인쇄 창에서 PDF로 저장하려면',
         '[대상]/[프린터]를 「PDF로 저장」으로 바꾸고 저장을 누르세요. '
         + '용지는 A4, 여백은 「기본」, 「배경 그래픽」을 켜면 표 색이 그대로 나옵니다. '
@@ -3507,7 +3507,7 @@
       try {
         const file = await PdfSave.save({
           sourceId: 'report',
-          filename: `진로설계리포트_${name}_${todayKST()}`,
+          filename: `고교진로설계리포트_${name}_${todayKST()}`,
           onProgress: (i, n) => { pdfBtn.textContent = `📄 PDF 만드는 중… ${i}/${n}쪽`; },
         });
         banner('info', 'PDF 파일을 저장했습니다.',

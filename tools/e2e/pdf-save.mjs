@@ -2,7 +2,7 @@
 
    확인하는 것
      ① [PDF 파일로 저장]을 누르면 인쇄 창을 거치지 않고 파일이 받아진다
-     ② 파일 이름이 진로설계리포트_<이름>_<날짜>.pdf 이다
+     ② 파일 이름이 고교진로설계리포트_<이름>_<날짜>.pdf 이다
      ③ 쪽이 여러 장으로 제대로 나뉘고, 내용이 담겨 있다
      ④ 단추가 눌린 상태로 남지 않고 원래 글자로 돌아온다
      ⑤ 라이브러리는 '누른 뒤'에 불려 온다 (첫 화면에서는 안 읽는다)
@@ -75,7 +75,7 @@ await page.click('[data-step="report"]'); await page.waitForTimeout(2500);
 const front = page.locator('#report > .front');
 L('화면에서 표지', await front.isVisible() ? '❌ 보임' : '숨김 ✅');
 const ft = await front.evaluate(n => n.textContent);
-L('표지 글', ['진로 설계 리포트', '경기고등학교', '가나다'].every(t => ft.includes(t)) ? '✅' : '❌ ' + ft);
+L('표지 글', ['고교 진로 설계 리포트', '경기고등학교', '가나다'].every(t => ft.includes(t)) ? '✅' : '❌ ' + ft);
 fs.writeFileSync(OUT.replace('.pdf', '-print.pdf'), await page.pdf({ preferCSSPageSize: true, printBackground: true }));
 
 const label = (await page.locator('#pdfBtn').innerText()).trim();
@@ -101,7 +101,7 @@ const secs = ((Date.now() - t0) / 1000).toFixed(1);
 
 await page.waitForTimeout(800);
 const name = (await page.evaluate(() => window.__dl))[0] || file.suggestedFilename();
-L('파일 이름', /^진로설계리포트_.+_\d{4}-\d{2}-\d{2}\.pdf$/.test(name) ? name + ' ✅' : '❌ ' + name);
+L('파일 이름', /^고교진로설계리포트_.+_\d{4}-\d{2}-\d{2}\.pdf$/.test(name) ? name + ' ✅' : '❌ ' + name);
 L('걸린 시간', secs + '초');
 
 const buf = fs.readFileSync(OUT);

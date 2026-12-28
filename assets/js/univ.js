@@ -35,13 +35,14 @@
       next: '직책이 없어도 됩니다. 모둠의 목표를 정하고 끝까지 이끈 경험을 하나 만드세요.' },
   };
   const LABEL = { ach: '학업성취도', achAbs: '학업성취도(성취도만)', majorAch: '전공 관련 교과 성취도', majorAbs: '전공 관련 교과 성취도(성취도만)',
-    trend: '성적의 발전 정도', course: '전공 관련 교과 이수', explore: '진로 탐색 활동' };
+    trend: '성적의 발전 정도', course: '전공 관련 교과 이수', adv: '고급·심화 과목 이수', explore: '진로 탐색 활동' };
   Object.keys(TEXT).forEach(k => { LABEL[k] = TEXT[k].label; });
   const NEXT = {
     ach: '비중이 큰 과목부터 다음 학기 성취를 끌어올리는 것이 먼저입니다.',
     majorAch: '전공 관련 과목의 다음 학기 성취를 우선 관리하세요.',
     trend: '떨어진 과목의 원인을 찾아 다음 학기 회복을 목표로 잡으세요.',
     course: '남은 학기 편제에서 관련 과목을 확보하고, 없으면 공동교육과정을 알아보세요.',
+    adv: '남은 학기에 진로와 맞는 고급·심화 과목을 하나 더하세요. 학교에 없으면 공동교육과정이나 온라인학교로 들을 수 있습니다.',
     explore: '진로활동을 희망 분야의 질문 하나로 좁혀 교과 탐구와 이으세요.',
   };
   Object.keys(TEXT).forEach(k => { NEXT[k] = TEXT[k].next; });
@@ -108,7 +109,31 @@
     return { level: lv, why: `${nm(ks[0])} ${a}등급에서 ${nm(ks[ks.length - 1])} ${b}등급으로 ${Math.abs(d) < step ? '비슷함' : d > 0 ? '올라감' : '내려감'}` };
   }
 
-  /* x = { sections, rows, curr, target, isMajor(subject, area), course, keywords }
+  /* 고급·심화 과목 이수.  a = { done: [{ name, tier, achievement }], planned, open, missed } — app.js 가 만든다
+     고른 것 자체를 좋게 읽되 성적이 받쳐 주어야 강점이다.
+     아직 들을 수 있거나 학교에 없던 학생은 부족함으로 세지 않는다 */
+  function advSignal(a, ach) {
+    if (!a) return { level: null, why: '이수 과목 자료 없음' };
+    const list = l => l.slice(0, 4).join(', ') + (l.length > 4 ? ' 외' : '');
+    const more = [];
+    if (a.planned.length) more.push(`이수 예정: ${list(a.planned)}`);
+    if (a.open.length) more.push(`더 들을 수 있는 과목: ${list(a.open)}`);
+    const tail = more.length ? '. ' + more.join('. ') : '';
+    if (a.done.length) {
+      const theory = a.done.filter(d => d.tier !== '실험·연구');
+      const good = theory.filter(d => !/^[C-E]$/.test(d.achievement || ''));
+      const name = list(a.done.map(d => d.name + (d.achievement ? `(${d.achievement})` : '')));
+      const cap = ach === 0 ? '. 다만 전 교과 성취가 낮아 강점으로는 보지 않음'
+        : !theory.length ? '. 실험·연구 과목이라 고급·심화 이론 과목을 더하면 강점이 됨'
+        : !good.length ? '. 다만 그 과목의 성취도가 낮아 강점으로는 보지 않음' : '';
+      return { level: cap ? 1 : 2, why: `${a.done.length}과목 이수: ${name}${cap}${tail}` };
+    }
+    if (a.planned.length || a.open.length) return { level: null, why: `아직 이수한 과목 없음${tail}` };
+    if (a.missed.length) return { level: 0, why: `학교에 열린 과목을 듣지 않음: ${list(a.missed)}` };
+    return { level: null, why: '이수한 과목 없음. 학교 편제에서도 확인되지 않아 부족함으로 세지 않음' };
+  }
+
+  /* x = { sections, rows, curr, target, isMajor(subject, area), course, adv, keywords }
      course = { need, done, planned, later, notOffered, grade } — app.js 가 편제와 대조해 준다 */
   function signals(x) {
     const cs = cells(x.sections), out = {};
@@ -147,6 +172,7 @@
       if (c.notOffered.length) more.push(`학교 미개설이라 셈에서 뺌: ${c.notOffered.slice(0, 5).join(', ')}`);
       if (more.length) out.course.more = more.join(' · ');
     }
+    out.adv = advSignal(x.adv, out.ach.level);
     Object.keys(out).forEach(k => { out[k].key = k; out[k].label = LABEL[k]; out[k].next = NEXT[k]; });
     return { map: out, cells: cs.length, subjects: rows.length, thin: cs.length < 5 };
   }
@@ -168,7 +194,7 @@
       return { name: a.name, weight: a.weight, items, value: v, level: band(v), read: items.filter(i => i.value != null).length };
     });
     const sum = f => axes.filter(f).reduce((n, a) => n + (a.weight || 0), 0);
-    const res = { univId: u.univId, univ: u.name, trackId: t.trackId, track: t.name, disclosed: t.disclosed, noRank: !!t.noRank, axes };
+    const res = { univId: u.univId, univ: u.name, trackId: t.trackId, track: t.name, disclosed: t.disclosed, noRank: !!t.noRank, note: t.note || '', axes };
     res.strong = sum(a => a.level === 2); res.weak = sum(a => a.level === 0);
     /* 학업성취도를 모르면 어느 대학도 견줄 수 없다 */
     const need = (t.noRank ? sig.map.achAbs : sig.map.ach).level == null;
@@ -183,7 +209,7 @@
     res.pros = all.filter(s => s.level === 2);
     /* 보완은 비중이 큰 요소의 항목부터 */
     res.cons = all.filter(s => s.level === 0);
-    const heavy = s => Math.max(...axes.map(a => (a.items.some(i => i.signals.includes(s)) ? a.weight || 0 : 0)));
+    const heavy = s => ((t.focus || []).includes(s.key) ? 1000 : 0) + Math.max(...axes.map(a => (a.items.some(i => i.signals.includes(s)) ? a.weight || 0 : 0)));
     res.cons.sort((a, b) => heavy(b) - heavy(a)); res.pros.sort((a, b) => heavy(b) - heavy(a));
     return res;
   }

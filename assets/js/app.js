@@ -2784,6 +2784,32 @@
     });
     return c;
   }
+  /* 고급·심화 과목: 들은 것, 들을 것, 아직 들을 수 있는 것, 기회가 지나간 것 */
+  function univAdvanced(rows, grade) {
+    if (!Advanced.data) return null;
+    const key = n => { const s = Advanced.find(n); return Advanced.norm(s ? s.name : n); };
+    const done = new Map();
+    Record.sectionSubjects(S.sections).concat(rows.map(r => r.subject), [...S.taken]).forEach(n => {
+      const tier = n && Advanced.tierOf(n); if (tier && !done.has(Advanced.norm(n))) done.set(Advanced.norm(n), { name: n, tier, achievement: '' });
+    });
+    rows.forEach(r => { const d = done.get(Advanced.norm(r.subject)); if (d && r.achievement) d.achievement = r.achievement; });
+    const had = new Set([...done.values()].map(d => key(d.name)));
+    const planned = [...S.selected].filter(n => Advanced.tierOf(n) && !had.has(key(n))), plan = new Set(planned.map(key));
+    /* 권할 과목은 진로에 맞는 것만. 진로를 고르기 전에는 이수한 과목만 읽는다 */
+    const want = new Set(ctx() ? Advanced.recommend(S.program && S.program.programId, S.major && S.major.majorId).map(s => Advanced.norm(s.name)) : []);
+    const open = [], missed = [], seen = new Set();
+    advancedInSchool().filter(s => s.from === 'plan' && want.has(key(s.name))).forEach(s => {
+      const k = key(s.name); if (had.has(k) || plan.has(k) || seen.has(k)) return; seen.add(k);
+      const last = Math.max(0, ...((S.track && S.track.phases) || []).filter(p => (p.options || []).some(o => key(o.subject) === k)).map(p => Number(p.grade) || 3), Number(s.grade) || 0);
+      (last > grade || !grade ? open : missed).push(s.name);
+    });
+    /* 학교 편제에 없으면 공동교육과정으로 들을 수 있다 (2022 개정 과목 기준, 3학년 기록이 있으면 권하지 않는다) */
+    if (!is2015() && grade < 3) Advanced.recommend(S.program && S.program.programId, S.major && S.major.majorId).forEach(s => {
+      const k = Advanced.norm(s.name);
+      if (want.has(k) && !had.has(k) && !plan.has(k) && !seen.has(k)) open.push(`${s.name}(${noG3() ? '학교 개설 확인, 없으면 ' : ''}공동교육과정)`);
+    });
+    return { done: [...done.values()], planned, open, missed };
+  }
   const GENERIC_KW = /^(사회|문화|국제|정보|과학|수학|국어|영어|자료|도시|언어|기술|시장|기업)$/;
   function univResult() {
     if (!UnivDocs.data || !S.sections) return null;
@@ -2791,8 +2817,9 @@
     const areaKey = a => (/한국사|역사/.test(String(a || '')) ? '사회' : String(a || ''));
     const kws = c ? [...new Set([].concat(c.diagnosisKeywords || [], c.recommendKeywords || [], (S.major && S.major.diagnosisKeywords) || [],
       S.program ? [S.program.name.replace(/(공학과|학과|과)$/, '')] : []))].filter(k => !GENERIC_KW.test(k)) : [];
+    const course = univCourse(rows);
     const sig = UnivDocs.signals({ sections: S.sections, rows, curr: is2015() ? '2015' : '2022', target: !!c,
-      isMajor: (s, a) => !!recLevel(s) || focus.includes(areaKey(a)), course: univCourse(rows), keywords: kws });
+      isMajor: (s, a) => !!recLevel(s) || focus.includes(areaKey(a)), course, adv: univAdvanced(rows, course.grade), keywords: kws });
     return { sig, list: UnivDocs.evaluate(UnivDocs.data, sig) };
   }
   const univTargets = () => (S.profile && S.profile.targetUnivs) || [];
@@ -2815,6 +2842,7 @@
     let h = '';
     list.filter(r => r.univId === u.univId).forEach(r => {
       h += `<p class="axlabel"><b>${esc(u.name)} ${esc(r.track)}</b> <span class="vb ${uTone(r.verdict)}">${UnivDocs.VERDICT[r.verdict]}</span></p>`
+        + (r.note ? `<p class="note">${esc(r.note)}</p>` : '')
         + (r.noRank ? '<p class="note">이 전형은 석차등급을 보지 않아 성취도만으로 읽었습니다.</p>' : '')
         + '<table class="ach-table distT uniD"><thead><tr><th>대학이 보는 항목</th><th>내 학생부</th></tr></thead><tbody>'
         + r.axes.map(a => `<tr><th colspan="2">${esc(a.name)}${a.weight == null ? '' : ` ${a.weight}%`} ${lvTag(a.level)}</th></tr>` + a.items.map(i => '<tr>'
@@ -2826,7 +2854,7 @@
     return h + `<p class="note"><b>2028학년도</b> ${esc(u.plan2028.text)}</p>` + (u.note ? `<p class="note">${esc(u.note)}</p>` : '')
       + `<p class="note">출처: ${link(u.rubric)}${u.rubric.extra ? ', ' + link(u.rubric.extra) : ''} / ${link(u.plan2028)}</p>`;
   }
-  const univBasis = '강점·보통·보완을 가르는 선은 대학 기준이 아니라 이 대시보드가 상담용으로 추정한 것입니다. ‘유리’는 강점인 요소의 비율 합이 50% 이상이고 보완할 요소보다 30%p 이상 클 때(학업성취도가 ‘보완’이면 제외), ‘보완 먼저’는 보완할 요소의 비율 합이 40% 이상이고 강점보다 클 때입니다. 비율을 공개하지 않는 대학은 나누지 않습니다. 글은 관련 표현이 몇 칸에 나오는지로 읽으므로, 내용의 깊이는 근거 문장을 보고 직접 판단해 주세요.';
+  const univBasis = '강점·보통·보완을 가르는 선은 대학 기준이 아니라 이 대시보드가 상담용으로 추정한 것입니다. ‘유리’는 강점인 요소의 비율 합이 50% 이상이고 보완할 요소보다 30%p 이상 클 때(학업성취도가 ‘보완’이면 제외), ‘보완 먼저’는 보완할 요소의 비율 합이 40% 이상이고 강점보다 클 때입니다. 비율을 공개하지 않는 대학은 나누지 않습니다. 글은 관련 표현이 몇 칸에 나오는지로 읽으므로, 내용의 깊이는 근거 문장을 보고 직접 판단해 주세요. 고급·심화 과목은 서울대와 성균관대에서만 따로 읽으며, 이수했고 성적이 받쳐 줄 때 강점으로 봅니다.';
 
   function renderUniv() {
     const box = $('#univBox'); if (!box) return;

@@ -35,7 +35,15 @@ const c = await page.evaluate(() => {
   const neg = UnivDocs.signals({ sections: { behavior: [{ grade: 1, text: '협력하는 태도가 부족하여 노력이 필요함.' }] }, rows: [], curr: '2022' }).map.team.level;
   const ofl = [row('공통국어1', '국어', 3), row('공통수학1', '수학', 3)].map(r => ({ ...r, achievement: 'A' }));
   const khu = run(mk(inq, com), ofl);
-  return { n: D.universities.length, tracks: strong.l.length, strong: strong.v, career: career.v, weak: weak.v, noG: noG.v, low: low.v, noT: noT.v, neg, sig: { strong: strong.sig, career: career.sig, weak: weak.sig },
+  const adv = (a, r = [1, 1, 1, 1], b = inq) => run(mk(b, com), G(r), { adv: { done: [], planned: [], open: [], missed: [], ...a } });
+  const item = (o, u, t, n) => o.l.find(r => r.univId === u && r.trackId === t).axes.flatMap(a => a.items).find(i => i.name.includes(n));
+  const D1 = [{ name: '고급 미적분', tier: '고급', achievement: 'B' }], yes = adv({ done: D1 });
+  const A = { done: yes.sig.adv, low: adv({ done: D1 }, [4, 4, 4, 4]).sig.adv, c: adv({ done: [{ ...D1[0], achievement: 'D' }] }).sig.adv, lab: adv({ done: [{ name: '화학 실험', tier: '실험·연구' }] }).sig.adv,
+    open: adv({ open: ['고급 대수'] }).sig.adv, none: adv({}).sig.adv, missed: adv({ missed: ['고급 대수'] }).sig.adv,
+    first: yes.l.find(r => r.trackId === 'general').pros[0].key, own: item(yes, 'snu', 'general', '고급·심화').signals.length, share: item(yes, 'snu', 'region', '이수한 과목의 특성').signals.length,
+    gain: item(adv({ done: D1 }, [1, 1, 1, 1], flat), 'skku', 'main', '탐구주도성').value - item(adv({}, [1, 1, 1, 1], flat), 'skku', 'main', '탐구주도성').value,
+    only: [...new Set(yes.l.filter(r => r.axes.some(a => a.items.some(i => i.signals.some(s => s.key === 'adv')))).map(r => r.univ))].sort().join() };
+  return { A, n: D.universities.length, tracks: strong.l.length, strong: strong.v, career: career.v, weak: weak.v, noG: noG.v, low: low.v, noT: noT.v, neg, sig: { strong: strong.sig, career: career.sig, weak: weak.sig },
     ach: ['myeon', 'seo'].map(t => khu.l.find(r => r.univId === 'khu' && r.trackId === t).axes[0].items[0].level), open: strong.l.filter(r => r.verdict === 'open').map(r => r.univ) };
 });
 const vals = (o, k) => Object.entries(o).filter(([i]) => !/snu|hanyang/.test(i)).every(([, v]) => v === k);
@@ -46,9 +54,14 @@ ok('진로형 학생은 전형마다 다르게 읽힘', new Set(Object.values(c.
 ok('성취도가 낮으면 글이 좋아도 유리로 읽지 않음', !Object.values(c.low).includes('good'), JSON.stringify(c.low));
 ok('성적이 없으면 보류', vals(c.noG, 'hold'));
 ok('학과가 없어도 고장나지 않음', Object.keys(c.noT).length === c.tracks, JSON.stringify(c.noT));
-ok('비율 비공개 대학은 나누지 않음', c.open.join() === '서울대,한양대');
+ok('비율 비공개 대학은 나누지 않음', c.open.join() === '서울대,서울대,한양대');
 ok('부정적인 문장은 근거에서 뺌', c.neg === 0);
 ok('경희대 서류형은 등급 없이 성취도로 읽음', c.ach[0] === 0 && c.ach[1] === 2, c.ach.join('/'));
+
+ok('고급 과목 이수는 강점, 성적이 낮으면 보통까지만', c.A.done === 2 && c.A.low === 1 && c.A.c === 1 && c.A.lab === 1, JSON.stringify(c.A));
+ok('아직 들을 수 있거나 학교에 없으면 부족함이 아님', c.A.open === null && c.A.none === null && c.A.missed === 0);
+ok('서울대 일반전형은 따로, 지역균형은 함께 읽음', c.A.first === 'adv' && c.A.own === 1 && c.A.share === 2);
+ok('성균관대 탐구주도성이 올라감, 두 대학에만 적용', c.A.gain > 0 && c.A.only === '서울대,성균관대');
 
 /* ② 화면 */
 await page.click('#entrySeg button[data-entry="3"]');
@@ -73,7 +86,7 @@ await page.fill('#recText', `창의적 체험활동상황
 await page.click('#analyzeBtn'); await page.waitForTimeout(900);
 ok('성적·학과가 없다는 안내', /교과 성적을 넣어야/.test(await page.innerText('#univBox')) && /희망 계열·학과를 고르고/.test(await page.innerText('#univBox')));
 await page.evaluate(() => { const r = (g, s, area, subject, rank) => ({ grade: g, semester: s, area, subject, rank, credits: 4, achievement: 'ABCDE'[rank - 1], rawScore: 90, mean: 65, dist: null, takers: 300, stdev: null });
-  JinroHost.S.grades = { source: '보기', at: '', rows: [r(1, 1, '국어', '공통국어1', 3), r(1, 1, '수학', '공통수학1', 2), r(1, 1, '영어', '공통영어1', 3), r(1, 1, '과학', '통합과학1', 1), r(2, 1, '수학', '대수', 1), r(2, 1, '과학', '물리학', 1), r(2, 1, '국어', '문학', 3)] }; });
+  JinroHost.S.grades = { source: '보기', at: '', rows: [r(1, 1, '국어', '공통국어1', 3), r(1, 1, '수학', '공통수학1', 2), r(1, 1, '영어', '공통영어1', 3), r(1, 1, '과학', '통합과학1', 1), r(2, 1, '수학', '대수', 1), r(2, 1, '과학', '물리학', 1), r(2, 1, '국어', '문학', 3), r(2, 1, '수학', '고급 대수', 2)] }; });
 await page.click('#toMajorFromRecord');
 await page.click('#fields .field[data-id="eng"]'); await page.waitForTimeout(500);
 await page.click('#progGrid .progcard:not(.soon)'); await page.waitForTimeout(700);
@@ -85,6 +98,15 @@ await page.click('#univBox .udet summary');
 ok('근거 문장', /“[^”]+” \([^)]*(세특|활동|종합의견)\)/.test(await page.innerText('#univBox .udet')));
 await page.click('#univBox .upick button[data-u="khu"]'); await page.click('#univBox .upick button[data-u="cau"]');
 ok('목표 대학 펼치기', await page.locator('#univBox .uout .diag-card').count() === 2);
+await page.click('#univBox .upick button[data-u="khu"]'); await page.click('#univBox .upick button[data-u="cau"]');
+await page.click('#univBox .upick button[data-u="snu"]'); await page.click('#univBox .upick button[data-u="skku"]');
+const pick = await page.innerText('#univBox .uout');
+ok('서울대 두 전형과 이수한 고급 과목이 보임', /서울대 일반전형/.test(pick) && /서울대 지역균형전형/.test(pick) && /1과목 이수: 고급 대수\(B\)/.test(pick), (pick.match(/고급·심화 과목 이수:.*/) || [''])[0]);
+ok('긴 설명이 표 밖으로 잘리지 않음', await page.evaluate(() => [...document.querySelectorAll('#univBox .uout .diag-card')].every(e => e.scrollWidth <= e.clientWidth + 1)));
+await page.waitForTimeout(300);
+await page.locator('#univBox .uout').screenshot({ style: '#banners{display:none!important}', path: '/tmp/shots/univ-adv.png' });
+await page.click('#univBox .upick button[data-u="snu"]'); await page.click('#univBox .upick button[data-u="skku"]');
+await page.click('#univBox .upick button[data-u="khu"]'); await page.click('#univBox .upick button[data-u="cau"]');
 await page.locator('#univBox').screenshot({ path: '/tmp/shots/univ.png' });
 
 /* ④ 리포트 */

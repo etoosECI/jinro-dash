@@ -38,7 +38,10 @@ const c = await page.evaluate(() => {
   const adv = (a, r = [1, 1, 1, 1], b = inq) => run(mk(b, com), G(r), { adv: { done: [], planned: [], open: [], missed: [], ...a } });
   const item = (o, u, t, n) => o.l.find(r => r.univId === u && r.trackId === t).axes.flatMap(a => a.items).find(i => i.name.includes(n));
   const D1 = [{ name: '고급 미적분', tier: '고급', achievement: 'B' }], yes = adv({ done: D1 });
-  const A = { done: yes.sig.adv, low: adv({ done: D1 }, [4, 4, 4, 4]).sig.adv, c: adv({ done: [{ ...D1[0], achievement: 'D' }] }).sig.adv, lab: adv({ done: [{ name: '화학 실험', tier: '실험·연구' }] }).sig.adv,
+  const deepText = '1학년 탐구에서 다룬 감쇠 진동을 고급 미적분의 미분방정식으로 다시 분석하고 후속 실험으로 검증함.';
+  const deep = adv({ done: [{ ...D1[0], text: deepText }] }), axis = (o, t) => o.l.find(r => r.trackId === t).axes[0].value;
+  const A = { done: yes.sig.adv, deep: deep.sig.adv, plain: adv({ done: [{ ...D1[0], text: '개념을 이해하고 문제를 풂. 발표에 참여함.' }] }).sig.adv, cDeep: adv({ done: [{ ...D1[0], achievement: 'C', text: deepText }] }).sig.adv,
+    up: ['general', 'region'].map(t => [adv({}, [2, 2, 2, 2], flat), adv({ done: D1 }, [2, 2, 2, 2], flat), adv({ done: [{ ...D1[0], text: deepText }] }, [2, 2, 2, 2], flat), adv({ done: [{ ...D1[0], achievement: 'C' }] }, [2, 2, 2, 2], flat)].map(o => axis(o, t))), low: adv({ done: D1 }, [4, 4, 4, 4]).sig.adv, c: adv({ done: [{ ...D1[0], achievement: 'D' }] }).sig.adv, lab: adv({ done: [{ name: '화학 실험', tier: '실험·연구' }] }).sig.adv,
     open: adv({ open: ['고급 대수'] }).sig.adv, none: adv({}).sig.adv, missed: adv({ missed: ['고급 대수'] }).sig.adv,
     first: yes.l.find(r => r.trackId === 'general').pros[0].key, own: item(yes, 'snu', 'general', '고급·심화').signals.length, share: item(yes, 'snu', 'region', '이수한 과목의 특성').signals.length,
     gain: item(adv({ done: D1 }, [1, 1, 1, 1], flat), 'skku', 'main', '탐구주도성').value - item(adv({}, [1, 1, 1, 1], flat), 'skku', 'main', '탐구주도성').value,
@@ -58,7 +61,8 @@ ok('비율 비공개 대학은 나누지 않음', c.open.join() === '서울대,�
 ok('부정적인 문장은 근거에서 뺌', c.neg === 0);
 ok('경희대 서류형은 등급 없이 성취도로 읽음', c.ach[0] === 0 && c.ach[1] === 2, c.ach.join('/'));
 
-ok('고급 과목 이수는 강점, 성적이 낮으면 보통까지만', c.A.done === 2 && c.A.low === 1 && c.A.c === 1 && c.A.lab === 1, JSON.stringify(c.A));
+ok('고급 과목 이수는 가산, 이전 탐구를 이은 세특이면 강점, C 이하는 보통', c.A.done === 1 && c.A.deep === 2 && c.A.plain === 1 && c.A.cDeep === 1 && c.A.low === 1 && c.A.c === 1 && c.A.lab === 1, JSON.stringify(c.A));
+ok('이수 < 깊은 세특 순으로 올라가고 C 이하는 그대로, 일반전형이 더 크게', c.A.up.every(([n, t, d, l]) => t > n && d > t && l === n) && c.A.up[0][1] - c.A.up[0][0] > c.A.up[1][1] - c.A.up[1][0], JSON.stringify(c.A.up));
 ok('아직 들을 수 있거나 학교에 없으면 부족함이 아님', c.A.open === null && c.A.none === null && c.A.missed === 0);
 ok('서울대 일반전형은 따로, 지역균형은 함께 읽음', c.A.first === 'adv' && c.A.own === 1 && c.A.share === 2);
 ok('성균관대 탐구주도성이 올라감, 두 대학에만 적용', c.A.gain > 0 && c.A.only === '서울대,성균관대');
@@ -79,6 +83,7 @@ await page.fill('#recText', `창의적 체험활동상황
 (2학년) (1학기)
 「물리학」 단진자의 주기를 측정하는 실험을 설계하고 오차의 원인을 분석함. 결과의 한계를 보완하여 다시 실험함.
 「대수」 지수함수로 냉각 과정을 모델링하고 스스로 자료를 찾아 검증함.
+「고급 대수」 1학년 때 탐구한 냉각 모델을 행렬의 고윳값으로 다시 분석하고 후속 탐구로 오차를 검증함.
 「문학」 작품 속 갈등을 다른 관점에서 해석하고 근거를 들어 토론함.
 행동특성 및 종합의견
 1 성실하고 배려심이 깊어 친구에게 수학 문제를 설명해 줌.
@@ -108,6 +113,13 @@ await page.locator('#univBox .uout').screenshot({ style: '#banners{display:none!
 await page.click('#univBox .upick button[data-u="snu"]'); await page.click('#univBox .upick button[data-u="skku"]');
 await page.click('#univBox .upick button[data-u="khu"]'); await page.click('#univBox .upick button[data-u="cau"]');
 await page.locator('#univBox').screenshot({ path: '/tmp/shots/univ.png' });
+
+await page.evaluate(() => { JinroHost.S.sections.setuk.find(s => s.subject === '고급 대수').text = '행렬의 고윳값을 이해하고 문제를 풂.'; });
+await page.click('#steps button[data-step="major"]'); await page.click('#steps button[data-step="record"]'); await page.waitForTimeout(400);
+await page.click('#univBox .upick button[data-u="snu"]');
+ok('세특에 깊이가 없으면 가산으로 표시', /가산\s*고급·심화 과목 이수: 1과목 이수: 고급 대수\(B\)/.test(await page.innerText('#univBox .uout')));
+await page.locator('#univBox .uout .diag-card').filter({ hasText: '서울대 일반전형' }).screenshot({ path: '/tmp/shots/univ-plus.png', style: '#banners{display:none!important}' });
+await page.click('#univBox .upick button[data-u="snu"]');
 
 /* ④ 리포트 */
 await page.click('#steps button[data-step="report"]'); await page.waitForTimeout(1200);

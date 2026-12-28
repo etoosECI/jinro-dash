@@ -109,9 +109,17 @@
     return { level: lv, why: `${nm(ks[0])} ${a}등급에서 ${nm(ks[ks.length - 1])} ${b}등급으로 ${Math.abs(d) < step ? '비슷함' : d > 0 ? '올라감' : '내려감'}` };
   }
 
-  /* 고급·심화 과목 이수.  a = { done: [{ name, tier, achievement }], planned, open, missed } — app.js 가 만든다
-     고른 것 자체를 좋게 읽되 성적이 받쳐 주어야 강점이다.
+  /* 고급·심화 과목 이수.  a = { done: [{ name, tier, achievement, text(세특) }], planned, open, missed } — app.js 가 만든다
+     이수한 것은 '가산'이다. 그 과목 세특이 이전 탐구의 깊이를 더하면 강점으로 올린다.
+     전 교과 성취가 낮거나 그 과목 성취도가 C 이하면 더하지 않고 보통으로 둔다.
      아직 들을 수 있거나 학교에 없던 학생은 부족함으로 세지 않는다 */
+  const PLUS = { taken: .3, deep: .6 };                  // 요소 점수(0~2)에 더하는 값
+  const DEEPER = /(이전|앞선|앞서|지난|기존|전 ?학년|[12]학년 ?(때|에서)?)[^.]{0,20}(탐구|실험|연구|활동|주제|보고서)/;
+  function deeper(text) {
+    const l = sentences(text).filter(s => !NEG.test(s));
+    if (!l.some(s => TEXT.inquiry.re.test(s))) return null;
+    return l.find(s => DEEPER.test(s)) || l.find(s => TEXT.depth.re.test(s)) || null;
+  }
   function advSignal(a, ach) {
     if (!a) return { level: null, why: '이수 과목 자료 없음' };
     const list = l => l.slice(0, 4).join(', ') + (l.length > 4 ? ' 외' : '');
@@ -123,10 +131,13 @@
       const theory = a.done.filter(d => d.tier !== '실험·연구');
       const good = theory.filter(d => !/^[C-E]$/.test(d.achievement || ''));
       const name = list(a.done.map(d => d.name + (d.achievement ? `(${d.achievement})` : '')));
-      const cap = ach === 0 ? '. 다만 전 교과 성취가 낮아 강점으로는 보지 않음'
-        : !theory.length ? '. 실험·연구 과목이라 고급·심화 이론 과목을 더하면 강점이 됨'
-        : !good.length ? '. 다만 그 과목의 성취도가 낮아 강점으로는 보지 않음' : '';
-      return { level: cap ? 1 : 2, why: `${a.done.length}과목 이수: ${name}${cap}${tail}` };
+      const cap = ach === 0 ? '. 다만 전 교과 성취가 낮아 더하지 않음'
+        : !theory.length ? '. 실험·연구 과목이라 고급·심화 이론 과목을 더하면 가산됨'
+        : !good.length ? '. 다만 그 과목의 성취도가 C 이하라 더하지 않음' : '';
+      if (cap) return { level: 1, why: `${a.done.length}과목 이수: ${name}${cap}${tail}` };
+      const d = good.map(x => ({ x, s: deeper(x.text) })).find(o => o.s);
+      return d ? { level: 2, plus: PLUS.deep, why: `${a.done.length}과목 이수: ${name}. ${d.x.name} 세특에 이전 탐구를 깊게 이은 서술이 있음${tail}`, quote: { text: clip(d.s), where: d.x.name + ' 세특' } }
+        : { level: 1, plus: PLUS.taken, why: `${a.done.length}과목 이수: ${name}. 세특에 이전 탐구를 깊게 이은 내용이 담기면 강점으로 올라감${tail}` };
     }
     if (a.planned.length || a.open.length) return { level: null, why: `아직 이수한 과목 없음${tail}` };
     if (a.missed.length) return { level: 0, why: `학교에 열린 과목을 듣지 않음: ${list(a.missed)}` };
@@ -186,11 +197,13 @@
     const axes = t.axes.map(a => {
       const items = a.items.map(i => {
         const sg = i.sig.map(k => sig.map[t.noRank && swap[k] ? swap[k] : k]).filter(s => !(t.noRank && s.key === 'trend'));
-        const v = mean(sg.map(s => s.level));
-        return { name: i.name, weight: i.weight, key: !!i.key, signals: sg, value: v, level: band(v) };
+        /* 고급·심화 과목은 이수했으면 평균에 넣지 않고 얹는다. 그 항목뿐이면 요소 전체에 얹는다(서울대 일반전형) */
+        const adv = sg.find(s => s.key === 'adv' && s.level > 0), plus = (adv && adv.plus) || 0;
+        const m = mean(sg.filter(s => s !== adv).map(s => s.level)), v = m == null ? null : Math.min(2, m + plus);
+        return { up: m == null ? plus : 0, name: i.name, weight: i.weight, key: !!i.key, signals: sg, value: v, level: band(v) };
       });
       const w = items.every(i => i.weight != null) ? items.map(i => i.weight) : null;
-      const v = mean(items.map(i => i.value), w);
+      const base = mean(items.map(i => i.value), w), v = base == null ? null : Math.min(2, base + items.reduce((n, i) => n + i.up, 0));
       return { name: a.name, weight: a.weight, items, value: v, level: band(v), read: items.filter(i => i.value != null).length };
     });
     const sum = f => axes.filter(f).reduce((n, a) => n + (a.weight || 0), 0);
@@ -206,7 +219,7 @@
       : res.weak >= 40 && res.weak > res.strong ? 'fix' : 'mid';
     const all = [];
     axes.forEach(a => a.items.forEach(i => i.signals.forEach(s => { if (!all.includes(s)) all.push(s); })));
-    res.pros = all.filter(s => s.level === 2);
+    res.pros = all.filter(s => s.level === 2 || s.plus);
     /* 보완은 비중이 큰 요소의 항목부터 */
     res.cons = all.filter(s => s.level === 0);
     const heavy = s => ((t.focus || []).includes(s.key) ? 1000 : 0) + Math.max(...axes.map(a => (a.items.some(i => i.signals.includes(s)) ? a.weight || 0 : 0)));

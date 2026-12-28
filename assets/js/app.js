@@ -2790,7 +2790,8 @@
     const key = n => { const s = Advanced.find(n); return Advanced.norm(s ? s.name : n); };
     const done = new Map();
     Record.sectionSubjects(S.sections).concat(rows.map(r => r.subject), [...S.taken]).forEach(n => {
-      const tier = n && Advanced.tierOf(n); if (tier && !done.has(Advanced.norm(n))) done.set(Advanced.norm(n), { name: n, tier, achievement: '' });
+      const tier = n && Advanced.tierOf(n); if (tier && !done.has(Advanced.norm(n))) done.set(Advanced.norm(n), { name: n, tier, achievement: '',
+        text: ((S.sections && S.sections.setuk) || []).filter(x => Advanced.norm(x.subject) === Advanced.norm(n)).map(x => x.text).join(' ') });
     });
     rows.forEach(r => { const d = done.get(Advanced.norm(r.subject)); if (d && r.achievement) d.achievement = r.achievement; });
     const had = new Set([...done.values()].map(d => key(d.name)));
@@ -2825,6 +2826,7 @@
   const univTargets = () => (S.profile && S.profile.targetUnivs) || [];
   const uTone = v => ({ good: 'good', mid: 'same', fix: 'bad', open: 'more', hold: 'more' }[v]);
   const lvTag = l => (l == null ? '<span class="vb">자료 없음</span>' : `<span class="vb ${['bad', 'same', 'good'][l]}">${UnivDocs.LEVEL[l]}</span>`);
+  const sTag = s => (s.plus && s.level === 1 ? '<span class="vb good">가산</span>' : lvTag(s.level));
   const univOf = id => UnivDocs.data.universities.find(u => u.univId === id);
   function univSummary(r) {
     const nm = l => l.slice(0, 3).map(s => s.label).join(', ');
@@ -2847,14 +2849,14 @@
         + '<table class="ach-table distT uniD"><thead><tr><th>대학이 보는 항목</th><th>내 학생부</th></tr></thead><tbody>'
         + r.axes.map(a => `<tr><th colspan="2">${esc(a.name)}${a.weight == null ? '' : ` ${a.weight}%`} ${lvTag(a.level)}</th></tr>` + a.items.map(i => '<tr>'
           + `<td>${i.key ? '◎ ' : ''}${esc(i.name)}${i.weight == null ? '' : ` <b>${i.weight}%</b>`}</td>`
-          + `<td>${i.signals.length ? i.signals.map(s => `<div class="uax">${lvTag(s.level)} ${esc(s.label)}: ${esc(s.why)}</div>`).join('') : '<span class="note">글만으로 읽기 어려워 상담에서 직접 확인해야 합니다.</span>'}</td></tr>`).join('')).join('')
+          + `<td>${i.signals.length ? i.signals.map(s => `<div class="uax">${sTag(s)} ${esc(s.label)}: ${esc(s.why)}</div>`).join('') : '<span class="note">글만으로 읽기 어려워 상담에서 직접 확인해야 합니다.</span>'}</td></tr>`).join('')).join('')
         + '</tbody></table>';
       if (r.cons.length) h += '<ul class="note">' + r.cons.slice(0, 3).map(s => `<li><b>${esc(s.label)}</b> ${esc(s.next)}</li>`).join('') + '</ul>';
     });
     return h + `<p class="note"><b>2028학년도</b> ${esc(u.plan2028.text)}</p>` + (u.note ? `<p class="note">${esc(u.note)}</p>` : '')
       + `<p class="note">출처: ${link(u.rubric)}${u.rubric.extra ? ', ' + link(u.rubric.extra) : ''} / ${link(u.plan2028)}</p>`;
   }
-  const univBasis = '강점·보통·보완을 가르는 선은 대학 기준이 아니라 이 대시보드가 상담용으로 추정한 것입니다. ‘유리’는 강점인 요소의 비율 합이 50% 이상이고 보완할 요소보다 30%p 이상 클 때(학업성취도가 ‘보완’이면 제외), ‘보완 먼저’는 보완할 요소의 비율 합이 40% 이상이고 강점보다 클 때입니다. 비율을 공개하지 않는 대학은 나누지 않습니다. 글은 관련 표현이 몇 칸에 나오는지로 읽으므로, 내용의 깊이는 근거 문장을 보고 직접 판단해 주세요. 고급·심화 과목은 서울대와 성균관대에서만 따로 읽으며, 이수했고 성적이 받쳐 줄 때 강점으로 봅니다.';
+  const univBasis = '강점·보통·보완을 가르는 선은 대학 기준이 아니라 이 대시보드가 상담용으로 추정한 것입니다. ‘유리’는 강점인 요소의 비율 합이 50% 이상이고 보완할 요소보다 30%p 이상 클 때(학업성취도가 ‘보완’이면 제외), ‘보완 먼저’는 보완할 요소의 비율 합이 40% 이상이고 강점보다 클 때입니다. 비율을 공개하지 않는 대학은 나누지 않습니다. 글은 관련 표현이 몇 칸에 나오는지로 읽으므로, 내용의 깊이는 근거 문장을 보고 직접 판단해 주세요. 고급·심화 과목은 서울대와 성균관대에서만 따로 읽으며, 이수하면 평가요소에 가산합니다. 그 과목의 세특에 이전 탐구를 깊게 이은 서술이 있으면 강점으로 올리고, 성취도가 C 이하이거나 전 교과 성취가 낮으면 더하지 않고 보통으로 둡니다.';
 
   function renderUniv() {
     const box = $('#univBox'); if (!box) return;
@@ -2869,7 +2871,7 @@
       + (miss.length ? `<div class="banner warn" style="margin:10px 0"><div>${miss.map(esc).join('<br>')}</div></div>` : '')
       + `<div style="overflow:auto">${univSumTable(list, 'ach-table distT')}</div><p class="note" style="margin-top:8px">${esc(univBasis)}</p>`
       + '<details class="udet"><summary>내 학생부에서 읽은 항목과 근거 문장</summary>'
-      + UnivDocs.SIGNALS.map(k => sig.map[k]).map(s => `<div class="evd${s.level === 0 ? ' gap' : ''}">${lvTag(s.level)} <b>${esc(s.label)}</b> ${esc(s.why)}${s.more ? `<br>${esc(s.more)}` : ''}${s.quote ? `<span class="q">“${esc(s.quote.text)}” (${esc(s.quote.where)})</span>` : ''}</div>`).join('') + '</details>'
+      + UnivDocs.SIGNALS.map(k => sig.map[k]).map(s => `<div class="evd${s.level === 0 ? ' gap' : ''}">${sTag(s)} <b>${esc(s.label)}</b> ${esc(s.why)}${s.more ? `<br>${esc(s.more)}` : ''}${s.quote ? `<span class="q">“${esc(s.quote.text)}” (${esc(s.quote.where)})</span>` : ''}</div>`).join('') + '</details>'
       + '<div class="sec-title" style="margin-top:20px">목표 대학 자세히 보기</div><p class="note">누른 대학은 항목별 해석이 펼쳐지고 리포트에도 실립니다.</p><div class="upick"></div><div class="uout"></div>';
     box.innerHTML = h;
     const pick = box.querySelector('.upick'), out = box.querySelector('.uout');

@@ -1,0 +1,1552 @@
+{
+ "schemaVersion": "1.0",
+ "checkedAt": "2026-12-28",
+ "about": "대학이 공개한 서류평가 요소와 비율에 내 학생부를 대어 보고, 강점과 약점이 어디에 놓이는지 보여 줍니다. 합격 가능성은 판단하지 않습니다.",
+ "yearNote": "서류평가 비율은 2027학년도 자료입니다. 2028학년도 시행계획에는 전형 방법만 있고 비율이 없는 대학이 대부분이라, 바뀐 전형은 대학마다 따로 적었습니다. 2028학년도 모집요강이 나오면 새 기준으로 바꿉니다.",
+ "universities": [
+  {
+   "univId": "snu",
+   "name": "서울대",
+   "rubric": {
+    "year": 2027,
+    "title": "2027학년도 수시모집 안내",
+    "page": "16, 22쪽",
+    "url": "https://admission.snu.ac.kr/webdata/admission/files/2027susi.pdf"
+   },
+   "plan2028": {
+    "text": "지역균형전형은 서류로 3배수, 일반전형은 서류로 2배수를 뽑은 뒤 면접을 봅니다. 서류평가 항목은 시행계획에 따로 적혀 있지 않습니다.",
+    "title": "2028학년도 대학입학전형 시행계획",
+    "page": "7~11쪽",
+    "url": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%EC%84%9C%EC%9A%B8%EB%8C%80%ED%95%99%EA%B5%90/%EC%84%9C%EC%9A%B8%EB%8C%80%ED%95%99%EA%B5%90_2028%ED%95%99%EB%85%84%EB%8F%84_%EB%8C%80%ED%95%99%EC%9E%85%ED%95%99%EC%A0%84%ED%98%95%EA%B3%84%ED%9A%8D.pdf"
+   },
+   "note": "항목별 비율을 공개하지 않습니다. 다수의 평가자가 여러 단계로 종합평가합니다. 학교 여건까지 넣은 분석은 ⑦ 서울대 배출 분석에 있습니다.",
+   "tracks": [
+    {
+     "trackId": "main",
+     "name": "지역균형·일반전형",
+     "disclosed": false,
+     "axes": [
+      {
+       "name": "학업역량",
+       "weight": null,
+       "items": [
+        {
+         "name": "교과 학습활동의 성취수준",
+         "sig": [
+          "ach"
+         ]
+        },
+        {
+         "name": "이수한 과목의 특성과 학업 수행 내용",
+         "sig": [
+          "inquiry"
+         ]
+        }
+       ]
+      },
+      {
+       "name": "학업태도",
+       "weight": null,
+       "items": [
+        {
+         "name": "지적 호기심·학업에 대한 열정",
+         "sig": [
+          "attitude"
+         ]
+        },
+        {
+         "name": "적극성·주도성",
+         "sig": [
+          "self"
+         ]
+        },
+        {
+         "name": "논리력·과제수행능력",
+         "sig": [
+          "solve"
+         ]
+        }
+       ]
+      },
+      {
+       "name": "학업 외 소양",
+       "weight": null,
+       "items": [
+        {
+         "name": "리더십",
+         "sig": [
+          "lead"
+         ]
+        },
+        {
+         "name": "공동체 의식·사회적 기여",
+         "sig": [
+          "team",
+          "care"
+         ]
+        },
+        {
+         "name": "책임감",
+         "sig": [
+          "sincere"
+         ]
+        }
+       ]
+      },
+      {
+       "name": "교육환경 안에서의 교과 이수",
+       "weight": null,
+       "items": [
+        {
+         "name": "전 교과의 충실한 이수, 전공 연계 과목 이수",
+         "sig": [
+          "course"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "univId": "yonsei",
+   "name": "연세대",
+   "rubric": {
+    "year": 2027,
+    "title": "2027학년도 수시모집요강",
+    "page": "60~63쪽",
+    "url": "https://admission.yonsei.ac.kr/seoul/upload/guide/20260529204109T8NZNJ.PDF"
+   },
+   "plan2028": {
+    "text": "종합인재형(서류 70%·면접 30%, 수능최저 있음, 일부 제외)과 탐구인재형(서류 60%·면접 40%, 수능최저 없음)으로 바뀝니다. 서류평가 비율은 2028학년도 모집요강에서 확인해야 합니다.",
+    "title": "2028학년도 입학전형 시행계획",
+    "page": "14~16쪽",
+    "url": "https://www2.yonsei.ac.kr/entrance/plan/2028_plan.pdf"
+   },
+   "note": "학업역량과 진로역량은 묶어서 70%이며, 둘 사이의 비율은 공개하지 않습니다.",
+   "tracks": [
+    {
+     "trackId": "main",
+     "name": "학생부종합 공통",
+     "disclosed": true,
+     "axes": [
+      {
+       "name": "종합평가Ⅰ (학업역량·진로역량)",
+       "weight": 70,
+       "items": [
+        {
+         "name": "학업성취도",
+         "sig": [
+          "ach"
+         ]
+        },
+        {
+         "name": "학업태도",
+         "sig": [
+          "attitude"
+         ]
+        },
+        {
+         "name": "탐구력",
+         "sig": [
+          "inquiry"
+         ]
+        },
+        {
+         "name": "전공(계열) 관련 교과 이수 노력",
+         "sig": [
+          "course"
+         ]
+        },
+        {
+         "name": "전공(계열) 관련 교과 성취도",
+         "sig": [
+          "majorAch"
+         ]
+        },
+        {
+         "name": "진로 탐색 활동과 경험",
+         "sig": [
+          "explore"
+         ]
+        }
+       ]
+      },
+      {
+       "name": "종합평가Ⅱ (공동체역량)",
+       "weight": 30,
+       "items": [
+        {
+         "name": "협업과 소통능력",
+         "sig": [
+          "team"
+         ]
+        },
+        {
+         "name": "나눔과 배려",
+         "sig": [
+          "care"
+         ]
+        },
+        {
+         "name": "성실성과 규칙준수",
+         "sig": [
+          "sincere"
+         ]
+        },
+        {
+         "name": "리더십",
+         "sig": [
+          "lead"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "univId": "korea",
+   "name": "고려대",
+   "rubric": {
+    "year": 2027,
+    "title": "2027학년도 수시모집요강",
+    "page": "28~29쪽",
+    "url": "https://oku.korea.ac.kr/attach/202610/1792973469910_0.pdf"
+   },
+   "plan2028": {
+    "text": "학업우수전형은 1단계 서류 100% 뒤 서류 80%·면접 20%로 뽑고 수능최저가 있습니다. 계열적합전형은 면접 없이 서류 100%로 뽑고 수능최저가 없습니다. 서류평가 비율은 시행계획에 없습니다.",
+    "title": "2028학년도 입학전형시행계획",
+    "page": "13~14쪽",
+    "url": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%EA%B3%A0%EB%A0%A4%EB%8C%80%ED%95%99%EA%B5%90/%EA%B3%A0%EB%A0%A4%EB%8C%80%ED%95%99%EA%B5%90_2028%ED%95%99%EB%85%84%EB%8F%84_%EB%8C%80%ED%95%99%EC%9E%85%ED%95%99%EC%A0%84%ED%98%95%EA%B3%84%ED%9A%8D.pdf"
+   },
+   "note": "",
+   "tracks": [
+    {
+     "trackId": "hak",
+     "name": "학업우수전형",
+     "disclosed": true,
+     "axes": [
+      {
+       "name": "학업역량",
+       "weight": 50,
+       "items": [
+        {
+         "name": "학업성취도",
+         "sig": [
+          "ach"
+         ]
+        },
+        {
+         "name": "학업의지",
+         "sig": [
+          "attitude"
+         ]
+        }
+       ]
+      },
+      {
+       "name": "자기계발역량",
+       "weight": 30,
+       "items": [
+        {
+         "name": "계열 관련 역량",
+         "sig": [
+          "course",
+          "explore"
+         ]
+        },
+        {
+         "name": "탐구력",
+         "sig": [
+          "inquiry"
+         ]
+        }
+       ]
+      },
+      {
+       "name": "공동체역량",
+       "weight": 20,
+       "items": [
+        {
+         "name": "규칙준수",
+         "sig": [
+          "sincere"
+         ]
+        },
+        {
+         "name": "나눔과 배려",
+         "sig": [
+          "care"
+         ]
+        },
+        {
+         "name": "리더십",
+         "sig": [
+          "lead"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "trackId": "gye",
+     "name": "계열적합전형",
+     "disclosed": true,
+     "axes": [
+      {
+       "name": "학업역량",
+       "weight": 40,
+       "items": [
+        {
+         "name": "학업성취도",
+         "sig": [
+          "ach"
+         ]
+        },
+        {
+         "name": "학업의지",
+         "sig": [
+          "attitude"
+         ]
+        }
+       ]
+      },
+      {
+       "name": "자기계발역량",
+       "weight": 40,
+       "items": [
+        {
+         "name": "계열 관련 역량",
+         "sig": [
+          "course",
+          "explore"
+         ]
+        },
+        {
+         "name": "탐구력",
+         "sig": [
+          "inquiry"
+         ]
+        }
+       ]
+      },
+      {
+       "name": "공동체역량",
+       "weight": 20,
+       "items": [
+        {
+         "name": "규칙준수",
+         "sig": [
+          "sincere"
+         ]
+        },
+        {
+         "name": "나눔과 배려",
+         "sig": [
+          "care"
+         ]
+        },
+        {
+         "name": "리더십",
+         "sig": [
+          "lead"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "univId": "skku",
+   "name": "성균관대",
+   "rubric": {
+    "year": 2027,
+    "title": "2027학년도 수시모집 요강",
+    "page": "70~71쪽",
+    "url": "https://admission.skku.edu/upload/guide/20260813104526BBPE44.pdf"
+   },
+   "plan2028": {
+    "text": "융합인재(수능최저 있음)와 탐구인재(수능최저 없음)는 학생부 100%, 성균인재·과학인재는 2단계에서 학생부 70%·면접 30%입니다. 학생부 평가 비율은 시행계획에 없습니다.",
+    "title": "2028학년도 입학전형 시행계획",
+    "page": "15~20쪽",
+    "url": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%EC%84%B1%EA%B7%A0%EA%B4%80%EB%8C%80%ED%95%99%EA%B5%90/%EC%84%B1%EA%B7%A0%EA%B4%80%EB%8C%80%ED%95%99%EA%B5%90_2028%ED%95%99%EB%85%84%EB%8F%84_%EB%8C%80%ED%95%99%EC%9E%85%ED%95%99%EC%A0%84%ED%98%95%EA%B3%84%ED%9A%8D.pdf"
+   },
+   "note": "",
+   "tracks": [
+    {
+     "trackId": "main",
+     "name": "학생부종합 공통",
+     "disclosed": true,
+     "axes": [
+      {
+       "name": "학업역량",
+       "weight": 40,
+       "items": [
+        {
+         "name": "학업수월성 (학업능력과 성취도)",
+         "sig": [
+          "ach"
+         ],
+         "weight": 20
+        },
+        {
+         "name": "학업충실성 (학업 활동·태도, 성적의 발전)",
+         "sig": [
+          "attitude",
+          "trend"
+         ],
+         "weight": 20
+        }
+       ]
+      },
+      {
+       "name": "탐구역량",
+       "weight": 40,
+       "items": [
+        {
+         "name": "탐구확장성 (관심 분야의 탐구와 진로 탐색)",
+         "sig": [
+          "inquiry",
+          "depth",
+          "explore"
+         ],
+         "weight": 20
+        },
+        {
+         "name": "탐구주도성 (배움의 열의, 도전적인 과목 선택)",
+         "sig": [
+          "self",
+          "course"
+         ],
+         "weight": 20
+        }
+       ]
+      },
+      {
+       "name": "잠재역량",
+       "weight": 20,
+       "items": [
+        {
+         "name": "미래성장성 (자기주도적 리더의 자질)",
+         "sig": [
+          "lead",
+          "solve"
+         ],
+         "weight": 10
+        },
+        {
+         "name": "공동체의식 (소통·이타성·성실성)",
+         "sig": [
+          "team",
+          "care",
+          "sincere"
+         ],
+         "weight": 10
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "univId": "sogang",
+   "name": "서강대",
+   "rubric": {
+    "year": 2027,
+    "title": "2027학년도 수시모집요강",
+    "page": "33쪽",
+    "url": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%EC%84%9C%EA%B0%95%EB%8C%80%ED%95%99%EA%B5%90/%EC%84%9C%EA%B0%95%EB%8C%80%ED%95%99%EA%B5%90_2027%ED%95%99%EB%85%84%EB%8F%84_%EC%88%98%EC%8B%9C%EB%AA%A8%EC%A7%91%EC%9A%94%EA%B0%95.pdf"
+   },
+   "plan2028": {
+    "text": "일반Ⅰ(수능최저 없음)과 일반Ⅱ(수능최저 있음) 모두 면접 없이 서류 100%입니다. 서류평가 비율은 시행계획에 없습니다.",
+    "title": "2028학년도 전형시행계획",
+    "page": "8, 11쪽",
+    "url": "https://admission.sogang.ac.kr/upload/GUIDES/20260430161704MS56GA.pdf"
+   },
+   "note": "",
+   "tracks": [
+    {
+     "trackId": "main",
+     "name": "학생부종합 공통",
+     "disclosed": true,
+     "axes": [
+      {
+       "name": "학업역량",
+       "weight": 50,
+       "items": [
+        {
+         "name": "학업성취도",
+         "sig": [
+          "ach"
+         ]
+        },
+        {
+         "name": "탐구능력",
+         "sig": [
+          "inquiry"
+         ]
+        },
+        {
+         "name": "융합능력",
+         "sig": [
+          "fuse"
+         ]
+        },
+        {
+         "name": "창의적 문제해결력",
+         "sig": [
+          "solve"
+         ]
+        }
+       ]
+      },
+      {
+       "name": "성장가능성",
+       "weight": 30,
+       "items": [
+        {
+         "name": "자기주도성",
+         "sig": [
+          "self"
+         ]
+        },
+        {
+         "name": "교과이수 과정과 성취도",
+         "sig": [
+          "course",
+          "trend"
+         ]
+        },
+        {
+         "name": "경험에 대한 개방성",
+         "sig": []
+        },
+        {
+         "name": "목표에 대한 지속성",
+         "sig": [
+          "depth"
+         ]
+        }
+       ]
+      },
+      {
+       "name": "공동체역량",
+       "weight": 20,
+       "items": [
+        {
+         "name": "리더십",
+         "sig": [
+          "lead"
+         ]
+        },
+        {
+         "name": "소통과 협업능력",
+         "sig": [
+          "team"
+         ]
+        },
+        {
+         "name": "규칙준수",
+         "sig": [
+          "sincere"
+         ]
+        },
+        {
+         "name": "나눔과 배려",
+         "sig": [
+          "care"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "univId": "hanyang",
+   "name": "한양대",
+   "rubric": {
+    "year": 2027,
+    "title": "2027학년도 신입학 수시 모집요강",
+    "page": "56~58쪽",
+    "url": "https://go.hanyang.ac.kr/resources/upload_data/mojib/20260818042807559_.pdf"
+   },
+   "plan2028": {
+    "text": "학업형은 학생부종합평가 100%에 수능최저가 있고, 면접형은 2단계에서 1단계 성적 70%·면접 30%이며 수능최저가 없습니다.",
+    "title": "2028학년도 신입학 전형계획",
+    "page": "11~12쪽",
+    "url": "https://site.hanyang.ac.kr/documents/11081467/664542580/2028%ED%95%99%EB%85%84%EB%8F%84+%ED%95%9C%EC%96%91%EB%8C%80%ED%95%99%EA%B5%90+%EC%8B%A0%EC%9E%85%ED%95%99+%EC%A0%84%ED%98%95%EA%B3%84%ED%9A%8D(4.30.).pdf/76d2915e-2d98-32dd-191f-f61e5d458b3d?t=1777512208890"
+   },
+   "note": "역량별 비율을 공개하지 않습니다. 교과 등급을 점수로 계산하지 않고 정성평가한다고 밝히고 있습니다.",
+   "tracks": [
+    {
+     "trackId": "main",
+     "name": "학생부종합 공통",
+     "disclosed": false,
+     "axes": [
+      {
+       "name": "기초학업역량",
+       "weight": null,
+       "items": [
+        {
+         "name": "학업성취도",
+         "sig": [
+          "ach"
+         ]
+        },
+        {
+         "name": "교과목 이수 상황",
+         "sig": [
+          "course"
+         ]
+        }
+       ]
+      },
+      {
+       "name": "심층학업역량",
+       "weight": null,
+       "items": [
+        {
+         "name": "비판적 사고 (탐구 경험과 성취)",
+         "sig": [
+          "inquiry",
+          "depth"
+         ]
+        },
+        {
+         "name": "창의적 사고 (문제해결)",
+         "sig": [
+          "solve"
+         ]
+        }
+       ]
+      },
+      {
+       "name": "진로탐구역량",
+       "weight": null,
+       "items": [
+        {
+         "name": "진로(계열) 관련 성취도",
+         "sig": [
+          "majorAch"
+         ]
+        },
+        {
+         "name": "진로(계열) 관련 교과이수 및 탐색과정",
+         "sig": [
+          "course",
+          "explore"
+         ]
+        }
+       ]
+      },
+      {
+       "name": "공동체역량",
+       "weight": null,
+       "items": [
+        {
+         "name": "소통과 협업",
+         "sig": [
+          "team",
+          "lead"
+         ]
+        },
+        {
+         "name": "성장 잠재력",
+         "sig": []
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "univId": "cau",
+   "name": "중앙대",
+   "rubric": {
+    "year": 2027,
+    "title": "2027학년도 수시모집요강",
+    "page": "92~94쪽",
+    "url": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%EC%A4%91%EC%95%99%EB%8C%80%ED%95%99%EA%B5%90/%EC%A4%91%EC%95%99%EB%8C%80%ED%95%99%EA%B5%90_2027%ED%95%99%EB%85%84%EB%8F%84_%EC%88%98%EC%8B%9C%EB%AA%A8%EC%A7%91%EC%9A%94%EA%B0%95.pdf",
+    "extra": {
+     "title": "비율: 한국대학신문 2027 수시 안내",
+     "url": "https://news.unn.net/news/articleView.html?idxno=594380"
+    }
+   },
+   "plan2028": {
+    "text": "탐구하는 학종·모두의 학종(서류 60%·면접 40%, 수능최저 없음)과 최저 있는 학종(서류 100%, 의학부는 면접)으로 바뀝니다. 새 전형의 서류평가 비율은 시행계획에 없습니다.",
+    "title": "2028학년도 입학전형 시행계획",
+    "page": "16~18쪽",
+    "url": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%EC%A4%91%EC%95%99%EB%8C%80%ED%95%99%EA%B5%90/%EC%A4%91%EC%95%99%EB%8C%80%ED%95%99%EA%B5%90_2028%ED%95%99%EB%85%84%EB%8F%84_%EB%8C%80%ED%95%99%EC%9E%85%ED%95%99%EC%A0%84%ED%98%95%EA%B3%84%ED%9A%8D.pdf"
+   },
+   "note": "◎는 모집요강이 그 전형에서 중요하게 본다고 표시한 항목입니다. 비율은 모집요강 표를 글자로 읽지 못해 대학신문의 전형 안내로 확인했습니다.",
+   "tracks": [
+    {
+     "trackId": "yung",
+     "name": "융합형인재",
+     "disclosed": true,
+     "axes": [
+      {
+       "name": "학업역량",
+       "weight": 50,
+       "items": [
+        {
+         "name": "학업성취도",
+         "sig": [
+          "ach"
+         ],
+         "key": true
+        },
+        {
+         "name": "학업태도",
+         "sig": [
+          "attitude"
+         ]
+        },
+        {
+         "name": "탐구력",
+         "sig": [
+          "inquiry"
+         ]
+        }
+       ]
+      },
+      {
+       "name": "진로역량",
+       "weight": 30,
+       "items": [
+        {
+         "name": "전공(계열) 관련 교과 이수 노력",
+         "sig": [
+          "course"
+         ]
+        },
+        {
+         "name": "전공(계열) 관련 교과 성취도",
+         "sig": [
+          "majorAch"
+         ]
+        },
+        {
+         "name": "진로 탐색 활동과 경험",
+         "sig": [
+          "explore"
+         ],
+         "key": true
+        }
+       ]
+      },
+      {
+       "name": "공동체역량",
+       "weight": 20,
+       "items": [
+        {
+         "name": "협업과 소통능력",
+         "sig": [
+          "team"
+         ]
+        },
+        {
+         "name": "나눔과 배려",
+         "sig": [
+          "care"
+         ]
+        },
+        {
+         "name": "성실성과 규칙준수",
+         "sig": [
+          "sincere"
+         ]
+        },
+        {
+         "name": "리더십",
+         "sig": [
+          "lead"
+         ],
+         "key": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "trackId": "sung",
+     "name": "성장형인재",
+     "disclosed": true,
+     "axes": [
+      {
+       "name": "학업역량",
+       "weight": 50,
+       "items": [
+        {
+         "name": "학업성취도",
+         "sig": [
+          "ach"
+         ]
+        },
+        {
+         "name": "학업태도",
+         "sig": [
+          "attitude"
+         ],
+         "key": true
+        },
+        {
+         "name": "탐구력",
+         "sig": [
+          "inquiry"
+         ]
+        }
+       ]
+      },
+      {
+       "name": "진로역량",
+       "weight": 30,
+       "items": [
+        {
+         "name": "전공(계열) 관련 교과 이수 노력",
+         "sig": [
+          "course"
+         ]
+        },
+        {
+         "name": "전공(계열) 관련 교과 성취도",
+         "sig": [
+          "majorAch"
+         ]
+        },
+        {
+         "name": "진로 탐색 활동과 경험",
+         "sig": [
+          "explore"
+         ],
+         "key": true
+        }
+       ]
+      },
+      {
+       "name": "공동체역량",
+       "weight": 20,
+       "items": [
+        {
+         "name": "협업과 소통능력",
+         "sig": [
+          "team"
+         ]
+        },
+        {
+         "name": "나눔과 배려",
+         "sig": [
+          "care"
+         ]
+        },
+        {
+         "name": "성실성과 규칙준수",
+         "sig": [
+          "sincere"
+         ],
+         "key": true
+        },
+        {
+         "name": "리더십",
+         "sig": [
+          "lead"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "trackId": "tam",
+     "name": "탐구형인재",
+     "disclosed": true,
+     "axes": [
+      {
+       "name": "학업역량",
+       "weight": 40,
+       "items": [
+        {
+         "name": "학업성취도",
+         "sig": [
+          "ach"
+         ]
+        },
+        {
+         "name": "학업태도",
+         "sig": [
+          "attitude"
+         ]
+        },
+        {
+         "name": "탐구력",
+         "sig": [
+          "inquiry"
+         ],
+         "key": true
+        }
+       ]
+      },
+      {
+       "name": "진로역량",
+       "weight": 50,
+       "items": [
+        {
+         "name": "전공(계열) 관련 교과 이수 노력",
+         "sig": [
+          "course"
+         ],
+         "key": true
+        },
+        {
+         "name": "전공(계열) 관련 교과 성취도",
+         "sig": [
+          "majorAch"
+         ],
+         "key": true
+        },
+        {
+         "name": "진로 탐색 활동과 경험",
+         "sig": [
+          "explore"
+         ]
+        }
+       ]
+      },
+      {
+       "name": "공동체역량",
+       "weight": 10,
+       "items": [
+        {
+         "name": "협업과 소통능력",
+         "sig": [
+          "team"
+         ]
+        },
+        {
+         "name": "나눔과 배려",
+         "sig": [
+          "care"
+         ]
+        },
+        {
+         "name": "성실성과 규칙준수",
+         "sig": [
+          "sincere"
+         ]
+        },
+        {
+         "name": "리더십",
+         "sig": [
+          "lead"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "univId": "khu",
+   "name": "경희대",
+   "rubric": {
+    "year": 2027,
+    "title": "2027 학생부전형 가이드북",
+    "page": "6~8, 18, 26쪽",
+    "url": "https://kr.object.gov-ncloudstorage.com/khuiphakstorage/upload/20260429043102836_2027%20%ED%95%99%EC%83%9D%EB%B6%80%EC%A0%84%ED%98%95%20%EA%B0%80%EC%9D%B4%EB%93%9C%EB%B6%81.pdf"
+   },
+   "plan2028": {
+    "text": "네오르네상스가 면접형(서류 70%·면접 30%, 수능최저 없음)과 서류형(서류 100%, 수능최저 있음)으로 나뉩니다. 서류형은 석차등급을 보지 않고 성취도만 봅니다. 서류평가 비율은 발표되지 않았습니다.",
+    "title": "2028학년도 대학입학전형계획 주요사항(2025년 9월 발표)",
+    "page": "",
+    "url": "https://www.kyobit.com/news/download.php?subUploadDir=202509%2F&savefilename=1702_741.pdf&filename=2028%ED%95%99%EB%85%84%EB%8F%84+%EA%B2%BD%ED%9D%AC%EB%8C%80%ED%95%99%EA%B5%90+%EB%8C%80%ED%95%99%EC%9E%85%ED%95%99%EC%A0%84%ED%98%95%EA%B3%84%ED%9A%8D+%EC%A3%BC%EC%9A%94%EC%82%AC%ED%95%AD_%ED%99%88%ED%8E%98%EC%9D%B4%EC%A7%80_%EA%B3%B5%EC%A7%80.pdf&idxno=741"
+   },
+   "note": "자율·자유전공학부는 진로역량 대신 자기주도역량을 봅니다. 2028 내용은 2025년 9월 발표 자료 기준이며, 확정 시행계획은 원문을 읽지 못해 대조하지 못했습니다.",
+   "tracks": [
+    {
+     "trackId": "myeon",
+     "name": "네오르네상스 면접형",
+     "disclosed": true,
+     "axes": [
+      {
+       "name": "학업역량",
+       "weight": 40,
+       "items": [
+        {
+         "name": "학업성취도",
+         "sig": [
+          "ach"
+         ],
+         "weight": 25
+        },
+        {
+         "name": "학업태도 및 탐구력",
+         "sig": [
+          "attitude",
+          "inquiry"
+         ],
+         "weight": 15
+        }
+       ]
+      },
+      {
+       "name": "진로역량",
+       "weight": 40,
+       "items": [
+        {
+         "name": "전공(계열) 관련 교과 이수 노력 및 성취도",
+         "sig": [
+          "course",
+          "majorAch"
+         ],
+         "weight": 25
+        },
+        {
+         "name": "진로 탐색 활동과 경험",
+         "sig": [
+          "explore"
+         ],
+         "weight": 15
+        }
+       ]
+      },
+      {
+       "name": "공동체역량",
+       "weight": 20,
+       "items": [
+        {
+         "name": "협업과 소통, 리더십",
+         "sig": [
+          "team",
+          "lead"
+         ],
+         "weight": 10
+        },
+        {
+         "name": "나눔과 배려, 성실성과 규칙준수",
+         "sig": [
+          "care",
+          "sincere"
+         ],
+         "weight": 10
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "trackId": "seo",
+     "name": "네오르네상스 서류형",
+     "disclosed": true,
+     "axes": [
+      {
+       "name": "학업역량",
+       "weight": 40,
+       "items": [
+        {
+         "name": "학업성취도",
+         "sig": [
+          "ach"
+         ],
+         "weight": 25
+        },
+        {
+         "name": "학업태도 및 탐구력",
+         "sig": [
+          "attitude",
+          "inquiry"
+         ],
+         "weight": 15
+        }
+       ]
+      },
+      {
+       "name": "진로역량",
+       "weight": 40,
+       "items": [
+        {
+         "name": "전공(계열) 관련 교과 이수 노력 및 성취도",
+         "sig": [
+          "course",
+          "majorAch"
+         ],
+         "weight": 25
+        },
+        {
+         "name": "진로 탐색 활동과 경험",
+         "sig": [
+          "explore"
+         ],
+         "weight": 15
+        }
+       ]
+      },
+      {
+       "name": "공동체역량",
+       "weight": 20,
+       "items": [
+        {
+         "name": "협업과 소통, 리더십",
+         "sig": [
+          "team",
+          "lead"
+         ],
+         "weight": 10
+        },
+        {
+         "name": "나눔과 배려, 성실성과 규칙준수",
+         "sig": [
+          "care",
+          "sincere"
+         ],
+         "weight": 10
+        }
+       ]
+      }
+     ],
+     "noRank": true
+    }
+   ]
+  },
+  {
+   "univId": "ewha",
+   "name": "이화여대",
+   "rubric": {
+    "year": 2027,
+    "title": "2027학년도 수시모집요강",
+    "page": "39쪽",
+    "url": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%EC%9D%B4%ED%99%94%EC%97%AC%EC%9E%90%EB%8C%80%ED%95%99%EA%B5%90/%EC%9D%B4%ED%99%94%EC%97%AC%EC%9E%90%EB%8C%80%ED%95%99%EA%B5%90_2027%ED%95%99%EB%85%84%EB%8F%84_%EC%88%98%EC%8B%9C%EB%AA%A8%EC%A7%91%EC%9A%94%EA%B0%95.pdf",
+    "extra": {
+     "title": "비율: 베리타스알파의 2027 안내서 보도",
+     "url": "https://www.veritas-a.com/news/articleView.html?idxno=612495"
+    }
+   },
+   "plan2028": {
+    "text": "평가요소가 학업역량·진로역량·발전가능성으로 바뀝니다. 미래인재 서류형은 서류 100%에 수능최저가 있고, 면접형은 2단계에서 서류 70%·면접 30%이며 수능최저가 없습니다. 새 요소의 비율은 확인하지 못했습니다.",
+    "title": "2028 입학전형 분석(교육을 비추다)",
+    "page": "",
+    "url": "https://www.kyobit.com/news/articleView.html?idxno=5955"
+   },
+   "note": "비율은 대학 안내서를 직접 열지 못해 안내서를 소개한 보도로 확인했습니다.",
+   "tracks": [
+    {
+     "trackId": "seo",
+     "name": "미래인재 서류형",
+     "disclosed": true,
+     "axes": [
+      {
+       "name": "학업역량",
+       "weight": 30,
+       "items": [
+        {
+         "name": "기초학업역량 (학업성취도, 교과목 이수)",
+         "sig": [
+          "ach"
+         ]
+        },
+        {
+         "name": "심화학업역량 (지원계열 관련 과목 이수와 성취도)",
+         "sig": [
+          "course",
+          "majorAch"
+         ]
+        }
+       ]
+      },
+      {
+       "name": "학교활동의 우수성",
+       "weight": 40,
+       "items": [
+        {
+         "name": "지식탐구역량 (탐구능력, 학업태도)",
+         "sig": [
+          "inquiry",
+          "attitude"
+         ]
+        },
+        {
+         "name": "창의융합역량 (창의력, 문제해결, 계열 탐색)",
+         "sig": [
+          "solve",
+          "fuse",
+          "explore"
+         ]
+        }
+       ]
+      },
+      {
+       "name": "발전가능성",
+       "weight": 30,
+       "items": [
+        {
+         "name": "공동체역량 (리더십, 협업, 소통)",
+         "sig": [
+          "lead",
+          "team"
+         ]
+        },
+        {
+         "name": "성장잠재력 (성실성, 자기주도성)",
+         "sig": [
+          "sincere",
+          "self"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "trackId": "myeon",
+     "name": "미래인재 면접형",
+     "disclosed": true,
+     "axes": [
+      {
+       "name": "학업역량",
+       "weight": 20,
+       "items": [
+        {
+         "name": "기초학업역량 (학업성취도, 교과목 이수)",
+         "sig": [
+          "ach"
+         ]
+        },
+        {
+         "name": "심화학업역량 (지원계열 관련 과목 이수와 성취도)",
+         "sig": [
+          "course",
+          "majorAch"
+         ]
+        }
+       ]
+      },
+      {
+       "name": "학교활동의 우수성",
+       "weight": 60,
+       "items": [
+        {
+         "name": "지식탐구역량 (탐구능력, 학업태도)",
+         "sig": [
+          "inquiry",
+          "attitude"
+         ]
+        },
+        {
+         "name": "창의융합역량 (창의력, 문제해결, 계열 탐색)",
+         "sig": [
+          "solve",
+          "fuse",
+          "explore"
+         ]
+        }
+       ]
+      },
+      {
+       "name": "발전가능성",
+       "weight": 20,
+       "items": [
+        {
+         "name": "공동체역량 (리더십, 협업, 소통)",
+         "sig": [
+          "lead",
+          "team"
+         ]
+        },
+        {
+         "name": "성장잠재력 (성실성, 자기주도성)",
+         "sig": [
+          "sincere",
+          "self"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "univId": "hufs",
+   "name": "한국외대",
+   "rubric": {
+    "year": 2027,
+    "title": "2027학년도 수시 모집요강",
+    "page": "23, 26, 28쪽",
+    "url": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%ED%95%9C%EA%B5%AD%EC%99%B8%EA%B5%AD%EC%96%B4%EB%8C%80%ED%95%99%EA%B5%90/%ED%95%9C%EA%B5%AD%EC%99%B8%EA%B5%AD%EC%96%B4%EB%8C%80%ED%95%99%EA%B5%90_2027%ED%95%99%EB%85%84%EB%8F%84_%EC%88%98%EC%8B%9C%EB%AA%A8%EC%A7%91%EC%9A%94%EA%B0%95.pdf"
+   },
+   "plan2028": {
+    "text": "면접형은 2단계에서 서류 50%·면접 50%이며 수능최저가 없습니다. 서류형은 서류 100%에 수능최저가 있고, SW인재는 서류 100%에 수능최저가 없습니다. 서류평가 비율은 시행계획에 없습니다.",
+    "title": "2028학년도 대학입학전형 시행계획",
+    "page": "9~11쪽",
+    "url": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%ED%95%9C%EA%B5%AD%EC%99%B8%EA%B5%AD%EC%96%B4%EB%8C%80%ED%95%99%EA%B5%90/%ED%95%9C%EA%B5%AD%EC%99%B8%EA%B5%AD%EC%96%B4%EB%8C%80%ED%95%99%EA%B5%90_2028%ED%95%99%EB%85%84%EB%8F%84_%EB%8C%80%ED%95%99%EC%9E%85%ED%95%99%EC%A0%84%ED%98%95%EA%B3%84%ED%9A%8D.pdf"
+   },
+   "note": "",
+   "tracks": [
+    {
+     "trackId": "seo",
+     "name": "서류형",
+     "disclosed": true,
+     "axes": [
+      {
+       "name": "학업역량",
+       "weight": 50,
+       "items": [
+        {
+         "name": "학업성취도",
+         "sig": [
+          "ach"
+         ]
+        },
+        {
+         "name": "학업태도",
+         "sig": [
+          "attitude"
+         ]
+        },
+        {
+         "name": "탐구력",
+         "sig": [
+          "inquiry"
+         ]
+        }
+       ]
+      },
+      {
+       "name": "진로역량",
+       "weight": 30,
+       "items": [
+        {
+         "name": "전공(계열) 관련 교과 이수 노력",
+         "sig": [
+          "course"
+         ]
+        },
+        {
+         "name": "전공(계열) 관련 교과 성취도",
+         "sig": [
+          "majorAch"
+         ]
+        },
+        {
+         "name": "진로 탐색 활동과 경험",
+         "sig": [
+          "explore"
+         ]
+        }
+       ]
+      },
+      {
+       "name": "공동체역량",
+       "weight": 20,
+       "items": [
+        {
+         "name": "협업과 소통능력",
+         "sig": [
+          "team"
+         ]
+        },
+        {
+         "name": "나눔과 배려",
+         "sig": [
+          "care"
+         ]
+        },
+        {
+         "name": "성실성과 규칙준수",
+         "sig": [
+          "sincere"
+         ]
+        },
+        {
+         "name": "리더십",
+         "sig": [
+          "lead"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "trackId": "myeon",
+     "name": "면접형·SW인재",
+     "disclosed": true,
+     "axes": [
+      {
+       "name": "학업역량",
+       "weight": 30,
+       "items": [
+        {
+         "name": "학업성취도",
+         "sig": [
+          "ach"
+         ]
+        },
+        {
+         "name": "학업태도",
+         "sig": [
+          "attitude"
+         ]
+        },
+        {
+         "name": "탐구력",
+         "sig": [
+          "inquiry"
+         ]
+        }
+       ]
+      },
+      {
+       "name": "진로역량",
+       "weight": 50,
+       "items": [
+        {
+         "name": "전공(계열) 관련 교과 이수 노력",
+         "sig": [
+          "course"
+         ]
+        },
+        {
+         "name": "전공(계열) 관련 교과 성취도",
+         "sig": [
+          "majorAch"
+         ]
+        },
+        {
+         "name": "진로 탐색 활동과 경험",
+         "sig": [
+          "explore"
+         ]
+        }
+       ]
+      },
+      {
+       "name": "공동체역량",
+       "weight": 20,
+       "items": [
+        {
+         "name": "협업과 소통능력",
+         "sig": [
+          "team"
+         ]
+        },
+        {
+         "name": "나눔과 배려",
+         "sig": [
+          "care"
+         ]
+        },
+        {
+         "name": "성실성과 규칙준수",
+         "sig": [
+          "sincere"
+         ]
+        },
+        {
+         "name": "리더십",
+         "sig": [
+          "lead"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "univId": "uos",
+   "name": "서울시립대",
+   "rubric": {
+    "year": 2027,
+    "title": "2027학년도 수시모집 모집요강",
+    "page": "35~37쪽",
+    "url": "https://file.uos.ac.kr/upload/admission/2027%ED%95%99%EB%85%84%EB%8F%84%20%EC%88%98%EC%8B%9C%EB%AA%A8%EC%A7%91%20%EC%8B%A0%EC%9E%85%EC%83%9D%20%EB%AA%A8%EC%A7%91%EC%9A%94%EA%B0%95.pdf"
+   },
+   "plan2028": {
+    "text": "서류형은 없어지고 면접이 있는 학생부종합전형만 남습니다. 1단계 서류로 3배수를 뽑고 2단계는 서류 50%·면접 50%이며 수능최저가 없습니다. 역량별 비율은 시행계획에 없습니다.",
+    "title": "2028학년도 입학전형 시행계획",
+    "page": "2~3, 10쪽",
+    "url": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%EC%84%9C%EC%9A%B8%EC%8B%9C%EB%A6%BD%EB%8C%80%ED%95%99%EA%B5%90/%EC%84%9C%EC%9A%B8%EC%8B%9C%EB%A6%BD%EB%8C%80%ED%95%99%EA%B5%90_2028%ED%95%99%EB%85%84%EB%8F%84_%EB%8C%80%ED%95%99%EC%9E%85%ED%95%99%EC%A0%84%ED%98%95%EA%B3%84%ED%9A%8D.pdf"
+   },
+   "note": "학부·과별 인재상을 따로 공개합니다(2027 모집요강 38~43쪽). 지원할 학과의 인재상을 함께 확인하세요.",
+   "tracks": [
+    {
+     "trackId": "main",
+     "name": "학생부종합전형 (면접)",
+     "disclosed": true,
+     "axes": [
+      {
+       "name": "학업역량",
+       "weight": 35,
+       "items": [
+        {
+         "name": "고교 기초 학업 능력",
+         "sig": [
+          "ach"
+         ]
+        },
+        {
+         "name": "대학 전공 기초 소양",
+         "sig": [
+          "majorAch",
+          "inquiry"
+         ]
+        }
+       ]
+      },
+      {
+       "name": "잠재역량",
+       "weight": 40,
+       "items": [
+        {
+         "name": "다학제적 전공수학 열의 (탐구의 연계와 심화)",
+         "sig": [
+          "depth",
+          "explore"
+         ]
+        },
+        {
+         "name": "통합적 문제해결 역량",
+         "sig": [
+          "solve",
+          "fuse"
+         ]
+        }
+       ]
+      },
+      {
+       "name": "사회역량",
+       "weight": 25,
+       "items": [
+        {
+         "name": "공동체 및 시민윤리의식",
+         "sig": [
+          "care",
+          "sincere"
+         ]
+        },
+        {
+         "name": "협동학습능력",
+         "sig": [
+          "team"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

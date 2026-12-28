@@ -268,6 +268,27 @@ if (univ) (univ.items || []).forEach(x => { const f = 'univ-achievement.json';
   ['univ', 'year', 'name', 'text', 'source', 'url'].forEach(k => { if (!x[k]) err(f, `${x.univ || '(대학 없음)'}: ${k} 항목이 비어 있습니다`); });
   if (!['정성', '정량'].includes(x.type) || typeof x.usesDist !== 'boolean' || !(x.curr || []).length) err(f, `${x.univ}: type·usesDist·curr 값이 올바르지 않습니다`); });
 
+/* ---- 대학별 서류평가 기준 ---- */
+const udoc = readJSON('univ-docs.json');
+if (udoc) {
+  const f = 'univ-docs.json';
+  await import('../assets/js/univ.js');
+  const known = new Set(globalThis.UnivDocs.SIGNALS), ids = new Set();
+  (udoc.universities || []).forEach(u => {
+    if (ids.has(u.univId)) err(f, `univId "${u.univId}"이(가) 겹칩니다`); ids.add(u.univId);
+    [u.rubric, u.plan2028].forEach(x => { if (!x || !x.title || !/^https:/.test(x.url || '')) err(f, `${u.name}: 출처의 제목이나 주소가 없습니다`); });
+    if (!(u.rubric || {}).year || !(u.plan2028 || {}).text) err(f, `${u.name}: 기준 학년도나 2028 안내가 없습니다`);
+    (u.tracks || []).forEach(t => {
+      const n = `${u.name} ${t.name}`, sum = l => l.reduce((a, x) => a + (x.weight || 0), 0);
+      if (t.disclosed ? sum(t.axes) !== 100 : t.axes.some(a => a.weight != null)) err(f, `${n}: 요소 비율의 합이 100이 아니거나, 비공개인데 비율이 적혀 있습니다`);
+      t.axes.forEach(a => {
+        if (a.items.some(i => i.weight != null) && sum(a.items) !== a.weight) err(f, `${n} ${a.name}: 항목 비율의 합이 ${a.weight}이(가) 아닙니다`);
+        a.items.forEach(i => i.sig.forEach(k => { if (!known.has(k)) err(f, `${n} ${i.name}: "${k}"은(는) 없는 신호입니다`); }));
+      });
+    });
+  });
+}
+
 /* ---- 결과 ---- */
 console.log(`\n검사 대상: 학교 ${schoolPaths.length}곳 · 계열 ${midx ? (midx.majors || []).length : 0}개 · 학과 ${pidx ? (pidx.programs || []).length : 0}개 · 탐구과목 ${res && res.subjects ? Object.keys(res.subjects).length : 0}개 · 참조군 ${ref ? (ref.groups || []).length : 0}개\n`);
 Object.entries(bulk).forEach(([k, l]) => {

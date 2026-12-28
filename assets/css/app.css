@@ -499,6 +499,11 @@ header{position:relative}
 .ec-report ul{margin:4px 0 0;padding-left:18px}
 @media (max-width:720px){.ec-report .ec-cols{grid-template-columns:1fr}.ec-link{position:static;display:inline-block;margin-top:8px}}
 
+/* ===== 대학별 서류평가 기준 대조 (univ.js) ===== */
+.uax{margin:2px 0;line-height:1.7}.uniT td:nth-child(n+3),.uniD td,.uniD tbody th{text-align:left!important}.uniD tbody th{background:var(--panel2)}.uniD td:first-child{width:36%}#univBox .axlabel{margin-top:14px;font-size:14px}#univBox .axlabel .vb,#univBox .evd .vb{border-radius:10px;padding:1px 8px;font-size:11px;font-weight:700;background:var(--chip)}#univBox .vb.good{background:#dcebe0;color:#2f5440}#univBox .vb.bad{background:#f6dfda;color:#8d3a2e}#univBox ul.note{padding-left:18px;margin:6px 0}.uniT td:nth-child(3){min-width:210px}.uniD td{min-width:150px}
+.upick{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}.udet{margin-top:10px}.udet summary{cursor:pointer;font-size:13px;font-weight:700}
+.report .uniT td:nth-child(3){min-width:0;width:32%}.report .uniD td{min-width:0}
+
 /* ===== ⑦ 서울대 배출 격차 분석 (snu.js) ===== */
 :root{ --snu-ja:#2f6bd6; --snu-il:#b4873a; }
 

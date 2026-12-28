@@ -107,7 +107,8 @@ await curr('2022');
 await page.evaluate(() => document.querySelector('#steps button[data-step=report]').click()); await page.waitForTimeout(500);
 const rep = await page.innerText('.report');
 ok('리포트에 해석', rep.includes('성취도별 분포비율 해석') && /앞세울 과목 공통국어1, 공통수학1/.test(rep) && rep.includes('보완할 과목') && rep.includes('근거를 더할 과목 공통영어1'));
-ok('리포트에 대학별 방식(2028)', /서강대[\s\S]*고려대|고려대[\s\S]*서강대/.test(rep) && !rep.includes('서울시립대') && rep.includes('추정한 구분'));
+const repU = await page.locator('#report .univT').innerText();     // 서류평가 기준 대조 표에도 대학 이름이 나오므로 이 표만 본다
+ok('리포트에 대학별 방식(2028)', /서강대[\s\S]*고려대|고려대[\s\S]*서강대/.test(repU) && !repU.includes('서울시립대') && rep.includes('추정한 구분'));
 await page.locator('.report table.univT').screenshot({ path: '/tmp/shots/dist-univ.png' });
 await page.addStyleTag({ content: '#banners,.banner{display:none!important}' });
 await page.locator('.report table.distT').first().screenshot({ path: '/tmp/shots/dist-report.png' });

@@ -8,7 +8,23 @@
       "field": "공학계열",
       "path": "programs/mechanical.json",
       "topicCount": 13,
-      "ownTopicCount": 2
+      "ownTopicCount": 2,
+      "core": [
+        "미적분Ⅱ",
+        "기하",
+        "물리학",
+        "역학과 에너지",
+        "전자기와 양자"
+      ],
+      "rec": [
+        "고급 대수",
+        "물질과 에너지",
+        "화학",
+        "창의 공학 설계",
+        "로봇과 공학세계",
+        "융합과학 탐구",
+        "정보"
+      ]
     },
     {
       "programId": "electrical",
@@ -17,7 +33,23 @@
       "field": "공학계열",
       "path": "programs/electrical.json",
       "topicCount": 13,
-      "ownTopicCount": 2
+      "ownTopicCount": 2,
+      "core": [
+        "미적분Ⅱ",
+        "기하",
+        "물리학",
+        "전자기와 양자",
+        "역학과 에너지"
+      ],
+      "rec": [
+        "고급 대수",
+        "고급 물리학",
+        "정보",
+        "인공지능 기초",
+        "인공지능 수학",
+        "융합과학 탐구",
+        "창의 공학 설계"
+      ]
     },
     {
       "programId": "computer",
@@ -26,7 +58,23 @@
       "field": "공학계열",
       "path": "programs/computer.json",
       "topicCount": 13,
-      "ownTopicCount": 2
+      "ownTopicCount": 2,
+      "core": [
+        "미적분Ⅱ",
+        "확률과 통계",
+        "정보",
+        "인공지능 기초",
+        "데이터 과학"
+      ],
+      "rec": [
+        "인공지능 수학",
+        "이산 수학",
+        "소프트웨어와 생활",
+        "정보과학",
+        "물리학",
+        "전자기와 양자",
+        "실용 통계"
+      ]
     },
     {
       "programId": "chemeng",
@@ -35,7 +83,22 @@
       "field": "공학계열",
       "path": "programs/chemeng.json",
       "topicCount": 13,
-      "ownTopicCount": 2
+      "ownTopicCount": 2,
+      "core": [
+        "미적분Ⅱ",
+        "화학",
+        "화학 반응의 세계",
+        "물질과 에너지",
+        "물리학"
+      ],
+      "rec": [
+        "고급 화학",
+        "역학과 에너지",
+        "융합과학 탐구",
+        "기하",
+        "창의 공학 설계",
+        "생태와 환경"
+      ]
     },
     {
       "programId": "materials",
@@ -44,7 +107,22 @@
       "field": "공학계열",
       "path": "programs/materials.json",
       "topicCount": 13,
-      "ownTopicCount": 2
+      "ownTopicCount": 2,
+      "core": [
+        "화학",
+        "물질과 에너지",
+        "화학 반응의 세계",
+        "물리학",
+        "미적분Ⅱ"
+      ],
+      "rec": [
+        "고급 화학",
+        "전자기와 양자",
+        "고급 물리학",
+        "융합과학 탐구",
+        "기하",
+        "창의 공학 설계"
+      ]
     },
     {
       "programId": "semiconductor",
@@ -53,7 +131,23 @@
       "field": "공학계열",
       "path": "programs/semiconductor.json",
       "topicCount": 11,
-      "ownTopicCount": 0
+      "ownTopicCount": 0,
+      "core": [
+        "미적분Ⅱ",
+        "물리학",
+        "전자기와 양자",
+        "화학",
+        "정보"
+      ],
+      "rec": [
+        "기하",
+        "고급 물리학",
+        "물질과 에너지",
+        "인공지능 기초",
+        "데이터 과학",
+        "융합과학 탐구",
+        "고급 대수"
+      ]
     },
     {
       "programId": "medicine",
@@ -62,7 +156,24 @@
       "field": "의약계열",
       "path": "programs/medicine.json",
       "topicCount": 23,
-      "ownTopicCount": 14
+      "ownTopicCount": 14,
+      "core": [
+        "미적분Ⅱ",
+        "확률과 통계",
+        "화학",
+        "생명과학",
+        "세포와 물질대사",
+        "생물의 유전"
+      ],
+      "rec": [
+        "화학 반응의 세계",
+        "고급 화학",
+        "고급 생명과학",
+        "물리학",
+        "융합과학 탐구",
+        "윤리문제 탐구",
+        "기하"
+      ]
     },
     {
       "programId": "dentistry",
@@ -71,7 +182,22 @@
       "field": "의약계열",
       "path": "programs/dentistry.json",
       "topicCount": 11,
-      "ownTopicCount": 2
+      "ownTopicCount": 2,
+      "core": [
+        "화학",
+        "생명과학",
+        "세포와 물질대사",
+        "물리학",
+        "미적분Ⅱ"
+      ],
+      "rec": [
+        "화학 반응의 세계",
+        "생물의 유전",
+        "역학과 에너지",
+        "확률과 통계",
+        "융합과학 탐구",
+        "고급 화학"
+      ]
     },
     {
       "programId": "pharmacy",
@@ -80,7 +206,22 @@
       "field": "의약계열",
       "path": "programs/pharmacy.json",
       "topicCount": 11,
-      "ownTopicCount": 2
+      "ownTopicCount": 2,
+      "core": [
+        "화학",
+        "화학 반응의 세계",
+        "생명과학",
+        "세포와 물질대사",
+        "미적분Ⅱ"
+      ],
+      "rec": [
+        "고급 화학",
+        "생물의 유전",
+        "확률과 통계",
+        "물질과 에너지",
+        "융합과학 탐구",
+        "고급 생명과학"
+      ]
     },
     {
       "programId": "nursing",
@@ -89,7 +230,22 @@
       "field": "의약계열",
       "path": "programs/nursing.json",
       "topicCount": 11,
-      "ownTopicCount": 2
+      "ownTopicCount": 2,
+      "core": [
+        "생명과학",
+        "세포와 물질대사",
+        "화학",
+        "확률과 통계",
+        "보건"
+      ],
+      "rec": [
+        "생물의 유전",
+        "윤리문제 탐구",
+        "인간과 심리",
+        "현대사회와 윤리",
+        "사회문제 탐구",
+        "미적분Ⅱ"
+      ]
     },
     {
       "programId": "mathematics",
@@ -98,7 +254,23 @@
       "field": "이학계열",
       "path": "programs/mathematics.json",
       "topicCount": 16,
-      "ownTopicCount": 2
+      "ownTopicCount": 2,
+      "core": [
+        "미적분Ⅱ",
+        "기하",
+        "확률과 통계",
+        "고급 대수",
+        "수학과제 탐구"
+      ],
+      "rec": [
+        "이산 수학",
+        "고급 미적분",
+        "전문 수학",
+        "인공지능 수학",
+        "실용 통계",
+        "물리학",
+        "정보"
+      ]
     },
     {
       "programId": "statistics",
@@ -107,7 +279,22 @@
       "field": "이학계열",
       "path": "programs/statistics.json",
       "topicCount": 16,
-      "ownTopicCount": 2
+      "ownTopicCount": 2,
+      "core": [
+        "확률과 통계",
+        "미적분Ⅱ",
+        "실용 통계",
+        "데이터 과학",
+        "수학과제 탐구"
+      ],
+      "rec": [
+        "인공지능 수학",
+        "정보",
+        "인공지능 기초",
+        "경제 수학",
+        "기하",
+        "사회문제 탐구"
+      ]
     },
     {
       "programId": "physics",
@@ -116,7 +303,22 @@
       "field": "이학계열",
       "path": "programs/physics.json",
       "topicCount": 15,
-      "ownTopicCount": 1
+      "ownTopicCount": 1,
+      "core": [
+        "물리학",
+        "역학과 에너지",
+        "전자기와 양자",
+        "미적분Ⅱ",
+        "기하"
+      ],
+      "rec": [
+        "고급 물리학",
+        "고급 대수",
+        "고급 미적분",
+        "융합과학 탐구",
+        "과학과제 연구",
+        "화학"
+      ]
     },
     {
       "programId": "astronomy",
@@ -125,7 +327,22 @@
       "field": "이학계열",
       "path": "programs/astronomy.json",
       "topicCount": 15,
-      "ownTopicCount": 1
+      "ownTopicCount": 1,
+      "core": [
+        "물리학",
+        "행성우주과학",
+        "지구과학",
+        "미적분Ⅱ",
+        "역학과 에너지"
+      ],
+      "rec": [
+        "전자기와 양자",
+        "지구시스템과학",
+        "기하",
+        "데이터 과학",
+        "융합과학 탐구",
+        "고급 물리학"
+      ]
     },
     {
       "programId": "chemistry",
@@ -134,7 +351,22 @@
       "field": "이학계열",
       "path": "programs/chemistry.json",
       "topicCount": 15,
-      "ownTopicCount": 1
+      "ownTopicCount": 1,
+      "core": [
+        "화학",
+        "화학 반응의 세계",
+        "물질과 에너지",
+        "미적분Ⅱ",
+        "물리학"
+      ],
+      "rec": [
+        "고급 화학",
+        "생명과학",
+        "세포와 물질대사",
+        "확률과 통계",
+        "과학과제 연구",
+        "융합과학 탐구"
+      ]
     },
     {
       "programId": "biology",
@@ -143,7 +375,22 @@
       "field": "이학계열",
       "path": "programs/biology.json",
       "topicCount": 15,
-      "ownTopicCount": 1
+      "ownTopicCount": 1,
+      "core": [
+        "생명과학",
+        "세포와 물질대사",
+        "생물의 유전",
+        "화학",
+        "확률과 통계"
+      ],
+      "rec": [
+        "고급 생명과학",
+        "화학 반응의 세계",
+        "미적분Ⅱ",
+        "융합과학 탐구",
+        "과학과제 연구",
+        "기후변화와 환경생태"
+      ]
     },
     {
       "programId": "earthsci",
@@ -152,7 +399,22 @@
       "field": "이학계열",
       "path": "programs/earthsci.json",
       "topicCount": 15,
-      "ownTopicCount": 1
+      "ownTopicCount": 1,
+      "core": [
+        "지구과학",
+        "지구시스템과학",
+        "기후변화와 환경생태",
+        "화학",
+        "물리학"
+      ],
+      "rec": [
+        "행성우주과학",
+        "생태와 환경",
+        "데이터 과학",
+        "미적분Ⅱ",
+        "융합과학 탐구",
+        "기후변화와 지속가능한 세계"
+      ]
     },
     {
       "programId": "oceanography",
@@ -161,7 +423,22 @@
       "field": "이학계열",
       "path": "programs/oceanography.json",
       "topicCount": 15,
-      "ownTopicCount": 1
+      "ownTopicCount": 1,
+      "core": [
+        "지구과학",
+        "지구시스템과학",
+        "물리학",
+        "화학",
+        "생명과학"
+      ],
+      "rec": [
+        "기후변화와 환경생태",
+        "미적분Ⅱ",
+        "데이터 과학",
+        "융합과학 탐구",
+        "생태와 환경",
+        "세계시민과 지리"
+      ]
     },
     {
       "programId": "business",
@@ -170,7 +447,23 @@
       "field": "상경계열",
       "path": "programs/business.json",
       "topicCount": 25,
-      "ownTopicCount": 13
+      "ownTopicCount": 13,
+      "core": [
+        "확률과 통계",
+        "경제",
+        "경제 수학",
+        "금융과 경제생활",
+        "미적분Ⅱ"
+      ],
+      "rec": [
+        "실용 통계",
+        "데이터 과학",
+        "사회와 문화",
+        "사회문제 탐구",
+        "심화 영어",
+        "인간과 경제 활동",
+        "매체 의사소통"
+      ]
     },
     {
       "programId": "economics",
@@ -179,7 +472,24 @@
       "field": "상경계열",
       "path": "programs/economics.json",
       "topicCount": 14,
-      "ownTopicCount": 2
+      "ownTopicCount": 2,
+      "core": [
+        "미적분Ⅱ",
+        "확률과 통계",
+        "경제",
+        "경제 수학",
+        "실용 통계"
+      ],
+      "rec": [
+        "금융과 경제생활",
+        "데이터 과학",
+        "국제 관계의 이해",
+        "사회문제 탐구",
+        "미시경제학 탐구",
+        "거시경제학 탐구",
+        "인간과 경제 활동",
+        "국제 경제"
+      ]
     },
     {
       "programId": "trade",
@@ -188,7 +498,30 @@
       "field": "상경계열",
       "path": "programs/trade.json",
       "topicCount": 17,
-      "ownTopicCount": 5
+      "ownTopicCount": 5,
+      "core": [
+        "경제",
+        "경제 수학",
+        "확률과 통계",
+        "국제 관계의 이해",
+        "국제 경제"
+      ],
+      "rec": [
+        "금융과 경제생활",
+        "실용 통계",
+        "데이터 과학",
+        "세계시민과 지리",
+        "사회문제 탐구",
+        "세계 문화와 영어",
+        "영어 발표와 토론",
+        "심화 영어",
+        "심화 영어Ⅰ",
+        "심화 영어Ⅱ",
+        "국제법",
+        "국제 관계와 국제기구",
+        "여행지리",
+        "미적분Ⅱ"
+      ]
     },
     {
       "programId": "politics",
@@ -197,7 +530,26 @@
       "field": "사회계열",
       "path": "programs/politics.json",
       "topicCount": 14,
-      "ownTopicCount": 2
+      "ownTopicCount": 2,
+      "core": [
+        "정치",
+        "국제 관계의 이해",
+        "법과 사회",
+        "세계사",
+        "현대 세계의 변화",
+        "국제 정치",
+        "국제 관계와 국제기구"
+      ],
+      "rec": [
+        "사회문제 탐구",
+        "윤리와 사상",
+        "세계시민과 지리",
+        "심화 영어",
+        "역사로 탐구하는 현대 세계",
+        "확률과 통계",
+        "국제법",
+        "국제 경제"
+      ]
     },
     {
       "programId": "publicadmin",
@@ -206,7 +558,22 @@
       "field": "사회계열",
       "path": "programs/publicadmin.json",
       "topicCount": 13,
-      "ownTopicCount": 1
+      "ownTopicCount": 1,
+      "core": [
+        "정치",
+        "법과 사회",
+        "경제",
+        "사회문제 탐구",
+        "확률과 통계"
+      ],
+      "rec": [
+        "사회와 문화",
+        "도시의 미래 탐구",
+        "실용 통계",
+        "데이터 과학",
+        "현대사회와 윤리",
+        "금융과 경제생활"
+      ]
     },
     {
       "programId": "law",
@@ -215,7 +582,25 @@
       "field": "사회계열",
       "path": "programs/law.json",
       "topicCount": 14,
-      "ownTopicCount": 2
+      "ownTopicCount": 2,
+      "core": [
+        "법과 사회",
+        "정치",
+        "윤리와 사상",
+        "사회문제 탐구",
+        "독서 토론과 글쓰기",
+        "국제법"
+      ],
+      "rec": [
+        "현대사회와 윤리",
+        "윤리문제 탐구",
+        "인문학과 윤리",
+        "논리와 사고",
+        "논술",
+        "화법과 언어",
+        "경제",
+        "국제 정치"
+      ]
     },
     {
       "programId": "sociology",
@@ -224,7 +609,22 @@
       "field": "사회계열",
       "path": "programs/sociology.json",
       "topicCount": 26,
-      "ownTopicCount": 14
+      "ownTopicCount": 14,
+      "core": [
+        "사회와 문화",
+        "사회문제 탐구",
+        "확률과 통계",
+        "정치",
+        "실용 통계"
+      ],
+      "rec": [
+        "현대사회와 윤리",
+        "법과 사회",
+        "데이터 과학",
+        "세계시민과 지리",
+        "인문학과 윤리",
+        "도시의 미래 탐구"
+      ]
     },
     {
       "programId": "media",
@@ -233,7 +633,22 @@
       "field": "사회계열",
       "path": "programs/media.json",
       "topicCount": 14,
-      "ownTopicCount": 2
+      "ownTopicCount": 2,
+      "core": [
+        "매체 의사소통",
+        "사회와 문화",
+        "문학과 영상",
+        "사회문제 탐구",
+        "화법과 언어"
+      ],
+      "rec": [
+        "언어생활 탐구",
+        "미디어 영어",
+        "데이터 과학",
+        "정치",
+        "독서 토론과 글쓰기",
+        "미술과 매체"
+      ]
     },
     {
       "programId": "psychology",
@@ -242,7 +657,22 @@
       "field": "사회계열",
       "path": "programs/psychology.json",
       "topicCount": 14,
-      "ownTopicCount": 2
+      "ownTopicCount": 2,
+      "core": [
+        "확률과 통계",
+        "사회와 문화",
+        "인간과 심리",
+        "생명과학",
+        "실용 통계"
+      ],
+      "rec": [
+        "윤리와 사상",
+        "사회문제 탐구",
+        "데이터 과학",
+        "세포와 물질대사",
+        "현대사회와 윤리",
+        "논리와 사고"
+      ]
     },
     {
       "programId": "korean",
@@ -251,7 +681,22 @@
       "field": "인문계열",
       "path": "programs/korean.json",
       "topicCount": 15,
-      "ownTopicCount": 1
+      "ownTopicCount": 1,
+      "core": [
+        "문학과 영상",
+        "주제 탐구 독서",
+        "독서 토론과 글쓰기",
+        "언어생활 탐구",
+        "화법과 언어"
+      ],
+      "rec": [
+        "매체 의사소통",
+        "인문학과 윤리",
+        "한문",
+        "한문 고전 읽기",
+        "세계사",
+        "논술"
+      ]
     },
     {
       "programId": "english",
@@ -260,7 +705,30 @@
       "field": "어문계열",
       "path": "programs/english.json",
       "topicCount": 15,
-      "ownTopicCount": 1
+      "ownTopicCount": 1,
+      "core": [
+        "영미 문학 읽기",
+        "심화 영어",
+        "영어 독해와 작문",
+        "영어 발표와 토론",
+        "주제 탐구 독서",
+        "심화 영어Ⅰ",
+        "심화 영어Ⅱ",
+        "심화 영어 독해Ⅰ",
+        "심화 영어 독해Ⅱ"
+      ],
+      "rec": [
+        "심화 영어 독해와 작문",
+        "미디어 영어",
+        "세계 문화와 영어",
+        "문학과 영상",
+        "독서 토론과 글쓰기",
+        "심화 영어 회화Ⅰ",
+        "심화 영어 회화Ⅱ",
+        "심화 영어 작문Ⅰ",
+        "심화 영어 작문Ⅱ",
+        "영어권 문화"
+      ]
     },
     {
       "programId": "german",
@@ -269,7 +737,27 @@
       "field": "어문계열",
       "path": "programs/german.json",
       "topicCount": 15,
-      "ownTopicCount": 1
+      "ownTopicCount": 1,
+      "core": [
+        "독일어",
+        "독일어 회화",
+        "독일어권 문화",
+        "심화 독일어",
+        "주제 탐구 독서",
+        "전공 기초 독일어",
+        "독일어 회화Ⅰ",
+        "독일어 회화Ⅱ",
+        "독일어 독해와 작문Ⅰ",
+        "독일어 독해와 작문Ⅱ"
+      ],
+      "rec": [
+        "세계사",
+        "인문학과 윤리",
+        "문학과 영상",
+        "세계시민과 지리",
+        "독서 토론과 글쓰기",
+        "독일어권 문화"
+      ]
     },
     {
       "programId": "chinese",
@@ -278,7 +766,27 @@
       "field": "어문계열",
       "path": "programs/chinese.json",
       "topicCount": 15,
-      "ownTopicCount": 1
+      "ownTopicCount": 1,
+      "core": [
+        "중국어",
+        "중국어 회화",
+        "중국 문화",
+        "심화 중국어",
+        "주제 탐구 독서",
+        "전공 기초 중국어",
+        "중국어 회화Ⅰ",
+        "중국어 회화Ⅱ",
+        "중국어 독해와 작문Ⅰ",
+        "중국어 독해와 작문Ⅱ"
+      ],
+      "rec": [
+        "동아시아 역사 기행",
+        "한문",
+        "한문 고전 읽기",
+        "세계사",
+        "독서 토론과 글쓰기",
+        "중국 문화"
+      ]
     },
     {
       "programId": "history",
@@ -287,7 +795,23 @@
       "field": "인문계열",
       "path": "programs/history.json",
       "topicCount": 15,
-      "ownTopicCount": 1
+      "ownTopicCount": 1,
+      "core": [
+        "세계사",
+        "동아시아 역사 기행",
+        "역사로 탐구하는 현대 세계",
+        "현대 세계의 변화",
+        "주제 탐구 독서"
+      ],
+      "rec": [
+        "한국지리 탐구",
+        "인문학과 윤리",
+        "한문",
+        "세계시민과 지리",
+        "독서 토론과 글쓰기",
+        "비교 문화",
+        "국제 관계와 국제기구"
+      ]
     },
     {
       "programId": "philosophy",
@@ -296,7 +820,21 @@
       "field": "인문계열",
       "path": "programs/philosophy.json",
       "topicCount": 15,
-      "ownTopicCount": 1
+      "ownTopicCount": 1,
+      "core": [
+        "윤리와 사상",
+        "인문학과 윤리",
+        "윤리문제 탐구",
+        "논리와 사고",
+        "주제 탐구 독서"
+      ],
+      "rec": [
+        "인간과 철학",
+        "현대사회와 윤리",
+        "독서 토론과 글쓰기",
+        "논술",
+        "세계사"
+      ]
     },
     {
       "programId": "arthistory",
@@ -305,7 +843,21 @@
       "field": "인문계열",
       "path": "programs/arthistory.json",
       "topicCount": 15,
-      "ownTopicCount": 1
+      "ownTopicCount": 1,
+      "core": [
+        "세계사",
+        "미술 감상과 비평",
+        "동아시아 역사 기행",
+        "주제 탐구 독서",
+        "역사로 탐구하는 현대 세계"
+      ],
+      "rec": [
+        "미술 창작",
+        "미술과 매체",
+        "한국지리 탐구",
+        "한문",
+        "인문학과 윤리"
+      ]
     },
     {
       "programId": "education",
@@ -314,7 +866,22 @@
       "field": "사범계열",
       "path": "programs/education.json",
       "topicCount": 16,
-      "ownTopicCount": 2
+      "ownTopicCount": 2,
+      "core": [
+        "교육의 이해",
+        "인간과 심리",
+        "사회와 문화",
+        "확률과 통계",
+        "독서 토론과 글쓰기"
+      ],
+      "rec": [
+        "윤리와 사상",
+        "화법과 언어",
+        "사회문제 탐구",
+        "논술",
+        "주제 탐구 독서",
+        "현대사회와 윤리"
+      ]
     }
   ]
 }

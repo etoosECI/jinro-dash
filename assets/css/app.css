@@ -77,10 +77,14 @@ h1{font-size:26px;font-weight:800;letter-spacing:-.5px}
 .distN{display:block;font-size:10.5px;color:var(--sub);white-space:nowrap;margin-top:3px}.report .distN{color:var(--r-ink2);font-size:10px}.distT td.num{white-space:nowrap}
 .scard .ach-bar{min-width:0;height:7px;border-radius:3px;margin-top:5px}.scard .ach-bar .seg{font-size:0}
 .distT td,.distT th{font-size:12px;line-height:1.55}.distT tbody th{white-space:normal;min-width:70px;color:inherit}
-.distT td:last-child{min-width:210px}.distT .vb{display:inline-block;border-radius:10px;padding:1px 8px;font-size:11px;font-weight:700;background:var(--chip)}
+.distT td:last-child{min-width:260px}.distT:not(.univT) td:nth-child(4){min-width:130px}.distT .rd{display:block;margin-top:3px}.distT .vb{display:inline-block;border-radius:10px;padding:1px 8px;font-size:11px;font-weight:700;background:var(--chip)}
 .distN.wrap{white-space:normal}.distT .vb.more{background:#fbeed3;color:#7a5312}.univT td:nth-child(2),.univT td:nth-child(3){white-space:nowrap}
 .distT .vb.good{background:#dcebe0;color:#2f5440}.distT .vb.bad{background:#f6dfda;color:#8d3a2e}
-.report .distT .ach-bar.dist{min-width:150px}.report .distT th,.report .distT td{padding:6px 8px}.report .distT td:last-child{min-width:0}
+.report .distT .ach-bar.dist{min-width:150px}
+/* A4 폭에서 '읽는 법' 칸이 눌려 표가 길어지지 않게 칸 너비를 정해 둔다 */
+.report .distT:not(.univT){table-layout:fixed;width:100%}.report .distT:not(.univT) th:nth-child(1){width:10%}.report .distT:not(.univT) th:nth-child(2){width:10%}.report .distT:not(.univT) th:nth-child(3){width:19%}.report .distT:not(.univT) th:nth-child(4){width:18%}
+.report .distT:not(.univT) .ach-bar.dist,.report .distT:not(.univT) td:nth-child(4),.report .distT:not(.univT) tbody th{min-width:0}.report .distT:not(.univT) .distN{white-space:normal}
+.report .distT th,.report .distT td{padding:6px 8px}.report .distT td:last-child{min-width:0}
 .ach-bar .s0{background:#34d399}.ach-bar .s1{background:#4f8cff}.ach-bar .s2{background:#fbbf24}.ach-bar .s3{background:#fb923c}.ach-bar .s4{background:#ff6b6b}
 .ach-legend{font-size:11px;color:var(--sub);margin:8px 0}
 .ach-legend span{display:inline-block;margin-right:10px}
@@ -499,6 +503,11 @@ header{position:relative}
 .ec-report .ec-cols{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
 .ec-report ul{margin:4px 0 0;padding-left:18px}
 @media (max-width:720px){.ec-report .ec-cols{grid-template-columns:1fr}.ec-link{position:static;display:inline-block;margin-top:8px}}
+
+/* ===== 대학별 서류평가 기준 대조 (univ.js) ===== */
+.uax{margin:2px 0;line-height:1.7}.uniT td:nth-child(n+3),.uniD td,.uniD tbody th{text-align:left!important}.uniD tbody th{background:var(--panel2)}.uniD td:first-child{width:36%}#univBox .axlabel{margin-top:14px;font-size:14px}#univBox .axlabel .vb,#univBox .evd .vb{border-radius:10px;padding:1px 8px;font-size:11px;font-weight:700;background:var(--chip)}#univBox .vb.good{background:#dcebe0;color:#2f5440}#univBox .vb.bad{background:#f6dfda;color:#8d3a2e}#univBox ul.note{padding-left:18px;margin:6px 0}.uniT td:nth-child(3){min-width:210px}.uniD td{min-width:150px;white-space:normal!important}
+.upick{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}.udet{margin-top:10px}.udet summary{cursor:pointer;font-size:13px;font-weight:700}
+.report .uniT td:nth-child(3){min-width:0;width:32%}.report .uniD td{min-width:0}
 
 /* ===== ⑦ 서울대 배출 격차 분석 (snu.js) ===== */
 :root{ --snu-ja:#2f6bd6; --snu-il:#b4873a; }

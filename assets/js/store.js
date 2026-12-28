@@ -48,6 +48,7 @@
       recordSubjects: [],        // 학생부에서 확인된 이수 과목 (학교 편제에 없던 것)
       programId: null,           // 세부 학과 (선택)
       topicIdx: {},              // 과목별 탐구 주제 로테이션 위치
+      targetUnivs: [],           // 자세히 볼 목표 대학 (data/univ-docs.json 의 univId)
       record: null,              // { consent, guardianConsent, rawStored, sections, summary, diagnosis, at }
                                  //   sections = 사람이 확인·저장한 생기부 칸 (분석의 근거)
       history: [],

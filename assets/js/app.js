@@ -1248,6 +1248,19 @@
   }
   function isRecommended(subject) { return !!recLevel(subject); }
 
+  /* '권장 목록 밖 선택'이라고 부를 과목만 고른다.
+     ★ 학과 목록에 없다고 모두 '목록 밖 선택'은 아니다.
+       - 학생부로 확인된 이수 과목: 이미 들은 과목이다. '대수'처럼 전교생이 듣는 지정 과목은
+         편제 자료(선택과목)에 빠져 있는 학교가 있어, 그런 학교에서만 '선택'으로 잡혔다.
+       - 국어·수학·영어 수능 과목: 모든 진로의 기초라 학과 목록에 따로 적지 않았다.
+       - 진로에 맞춰 추천한 고급·심화 과목 */
+  function offList(list) {
+    const adv = new Set(Advanced.recommend(S.program && S.program.programId, S.major && S.major.majorId).map(x => x.name));
+    const base = keySet(CSAT_BASE);
+    return list.filter(s => !isRecommended(s) && !S.fromRecord.includes(s) && !hasSub(base, s)
+      && !adv.has((Advanced.find(s) || {}).name));
+  }
+
   /* ---------- 진단 보완점(GAP) → 설계 반영 (프로토타입에서 가져온 장점) ---------- */
   function activeGaps() { return (S.diagnosis && S.diagnosis.gaps) || []; }
 
@@ -1640,9 +1653,7 @@
   function renderRedesign() {
     const box = $('#redesignBox'); box.innerHTML = '';
     if (!S.major || !S.selected.size) return;
-    /* 진로에 맞춰 추천한 고급·심화 과목은 '권장 밖'으로 부르지 않는다 */
-    const advSet = new Set(Advanced.recommend(S.program && S.program.programId, S.major && S.major.majorId).map(x => x.name));
-    const off = [...S.selected].filter(s => !isRecommended(s) && !advSet.has((Advanced.find(s) || {}).name));
+    const off = offList([...S.selected]);
     const missing = missingRec();
 
     if (!off.length && !missing.length) {
@@ -1849,7 +1860,7 @@
     if (gaps.length) host.appendChild(el('div', { class: 'gapbanner', html:
       `<b>이 설계는 진단 보완점을 반영했습니다</b><br>${gaps.map(g => esc(g.label)).join(' · ')} — 탐구 방법에 데이터 분석을, 산출물에 발표를 우선 포함했습니다.` }));
 
-    const off = picked.filter(s => ctx() && !isRecommended(s) && !S.manual.includes(s) && !S.fromRecord.includes(s));
+    const off = ctx() ? offList(picked).filter(s => !S.manual.includes(s)) : [];
     if (off.length) host.appendChild(el('div', { class: 'redesign', html:
       `<h4>권장 외 과목 중심 재설계</h4><p class="note">${esc(off.join(', '))} 을(를) 중심축으로 탐구를 다시 구성했습니다. 선택을 되돌릴 필요는 없고, 이 과목에서 진로와 만나는 지점을 만들면 됩니다.</p>` }));
 
@@ -2108,8 +2119,9 @@
       + Dist.LV.map((k, i) => (d[k] > 0 ? `<span class="seg s${i}" style="width:${d[k]}%">${d[k] >= 9 ? k : ''}</span>` : '')).join('') + '</div>';
   }
   /* 수능 출제 과목 (선택과목 포함). 학과 목록에 없어도 중요한 과목을 '관련 없음'으로 보이지 않게 한다 */
+  const CSAT_BASE = ['화법과 언어', '독서와 작문', '문학', '대수', '미적분Ⅰ', '확률과 통계', '영어Ⅰ', '영어Ⅱ'];   // 국어·수학·영어 (2028 수능)
   const CSAT = {
-    2022: ['화법과 언어', '독서와 작문', '문학', '대수', '미적분Ⅰ', '확률과 통계', '영어Ⅰ', '영어Ⅱ', '한국사1', '한국사2', '통합사회1', '통합사회2', '통합과학1', '통합과학2'],
+    2022: [...CSAT_BASE, '한국사1', '한국사2', '통합사회1', '통합사회2', '통합과학1', '통합과학2'],
     2015: ['독서', '문학', '화법과 작문', '언어와 매체', '수학Ⅰ', '수학Ⅱ', '미적분', '확률과 통계', '기하', '영어Ⅰ', '영어Ⅱ', '한국사',
       '생활과 윤리', '윤리와 사상', '한국지리', '세계지리', '동아시아사', '세계사', '경제', '정치와 법', '사회·문화',
       '물리학Ⅰ', '화학Ⅰ', '생명과학Ⅰ', '지구과학Ⅰ', '물리학Ⅱ', '화학Ⅱ', '생명과학Ⅱ', '지구과학Ⅱ'],

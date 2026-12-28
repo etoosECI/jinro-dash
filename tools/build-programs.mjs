@@ -216,7 +216,8 @@ for (const p of CATALOG) {
 
   fs.writeFileSync(path.join(ROOT, `data/programs/${p.id}.json`), JSON.stringify(doc, null, 2));
   index.push({ programId: p.id, name: p.name, majorId: p.majorId, field: p.field,
-    path: `programs/${p.id}.json`, topicCount: total, ownTopicCount: doc.ownTopicCount });
+    path: `programs/${p.id}.json`, topicCount: total, ownTopicCount: doc.ownTopicCount,
+    core: doc.coreSubjects, rec: doc.recommendedSubjects });   // 성취도 해석이 '이 과목을 꼽는 학과'를 셀 때 쓴다
 }
 
 fs.writeFileSync(path.join(ROOT, 'data/programs/index.json'),

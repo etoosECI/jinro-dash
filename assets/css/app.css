@@ -309,10 +309,11 @@ textarea{width:100%;min-height:160px;line-height:1.6;resize:vertical}
 .report.pdfpage td,.report.pdfpage th{word-break:keep-all;overflow-wrap:anywhere}
 /* 표지 — 저장·인쇄할 때만 나온다. 치수는 A4 한 장(210×297mm) 기준 */
 .front{display:none;position:relative;background:#fff}
+.front-blank{display:none}      /* 표지 뒷면 — 인쇄할 때만 빈 쪽 하나 */
 .pdffront .front{display:block;width:100%;height:100%}
 .front-frame{position:absolute;inset:3mm;border:4px double #1f4e79}
 .front-title{position:absolute;left:0;right:0;top:28mm;text-align:center;white-space:nowrap;line-height:1.3;
-  font-family:'Batang','바탕','AppleMyungjo','Nanum Myeongjo','NanumMyeongjo',serif;font-size:21mm;font-weight:700;color:#1f3864}
+  font-family:'Batang','바탕','AppleMyungjo','Nanum Myeongjo','NanumMyeongjo',serif;font-size:17mm;font-weight:700;color:#1f3864}
 .report table.front-id{position:absolute;right:22mm;bottom:33mm;width:100mm;margin:0;table-layout:fixed;
   border-collapse:collapse;border-top:1.5px solid #222;border-bottom:1.5px solid #222}
 .report table.front-id td{border:0!important;padding:3mm 2mm;text-align:center;font-size:4.4mm;line-height:1.4;
@@ -383,8 +384,8 @@ textarea{width:100%;min-height:160px;line-height:1.6;resize:vertical}
   .report .vb.bad{background:var(--r-blush)!important;color:#8d3a2e!important}
   .report .vb.same{background:var(--r-mist)!important;color:#49596e!important}
 
-  .front{display:block;height:264mm;break-after:page;page-break-after:always}
-  @supports (page:front){ .front{page:front;width:210mm;height:296mm} }
+  .front,.front-blank{display:block;height:264mm;break-after:page;page-break-after:always}
+  @supports (page:front){ .front,.front-blank{page:front;width:210mm;height:296mm} }
 
   .cover{border-bottom:1.2pt solid var(--r-gold);padding-bottom:8pt;margin-bottom:5pt}
   .cover .meta{color:var(--r-ink2)!important}

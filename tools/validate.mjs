@@ -216,6 +216,7 @@ if (pidx) {
     const f = p.path;
     if (doc.programId !== p.programId) err(f, `programId가 index.json(${p.programId})과 다릅니다`);
     if (doc.majorId && !majorIds.has(doc.majorId)) err(f, `majorId "${doc.majorId}"에 해당하는 계열이 data/majors에 없습니다`);
+    if (JSON.stringify([p.core, p.rec]) !== JSON.stringify([doc.coreSubjects, doc.recommendedSubjects])) err('programs/index.json', `${p.name}: core·rec가 ${p.path}의 핵심·권장 과목과 다릅니다`);
     const pools = doc.topicPools || {};
     if (!Object.keys(pools).length) err(f, 'topicPools가 비어 있습니다');
     Object.entries(pools).forEach(([area, arr]) => (arr || []).forEach(t => {

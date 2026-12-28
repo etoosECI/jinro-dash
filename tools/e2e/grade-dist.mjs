@@ -7,6 +7,7 @@ import fs from 'node:fs';
 const BASE = process.env.BASE || 'http://localhost:8899/';
 const browser = await chromium.launch({ executablePath: '/opt/pw-browsers/chromium' });
 const page = await browser.newPage({ viewport: { width: 1300, height: 1000 }, acceptDownloads: true });
+page.setDefaultTimeout(8000);
 const errs = []; let fail = 0;
 page.on('console', m => { if (m.type() === 'error') errs.push(m.text()); });
 page.on('pageerror', e => errs.push(e.message));
@@ -89,7 +90,7 @@ await page.setInputFiles('#gradeFile', { name: '성적.xlsx', mimeType: 'applica
 await page.waitForTimeout(500);
 const panel = () => page.innerText('#distPanel');
 let p = await panel();
-ok('해석 표', await page.locator('#distPanel .distT:not(.univT) tbody tr').count() === 5 && p.includes('A를 받은 학생이 적은 과목의 A') && p.includes('추가 근거 필요') && p.includes('똑같이 최고점'));
+ok('해석 표', await page.locator('#distPanel .distT:not(.univT) tbody tr').count() === 5 && p.includes('A를 받기 어려운 과목에서 받은 A') && p.includes('A만으로는 부족') && p.includes('모든 학생이 함께 듣는 과목') && !/성취 기준을 충분히|똑같이 최고점/.test(p));
 ok('표준편차 칸 숨김(2022)', !(await page.innerText('#gradeBox .ach-table >> nth=0')).includes('표준편차'));
 ok('합이 100이 아니면 알림', /통합사회1: 분포비율의 합이 110%/.test(p));
 await page.locator('#gradeBox').screenshot({ path: '/tmp/shots/dist-grade.png' });
@@ -106,12 +107,30 @@ await curr('2022');
 /* ⑥ 리포트 */
 await page.evaluate(() => document.querySelector('#steps button[data-step=report]').click()); await page.waitForTimeout(500);
 const rep = await page.innerText('.report');
-ok('리포트에 해석', rep.includes('성취도별 분포비율 해석') && /앞세울 과목 공통국어1, 공통수학1/.test(rep) && rep.includes('보완할 과목') && rep.includes('근거를 더할 과목 공통영어1'));
+ok('리포트에 해석', rep.includes('성취도별 분포비율 해석') && /앞세울 과목 공통국어1, 공통수학1/.test(rep) && rep.includes('보완할 과목') && rep.includes('수업 활동으로 실력을 보여 줄 과목 공통영어1'));
 const repU = await page.locator('#report .univT').innerText();     // 서류평가 기준 대조 표에도 대학 이름이 나오므로 이 표만 본다
 ok('리포트에 대학별 방식(2028)', /서강대[\s\S]*고려대|고려대[\s\S]*서강대/.test(repU) && !repU.includes('서울시립대') && rep.includes('추정한 구분'));
 await page.locator('.report table.univT').screenshot({ path: '/tmp/shots/dist-univ.png' });
 await page.addStyleTag({ content: '#banners,.banner{display:none!important}' });
 await page.locator('.report table.distT').first().screenshot({ path: '/tmp/shots/dist-report.png' });
+
+ok('서울대 기준 유불리 절은 싣지 않음', await page.locator('#report .snu-report').count() === 0 && !rep.includes('내 학교 불리 요인'));
+
+/* ⑧ 희망 진로에서의 중요도와 'A가 많은 이유' — 기계공학과를 고른 2학년 */
+await page.evaluate(() => document.querySelector('#steps button[data-step=major]').click()); await page.waitForTimeout(300);
+await page.locator('#fields > *', { hasText: '공학·의약' }).first().click(); await page.waitForTimeout(600);
+await page.locator('#progGrid .progcard', { hasText: '기계공학과' }).first().click(); await page.waitForTimeout(800);
+await page.evaluate(() => { const S = JinroHost.S, g = (subject, area, achievement, A, B, mean, takers, rank, rawScore) =>
+  ({ grade: 2, semester: 1, area, subject, credits: 4, rawScore, mean, achievement, dist: { A, B, C: 10, D: 5, E: Math.round((85 - A - B) * 10) / 10 }, takers, rank });
+  S.grades.rows = S.grades.rows.concat([g('물리학', '과학', 'A', 46, 30, 81.5, 64, 2, 95), g('문학', '국어', 'A', 44, 30, 80, 300, 2, 93), g('여행지리', '사회', 'A', 55, 25, 84, 90, null, 91), g('대수', '수학', 'B', 9, 20, 55, 300, 2, 84)]); });
+await page.evaluate(() => document.querySelector('#steps button[data-step=report]').click()); await page.waitForTimeout(1500);
+const line = async s => (await page.locator('#report .distT:not(.univT) tbody tr').filter({ has: page.locator('th', { hasText: new RegExp(`^${s}$`) }) }).innerText()).replace(/\s+/g, ' ');
+const L = {}; for (const s of ['물리학', '문학', '여행지리', '대수', '공통수학1']) L[s] = await line(s);
+ok('핵심 과목: 중요도와 많은 이유', /매우 중요/.test(L.물리학) && /기계공학과의 핵심 과목/.test(L.물리학) && /64명만 골라 들은/.test(L.물리학) && /준비하는 학생이 많이 모여 A가 늘었을 수 있습니다/.test(L.물리학), L.물리학);
+ok('대부분 듣는 과목은 진로 쏠림으로 설명하지 않음', /대부분이 듣는/.test(L.문학) && !/모여 A가/.test(L.문학), L.문학);
+ok('등급 없는 과목', /A라는 글자만으로는/.test(L.여행지리) && /직접 관련 적음/.test(L.여행지리) && /관심 있는 학생이 모여/.test(L.여행지리), L.여행지리);
+ok('목록에 없는 수능 과목·공통과목은 기초', /기초/.test(L.대수) && /수능 출제/.test(L.대수) && /중점으로 보는 수학/.test(L.공통수학1), L.대수 + ' / ' + L.공통수학1);
+await page.locator('.report table.distT').first().screenshot({ path: '/tmp/shots/dist-career.png' });
 
 /* ⑤ 저장본 이어하기 */
 const saved = await page.evaluate(() => JSON.stringify(localStorage).includes('dist'));

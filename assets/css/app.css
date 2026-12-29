@@ -77,10 +77,14 @@ h1{font-size:26px;font-weight:800;letter-spacing:-.5px}
 .distN{display:block;font-size:10.5px;color:var(--sub);white-space:nowrap;margin-top:3px}.report .distN{color:var(--r-ink2);font-size:10px}.distT td.num{white-space:nowrap}
 .scard .ach-bar{min-width:0;height:7px;border-radius:3px;margin-top:5px}.scard .ach-bar .seg{font-size:0}
 .distT td,.distT th{font-size:12px;line-height:1.55}.distT tbody th{white-space:normal;min-width:70px;color:inherit}
-.distT td:last-child{min-width:210px}.distT .vb{display:inline-block;border-radius:10px;padding:1px 8px;font-size:11px;font-weight:700;background:var(--chip)}
+.distT td:last-child{min-width:260px}.distT:not(.univT) td:nth-child(4){min-width:130px}.distT .rd{display:block;margin-top:3px}.distT .vb{display:inline-block;border-radius:10px;padding:1px 8px;font-size:11px;font-weight:700;background:var(--chip)}
 .distN.wrap{white-space:normal}.distT .vb.more{background:#fbeed3;color:#7a5312}.univT td:nth-child(2),.univT td:nth-child(3){white-space:nowrap}
 .distT .vb.good{background:#dcebe0;color:#2f5440}.distT .vb.bad{background:#f6dfda;color:#8d3a2e}
-.report .distT .ach-bar.dist{min-width:150px}.report .distT th,.report .distT td{padding:6px 8px}.report .distT td:last-child{min-width:0}
+.report .distT .ach-bar.dist{min-width:150px}
+/* A4 폭에서 '읽는 법' 칸이 눌려 표가 길어지지 않게 칸 너비를 정해 둔다 */
+.report .distT:not(.univT){table-layout:fixed;width:100%}.report .distT:not(.univT) th:nth-child(1){width:10%}.report .distT:not(.univT) th:nth-child(2){width:10%}.report .distT:not(.univT) th:nth-child(3){width:19%}.report .distT:not(.univT) th:nth-child(4){width:18%}
+.report .distT:not(.univT) .ach-bar.dist,.report .distT:not(.univT) td:nth-child(4),.report .distT:not(.univT) tbody th{min-width:0}.report .distT:not(.univT) .distN{white-space:normal}
+.report .distT th,.report .distT td{padding:6px 8px}.report .distT td:last-child{min-width:0}
 .ach-bar .s0{background:#34d399}.ach-bar .s1{background:#4f8cff}.ach-bar .s2{background:#fbbf24}.ach-bar .s3{background:#fb923c}.ach-bar .s4{background:#ff6b6b}
 .ach-legend{font-size:11px;color:var(--sub);margin:8px 0}
 .ach-legend span{display:inline-block;margin-right:10px}
@@ -305,10 +309,11 @@ textarea{width:100%;min-height:160px;line-height:1.6;resize:vertical}
 .report.pdfpage td,.report.pdfpage th{word-break:keep-all;overflow-wrap:anywhere}
 /* 표지 — 저장·인쇄할 때만 나온다. 치수는 A4 한 장(210×297mm) 기준 */
 .front{display:none;position:relative;background:#fff}
+.front-blank{display:none}      /* 표지 뒷면 — 인쇄할 때만 빈 쪽 하나 */
 .pdffront .front{display:block;width:100%;height:100%}
 .front-frame{position:absolute;inset:3mm;border:4px double #1f4e79}
 .front-title{position:absolute;left:0;right:0;top:28mm;text-align:center;white-space:nowrap;line-height:1.3;
-  font-family:'Batang','바탕','AppleMyungjo','Nanum Myeongjo','NanumMyeongjo',serif;font-size:21mm;font-weight:700;color:#1f3864}
+  font-family:'Batang','바탕','AppleMyungjo','Nanum Myeongjo','NanumMyeongjo',serif;font-size:17mm;font-weight:700;color:#1f3864}
 .report table.front-id{position:absolute;right:22mm;bottom:33mm;width:100mm;margin:0;table-layout:fixed;
   border-collapse:collapse;border-top:1.5px solid #222;border-bottom:1.5px solid #222}
 .report table.front-id td{border:0!important;padding:3mm 2mm;text-align:center;font-size:4.4mm;line-height:1.4;
@@ -379,8 +384,8 @@ textarea{width:100%;min-height:160px;line-height:1.6;resize:vertical}
   .report .vb.bad{background:var(--r-blush)!important;color:#8d3a2e!important}
   .report .vb.same{background:var(--r-mist)!important;color:#49596e!important}
 
-  .front{display:block;height:264mm;break-after:page;page-break-after:always}
-  @supports (page:front){ .front{page:front;width:210mm;height:296mm} }
+  .front,.front-blank{display:block;height:264mm;break-after:page;page-break-after:always}
+  @supports (page:front){ .front,.front-blank{page:front;width:210mm;height:296mm} }
 
   .cover{border-bottom:1.2pt solid var(--r-gold);padding-bottom:8pt;margin-bottom:5pt}
   .cover .meta{color:var(--r-ink2)!important}
@@ -498,6 +503,11 @@ header{position:relative}
 .ec-report .ec-cols{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
 .ec-report ul{margin:4px 0 0;padding-left:18px}
 @media (max-width:720px){.ec-report .ec-cols{grid-template-columns:1fr}.ec-link{position:static;display:inline-block;margin-top:8px}}
+
+/* ===== 대학별 서류평가 기준 대조 (univ.js) ===== */
+.uax{margin:2px 0;line-height:1.7}.uniT td:nth-child(n+3),.uniD td,.uniD tbody th{text-align:left!important}.uniD tbody th{background:var(--panel2)}.uniD td:first-child{width:36%}#univBox .axlabel{margin-top:14px;font-size:14px}#univBox .axlabel .vb,#univBox .evd .vb{border-radius:10px;padding:1px 8px;font-size:11px;font-weight:700;background:var(--chip)}#univBox .vb.good{background:#dcebe0;color:#2f5440}#univBox .vb.bad{background:#f6dfda;color:#8d3a2e}#univBox ul.note{padding-left:18px;margin:6px 0}.uniT td:nth-child(3){min-width:210px}.uniD td{min-width:150px;white-space:normal!important}
+.upick{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}.udet{margin-top:10px}.udet summary{cursor:pointer;font-size:13px;font-weight:700}
+.report .uniT td:nth-child(3){min-width:0;width:32%}.report .uniD td{min-width:0}
 
 /* ===== ⑦ 서울대 배출 격차 분석 (snu.js) ===== */
 :root{ --snu-ja:#2f6bd6; --snu-il:#b4873a; }
@@ -634,6 +644,11 @@ header{position:relative}
 .auth-msg.bad{color:var(--bad)} .auth-msg.ok{color:var(--ok)}
 .auth-bar{display:flex;flex-wrap:wrap;justify-content:flex-end;align-items:center;gap:8px;font-size:13px;color:var(--sub);margin-bottom:10px}
 .auth-admin{max-width:900px}
-.auth-admin textarea{width:100%;min-height:90px}
 .auth-admin td .btn{margin:2px}
 .auth-table{overflow-x:auto}
+.auth-notice{background:var(--panel2);border-left:3px solid var(--warn);padding:10px 12px;font-size:13.5px;margin-top:12px}
+.auth-consent{background:var(--panel2);border:1px solid var(--line);border-radius:10px;padding:12px;font-size:12.5px;color:var(--sub)}
+.auth-consent p{font-weight:700} .auth-consent ul{margin:6px 0 8px 18px}
+.auth-admin h3{font-size:15px;margin:22px 0 4px}
+.auth-add{align-items:flex-end;margin:12px 0}
+.auth-card input[type=password]{background:var(--panel2);border:1px solid var(--line);color:var(--txt);border-radius:10px;padding:9px 12px;font-size:14px;font-family:inherit}

@@ -1,6 +1,6 @@
 /* data/ 의 JSON 을 Firestore 로 올린다. 지난번과 달라진 파일만 올리고, 없어진 파일은 지운다.
    사용: node tools/firebase/upload.mjs <프로젝트ID> [--admin 이메일] [--write]     (--write 가 없으면 미리보기)
-   --admin : 첫 관리자를 명단에 넣는다 (이미 있으면 관리자로 바꾼다)
+   --admin : 관리자로 쓸 구글 계정을 등록한다
    준비: npm install firebase-admin, 그리고 GOOGLE_APPLICATION_CREDENTIALS 에 서비스 계정 키 경로.
    ⚠️ 서비스 계정 키는 저장소에 넣지 않는다. */
 import { createHash } from 'node:crypto';
@@ -39,9 +39,7 @@ if (write) {
   const jobs = [...put.map(([id, v]) => w.set(col.doc(id), v)), ...del.map(id => w.delete(col.doc(id)))];
   await Promise.all([...jobs, w.close()]);
   if (admin) {
-    const ref = db.doc('members/' + admin), old = await ref.get();
-    if (old.exists) await ref.update({ role: 'admin', active: true });
-    else await ref.set({ name: '', role: 'admin', active: true, addedBy: 'upload.mjs', addedAt: FieldValue.serverTimestamp() });
+    await db.doc('admins/' + admin).set({ addedAt: FieldValue.serverTimestamp() });
   }
   console.log('올렸습니다.' + (admin ? ' 관리자: ' + admin : ''));
 } else console.log('미리보기입니다. 실제로 올리려면 --write 를 붙이세요.');

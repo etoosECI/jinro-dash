@@ -66,6 +66,7 @@
     refreshSteps();
     /* 진단을 건너뛰고 설계로 바로 와도, 저장된 학생부의 이수 과목은 반영되어야 한다 */
     if (step === 'design' && S.sections && !S.sections.applied) applyRecordSubjects();
+    if (step === 'record') renderUniv();          // 뒤에서 고른 학과가 대학별 대조에 반영되도록
     if (step === 'report') renderReport();
     if (step === 'snu' && window.SnuAnalysis) window.SnuAnalysis.render(S);
     window.scrollTo({ top: 0, behavior: 'smooth' });
@@ -1247,6 +1248,19 @@
   }
   function isRecommended(subject) { return !!recLevel(subject); }
 
+  /* '권장 목록 밖 선택'이라고 부를 과목만 고른다.
+     ★ 학과 목록에 없다고 모두 '목록 밖 선택'은 아니다.
+       - 학생부로 확인된 이수 과목: 이미 들은 과목이다. '대수'처럼 전교생이 듣는 지정 과목은
+         편제 자료(선택과목)에 빠져 있는 학교가 있어, 그런 학교에서만 '선택'으로 잡혔다.
+       - 국어·수학·영어 수능 과목: 모든 진로의 기초라 학과 목록에 따로 적지 않았다.
+       - 진로에 맞춰 추천한 고급·심화 과목 */
+  function offList(list) {
+    const adv = new Set(Advanced.recommend(S.program && S.program.programId, S.major && S.major.majorId).map(x => x.name));
+    const base = keySet(CSAT_BASE);
+    return list.filter(s => !isRecommended(s) && !S.fromRecord.includes(s) && !hasSub(base, s)
+      && !adv.has((Advanced.find(s) || {}).name));
+  }
+
   /* ---------- 진단 보완점(GAP) → 설계 반영 (프로토타입에서 가져온 장점) ---------- */
   function activeGaps() { return (S.diagnosis && S.diagnosis.gaps) || []; }
 
@@ -1639,9 +1653,7 @@
   function renderRedesign() {
     const box = $('#redesignBox'); box.innerHTML = '';
     if (!S.major || !S.selected.size) return;
-    /* 진로에 맞춰 추천한 고급·심화 과목은 '권장 밖'으로 부르지 않는다 */
-    const advSet = new Set(Advanced.recommend(S.program && S.program.programId, S.major && S.major.majorId).map(x => x.name));
-    const off = [...S.selected].filter(s => !isRecommended(s) && !advSet.has((Advanced.find(s) || {}).name));
+    const off = offList([...S.selected]);
     const missing = missingRec();
 
     if (!off.length && !missing.length) {
@@ -1848,7 +1860,7 @@
     if (gaps.length) host.appendChild(el('div', { class: 'gapbanner', html:
       `<b>이 설계는 진단 보완점을 반영했습니다</b><br>${gaps.map(g => esc(g.label)).join(' · ')} — 탐구 방법에 데이터 분석을, 산출물에 발표를 우선 포함했습니다.` }));
 
-    const off = picked.filter(s => ctx() && !isRecommended(s) && !S.manual.includes(s) && !S.fromRecord.includes(s));
+    const off = ctx() ? offList(picked).filter(s => !S.manual.includes(s)) : [];
     if (off.length) host.appendChild(el('div', { class: 'redesign', html:
       `<h4>권장 외 과목 중심 재설계</h4><p class="note">${esc(off.join(', '))} 을(를) 중심축으로 탐구를 다시 구성했습니다. 선택을 되돌릴 필요는 없고, 이 과목에서 진로와 만나는 지점을 만들면 됩니다.</p>` }));
 
@@ -2106,16 +2118,61 @@
     return '<div class="ach-bar dist" title="' + esc(Dist.LV.filter(k => d[k] != null).map(k => `${k} ${d[k]}%`).join(' · ')) + '">'
       + Dist.LV.map((k, i) => (d[k] > 0 ? `<span class="seg s${i}" style="width:${d[k]}%">${d[k] >= 9 ? k : ''}</span>` : '')).join('') + '</div>';
   }
+  /* 수능 출제 과목 (선택과목 포함). 학과 목록에 없어도 중요한 과목을 '관련 없음'으로 보이지 않게 한다 */
+  const CSAT_BASE = ['화법과 언어', '독서와 작문', '문학', '대수', '미적분Ⅰ', '확률과 통계', '영어Ⅰ', '영어Ⅱ'];   // 국어·수학·영어 (2028 수능)
+  const CSAT = {
+    2022: [...CSAT_BASE, '한국사1', '한국사2', '통합사회1', '통합사회2', '통합과학1', '통합과학2'],
+    2015: ['독서', '문학', '화법과 작문', '언어와 매체', '수학Ⅰ', '수학Ⅱ', '미적분', '확률과 통계', '기하', '영어Ⅰ', '영어Ⅱ', '한국사',
+      '생활과 윤리', '윤리와 사상', '한국지리', '세계지리', '동아시아사', '세계사', '경제', '정치와 법', '사회·문화',
+      '물리학Ⅰ', '화학Ⅰ', '생명과학Ⅰ', '지구과학Ⅰ', '물리학Ⅱ', '화학Ⅱ', '생명과학Ⅱ', '지구과학Ⅱ'],
+  };
+  /* 이 과목이 희망 진로에서 얼마나 중요한가 — 학과별 핵심·권장 과목 목록(data/programs) 기준
+     level  core 매우 중요 · rec 중요 · base 기초 · near 관련 교과 · low 직접 관련 적음 · none 진로 미선택
+     fans   이 과목을 핵심·권장으로 꼽는 학과 ("기계공학과·물리학과 등 9개 학과의 핵심") */
+  function careerOf(row) {
+    const cur = is2015() ? '2015' : '2022', name = String(row.subject || '').replace(/\([^)]*\)/g, ''), n = normSub(name);
+    /* 학과 목록은 2022 개정 이름이다. 2015 개정 학생만 대응표로 잇는다 ('정보'가 '데이터 과학'으로 읽히지 않게) */
+    const has = l => (l || []).some(x => normSub(x) === n) || (cur === '2015' && hasSub(keySet(l || []), name));
+    const all = (S.programIndex && S.programIndex.programs) || [], mid = S.program ? S.program.majorId : S.major && S.major.majorId;
+    const near = l => l.slice().sort((a, b) => (b.majorId === mid) - (a.majorId === mid));
+    const core = near(all.filter(p => has(p.core))), rec = near(all.filter(p => !has(p.core) && has(p.rec)));
+    const who = (l, tag) => (l.length ? `${l.slice(0, 3).map(p => p.name).join('·')}${l.length > 3 ? ` 등 ${l.length}개 학과` : ''}의 ${tag}` : '');
+    const fans = who(core, '핵심') || who(rec, '권장');
+    const csat = CSAT[cur].some(x => normSub(x) === n), c = ctx(), focus = c && (c.focusAreas || []).find(a => String(row.area || '').includes(a));
+    const common = Dist.isCommon(row);
+    const res = (level, label, text) => ({ level, label, text: text + (csat ? (text ? ' ' : '') + '수능 출제 과목입니다.' : ''), fans,
+      crowd: core.length + rec.length >= 3 || level === 'core' || level === 'rec' });   // 한두 학과만 꼽는 과목을 '진로가 같은 학생이 모였다'고 설명하지 않는다
+    if (!c) return res('none', '진로 미선택', common ? '모든 학생이 배우는 공통과목입니다.' : '');
+    if (S.program) {
+      if (has(S.program.coreSubjects)) return res('core', '매우 중요', `${c.name}의 핵심 과목입니다.`);
+      if (has(S.program.recommendedSubjects)) return res('rec', '중요', `${c.name}의 권장 과목입니다.`);
+    } else {
+      const tot = all.filter(p => p.majorId === mid).length, k = core.filter(p => p.majorId === mid).length, m = k + rec.filter(p => p.majorId === mid).length;
+      if (k && k >= tot / 2) return res('core', '매우 중요', `${c.name} 계열 ${tot}개 학과 중 ${k}곳의 핵심 과목입니다.`);
+      if (m) return res('rec', '중요', `${c.name} 계열 ${tot}개 학과 중 ${m}곳의 핵심·권장 과목입니다.`);
+    }
+    if (common) return res('base', '기초', `모든 학생이 배우는 공통과목입니다.${focus ? ` ${c.name}${S.program ? '' : ' 계열'}에서 중점으로 보는 ${focus} 교과의 바탕입니다.` : ''}`);
+    if (csat) return res('base', '기초', focus ? `${c.name}${S.program ? '' : ' 계열'}에서 중점으로 보는 ${focus} 교과입니다.` : '');
+    if (focus) return res('near', '관련 있음', `핵심·권장 과목은 아니지만 ${c.name}${S.program ? '' : ' 계열'}에서 중점으로 보는 ${focus} 교과입니다.`);
+    return res('low', '직접 관련 적음', `${c.name}${S.program ? '' : ' 계열'}의 핵심·권장 과목에는 없습니다.`);
+  }
+
   /* 과목별 해석 표 */
   function distTable(an, cls) {
-    return `<table class="${cls}"><thead><tr><th>과목</th><th>성취도</th><th>분포비율 (A→E)</th><th>내 위치</th><th>A비율<br>전국 중앙값</th><th>읽는 법</th></tr></thead><tbody>`
-      + an.items.map(({ row, read: x, peer }) => `<tr><th>${esc(row.subject)}</th><td class="num">${esc(row.achievement || '–')}${row.rank == null || row.rank === '' ? '' : ' · ' + esc(row.rank) + '등급'}</td>`
+    const line = (k, t) => (t ? `<span class="rd"><b>${k}</b> ${esc(t)}</span>` : '');
+    const tone = { core: 'good', rec: 'good', base: 'same', near: 'same', low: 'same', none: 'same' };
+    return `<table class="${cls}"><thead><tr><th>과목</th><th>성취도</th><th>분포비율 (A→E)</th><th>진로 중요도</th><th>읽는 법</th></tr></thead><tbody>`
+      + an.items.map(({ row, read: x, peer, career: c }) => `<tr><th>${esc(row.subject)}</th><td class="num">${esc(row.achievement || '–')}${row.rank == null || row.rank === '' ? '' : ' · ' + esc(row.rank) + '등급'}`
+        + `${x.pos && !x.pos.conflict ? `<span class="distN">위에서<br>${x.pos.lo}~${x.pos.hi}%</span>` : ''}</td>`
         + `<td>${distBar(x.dist)}<span class="distN">${Dist.LV.filter(k => x.dist[k] != null).map(k => `${k} ${x.dist[k]}`).join(' · ')}</span></td>`
-        + `<td class="num">${x.pos && !x.pos.conflict ? `위에서<br>${x.pos.lo}~${x.pos.hi}%` : '–'}</td>`
-        + `<td class="num">${x.dist.A}%<br><span class="note">${x.bench ? `${x.bench.A[1]}%${x.bench.label === '같은 과목' ? '' : ` (${esc(x.bench.label)})`}` : '기준 없음'}</span></td>`
-        + `<td><span class="vb ${x.tone}">${{ good: '강점 근거', more: '추가 근거 필요', bad: '보완 필요', same: '참고' }[x.tone]}</span> <b>${esc(x.shape || '비교 자료 없음')}</b><br>${esc(x.text)}${x.gap == null ? '' : `<span class="distN wrap">원점수가 과목평균보다 ${Math.abs(x.gap)}점 ${x.gap >= 0 ? '높음' : '낮음'}${peer ? ` · 같은 ${esc(peer.area)} 교과의 등급 과목 평균 ${peer.rank}등급` : ''}</span>`}</td></tr>`).join('') + '</tbody></table>';
+        + `<td><span class="vb ${tone[c.level]}">${esc(c.label)}</span><span class="rd">${esc(c.text)}</span>${c.fans && c.level !== 'core' ? `<span class="distN wrap">${esc(c.fans)} 과목</span>` : ''}</td>`
+        + `<td><span class="vb ${x.tone}">${{ good: '강점', more: 'A만으로는 부족', bad: '보완 먼저', same: '참고' }[x.tone]}</span> <b>${esc(x.shape || '비교 자료 없음')}</b>`
+        + line('비율', x.ratio) + line('이유', x.why) + line('내 성적', x.text)
+        + `${x.gap == null ? '' : `<span class="distN wrap">원점수가 과목평균보다 ${Math.abs(x.gap)}점 ${x.gap >= 0 ? '높음' : '낮음'}${peer ? ` · 같은 ${esc(peer.area)} 교과의 등급 과목 평균 ${peer.rank}등급` : ''}</span>`}</td></tr>`).join('') + '</tbody></table>';
   }
-  const distBasis = () => (Dist.data ? `전국 기준은 ${Dist.data.term} 학교알리미 공시를 이 대시보드 수록 학교에서 모은 값입니다. A비율이 하위 25% 학교 안이면 ‘적은 분포’, 상위 25% 안이면 ‘많은 분포’로 봅니다. 학년도와 학교 유형이 다르면 참고용입니다.` : '');
+  const careerNote = () => '중요도는 이 대시보드의 학과별 핵심·권장 과목 목록에 맞춰 본 것입니다. 학생부에는 함께 들은 학생들의 희망 진로가 적히지 않으므로, ‘그 진로를 준비하는 학생이 모였을 수 있다’는 설명은 추정입니다.'
+    + (ctx() ? '' : ' STEP 4에서 계열이나 학과를 고르면 내 진로에서의 중요도가 표시됩니다.');
+  const distBasis = () => (Dist.data ? `전국 기준은 ${Dist.data.term} 학교알리미 공시를 이 대시보드 수록 학교에서 모은 값입니다. A비율이 낮은 쪽 25% 학교에 들면 ‘A가 적은 과목’, 높은 쪽 25%에 들거나 40% 이상이면 ‘A가 많은 과목’으로 봅니다. 학년도와 학교 유형이 다르면 참고용입니다.` : '');
 
   /* 대학이 성취도와 분포비율을 쓰는 방식 — 공식 자료에서 확인한 것과 추정을 나눠 보여 준다 */
   function univTable(cur) {
@@ -2128,13 +2185,13 @@
   const univNote = cur => { const u = Dist.univ(cur); return u ? `${u.unknown} 대학 자료는 ${u.checkedAt}에 확인했습니다.${cur === '2022' ? ' 학생부종합 설명은 2027학년도까지의 안내서 기준이며, 2028학년도 안내서가 나오면 달라질 수 있습니다.' : ''}` : ''; };
 
   function distPanel(rows) {
-    const cur = is2015() ? '2015' : '2022', an = Dist.analyze(rows, cur);
+    const cur = is2015() ? '2015' : '2022', an = Dist.analyze(rows, cur, careerOf);
     let h = `<div class="sec-title" style="margin-top:20px">성취도별 분포비율 읽기</div><p class="note">${esc(Dist.RULES[cur])}</p>`;
     if (an.stdevIn2022) h += '<p class="note">2022 개정으로 읽고 있는데 <b>표준편차가 적힌 과목</b>이 있습니다. 2015 개정 학생이면 위의 교육과정 선택을 바꿔 주세요.</p>';
     if (an.issues.length) h += `<div class="banner warn" style="margin:10px 0"><div><b>확인이 필요한 과목 ${an.issues.length}개</b><br>`
       + an.issues.map(x => `${esc(x.row.subject)}: ${esc(x.issues.join(', '))}`).join('<br>') + '</div></div>';
     if (an.items.length) h += `<div style="overflow:auto">${distTable(an, 'ach-table distT')}</div>`
-      + `<p class="note" style="margin-top:8px">‘내 위치’는 분포비율을 A부터 더한 구간이고, 석차등급이 있으면 두 구간이 겹치는 곳으로 좁힌 값입니다. ${esc(distBasis())}</p>`;
+      + `<p class="note" style="margin-top:8px">‘위에서 몇 %’는 분포비율을 A부터 더한 구간이고, 석차등급이 있으면 두 구간이 겹치는 곳으로 좁힌 값입니다. ${esc(careerNote())} ${esc(distBasis())}</p>`;
     else h += '<p class="note">아직 분포비율이 입력된 과목이 없습니다. 위 표의 A%~E% 칸이나 엑셀 양식에 학생부에 적힌 값을 넣으면 해석이 나옵니다.</p>';
     const ut = univTable(cur);
     if (ut) h += `<details style="margin-top:8px"><summary class="note" style="cursor:pointer"><b>대학은 성취도와 분포비율을 이렇게 봅니다</b></summary><p class="note">${esc(Dist.univ(cur).summary)}</p><div style="overflow:auto">${ut}</div></details><p class="note">${esc(univNote(cur))}</p>`;
@@ -2143,6 +2200,7 @@
   }
 
   function renderGrades() {
+    renderUniv();
     const box = $('#gradeBox'); if (!box) return;
     const rows = (S.grades && S.grades.rows) || [];
     const fail = S.gradeFail;
@@ -2684,6 +2742,7 @@
     renderDiagnosis();
     checkCurriculum();
     applyRecordSubjects();
+    renderUniv();                 // 이수 과목이 반영된 뒤에 대조한다
     renderGapBanners();
     if (S.track) renderBuilder();
   }
@@ -2760,9 +2819,147 @@
       text: '이 진단은 붙여넣은 기록에 실제로 존재하는 표현만을 근거로 합니다. 합격 가능성이나 대학별 당락은 판단하지 않습니다.' }));
   }
 
+  /* ---------- 대학별 서류평가 기준 대조 (계산은 univ.js, 자료는 data/univ-docs.json) ---------- */
+  /* 희망 진로의 핵심 과목 가운데 '이미 들을 기회가 지나간' 과목만 이수 여부를 따진다.
+     앞으로 들을 수 있거나 학교에 없는 과목은 학생의 부족함이 아니다 */
+  function univCourse(rows) {
+    const c = { need: [], done: [], planned: [], later: [], notOffered: [], grade: 0 };
+    ((S.sections && S.sections.setuk) || []).concat(rows).forEach(r => { c.grade = Math.max(c.grade, Number(r.grade) || 0); });
+    const core = S.program ? (S.program.coreSubjects || []) : wantedSubjects();
+    const took = keySet(recordSubjectNames().concat([...S.taken])), plan = keySet([...S.selected]);
+    const byGrade = {};
+    ((S.track && S.track.phases) || []).forEach(p => (p.options || []).forEach(o =>
+      subKeys(o.subject).forEach(k => (byGrade[k] = byGrade[k] || []).push(p.grade || 3))));
+    core.forEach(n => {
+      const at = [].concat(...subKeys(n).map(k => byGrade[k] || []));
+      if (hasSub(took, n)) { c.done.push(n); c.need.push(n); }
+      else if (hasSub(plan, n)) c.planned.push(n);
+      else if (!at.length) c.notOffered.push(n);
+      else if (at.some(g => g > c.grade) || !c.grade) c.later.push(n);
+      else c.need.push(n);
+    });
+    return c;
+  }
+  /* 고급·심화 과목: 들은 것, 들을 것, 아직 들을 수 있는 것, 기회가 지나간 것 */
+  function univAdvanced(rows, grade) {
+    if (!Advanced.data) return null;
+    const key = n => { const s = Advanced.find(n); return Advanced.norm(s ? s.name : n); };
+    const done = new Map();
+    Record.sectionSubjects(S.sections).concat(rows.map(r => r.subject), [...S.taken]).forEach(n => {
+      const tier = n && Advanced.tierOf(n); if (tier && !done.has(Advanced.norm(n))) done.set(Advanced.norm(n), { name: n, tier, achievement: '',
+        text: ((S.sections && S.sections.setuk) || []).filter(x => Advanced.norm(x.subject) === Advanced.norm(n)).map(x => x.text).join(' ') });
+    });
+    rows.forEach(r => { const d = done.get(Advanced.norm(r.subject)); if (d && r.achievement) d.achievement = r.achievement; });
+    const had = new Set([...done.values()].map(d => key(d.name)));
+    const planned = [...S.selected].filter(n => Advanced.tierOf(n) && !had.has(key(n))), plan = new Set(planned.map(key));
+    /* 권할 과목은 진로에 맞는 것만. 진로를 고르기 전에는 이수한 과목만 읽는다 */
+    const want = new Set(ctx() ? Advanced.recommend(S.program && S.program.programId, S.major && S.major.majorId).map(s => Advanced.norm(s.name)) : []);
+    const open = [], missed = [], seen = new Set();
+    advancedInSchool().filter(s => s.from === 'plan' && want.has(key(s.name))).forEach(s => {
+      const k = key(s.name); if (had.has(k) || plan.has(k) || seen.has(k)) return; seen.add(k);
+      const last = Math.max(0, ...((S.track && S.track.phases) || []).filter(p => (p.options || []).some(o => key(o.subject) === k)).map(p => Number(p.grade) || 3), Number(s.grade) || 0);
+      (last > grade || !grade ? open : missed).push(s.name);
+    });
+    /* 학교 편제에 없으면 공동교육과정으로 들을 수 있다 (2022 개정 과목 기준, 3학년 기록이 있으면 권하지 않는다) */
+    if (!is2015() && grade < 3) Advanced.recommend(S.program && S.program.programId, S.major && S.major.majorId).forEach(s => {
+      const k = Advanced.norm(s.name);
+      if (want.has(k) && !had.has(k) && !plan.has(k) && !seen.has(k)) open.push(`${s.name}(${noG3() ? '학교 개설 확인, 없으면 ' : ''}공동교육과정)`);
+    });
+    return { done: [...done.values()], planned, open, missed };
+  }
+  const GENERIC_KW = /^(사회|문화|국제|정보|과학|수학|국어|영어|자료|도시|언어|기술|시장|기업)$/;
+  function univResult() {
+    if (!UnivDocs.data || !S.sections) return null;
+    const c = ctx(), rows = (S.grades && S.grades.rows) || [], focus = (c && c.focusAreas) || [];
+    const areaKey = a => (/한국사|역사/.test(String(a || '')) ? '사회' : String(a || ''));
+    const kws = c ? [...new Set([].concat(c.diagnosisKeywords || [], c.recommendKeywords || [], (S.major && S.major.diagnosisKeywords) || [],
+      S.program ? [S.program.name.replace(/(공학과|학과|과)$/, '')] : []))].filter(k => !GENERIC_KW.test(k)) : [];
+    const course = univCourse(rows);
+    const sig = UnivDocs.signals({ sections: S.sections, rows, curr: is2015() ? '2015' : '2022', target: !!c,
+      isMajor: (s, a) => !!recLevel(s) || focus.includes(areaKey(a)), course, adv: univAdvanced(rows, course.grade), keywords: kws });
+    return { sig, list: UnivDocs.evaluate(UnivDocs.data, sig) };
+  }
+  const univTargets = () => (S.profile && S.profile.targetUnivs) || [];
+  const uTone = v => ({ good: 'good', mid: 'same', fix: 'bad', open: 'more', hold: 'more' }[v]);
+  const lvTag = l => (l == null ? '<span class="vb">자료 없음</span>' : `<span class="vb ${['bad', 'same', 'good'][l]}">${UnivDocs.LEVEL[l]}</span>`);
+  const sTag = s => (s.plus && s.level === 1 ? '<span class="vb good">가산</span>' : lvTag(s.level));
+  const univOf = id => UnivDocs.data.universities.find(u => u.univId === id);
+  function univSummary(r) {
+    const nm = l => l.slice(0, 3).map(s => s.label).join(', ');
+    const w = r.disclosed && r.verdict !== 'hold' ? `강점인 요소의 비율 합 ${r.strong}%, 보완할 요소의 비율 합 ${r.weak}%. ` : '';
+    return w + (r.pros.length ? `앞세울 항목: ${nm(r.pros)}. ` : '') + (r.cons.length ? `먼저 보완할 항목: ${nm(r.cons)}.` : '');
+  }
+  function univSumTable(list, cls) {
+    return `<table class="${cls} uniT"><thead><tr><th>대학 · 전형</th><th>읽히는 방향</th><th>평가요소별 (비율)</th><th>이유</th></tr></thead><tbody>`
+      + list.map(r => `<tr><th>${esc(r.univ)}<br><span class="note">${esc(r.track)}</span></th><td class="num"><span class="vb ${uTone(r.verdict)}">${UnivDocs.VERDICT[r.verdict]}</span></td>`
+        + `<td>${r.axes.map(a => `<div class="uax">${lvTag(a.level)} ${esc(a.name)}${a.weight == null ? '' : ` <b>${a.weight}%</b>`}</div>`).join('')}</td>`
+        + `<td>${esc(univSummary(r))}</td></tr>`).join('') + '</tbody></table>';
+  }
+  function univDetail(u, list) {
+    const link = (x, y) => `<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.title)}</a>${x.page ? ' ' + esc(x.page) : ''}${y || ''}`;
+    let h = '';
+    list.filter(r => r.univId === u.univId).forEach(r => {
+      h += `<p class="axlabel"><b>${esc(u.name)} ${esc(r.track)}</b> <span class="vb ${uTone(r.verdict)}">${UnivDocs.VERDICT[r.verdict]}</span></p>`
+        + (r.note ? `<p class="note">${esc(r.note)}</p>` : '')
+        + (r.noRank ? '<p class="note">이 전형은 석차등급을 보지 않아 성취도만으로 읽었습니다.</p>' : '')
+        + '<table class="ach-table distT uniD"><thead><tr><th>대학이 보는 항목</th><th>내 학생부</th></tr></thead><tbody>'
+        + r.axes.map(a => `<tr><th colspan="2">${esc(a.name)}${a.weight == null ? '' : ` ${a.weight}%`} ${lvTag(a.level)}</th></tr>` + a.items.map(i => '<tr>'
+          + `<td>${i.key ? '◎ ' : ''}${esc(i.name)}${i.weight == null ? '' : ` <b>${i.weight}%</b>`}</td>`
+          + `<td>${i.signals.length ? i.signals.map(s => `<div class="uax">${sTag(s)} ${esc(s.label)}: ${esc(s.why)}</div>`).join('') : '<span class="note">글만으로 읽기 어려워 상담에서 직접 확인해야 합니다.</span>'}</td></tr>`).join('')).join('')
+        + '</tbody></table>';
+      if (r.cons.length) h += '<ul class="note">' + r.cons.slice(0, 3).map(s => `<li><b>${esc(s.label)}</b> ${esc(s.next)}</li>`).join('') + '</ul>';
+    });
+    return h + `<p class="note"><b>2028학년도</b> ${esc(u.plan2028.text)}</p>` + (u.note ? `<p class="note">${esc(u.note)}</p>` : '')
+      + `<p class="note">출처: ${link(u.rubric)}${u.rubric.extra ? ', ' + link(u.rubric.extra) : ''} / ${link(u.plan2028)}</p>`;
+  }
+  const univBasis = '강점·보통·보완을 가르는 선은 대학 기준이 아니라 이 대시보드가 상담용으로 추정한 것입니다. ‘유리’는 강점인 요소의 비율 합이 50% 이상이고 보완할 요소보다 30%p 이상 클 때(학업성취도가 ‘보완’이면 제외), ‘보완 먼저’는 보완할 요소의 비율 합이 40% 이상이고 강점보다 클 때입니다. 비율을 공개하지 않는 대학은 나누지 않습니다. 글은 관련 표현이 몇 칸에 나오는지로 읽으므로, 내용의 깊이는 근거 문장을 보고 직접 판단해 주세요. 고급·심화 과목은 서울대와 성균관대에서만 따로 읽으며, 이수하면 평가요소에 가산합니다. 그 과목의 세특에 이전 탐구를 깊게 이은 서술이 있으면 강점으로 올리고, 성취도가 C 이하이거나 전 교과 성취가 낮으면 더하지 않고 보통으로 둡니다.';
+
+  function renderUniv() {
+    const box = $('#univBox'); if (!box) return;
+    const R = S.diagnosis ? univResult() : null;
+    box.hidden = !R; if (!R) { box.innerHTML = ''; return; }
+    const { sig, list } = R, U = UnivDocs.data, miss = [];
+    if (sig.map.ach.level == null) miss.push('교과 성적을 넣어야 유리·보통·보완 먼저를 나눌 수 있습니다. 위의 성적 표나 엑셀 양식을 채워 주세요.');
+    if (!ctx()) miss.push('④에서 희망 계열·학과를 고르고 돌아오면 전공 관련 항목까지 읽습니다.');
+    if (sig.thin) miss.push(`읽은 기록이 ${sig.cells}칸뿐이라 결과가 거칠 수 있습니다. 학생부 전체를 넣으면 더 정확합니다.`);
+    let h = `<div class="sec-title">대학별 서류평가 기준 대조${ctx() ? ` <span style="text-transform:none;font-weight:600">${esc(ctxName())} 기준</span>` : ''}</div>`
+      + `<p class="note">${esc(U.about)}</p><p class="note">${esc(U.yearNote)}</p>`
+      + (miss.length ? `<div class="banner warn" style="margin:10px 0"><div>${miss.map(esc).join('<br>')}</div></div>` : '')
+      + `<div style="overflow:auto">${univSumTable(list, 'ach-table distT')}</div><p class="note" style="margin-top:8px">${esc(univBasis)}</p>`
+      + '<details class="udet"><summary>내 학생부에서 읽은 항목과 근거 문장</summary>'
+      + UnivDocs.SIGNALS.map(k => sig.map[k]).map(s => `<div class="evd${s.level === 0 ? ' gap' : ''}">${sTag(s)} <b>${esc(s.label)}</b> ${esc(s.why)}${s.more ? `<br>${esc(s.more)}` : ''}${s.quote ? `<span class="q">“${esc(s.quote.text)}” (${esc(s.quote.where)})</span>` : ''}</div>`).join('') + '</details>'
+      + '<div class="sec-title" style="margin-top:20px">목표 대학 자세히 보기</div><p class="note">누른 대학은 항목별 해석이 펼쳐지고 리포트에도 실립니다.</p><div class="upick"></div><div class="uout"></div>';
+    box.innerHTML = h;
+    const pick = box.querySelector('.upick'), out = box.querySelector('.uout');
+    const draw = () => {
+      const t = univTargets();
+      pick.querySelectorAll('button').forEach(b => { const on = t.includes(b.dataset.u); b.classList.toggle('ghost', !on); b.setAttribute('aria-pressed', on); });
+      out.innerHTML = U.universities.filter(u => t.includes(u.univId)).map(u => `<div class="diag-card" style="margin-top:10px;overflow:auto">${univDetail(u, list)}</div>`).join('');
+    };
+    U.universities.forEach(u => {
+      const b = el('button', { class: 'btn sm ghost', type: 'button', 'data-u': u.univId, text: u.name });
+      b.onclick = () => { const t = univTargets(); S.profile.targetUnivs = t.includes(u.univId) ? t.filter(x => x !== u.univId) : t.concat(u.univId); persist('목표 대학', S.profile.targetUnivs.map(i => univOf(i).name).join(', ')); draw(); };
+      pick.appendChild(b);
+    });
+    draw();
+  }
+
+  function univReport(r) {
+    const R = univResult(); if (!R) return;
+    r.appendChild(el('h3', { text: '대학별 서류평가 기준 대조' }));
+    r.appendChild(el('p', { class: 'note', text: UnivDocs.data.about + ' ' + UnivDocs.data.yearNote }));
+    r.appendChild(el('div', { html: univSumTable(R.list, 'distT') }).firstChild);
+    r.appendChild(el('p', { class: 'note', text: univBasis }));
+    UnivDocs.data.universities.filter(u => univTargets().includes(u.univId)).forEach(u => {
+      const d = el('div', { html: univDetail(u, R.list) });
+      while (d.firstChild) r.appendChild(d.firstChild);
+    });
+  }
+
   /* ===========================================================
      STEP 6 · 리포트
      =========================================================== */
+  const SNU_IN_REPORT = false;
   function renderReport() {
     const r = $('#report'); r.innerHTML = '';
     const p = S.profile || {};
@@ -2770,13 +2967,15 @@
 
     /* 표지 — 화면에는 안 보이고, PDF로 저장하거나 인쇄할 때만 첫 장이 된다 */
     const front = el('div', { class: 'front' });
-    front.innerHTML = '<div class="front-frame"><div class="front-title">진로 설계 리포트</div><table class="front-id"><tbody>'
+    front.innerHTML = '<div class="front-frame"><div class="front-title">고교 진로 설계 리포트</div><table class="front-id"><tbody>'
       + `<tr><td>학교</td><td>${esc(school ? school.name : '')}</td></tr>`
       + `<tr><td>성명</td><td class="nm">${esc(p.studentName || p.studentKey || '')}</td></tr></tbody></table></div>`;
     r.appendChild(front);
+    /* 표지 뒷면 — 양면 인쇄에서 본문이 새 장에서 시작하도록 비워 둔다 (PDF 저장은 pdfsave.js가 빈 쪽을 넣는다) */
+    r.appendChild(el('div', { class: 'front-blank' }));
 
     const cover = el('div', { class: 'cover' });
-    cover.appendChild(el('h1', { text: '진로·선택과목 설계 리포트' }));
+    cover.appendChild(el('h1', { text: '고교 진로 설계 리포트' }));
     cover.appendChild(el('div', { class: 'meta', html:
       `${esc(school ? school.name : '학교 미선택')} · ${esc(major ? major.name : '계열 미선택')}<br>` +
       `${p.entryGrade ? p.entryGrade + '학년 진입' : ''} · 작성일 ${todayKST()} · 학생 <span class="idchip">${esc(p.studentName || p.studentKey || '-')}</span>` }));
@@ -3004,7 +3203,7 @@
       }
 
       /* 성취도별 분포비율 — 같은 A라도 과목마다 값이 다르다 */
-      const cur = is2015() ? '2015' : '2022', an = Dist.analyze(gradeRows, cur);
+      const cur = is2015() ? '2015' : '2022', an = Dist.analyze(gradeRows, cur, careerOf);
       if (an.expected) {
         r.appendChild(el('p', { class: 'axlabel', html: '<b>성취도별 분포비율 해석</b>' }));
         r.appendChild(el('p', { class: 'note', text: Dist.RULES[cur] }));
@@ -3013,12 +3212,12 @@
           const box = el('div', { html: distTable(an, 'distT') });
           r.appendChild(box.firstChild);
           const say = [];
-          if (an.strong.length) say.push(`<li><b>앞세울 과목</b> ${esc(an.strong.join(', '))}: 높은 성취도를 받기 어려웠던 과목이라 학생부종합에서 학업역량의 근거로 쓸 만합니다.</li>`);
-          if (an.more.length) say.push(`<li><b>근거를 더할 과목</b> ${esc(an.more.join(', '))}: A가 많은 과목이라 학생부종합에서는 원점수와 세특이 함께 필요합니다. 학생부교과의 성취도 점수에는 불리하지 않습니다.</li>`);
-          if (an.caution.length) say.push(`<li><b>보완할 과목</b> ${esc(an.caution.join(', '))}: 절반 이상의 학생이 더 높은 성취도를 받은 과목입니다. 다음 학기 성취를 먼저 끌어올려야 합니다.</li>`);
+          if (an.strong.length) say.push(`<li><b>앞세울 과목</b> ${esc(an.strong.join(', '))}: 높은 성취도를 받기 어려운 과목에서 거둔 좋은 성적입니다. 학생부종합전형에서 먼저 보여 줄 과목입니다.${an.items.some(x => x.read.tone === 'good' && x.row.achievement !== 'A') ? ' 다만 성취도를 점수로 바꾸는 학생부교과전형에서는 받은 성취도 그대로 계산됩니다.' : ''}</li>`);
+          if (an.more.length) say.push(`<li><b>수업 활동으로 실력을 보여 줄 과목</b> ${esc(an.more.join(', '))}: A를 받은 학생이 많아 성적만으로는 실력 차이가 잘 보이지 않습니다. 세특(과목 선생님이 수업 활동을 적어 주는 칸)에 무엇을 궁금해했고 어떻게 탐구했는지가 남도록, 수행평가와 발표를 준비하세요. 성취도를 점수로 바꾸는 학생부교과전형에서는 A가 많아도 불리하지 않습니다.</li>`);
+          if (an.caution.length) say.push(`<li><b>보완할 과목</b> ${esc(an.caution.join(', '))}: 절반이 넘는 학생이 더 높은 성적을 받은 과목입니다. 다음 학기에 먼저 끌어올려야 합니다.</li>`);
           if (say.length) r.appendChild(el('ul', { html: say.join('') }));
           if (an.items.length < an.expected) r.appendChild(el('p', { class: 'note', text: `분포비율이 적히는 과목 ${an.expected}개 중 ${an.items.length}개만 입력되어 그만큼만 해석했습니다.` }));
-          r.appendChild(el('p', { class: 'note', text: '‘내 위치’는 분포비율을 A부터 더한 구간이며, 석차등급이 있으면 함께 좁혔습니다. ' + distBasis() }));
+          r.appendChild(el('p', { class: 'note', text: '‘위에서 몇 %’는 분포비율을 A부터 더한 구간이며, 석차등급이 있으면 함께 좁혔습니다. ' + careerNote() + ' ' + distBasis() }));
           const ut = univTable(cur);
           if (ut) {
             r.appendChild(el('p', { class: 'axlabel', html: '<b>대학이 성취도와 분포비율을 보는 방식</b>' }));
@@ -3133,6 +3332,7 @@
         d.gaps.forEach(g => ul3.appendChild(el('li', { html: `<b>${esc(g.label)}</b> — ${esc(g.why)} → ${esc(g.hint)}` })));
         r.appendChild(ul3);
       }
+      univReport(r);
     }
 
     /* 6. 탐구 주제 및 설계 — 학과 주제 풀이 있으면 구조화된 설계를 그대로 싣는다 */
@@ -3234,8 +3434,9 @@
       '도서·논문은 검색으로 실재를 확인한 항목만 수록했습니다.<br>' +
       '<b>이 출력물에는 학생의 학습 이력이 담겨 있습니다.</b> 인쇄물 보관과 공유에 주의해 주세요.' }));
 
-    /* 서울대 기준 불리 요인·보강 (snu.js) — 면책 문구 앞에 끼운다 */
-    if (window.SnuAnalysis) {
+    /* 서울대 기준 불리 요인·보강 (snu.js) — 센터장님 요청(2026-12-28)으로 리포트에서는 뺐다. STEP 7 화면에는 그대로 있다.
+       다시 넣으려면 SNU_IN_REPORT 를 true 로 바꾼다 (면책 문구 앞에 끼운다) */
+    if (SNU_IN_REPORT && window.SnuAnalysis) {
       const disc = r.lastElementChild;
       SnuAnalysis.reportSection(S).then(n => { if (n && r.contains(disc)) r.insertBefore(n, disc); });
     }
@@ -3291,7 +3492,7 @@
     $('#printBtn').onclick = () => {
       const name = (S.profile && (S.profile.studentName || S.profile.studentKey)) || '학생';
       const was = document.title;
-      document.title = `진로설계리포트_${name}_${todayKST()}`;   // 저장 창의 기본 파일 이름이 된다
+      document.title = `고교진로설계리포트_${name}_${todayKST()}`;   // 저장 창의 기본 파일 이름이 된다
       banner('info', '인쇄 창에서 PDF로 저장하려면',
         '[대상]/[프린터]를 「PDF로 저장」으로 바꾸고 저장을 누르세요. '
         + '용지는 A4, 여백은 「기본」, 「배경 그래픽」을 켜면 표 색이 그대로 나옵니다. '
@@ -3319,7 +3520,7 @@
       try {
         const file = await PdfSave.save({
           sourceId: 'report',
-          filename: `진로설계리포트_${name}_${todayKST()}`,
+          filename: `고교진로설계리포트_${name}_${todayKST()}`,
           onProgress: (i, n) => { pdfBtn.textContent = `📄 PDF 만드는 중… ${i}/${n}쪽`; },
         });
         banner('info', 'PDF 파일을 저장했습니다.',
@@ -3363,7 +3564,7 @@
 
     initStart();
     initRecord();
-    await Promise.all([initSchool(), initMajor(), loadSubjectMap(), loadResearch(), loadReference(), loadAdvanced(), loadDistBenchmark()]);
+    await Promise.all([initSchool(), initMajor(), loadSubjectMap(), loadResearch(), loadReference(), loadAdvanced(), loadDistBenchmark(), loadUnivDocs()]);
     applyEntry(2);
     renderGapBanners();
     go('start');
@@ -3377,6 +3578,10 @@
     /* 없거나 깨져도 앱은 그대로 돌아간다 — 전국 비교 없이 위치만 계산한다 */
     Dist.setData(await loadJSON('dist-benchmark.json', { schema: { subjects: '객체', pool: '객체' } }));
     Dist.setUniv(await loadJSON('univ-achievement.json', { schema: { items: '배열' } }));
+  }
+  async function loadUnivDocs() {
+    /* 없거나 깨져도 앱은 그대로 돌아간다 — 대학별 대조만 나오지 않는다 */
+    UnivDocs.setData(await loadJSON('univ-docs.json', { schema: { universities: '배열' } }));
   }
   async function loadSubjectMap() {
     /* 없거나 깨져도 앱은 그대로 돌아간다 — 대응 없이 정확 일치만 하게 된다 */

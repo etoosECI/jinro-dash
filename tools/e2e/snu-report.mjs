@@ -1,6 +1,7 @@
 /* ⑦ 서울대 배출 분석이 비지 않는지 — 특히 '리포트(⑥)를 먼저 연 뒤' 들어갔을 때.
    리포트가 ensure()로 데이터만 먼저 불러오면 V.data가 채워지고, 그 뒤 STEP 7에 들어가도
    build()가 건너뛰어져 화면이 통째로 비던 문제가 있었다.
+   리포트에는 서울대 절을 싣지 않으므로(2026-12-28) 아래 '리포트 서울대 절'은 모두 0이어야 한다.
    실행: python3 -m http.server 8899 → node tools/e2e/snu-report.mjs [학교검색어] */
 import { chromium } from '/tmp/node_modules/playwright/index.mjs';
 const b = await chromium.launch({ executablePath:'/opt/pw-browsers/chromium' });

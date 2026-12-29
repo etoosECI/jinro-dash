@@ -1,31 +1,48 @@
 rules_version = '2';
-// 허용 명단(members)에 있고 이메일을 확인한 사람만 자료(data)를 읽는다.
-// members 문서 이름 = 소문자 이메일. 이 파일이 실제 차단선이다.
+// 이 파일이 실제 차단선이다. 고치면 tools/firebase/test/rules.mjs 를 꼭 돌린다.
+//   accounts/{아이디}  관리자가 정한 아이디와 비밀번호 변환값(key). 관리자만 읽는다
+//   people/{uid}       로그인한 브라우저의 기록: 이름·고등학교·학년과 그때 넣은 key
+//   admins/{이메일}    관리자 구글 계정. upload.mjs 로만 넣는다
+//   data/{파일}        학교·학과 자료. upload.mjs 로만 올린다
 service cloud.firestore {
   match /databases/{database}/documents {
-    function email() { return request.auth.token.email.lower(); }
-    function verified() { return request.auth != null && request.auth.token.email_verified == true; }
-    function memberPath() { return /databases/$(database)/documents/members/$(email()); }
-    function allowed() { return verified() && exists(memberPath()) && get(memberPath()).data.active == true; }
-    function admin() { return allowed() && get(memberPath()).data.role == 'admin'; }
-    function validMember(d) {
-      return d.keys().hasOnly(['name', 'role', 'active', 'addedBy', 'addedAt', 'lastLoginAt'])
-        && d.name is string && d.name.size() <= 100 && d.role in ['admin', 'user'] && d.active is bool;
+    function admin() {
+      return request.auth != null && request.auth.token.firebase.sign_in_provider == 'google.com'
+        && request.auth.token.email_verified == true
+        && exists(/databases/$(database)/documents/admins/$(request.auth.token.email.lower()));
+    }
+    function keyFits(p) {
+      let a = get(/databases/$(database)/documents/accounts/$(p.account)).data;
+      return a.active == true && a.key == p.key;
+    }
+    // 비밀번호가 바뀌면 people 에 적힌 key 가 맞지 않게 되어 그 순간부터 막힌다
+    function member() {
+      return request.auth != null && keyFits(get(/databases/$(database)/documents/people/$(request.auth.uid)).data);
+    }
+    function text(v, max) { return v is string && v.size() <= max; }
+    function validPerson(d) {
+      return d.keys().hasOnly(['account', 'key', 'name', 'grade', 'school', 'consentAt', 'lastLoginAt'])
+        && d.account is string && d.account.matches('[^/]{2,30}') && d.key is string && d.key.size() == 64
+        && text(d.name, 30) && d.name.size() > 0 && text(d.school, 40)
+        && d.grade in ['중3', '고1', '고2', '고3', '졸업생', '학생 아님']
+        && d.consentAt == request.time && d.lastLoginAt == request.time;
+    }
+    function validAccount(d) {
+      return d.keys().hasOnly(['key', 'memo', 'active', 'changedAt'])
+        && d.key is string && d.key.size() == 64 && text(d.memo, 60) && d.active is bool && d.changedAt is timestamp;
     }
 
-    match /data/{file} {
-      allow get: if allowed();             // 목록 조회와 쓰기는 누구도 못 한다. 자료는 upload.mjs 로만 올린다
+    match /data/{file}  { allow get: if admin() || member(); }
+    match /check/{id}   { allow get: if admin() || member(); }
+    match /accounts/{id} {
+      allow read, delete: if admin();
+      allow create, update: if admin() && validAccount(request.resource.data);
     }
-    match /members/{id} {
-      allow get: if (verified() && email() == id) || admin();
-      allow list: if admin();
-      allow create: if admin() && id == id.lower() && validMember(request.resource.data);
-      // 관리자가 실수로 자기 권한을 없애 아무도 못 들어가는 일을 막는다
-      allow delete: if admin() && id != email();
-      allow update: if (admin() && id != email() && validMember(request.resource.data))
-        || (allowed() && id == email()
-            && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['lastLoginAt'])
-            && request.resource.data.lastLoginAt == request.time);
+    match /people/{uid} {
+      allow get: if request.auth != null && request.auth.uid == uid;
+      allow list, delete: if admin();
+      allow create, update: if request.auth != null && request.auth.uid == uid
+        && validPerson(request.resource.data) && keyFits(request.resource.data);
     }
   }
 }

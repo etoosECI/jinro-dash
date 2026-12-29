@@ -1,0 +1,48 @@
+rules_version = '2';
+// 이 파일이 실제 차단선이다. 고치면 tools/firebase/test/rules.mjs 를 꼭 돌린다.
+//   accounts/{아이디}  관리자가 정한 아이디와 비밀번호 변환값(key). 관리자만 읽는다
+//   people/{uid}       로그인한 브라우저의 기록: 이름·고등학교·학년과 그때 넣은 key
+//   admins/{이메일}    관리자 구글 계정. upload.mjs 로만 넣는다
+//   data/{파일}        학교·학과 자료. upload.mjs 로만 올린다
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function admin() {
+      return request.auth != null && request.auth.token.firebase.sign_in_provider == 'google.com'
+        && request.auth.token.email_verified == true
+        && exists(/databases/$(database)/documents/admins/$(request.auth.token.email.lower()));
+    }
+    function keyFits(p) {
+      let a = get(/databases/$(database)/documents/accounts/$(p.account)).data;
+      return a.active == true && a.key == p.key;
+    }
+    // 비밀번호가 바뀌면 people 에 적힌 key 가 맞지 않게 되어 그 순간부터 막힌다
+    function member() {
+      return request.auth != null && keyFits(get(/databases/$(database)/documents/people/$(request.auth.uid)).data);
+    }
+    function text(v, max) { return v is string && v.size() <= max; }
+    function validPerson(d) {
+      return d.keys().hasOnly(['account', 'key', 'name', 'grade', 'school', 'consentAt', 'lastLoginAt'])
+        && d.account is string && d.account.matches('[^/]{2,30}') && d.key is string && d.key.size() == 64
+        && text(d.name, 30) && d.name.size() > 0 && text(d.school, 40)
+        && d.grade in ['중3', '고1', '고2', '고3', '졸업생', '학생 아님']
+        && d.consentAt == request.time && d.lastLoginAt == request.time;
+    }
+    function validAccount(d) {
+      return d.keys().hasOnly(['key', 'memo', 'active', 'changedAt'])
+        && d.key is string && d.key.size() == 64 && text(d.memo, 60) && d.active is bool && d.changedAt is timestamp;
+    }
+
+    match /data/{file}  { allow get: if admin() || member(); }
+    match /check/{id}   { allow get: if admin() || member(); }
+    match /accounts/{id} {
+      allow read, delete: if admin();
+      allow create, update: if admin() && validAccount(request.resource.data);
+    }
+    match /people/{uid} {
+      allow get: if request.auth != null && request.auth.uid == uid;
+      allow list, delete: if admin();
+      allow create, update: if request.auth != null && request.auth.uid == uid
+        && validPerson(request.resource.data) && keyFits(request.resource.data);
+    }
+  }
+}
